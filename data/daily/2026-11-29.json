@@ -1,0 +1,225 @@
+{
+ "type": "daily",
+ "date": "2026-11-29",
+ "headline": "周日资讯偏少：AI 侧值得读的是 MCP 为何回暖、编程训练数据市场与用 SVG 做插图；仓储侧看 GXO 加码机器人和黑五的履约成本。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "为什么在 Skills 和 CLI 流行后，我反而更看好 MCP",
+     "source": "Philipp Schmid（经 AIHOT 收录）",
+     "published": "2026-11-26",
+     "readMinutes": 8,
+     "summary": "作者认为 MCP（模型上下文协议，让 AI 智能体调用外部工具的统一接口）经历炒作和反弹后正在回暖。他举了真实用量：Linear 和 Notion 约一半的 issue/页面由智能体创建（每周约 240 万条），Atlassian 每个工作日 MCP 工具调用超 500 万次，其中 44% 用户不在软件团队。另梳理了 Code Mode（让模型写代码批量调用工具）等四个方向。原文为英文，这里依据 AIHOT 收录的中文译文。",
+     "takeaways": [
+      "MCP 的主要痛点是上下文膨胀，Code Mode 把工具暴露为沙箱里的函数来缓解，Claude Code、Codex 等已默认采用",
+      "MCP 在鉴权上比 CLI 更干净：OAuth 在沙箱外处理，不必把密钥交给智能体",
+      "非程序员场景（CLI 用不了）是 MCP 增长的主要来源"
+     ],
+     "why": "你常用 Claude 做 Agent，搞清楚 MCP 与 Skills/CLI 各自适合什么，对做项目和面试 FDE/AI 产品岗都有直接用处。",
+     "url": "https://x.com/_philschmid/status/2125945282072297794",
+     "tags": [
+      "观点",
+      "数据"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "Inside the AI Training Data Market：前沿实验室怎么买训练数据（Gabe Greenberg 访谈）",
+     "source": "Latent Space",
+     "published": "2026-11-27",
+     "readMinutes": 45,
+     "summary": "G2i 创始人 Gabe Greenberg 讲前沿实验室如何采购编程训练数据：资深工程师设计任务、选起始数据、搭可打分的验证器（verifier）；G2i 营收从 1500 万美元涨到预计约 1 亿美元。还谈到独家数据与共享数据的价格差、为什么实验室会花几百万美元试点一个数据供应商。原文（播客文字稿）为英文，仅读到节目简介与目录。",
+     "takeaways": [
+      "好的训练任务应略高于模型当前能力，太难就变成评测",
+      "按平均处理时长（AHT）给需要一两天的任务定价",
+      "GPU 闲置会促使实验室直接买现成数据"
+     ],
+     "why": "想了解 AI 行业的钱怎么流动、'数据工程'这类新岗位长什么样，这是少见的一线视角；时长较长，可挑章节听。",
+     "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+     "tags": [
+      "观点",
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "用代码生成的 AI 插图，比专门的图像模型更好用",
+     "source": "Simon Willison",
+     "published": "2026-11-28",
+     "readMinutes": 6,
+     "summary": "Willison 观察到 2026 下半年的前沿文本模型视觉推理和设计能力明显提升，让它们输出 SVG 等代码来画图，可以反复局部修改，不会像图像模型那样一改就变形。他用 Gemini 4 Neon 在 AI Studio 做了 70 年代风格的鸮鹦鹉保护项目海报，经几轮迭代完成。原文英文。",
+     "takeaways": [
+      "让模型输出 SVG 而不是位图，可编辑性强",
+      "AI Studio 不渲染 SVG，模型看不到自己的视觉错误，需要人工指出",
+      "迭代时给出具体修改指令（如'脸更写实，参考图片搜索'）效果更好"
+     ],
+     "why": "你做网站和 PPT 素材时，用 SVG 出图是不依赖国外生图服务的实用做法，几分钟能读完并直接试。",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "tags": [
+      "教程"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": false,
+     "title": "MiniMax 发布内部模型逆向能力评估",
+     "source": "AIHOT 整理",
+     "summary": "称内部模型可多智能体协作，用 200 万行 Rust 复刻闭源二进制分析软件并绕过虚拟化保护（厂商自述）。",
+     "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
+    },
+    {
+     "pick": false,
+     "title": "Dragos 称 MiniMax 会打开用户提示词中的私有链接",
+     "source": "AIHOT 整理",
+     "summary": "安全公司测试称，即便要求不存储数据，MiniMax 仍访问提示词里的私有链接。",
+     "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96"
+    },
+    {
+     "pick": false,
+     "title": "OpenAI 反诉苹果窃密并施压供应商",
+     "source": "AIHOT 整理",
+     "summary": "苹果夏天起诉 OpenAI 后，OpenAI 反诉苹果阻挠其硬件供应链与招聘并窃取商业秘密。",
+     "url": "https://aihot.news/items/lc99iu0jelcthatl8uzkh5uz6"
+    },
+    {
+     "pick": false,
+     "title": "Hugging Face 上 5 个 GGUF 模型被发现含恶意软件",
+     "source": "AIHOT 整理",
+     "summary": "Malspark 扫描 327 万个仓库，发现 5 个恶意 GGUF 模型，累计下载 2428 次，仍在线。",
+     "url": "https://aihot.news/items/d70vofumu4sm1cqxgcf5i2sam"
+    },
+    {
+     "pick": false,
+     "title": "Gemini 4 Neon 上线，付费 API 首日用量创纪录",
+     "source": "AIHOT 整理",
+     "summary": "Google 称其在 Artificial Analysis 智能指数排第 3，Agent Arena 全球第 2（厂商/榜单自述，暂无独立测评）。",
+     "url": "https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Nvidia 暂停向东南亚四国发运服务器",
+     "source": "AIHOT 整理",
+     "summary": "FT 报道，Nvidia 暂停向东南亚四国发运服务器。",
+     "url": "https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30"
+    },
+    {
+     "pick": false,
+     "title": "实测支付宝 SkillPay：把 Skill 挂上去卖钱",
+     "source": "AIHOT 整理",
+     "summary": "卡兹克实测买断与订阅两种模式，买断定价 0.01–50 元，订阅上限 50 元。",
+     "url": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx"
+    },
+    {
+     "pick": false,
+     "title": "Antigravity 技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
+     "source": "AIHOT 整理",
+     "summary": "卡兹克分享可直接复用的提示词，改善长任务无输出的问题。",
+     "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc"
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "Black Friday 2026：结账之后，物流账单才到",
+     "source": "Logistics Viewpoints",
+     "published": "2026-11-27",
+     "readMinutes": 6,
+     "summary": "文章指出黑五的关键不是销售额，而是订单履约、配送、退货之后还剩多少利润。引用 Adobe 预测：美国黑五线上消费 129 亿美元（+9.2%），全年假日线上 2751 亿美元（+6.7%）；NRF 预测假日零售总额 1.013 万亿美元（+4.2%）。促销折扣压低毛利后，仓储、运输、客服和逆向物流成本更值得算清。原文英文。",
+     "takeaways": [
+      "销售增长不等于履约盈利",
+      "每一单都带来仓储、运输、人工和退货成本",
+      "促销期应按'履约后的毛利'评估订单"
+     ],
+     "why": "物流工程专业的人看得到订单波峰如何转成仓库的人力与自动化需求，是理解自动化投资动机的好材料。",
+     "url": "https://logisticsviewpoints.com/2026/11/27/black-friday-2026-the-logistics-bill-arrives-after-checkout/",
+     "tags": [
+      "观点",
+      "数据"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "GXO 将在 2027 年加码机器人部署",
+     "source": "The Robot Report",
+     "published": "2026-11-27",
+     "readMinutes": 5,
+     "summary": "第三方物流公司 GXO 计划 2027 年起在美国重点站点分阶段推进自适应技术，未来 12 个月陆续铺开。文中梳理其已在用或试用的 Apptronik Apollo 人形机器人（合作拟扩至最多 1000 台）、Exotec 箱式 ASRS（自动化立体仓储）、Dexory 盘点机器人、Agility Digit。GXO 未披露此次具体供应商。原文英文。",
+     "takeaways": [
+      "GXO 是大福、极智嘉这类厂商的典型客户，看其选型有参考价值",
+      "机器人组合是 ASRS + 盘点 + 人形，不是单一方案",
+      "具体供应商与规模未披露，不宜过度解读"
+     ],
+     "why": "想了解仓储自动化落地到客户端怎么选型、怎么分阶段，这篇是现成的案例清单，读起来很快。",
+     "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": false,
+     "title": "Lute 融资 2000 万美元，做带触觉的机器人基础模型",
+     "source": "Robotics & Automation News",
+     "summary": "波兰/美国初创，面向零售、仓储物流，发布首个视频-动作模型 Lute-0。",
+     "url": "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/"
+    },
+    {
+     "pick": false,
+     "title": "蚂蚁 Robbyant 开源 LingBot-Map 2.0 与 LingBot-Navi",
+     "source": "Robotics & Automation News",
+     "summary": "针对长距离建图误差累积和导航记忆问题，应用含仓储物流。",
+     "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/"
+    },
+    {
+     "pick": false,
+     "title": "小鹏人形机器人 Iron 计划 2027 年 1 月量产",
+     "source": "Robotics & Automation News",
+     "summary": "小鹏 AI Day 发布新一代 Iron，目标约每 2.5 分钟下线一台（厂商说法）。",
+     "url": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/"
+    },
+    {
+     "pick": false,
+     "title": "零售不是无库存，而是'按设计持有库存'",
+     "source": "Logistics Viewpoints",
+     "summary": "认为门店形态应按需求、商品经济性和服务预期区分，而不是统一模式。",
+     "url": "https://logisticsviewpoints.com/2026/11/26/will-the-retail-store-survive-the-economics-of-the-next-retail-operating-model/"
+    },
+    {
+     "pick": false,
+     "title": "DHL、DSV、德迅：货代规模能否提升服务？",
+     "source": "Logistics Viewpoints",
+     "summary": "以 DSV 整合申克为例：集团利润增长，但欧洲公路业务出现执行混乱。",
+     "url": "https://logisticsviewpoints.com/2026/11/26/dhl-dsv-and-kuehne-nagel-does-forwarding-scale-improve-service/"
+    },
+    {
+     "pick": false,
+     "title": "Neura Robotics 与 Costa Group 在西班牙阿拉贡建物理 AI 基地",
+     "source": "Robotics & Automation News",
+     "summary": "签署谅解备忘录，计划 2027 年中开放，投资达数千万欧元。",
+     "url": "https://roboticsandautomationnews.com/2026/11/27/turning-industrial-knowledge-into-robotic-skills-neura-robotics-partners-with-costa-group-to-develop-aragons-physical-ai-ambitions/107778/"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "周日且信源更新少，过去 24 小时 wh 分区几乎无一手内容，仓储精读只给 2 条（均来自 excerpt），其余为速览。",
+  "抓取失败：Epoch AI(403)、Import AI(403)、Symbotic IR(403)、Interact Analysis、Locus Robotics(410)、国家统计局(超时)；36氪快讯无条目；AIHOT 全部接口正常。",
+  "AI 精读第 1 条（Philipp Schmid）原文在 X，打不开，依据 AIHOT 收录的译文；第 2 条仅读到节目简介。",
+  "AIHOT 条目仅有摘要，速览 source 标注 AIHOT 整理；WebSearch 未找到 11-28 当天新模型发布。"
+ ]
+}
