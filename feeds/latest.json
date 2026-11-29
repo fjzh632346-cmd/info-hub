@@ -1,19 +1,20 @@
 {
- "fetchedAt": "2026-11-29T03:05:00.415Z",
+ "fetchedAt": "2026-11-29T18:42:47.362Z",
  "hours": 72,
  "status": [
+  {
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
+   "ok": true,
+   "total": 1430,
+   "recent": 0
+  },
   {
    "source": "Anthropic Engineering",
    "feed": "https://znck.github.io/feeds/anthropic-engineering.xml",
    "ok": true,
    "total": 26,
    "recent": 0
-  },
-  {
-   "source": "Epoch AI",
-   "feed": "https://epochai.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403"
   },
   {
    "source": "a16z",
@@ -23,18 +24,17 @@
    "recent": 0
   },
   {
+   "source": "Epoch AI",
+   "feed": "https://epochai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
    "source": "Hugging Face",
    "feed": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "total": 919,
-   "recent": 3
-  },
-  {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
-   "ok": true,
-   "total": 1430,
-   "recent": 0
+   "recent": 1
   },
   {
    "source": "Google DeepMind",
@@ -61,18 +61,18 @@
    "feed": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "total": 30,
-   "recent": 7
+   "recent": 4
   },
   {
-   "source": "One Useful Thing",
-   "feed": "https://www.oneusefulthing.org/feed",
+   "source": "Interconnects",
+   "feed": "https://www.interconnects.ai/feed",
    "ok": true,
    "total": 20,
    "recent": 0
   },
   {
-   "source": "Interconnects",
-   "feed": "https://www.interconnects.ai/feed",
+   "source": "One Useful Thing",
+   "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
    "total": 20,
    "recent": 0
@@ -106,12 +106,6 @@
    "recent": 0
   },
   {
-   "source": "Symbotic IR",
-   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
-   "ok": false,
-   "error": "HTTP 403"
-  },
-  {
    "source": "Symbotic",
    "feed": "https://www.symbotic.com/feed/",
    "ok": true,
@@ -119,17 +113,17 @@
    "recent": 0
   },
   {
+   "source": "Symbotic IR",
+   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
    "source": "BestBlogs 每日早报",
    "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
-   "total": 7,
-   "recent": 4
-  },
-  {
-   "source": "Interact Analysis",
-   "feed": "https://www.interactanalysis.com/feed/",
-   "ok": false,
-   "error": "fetch failed"
+   "total": 6,
+   "recent": 3
   },
   {
    "source": "大福（日文）",
@@ -139,15 +133,15 @@
    "recent": 0
   },
   {
-   "source": "Daifuku",
-   "feed": "https://www.daifuku.com/rss_all.xml",
+   "source": "Georgia Tech SCL",
+   "feed": "https://www.scl.gatech.edu/rss.xml",
    "ok": true,
    "total": 10,
    "recent": 0
   },
   {
-   "source": "Georgia Tech SCL",
-   "feed": "https://www.scl.gatech.edu/rss.xml",
+   "source": "Daifuku",
+   "feed": "https://www.daifuku.com/rss_all.xml",
    "ok": true,
    "total": 10,
    "recent": 0
@@ -164,7 +158,20 @@
    "feed": "https://logisticsviewpoints.com/feed/",
    "ok": true,
    "total": 10,
-   "recent": 5
+   "recent": 2
+  },
+  {
+   "source": "Interact Analysis",
+   "feed": "https://www.interactanalysis.com/feed/",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "MH&L",
+   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+   "ok": true,
+   "total": 25,
+   "recent": 0
   },
   {
    "source": "The Robot Report 物流",
@@ -174,10 +181,10 @@
    "recent": 1
   },
   {
-   "source": "MH&L",
-   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+   "source": "DC Velocity",
+   "feed": "https://www.dcvelocity.com/rss",
    "ok": true,
-   "total": 25,
+   "total": 30,
    "recent": 0
   },
   {
@@ -195,13 +202,6 @@
    "recent": 0
   },
   {
-   "source": "DC Velocity",
-   "feed": "https://www.dcvelocity.com/rss",
-   "ok": true,
-   "total": 30,
-   "recent": 0
-  },
-  {
    "source": "Locus Robotics",
    "feed": "https://locusrobotics.com/feed/",
    "ok": false,
@@ -212,7 +212,7 @@
    "feed": "https://aihot.news/rss",
    "ok": true,
    "total": 50,
-   "recent": 9
+   "recent": 5
   },
   {
    "source": "36氪快讯",
@@ -226,7 +226,7 @@
    "feed": "https://roboticsandautomationnews.com/feed/",
    "ok": true,
    "total": 15,
-   "recent": 15
+   "recent": 13
   },
   {
    "source": "国家统计局",
@@ -250,6 +250,15 @@
   }
  ],
  "items": [
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "OpenAI files patent application for earbuds that could enable silent communication with AI",
+   "url": "https://roboticsandautomationnews.com/2026/11/29/openai-files-patent-application-for-earbuds-that-could-enable-silent-communication-with-ai/107837/",
+   "published": "2026-11-29T15:47:02.000Z",
+   "description": "OpenAI has filed a patent application for an ear-worn device that could enable users to communicate with artificial intelligence systems without typing or speaking aloud. The technology is designed to detect small physical movements inside the ear canal as a person silently forms words, converting those movements into text or instructions that can be processed […]",
+   "excerpt": "OpenAI has filed a patent application for an ear-worn device that could enable users to communicate with artificial intelligence systems without typing or speaking aloud.\nThe technology is designed to detect small physical movements inside the ear canal as a person silently forms words, converting those movements into text or instructions that can be processed by computers, language models and AI agents.\nThe patent application , titled “In-Ear Silent-Speech Detection System”, was published by the US Patent and Trademark Office on November 19, 2026.\nIt names Douglas Stuart Brodie and Daniel Boothe as the inventors and OpenAI OpCo as the applicant. An initial provisional application was submitted in May 2025, followed by the full application in May 2026.\nThe publication came shortly before researchers at ETH Zurich announced the development of InvisiSpeech , a miniature tooth-mounted sensor designed to enable people to communicate with AI systems through silent speech, as previously reported by Robotics & Automation News.\nWhile the two technologies use different sensing methods, both seek to provide an alternative to conventional keyboards, touchscreens and voice interfaces.\nOpenAI’s proposed system takes advantage of the physical relationship between the jaw and the ear canal.\nSilent articulation still involves muscular and joint movements. Because the joint connecting the lower jaw to the skull is located close to the ear canal, these movements can alter the shape of the canal.\nThe application describes several possible sensing technologies for measuring these changes, including accelerometers, gyroscopes and strain gauges, as well as sensors that measure pressure or vibration.\nMachine learning algorithms would interpret the measurements to identify the words being formed by the wearer.\nThe resulting information could be processed within the ear-worn device or transmitted wirelessly to a separate computing system, such as a smartphone.\nThe application also describes methods of training the speech recognition system using data collected from individual wearers, whose anatomical characteristics and speech patterns may differ.\nAmong the potential applications identified in the document are interactions with language models and AI agents.\nSilently expressed instructions could be used to compose messages, create documents, manage schedules or retrieve information.\nThe system could potentially provide an alternative input method for AI assistants such as ChatGPT"
+  },
   {
    "group": "ai",
    "source": "BestBlogs 每日早报",
@@ -528,150 +537,6 @@
    "published": "2026-11-26T23:02:48.000Z",
    "description": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "excerpt": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent\nClay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg, Head of AI at Clay, about what it takes to build go-to-market infrastructure that any agent can use.\nJeff joined Clay when it acquired Avenue , the ops alerting startup he cofounded. At the time, Clay had about 50 people, and Avenue had five. AI was already a big part of how Clay thought about its product, but nobody there worked on AI. Since then, the business has grown roughly 10x, and the team is up to around 600 people. In September, Clay raised $115 million at a $7.1 billion valuation .\nBy Jeff’s napkin math, it would cost about $1,500 to check all 40 million companies in Clay’s database against your ideal customer profile with a classifier like TypeSafe’s Jev. Models have been acing Clay’s lead-qualification evals for about a year now. Jeff sees more value in using frontier models for orchestration and deep research. We also talk about why customers hate picking a model, how Clay plans to pick one for them, and why the team still runs its agents on a system it built with BullMQ, without Temporal or LangGraph.\nJeff tells us what happened when OpenAI called off Clay’s ChatGPT apps launch with two days to go. We get into why customers hated Workflows at first, how agents came to build most workflows, and when post-training pays off. We also talk about why agents still can’t debug other agents, even as Clay’s agent can count its YC customers in about a minute.\nWhen Jeff took over as Head of AI, one engineer was doing all of Clay’s agent work. He soon left to start his own company. Claude Code changed what Jeff wanted to build. His first launch was Sculptor, which shipped in September 2025 on models from the Sonnet 3.5 era. It ran a set of tools in a loop with a system prompt the team had spent a lot of time tuning. It was great at adding columns but terrible at booking ten qualified meetings.\nThe evals didn’t catch much. Clay used an LLM to judge which tools Sculptor called. That missed things people actually did with it, like asking it to analyze a table or giving it an enterprise table with millions of rows.\nJeff took away three lessons. Coding agents are really good at "
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Karpathy 用 Claude Code 和 Opus 5.5 把美国真实数据做成文明风格游戏地图",
-   "url": "https://aihot.news/items/gc4qp85ij5qzhu53qzkg8quqj",
-   "published": "2026-11-26T16:44:47.000Z",
-   "description": "Karpathy 分享用 Claude Code 桌面版加 Opus 5.5（开启 ultracode）构建的美国文明风格游戏地图，7 小时生成 45K 行代码，整合 Census、BEA、BLS、EIA、NOAA 等 31 个真实数据源，统一到 25 km 六边形网格。GDP 映射为金产量、城市按真实产业分化，含 19 个视图、524 个都市的 City View 和覆盖 3,100+ 县的 Explorer，已部署在 https://karpathy.ai/usaciv/。作者 Ado 转发并感叹。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gc4qp85ij5qzhu53qzkg8quqj",
-   "excerpt": "Karpathy 分享用 Claude Code 桌面版加 Opus 5.5（开启 ultracode）构建的美国文明风格游戏地图，7 小时生成 45K 行代码，整合 Census、BEA、BLS、EIA、NOAA 等 31 个真实数据源，统一到 25 km 六边形网格。GDP 映射为金产量、城市按真实产业分化，含 19 个视图、524 个都市的 City View 和覆盖 3,100+ 县的 Explorer，已部署在 karpathy.ai/usaciv/ 。作者 Ado 转发并感叹。\nKarpathy 用 Claude Code 和 Opus 5.5 耗时 7 小时写出 45K 行代码，把美国真实数据做成了文明风格游戏地图，展示了 Agent 长程编码的实际产出。\nI asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :)\nIt's deployed here: karpathy.ai/usaciv/ and the \"?\" has the source link too. I don't exactly know where I was going with this but it's really fun to browse and play with. Possibly it can be expanded or built into a game. I only have half of my weekly Claude quote left though so someone else will have to take over :D. Claude also made a trailer:\nKarpathy 用 Claude Code 和 Opus 5.5 耗时 7 小时写出 45K 行代码，把美国真实数据做成了文明风格游戏地图，展示了 Agent 长程编码的实际产出。"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "How to Renovate Your Home Without Moving Out During the Project",
-   "url": "https://roboticsandautomationnews.com/2026/11/26/how-to-renovate-your-home-without-moving-out-during-the-project/107760/",
-   "published": "2026-11-26T16:15:45.000Z",
-   "description": "Renovating your home while still living in it sounds like a good way to save money. No temporary rental, no moving your furniture twice, no figuring out where the dog is supposed to sleep. Sounds easy enough, right? Well, anybody who’s lived through a major renovation knows there’s a little more to it. Between construction […]",
-   "excerpt": "Renovating your home while still living in it sounds like a good way to save money. No temporary rental, no moving your furniture twice, no figuring out where the dog is supposed to sleep. Sounds easy enough, right?\nWell, anybody who’s lived through a major renovation knows there’s a little more to it. Between construction noise, dust, restricted access, and contractors coming and going, your daily routine can get turned upside down pretty quickly.\nSometimes even exterior projects can create plenty of disruption. A Сape Сod roof replacement service might not require you to leave the house, for example, but you’ll certainly want to prepare for noise, material deliveries, and temporary restrictions around the property. The trick is planning ahead and knowing which inconveniences you can live with.\nBefore the work starts, take an honest look at the project. Replacing siding or roofing is generally easier to manage while staying indoors than renovating the only bathroom or completely rebuilding the kitchen. Ask your contractor how much of the house will be affected, whether utilities need to be disconnected, and how long the noisiest stages are expected to last. Consider these factors:\nIf the answers start looking uncomfortable, consider alternative accommodation for at least part of the project.\nNot all renovations are created equal. Exterior work, such as roofing, siding, and window replacement, can often be completed without making the interior unlivable. Still, expect hammering, ladders, equipment, and workers moving around the property.\nInterior renovations are another story. Kitchen remodeling can leave you without cooking facilities, while bathroom renovations may create serious problems if there’s only one bathroom in the house. Major structural work, electrical upgrades, and extensive plumbing projects can also involve temporary utility interruptions.\nHere’s a useful approach: ask your contractor to identify the most disruptive phases before construction begins. You don’t need every minor detail figured out, but you should know when the house will be loud, dusty, or temporarily inaccessible.\nConstruction dust has a remarkable talent for getting into places you’d never expect. Cover furniture with protective sheets, remove fragile decorations, and move valuables away from active work areas. For interior renovations, consider sealing off unaffected rooms with appropriate dust barriers. Keep doors closed and avoid storing belongings in hallways or near c"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "DHL, DSV and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
-   "url": "https://logisticsviewpoints.com/2026/11/26/dhl-dsv-and-kuehne-nagel-does-forwarding-scale-improve-service/",
-   "published": "2026-11-26T16:00:00.000Z",
-   "description": "Does global forwarding scale produce better service? DSV’s Schenker integration shows why local execution and exception ownership matter to shippers. The post DHL, DSV and Kuehne+Nagel: Does Forwarding Scale Improve Service? appeared first on Logistics Viewpoints .",
-   "excerpt": "Global freight forwarding has consolidated around companies with broad networks, purchasing leverage and increasingly sophisticated technology platforms. Yet the shipper does not buy a map of a forwarder’s offices. It buys reliable local handoffs, accurate documentation, responsive exceptions and a commercially coherent service across jurisdictions. DSV’s integration of Schenker provides an especially useful test of whether a larger network actually improves those outcomes.\nIn its October 21, 2026 third-quarter report , DSV said gross profit increased 2.3% year over year while operating profit before special items rose 19.5%, with integration synergies contributing to results. At the same time, the Road division experienced lower productivity and negative volume growth linked to operational issues in Europe after the Schenker integration; the company said operations normalized toward the end of the quarter. That combination is significant: financial progress at the group level can coexist with local execution disruption that directly affects individual customers.\nIn the same October 2026 report , DSV identified operational challenges in European Road following the Schenker integration and said activity normalized toward the end of the quarter. The company reported integration synergies while acknowledging that remaining Road-related synergies and some Group benefits would extend into 2027. That is not proof that consolidation fails. It shows why a shipper should separate a corporate integration’s financial trajectory from actual booking, movement and customs performance in its own lanes.\nThe implication is not that consolidation fails. The more disciplined interpretation is that executives should separate expected synergies from observable shipper outcomes. Back-office rationalization and network purchasing can improve the provider’s economics, but customers evaluate booking accuracy, transit consistency, customs quality and exception resolution. If a global savings initiative creates unresolved branch-level handoffs, the benefits may accrue to the forwarder before they accrue to the customer.\nForwarding customers need global reach but experience the service locally. A consolidation that simplifies contracts and improves systems may help multinational shippers coordinate shipments. Yet a change in branch processes, personnel, customs brokerage, or regional partners can create temporary gaps. The value of a global control tower depends on whether it can res"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "Quoting Jack Despain Zhou",
-   "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "published": "2026-11-26T15:09:31.000Z",
-   "description": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . &mdash; Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
-   "excerpt": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude .\n&mdash; Jack Despain Zhou , Spitting in the Face of Glaude\nThis is a quotation collected by Simon Willison, posted on 26th November 2026 ."
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Lute raises $20 million to give robots a sense of touch",
-   "url": "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/",
-   "published": "2026-11-26T14:31:20.000Z",
-   "description": "Lute, a physical AI startup developing foundation models that enable robots to use tactile information alongside visual data, has raised $20 million in seed and pre-seed funding to expand its technology across retail, warehousing and logistics operations. The seed round was co-led by OTB Ventures and Forward.one, following a pre-seed round co-led by Credo Ventures […]",
-   "excerpt": "Lute , a physical AI startup developing foundation models that enable robots to use tactile information alongside visual data, has raised $20 million in seed and pre-seed funding to expand its technology across retail, warehousing and logistics operations.\nThe seed round was co-led by OTB Ventures and Forward.one, following a pre-seed round co-led by Credo Ventures and Seedcamp.\nOther investors include Inovo VC, Borusan Ventures, ff Venture Capital and Naval Ravikant.\nFounded in January 2026, Lute has offices in Warsaw, Poland, and San Mateo, California. The company was established by Paweł Budzianowski, CEO, and Krzysztof Walas, CTO.\nLute is addressing one of the limitations of current physical AI systems – their dependence on visual information to understand and interact with physical objects.\nWhile cameras enable robots to identify objects and determine their positions, they provide limited information about grip force, slippage and the softness or fragility of materials.\nWorking with its technology partners, Lute has co-designed compact, elastomer-based tactile sensors and incorporated them into a portable data collection system.\nThe system enables the company to gather tactile information across different operating environments and use it to train robotic foundation models.\nThe company has also introduced Lute-0, its first video-action model, which learns how scenes change over time and translates that information into robotic movements.\nAccording to Lute, the model was pre-trained using substantially less data and only a quarter of the training steps of π0.5 (Pi 0.5), a leading open-source robotic foundation model.\nIn internal evaluations across five retail manipulation tasks, Lute-0 achieved higher success rates than π0.5, while delivering what the company describes as a twofold improvement in latency.\nLute-0 is the first in a planned family of foundation models incorporating both tactile and visual information.\nJust 10 months after its establishment, Lute says its technology is already operating at Europe’s largest automotive parts distributor, as well as in hospital corridors.\nThe company is also working with major international retailers and partnering with systems integrators to introduce its technology into existing robotic hardware platforms.\nKris Pałucki, investment director at OTB Ventures, says: “Many system integrators want to deploy AI-driven robots, but few have the machine learning expertise to do it. Lute removes that barrier. It guide"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Egyptian underwater robotics team inspires award-winning education startup",
-   "url": "https://roboticsandautomationnews.com/2026/11/26/egyptian-underwater-robotics-team-inspires-award-winning-education-startup/107753/",
-   "published": "2026-11-26T14:20:52.000Z",
-   "description": "A student underwater robotics team from Alexandria, Egypt, is bringing its engineering experience into school classrooms through an educational technology venture that has won first place at Louisiana Tech University’s 2026 Top Dog New Venture Championship. Overflow Robotics placed fifth at the 2026 MATE ROV World Championship, achieving what the team describes as the best […]",
-   "excerpt": "A student underwater robotics team from Alexandria, Egypt, is bringing its engineering experience into school classrooms through an educational technology venture that has won first place at Louisiana Tech University ’s 2026 Top Dog New Venture Championship.\nOverflow Robotics placed fifth at the 2026 MATE ROV World Championship , achieving what the team describes as the best result ever recorded by an Egyptian, Arab or African team at the international underwater robotics competition.\nThe team started with five students and no mentors, laboratory facilities or funding, before developing the engineering capabilities needed to design and build its own remotely operated underwater vehicles (ROVs).\nMembers of its leadership team have since drawn on that experience to establish Tech in Schools, an educational program that introduces students to engineering and robotics through practical projects.\nAlbaraa Farrag, founder and CEO of Overflow Robotics and a mechanical engineering student at Louisiana Tech, and Samrageey Lohani, a computer information systems student, secured first place with Tech in Schools at the university’s annual entrepreneurial pitch competition.\nTech in Schools combines curriculum, equipment, instruction and mentorship to provide middle and high school students with opportunities to design, build and program working robots.\nThe initiative is already bringing hands-on robotics education into Egyptian schools, with its founders now looking to expand the program in the US.\nIn a statement published by Louisiana Tech University, Farrag and Lohani say: “Most students are introduced to engineering through equations on a board, and many decide it’s not for them before they’ve ever built anything.\n“Tech in Schools provides students with the opportunity to learn the fundamentals, and they also learn to fail, fix, and try again. When it’s taught through real projects, students go further and carry that confidence into whatever they do next.”\nHosted by Louisiana Tech’s Center for Entrepreneurship and Innovation, the Top Dog New Venture Championship is one of Louisiana’s longest-running entrepreneurial pitch competitions.\nThis year’s competition attracted 23 teams, with 13 progressing to the preliminary round and six reaching the final. A total of $10,000 in prize money was awarded to the winners.\nDr Chris Martin, dean of Louisiana Tech’s College of Business, says: “Top Dog exemplifies the entrepreneurial spirit we want to cultivate across Louisiana Tech"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "The Future of Retail Is Not Inventory-Free. It Is Inventory by Design.",
-   "url": "https://logisticsviewpoints.com/2026/11/26/will-the-retail-store-survive-the-economics-of-the-next-retail-operating-model/",
-   "published": "2026-11-26T14:00:00.000Z",
-   "description": "Physical retail is not disappearing. The next competitive advantage comes from assigning stores, inventory, and fulfillment assets deliberate roles based on total cost to serve. The post The Future of Retail Is Not Inventory-Free. It Is Inventory by Design. appeared first on Logistics Viewpoints .",
-   "excerpt": "Will the retail store eventually become a showroom, with customers examining samples and having everything delivered to their homes?\nFor some products, absolutely. For all products, no. And that distinction is the basis of a more useful discussion about the future of retail.\nA furniture retailer does not need 40 identical sofas sitting behind every showroom. A grocery customer buying milk for dinner has a very different expectation. A shopper evaluating a premium appliance may want to see and compare models, but may be perfectly happy scheduling delivery and installation. A customer buying a common household item may regard a two-day wait as a service failure.\nThese are not variations on the same problem. They are different combinations of demand, product economics, inventory requirements, and service expectations. The store format ought to follow those economics, not dictate them.\nI do not expect the physical store to disappear. I do expect the assumption that every store must sell, stock, and fulfill in the same way to become increasingly difficult to defend.\nThe traditional stocked store remains an effective model where immediacy matters. It presents goods, holds sellable inventory, and enables customers to take purchases home. It has rent, labor, inventory carrying, markdown, and shrink costs. But it also has an advantage that is often omitted from showroom business cases: for walk-in purchases, the customer handles the final transportation leg.\nThe showroom separates product evaluation from physical fulfillment. It concentrates on design assistance, demonstration, fitting, configuration, and order capture. IKEA’s Plan and order point model provides one example of a customer-facing site that helps make the sale while delivery or later pickup completes it. The model can reduce the need to replicate broad assortments across every location. It also depends on an execution network capable of delivering what was promised.\nThe third model is the store as a fulfillment asset. A stocked location serves walk-in customers and also supports pickup, local delivery, and shipment of online orders. Target’s 2025 annual report says stores fulfilled 97.6 percent of merchandise sales, a measure that includes purchases in stores as well as digital orders fulfilled through stores. That is not evidence that virtually all online orders ship from stores. It is evidence of the importance of the physical network to Target’s overall execution model.\nA retailer can operate all t"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Philipp Schmid 撰文解释为何在 Skills 与 CLI 兴起后仍更看好 MCP",
-   "url": "https://aihot.news/items/jcdfpftbam647yhc210dbace9",
-   "published": "2026-11-26T13:30:28.000Z",
-   "description": "Philipp Schmid 撰文解释为何在 Skills 和 CLI 流行后依然看好 MCP：Linear 和 Notion 的 agent 每周创建约 240 万条 issue 和页面，Atlassian 每天 MCP 工具调用超 500 万次，其中 44% 用户来自软件团队之外，Notion 报告 60 倍 MCP 流量增长。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jcdfpftbam647yhc210dbace9",
-   "excerpt": "Everyone hated on MCP when Skills and CLIs took over. I'm more bullish on MCP than ever\nPhilipp Schmid 撰文解释为何在 Skills 和 CLI 流行后依然看好 MCP：Linear 和 Notion 的 agent 每周创建约 240 万条 issue 和页面，Atlassian 每天 MCP 工具调用超 500 万次，其中 44% 用户来自软件团队之外，Notion 报告 60 倍 MCP 流量增长。\n作者基于 Linear、Notion、Atlassian 等真实用量数据解释为何依然看好 MCP，并梳理 Code Mode、Skills、Events、MCP Apps 四个方向。\nSkills 和 CLI 崛起时，所有人都对 MCP 嗤之以鼻。如今我反而比以往更看好 MCP\n过去 18 个月，MCP 完整走了一遍炒作周期。早期的兴奋很快变成反弹和困惑，最主要的抱怨是上下文膨胀。Skills 出现后，大多数开发者转向 CLI 和渐进式披露。我从来不信这一套，而现在风向正在改变。\n在 Linear 和 Notion ，如今约有一半的 issue（每周约 240 万条）和页面由智能体创建，Notion 报告的 MCP 流量增长了 60 倍。在 Atlassian ，MCP 每个工作日处理超过 500 万次工具调用，其中 44% 的用户来自软件团队之外——这些场景里 CLI 从来就不是选项。在 Neon ，通过 MCP 的智能体用量每周环比增长 14%，甚至 Apple 现在也为 Pages、Numbers 和 Keynote 提供了本地 MCP 服务器。\n这个协议状态健康，并且在积极改进。 2026-07-28 规范 移除了有状态会话，加入了官方扩展，客户端对如何使用这些扩展也越来越聪明。\n真实任务几乎总是需要不止一次工具调用，比如你先列出未关闭的 issue，再抓取详情、检查错误，最后写一份总结。\n用普通的工具调用，每一步都要多一轮模型交互，还会把信息一股脑塞进上下文。跨两个 MCP 服务器关联数据时，模型上下文被当成存放中间载荷的内存。\n代码模式 正在改变智能体调用 MCP 服务器的方式。它不再把 50 个工具 schema 塞进提示词、每轮只调用一个工具，而是给模型一个沙箱，把 MCP 工具暴露为可调用函数。OpenCode 2.0、Claude Code、OpenAI Codex、Pi 和 Factory Droid 已经把它变成默认做法。\n当模型在写代码之前就知道工具会返回什么时，代码模式效果最好。如果 MCP 服务器在 inputSchema 之外还声明了 outputSchema ，客户端就能提前生成类型化桩代码，并直接回传 structuredContent 。模型在一个脚本里串联多次调用，在计算成本低的内存中完成过滤和关联，只返回真正有用的内容。\n与 CLI 相比，MCP 服务器原生支持多模态。一次工具调用可以返回供代码使用的类型化 structuredContent ，同时附带独立的图像、音频或内嵌资源块。\n鉴权也更干净。CLI 和裸 curl 逼你把 API 密钥存在磁盘上或环境变量里，而且权限范围很宽。MCP 客户端在沙箱之外处理按用户区分的 OAuth 2.1 登录流程和细粒度工具权限，因此接入远程 SaaS 产品时无需把原始凭证交给智能体。\nSkills 加 CLI 与 MCP 之争可能也要落幕了。到目前为止，团队要么发布 CLI，要么发布 MCP 服务器，同时还要维护单独的 SKILL.md 文件来教智能体如何使用它们。\nSkills 扩展 （ io.modelcontextprotocol/skills ）把 Agent Skills 带进了 MCP。每个技能都暴露一个 skill:// URI、解析后的 YAML frontmatter，以及带 SHA-256 摘要的文件清单。这些摘要解决了 Agent Skills 最让人头疼的问题之一：如何在团队中保持技能更新。当厂商在服务器上更新某个技能时，摘要随之改变，客户端会自动拉取新版本，不再依赖手动同步文件。\nAnthropic 刚刚在 Claude 和 Claude Code 中公测 Skills over MCP ，让 Shopify、HubSpot、Atlassian 等服务器能够针对每个已登录用户的账户或组织，提供量身定制的操作手册。\n智能体的下一步是多人协作和常驻工作流。直到最近，MCP 集成仍严格采用拉取模式：外部系统发生事情时，它们既收不到通知，也无法唤醒智能体。\nMCP Events 扩展 （现已进入 beta）改变了这一点。服务器在 server/discover 中声明 io.modelcontextprotocol/events ，并通过 events/list 列出可用事件。harness 可以暴露一个订阅工具（比如 OpenCode automation tool ），也可以暴露跨服务器的用户操作，MCP 客户端则在后台按以下 3 种投递模式之一运行订阅：\n设想凌晨 2 点的一条 P0 安全告警，或一封紧急客户邮件。事件触发时，MCP 客户端跟踪 cursor ，按 eventId 去重，再把载荷交给 harness。harness 唤醒智能体，智能体拉取日志或最近的会话记录，在任何人查看收件箱之前就发出分诊摘要。 Shop MCP （订单更新）和 Vercel（ deployment.succeeded ）等早期服务器已经支持事件。结合 MCP Tasks （ io.modelcontextprotocol/tasks ），智能体无需自己编写 webhook 胶水代码就能处理异步工作流。\nChatGPT 等远程或持久化 harness 会暴露一个回调端点，让你离线时智能体也能被唤醒。模型或用户只需设"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "Autonomous Freight Will Succeed by Operating Economics, Not Demonstrations",
-   "url": "https://logisticsviewpoints.com/2026/11/26/autonomous-freight-will-succeed-by-operating-economics-not-demonstrations/",
-   "published": "2026-11-26T13:00:00.000Z",
-   "description": "Autonomous trucking is entering commercial service. Learn how load economics, network handoffs and full-service reliability matter more than demonstrations. The post Autonomous Freight Will Succeed by Operating Economics, Not Demonstrations appeared first on Logistics Viewpoints .",
-   "excerpt": "The economics of autonomous freight will not be settled by a successful demonstration run or the number of miles driven without a person behind the wheel. A commercial buyer pays for a complete, reliable shipment. That service includes first- and last-mile handling, maintenance, terminals, incident response, dispatch, insurance and customer support. Until autonomous carriers can show a sustained advantage after those costs, the technology remains promising but its operating model remains unproven at scale.\nDriverless vehicles can potentially increase available operating hours, improve consistency on suitable routes, and change how fleets are staffed. But ‘driverless’ does not mean labor-free. The service still needs terminal handling, maintenance, dispatch, support, incident response, fueling or charging, inspections, and customer coordination. It may also need transfer hubs where a human-driven truck completes the portion of a trip outside the autonomous operating domain. Those additional handoffs cost time and money. Savings that look compelling in a comparison of vehicle wages can shrink when the full network is modeled. Utilization matters, as does the predictability of the freight that keeps equipment moving.\nThe market is advancing beyond the prototype stage. In its third-quarter 2026 investor communication , Aurora reported approximately $3 million in quarterly revenue across driverless and vehicle-operator-supervised commercial freight. In a separate SEC filing , Kodiak reported more than 58,000 cumulative hours of paid driverless operations and more than 29,000 delivered loads as of September 30, 2026. Those are meaningful commercialization indicators, but the data describe different business models and operating domains; they are not directly comparable unit-cost disclosures.\nConsider a hypothetical 600-mile hub-to-hub shipment. Eliminating in-cab driver time could improve asset utilization, but the total cost depends on loaded miles, empty repositioning, fuel, trailer and terminal cycles, remote support, maintenance reserves and capacity utilization. If the truck sits idle waiting for a customer’s dock appointment or requires expensive transfer operations at both ends, the theoretical advantage shrinks. The right comparison is the all-in cost per delivered load against the conventional carrier that would otherwise serve the same lane.\nThe disclosed milestones should not be converted into a universal industry payback calculation. Aurora’s quarter"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "MiniMax 推出 H3 Family：旗舰与扩展视频图像模型",
-   "url": "https://aihot.news/items/cxodjj13xa8ey821rbnmumcrf",
-   "published": "2026-11-26T12:00:09.000Z",
-   "description": "MiniMax 发布 H3 Family，包含旗舰 H3、H3-Highspeed、H3-Lite、H3-Image 系列及 fal、Suno、HeyGen、Pika 等第三方的扩展模型。H3 开源 100 天已衍生 1,472 个模型、累计下载超 1.48 亿次，旗舰 H3 支持 2K 输出、起价 $0.08/秒，H3-Image Highspeed 最快 10 秒内生成 4K 图像。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cxodjj13xa8ey821rbnmumcrf",
-   "excerpt": "MiniMax 发布 H3 Family，包含旗舰 H3、H3-Highspeed、H3-Lite、H3-Image 系列及 fal、Suno、HeyGen、Pika 等第三方的扩展模型。H3 开源 100 天已衍生 1,472 个模型、累计下载超 1.48 亿次，旗舰 H3 支持 2K 输出、起价 $0.08/秒，H3-Image Highspeed 最快 10 秒内生成 4K 图像。\n原文梳理了 H3 开源百天衍生的社区生态，并给出旗舰与扩展模型的定价和速度数据，便于比较选用。\n原文梳理了 H3 开源百天衍生的社区生态，并给出旗舰与扩展模型的定价和速度数据，便于比较选用。"
-  },
-  {
-   "group": "ai",
-   "source": "Hugging Face",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "published": "2026-11-26T11:37:17.000Z",
-   "description": "",
-   "excerpt": "The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware.\nLocal inference performance changes as models, kernels, and builds evolve. We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build, compare quantizations, and follow performance over time. The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance.\nYou can choose Hardware , Model , and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201).\nThe dashboard shows two separate tests, both measured in tokens per second:\nBoth tests start at context depth zero ( n_depth=0 ). PP512 measures processing 512 input tokens without generation; TG128 measures generating 128 tokens without a pre-existing context. The plotted value is the mean throughput ( avg_ts ). These are useful reference workloads, while the Context scaling tab lets you explore token generation throughput as the context grows.\nWe benchmark the prebuilt binaries distributed through llama-install.sh , the build and installation project behind llama.app . The public gfx1151 and gfx1201 workflows are scheduled weekly and run the standard benchmarks using the llama-bench tool with Flash Attention on and off, with 10 repetitions per configuration.\nThe model set evolves and currently includes Inkling 2 Mini, Qwen, Gemma, gpt-oss, and LFM models, covering both dense and mixture-of-experts architectures. Available GGUF formats include Q4_K_M , Q8_0 , other quantizations, and higher-precision formats such as BF16 and F16 .\nThe explorer reads directly from the public ggml-org/install.sh-benches-data Storage Bucket on Hugging Face. The data source link beside the chart title opens the folder for the selected build, hardware, and model.\nStandard results use / / / .jsonl . Workload sweeps use the same folder -tg.jsonl filename.\nUse them to investigate a result, make your own charts, or compare with a local run.\nThanks to the AMD team for providing test infrastructure and helping validate the setup! Try the dashboard , inspect the data , and let us know which models and workloads you would like to see next."
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "FT 报道 Nvidia 暂停向东南亚四国发运服务器",
-   "url": "https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30",
-   "published": "2026-11-26T07:00:25.000Z",
-   "description": "据 FT 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴停止向马来西亚、新加坡、泰国和印尼发运服务器，原因是美国要求这些国家及巴西的先进 AI 芯片需申请许可。此前中国 AI 实验室通过当地云厂商租用 Nvidia 算力绕开直接出口禁令，云厂商现有 90 天证明无受限用户但缺乏申请指引；Nvidia 2025 年经新加坡部门入账 $104B，同比增长 72%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30",
-   "excerpt": "据 FT 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴停止向马来西亚、新加坡、泰国和印尼发运服务器，原因是美国要求这些国家及巴西的先进 AI 芯片需申请许可。此前中国 AI 实验室通过当地云厂商租用 Nvidia 算力绕开直接出口禁令，云厂商现有 90 天证明无受限用户但缺乏申请指引；Nvidia 2025 年经新加坡部门入账 $104B，同比增长 72%。\n转述 FT 报道并补充许可规则细节，读者可以了解这次停运与云算力转租渠道之间的关系。\nFT刚刚报道，在华盛顿针对租用云计算算力的中国实验室数日后，Nvidia冻结了东南亚的服务器出货。\n此次暂停之前，美国商务部出台了一项临时规则，要求向这些国家以及巴西出口先进AI芯片需获得许可证。\n中国AI实验室一直利用该地区从当地云服务提供商处租用Nvidia算力，从而绕开直接的出口禁令。\n此次停供打击了一条重要的收入线，因为Nvidia在2025年通过其新加坡部门入账1040亿美元，增长了72%。\n转述 FT 报道并补充许可规则细节，读者可以了解这次停运与云算力转租渠道之间的关系。"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "published": "2026-11-26T06:08:25.000Z",
-   "description": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk",
-   "excerpt": "sqlite3_rsync: Database Remote-Copy Tool For SQLite . This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics.\nNormally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck.\nsqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy!\nIt's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync:\nThe core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most.\nUpdate : Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released.\nThis is a link post by Simon Willison, posted on 26th November 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "EP248 · Claude API 重写、淘宝交付需求、威利森谈 LLM 拐点 · 11-26 早报",
-   "url": "https://www.bestblogs.dev/explore/brief/2026-11-26?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-11-26T06:00:00.000Z",
-   "description": "📝 今日导语 看 Anthropic 怎么验证接口迁移、淘宝怎么交付需求，再用威利森的三个拐点审视模型选型。 🏷 今日关键词： Claude API 淘宝业务 Agent LLM 拐点 混元本地部署 3DCodeFactory 📰 今日精选内容 Katelyn Lesse 谈 Anthropic 在 2026 年如何开发软件 The Pragmatic Engineer &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 如何搭建一个端到端业务需求专家 Agent 大淘宝技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 十二个月内，LLM 经历的三个拐点 Simon Willison&apos;s Weblog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 Anthropic 谈 Claude 智能体如何用 Lean 形式化费马大定理的证明 AI Engineer &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 Hy4 flash 本地部署：让大模型跑在个人设备上 腾讯混元 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 一句话让 AI 创造 3D 世界：小红书开源 3DCodeFactory 小红书技术REDtech &nbsp;·&nbsp;",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "published": "2026-11-26T05:08:46.000Z",
-   "description": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of https://www.nytimes.com/202",
-   "excerpt": "Comment My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News\nI had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that.\nHe did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted.\nThe photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn't have too much glare on the screen. You can see how dirty my screen is, too!\nPhotography for a newspaper is photo journalism, and they take it seriously.\n(Thankfully I did not have a visible stain on my shirt.)\nThis is a beat by Simon Willison, posted on 26th November 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "Hugging Face",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "published": "2026-11-26T05:05:36.000Z",
-   "description": "",
-   "excerpt": "We recently released NVIDIA Nemotron 3.5 Parse , a compact document model that turns page images into structured data for retrieval-augmented generation (RAG) and agents.\nNow we’re building on that release with synthetic training datasets, a fine-tuning recipe, and a DFlash2 speculator for faster inference . We’re also sharing how we trained Parse 3.5: first teaching document understanding through supervised fine-tuning, then using reinforcement learning to improve accuracy, consistency, and reliable completion.\nParse extracts content from pages of documents into reading order, assigns content classes such as headings, paragraphs, tables, and charts, and returns bounding boxes that locate the content. Tables and charts become structured records that can power downstream document processing applications.\nFigure 1. Actual model output from a synthetic operations brief, showing the connection between the page and its structured representation.\nThis latest version of Parse significantly extends its ability to read charts and tables, especially in more difficult and ambiguous cases. For example, bar charts or other plots that do not have any marked numeric values. The model is able to infer values by looking at the axes and height of the bar to derive these. Tables can be especially tricky because the structure is so meaningful, a shifted row or column can totally change the interpretation and meaning. These advancements have been largely powered by synthetic data generation, rendering variations of charts and tables with known ground truth and then training our model to reverse this process.\nWe are open-sourcing three datasets used in the Parse 3.5 training :\nSynthetic Charts V1 — 9.98M examples : rendered charts and structured annotations for learning categories, series, and numerical values.\nSynthetic Tables V1 — 1M examples : rendered HTML tables with targets that preserve rows, columns, headers, and cell relationships.\nOCR Synthetic Multilingual v2 — 7.9M examples : synthetic document pages with Parse-format targets across varied fonts and layouts, for multilingual OCR and structured page reading.\nEach release includes images, annotations, generation documentation, and the training format. Use these pairs to fine-tune document models or create new variations for a target document type or language.\nFigure 2. Parse recovers 18, 27, 39, and 54 from the chart geometry\nWe trained Parse 3.5 with two phases of training. Supervised fine-tuning (SFT) spanning text,"
   }
  ]
 }
