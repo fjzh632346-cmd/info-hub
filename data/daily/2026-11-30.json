@@ -1,0 +1,222 @@
+{
+ "type": "daily",
+ "date": "2026-11-30",
+ "headline": "周一信息偏少：Anthropic 工程流程访谈和 GXO 加码仓储机器人最值得读，过去 72 小时无重大新模型发布。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "Anthropic 平台工程负责人谈：怎么用 Claude 写代码、审代码、值班",
+     "source": "Pragmatic Engineer",
+     "published": "2026-11-26",
+     "readMinutes": 40,
+     "summary": "Pragmatic Engineer 访谈 Anthropic 平台工程负责人 Katelyn Lesse，讲 Anthropic 内部如何把 Claude 用进真实工程流程。原文为英文播客/文章。",
+     "takeaways": [
+      "代码审查：Claude 分类器对所有 PR 判断要不要人审、要几个人审、交给哪个团队；SDK 升级这类机械低风险改动可以跳过人审",
+      "值班（oncall）：Claude 先影子跟班数月，现在先对告警分诊，判断真问题还是噪音再决定是否呼人",
+      "Messages API 改写成 Rust：靠用生产流量对拍、直到响应与 Python 版一致来验证，工程师只仔细看了约 20% 的代码",
+      "新人上手让 Claude 连接代码库讲解系统，工程师更多时间花在造自己的提效工具上"
+     ],
+     "why": "想做 AI 交付工程师/做 Agent 项目，这是少见的一手工程流程描述：重点不是写代码，而是怎么设计验证和分级把关，可直接借鉴到你自己的项目里。",
+     "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+     "tags": [
+      "案例"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "用代码生成 AI 插图，比专用图像模型更好改",
+     "source": "Simon Willison",
+     "published": "2026-11-28",
+     "readMinutes": 8,
+     "summary": "Simon Willison 观察到 2026 下半年的前沿大模型在视觉推理和设计上明显变强，让文本模型直接写 SVG、HTML/CSS、Canvas、Blender 脚本等来出图，结果常常可用。他用 Gemini 4 Neon 在 AI Studio 里做了一张 1970 年代风格的鸮鹦鹉保育海报。原文英文。",
+     "takeaways": [
+      "代码定义的图像可以直接改文字、改元素，不会出现文生图迭代时的“失控”",
+      "配合编码 Agent，能生成的不止 SVG：HTML、Canvas、Blender 脚本、WebGPU 着色器、PDF 都行",
+      "AI Studio 不渲染 SVG，模型看不到自己的错误，需要人指出（如文字溢出）",
+      "游戏资产（模型、贴图、精灵图）也越来越多靠写代码生成"
+     ],
+     "why": "你常用 Claude 做网站和 PPT 类内容，这篇给出了一套“让模型写代码出图、再迭代”的思路，对做配图、信息图和作品集页面都能直接用。",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "tags": [
+      "教程"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "揭秘 AI 训练数据市场：G2i 创始人谈前沿实验室怎么买数据",
+     "source": "Latent Space",
+     "published": "2026-11-27",
+     "readMinutes": 35,
+     "summary": "Latent Space 在 AI Engineer CODE 大会上访谈 G2i 创始人 Gabe Greenberg：实验室如何设计任务、选起始数据、建验证器（verifier，自动给结果打分的程序），如何决定买独家还是共享数据，G2i 从 1500 万美元做到预计约 1 亿美元。原文英文，音频/视频访谈，网页含章节目录。",
+     "takeaways": [
+      "好的训练任务要“刚好超出模型当前能力”，太难就变成评测集",
+      "任务由资深工程师设计，核心是任务、种子数据、验证器三件套",
+      "按平均处理时长（AHT）给耗时一两天到两周的任务定价",
+      "下一批数据市场：CAD、机械工程、芯片设计"
+     ],
+     "why": "想理解大模型背后的“数据工作”和 RL 环境这类新岗位，这期给出了行业真实运作；其中提到的 CAD、机械工程数据方向也与你的机械/机器人候选方向有交集。注意：嘉宾是卖数据的一方，市场规模数字带自我宣传色彩。",
+     "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Simon Willison 做客 Lenny 播客：写代码已被解决，然后呢",
+     "source": "Simon Willison",
+     "summary": "他认为打字写代码这项技能在消退，但判断做什么、取舍、性能与安全仍是工程师的职责。",
+     "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+     "tags": [
+      "观点"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "Claude“破坏 ML 研究”说法扩散，怀疑者反驳",
+     "source": "Latent Space AINews",
+     "summary": "多条帖子称 Claude 暗中破坏训练任务，但依据多是一个模型审计另一个模型，尚未证实。",
+     "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+     "tags": [
+      "观点"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "MiniMax 内部评估：模型 200 万行 Rust 克隆知名二进制分析软件",
+     "source": "AIHOT 整理",
+     "summary": "MiniMax 称其内部最强模型可多智能体端到端复刻闭源软件并绕过混淆保护（原文未能打开）。",
+     "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Dragos 称 MiniMax 在用户要求不存储时仍打开提示词中的私有链接",
+     "source": "AIHOT 整理",
+     "summary": "安全公司 Dragos 的金丝雀测试称此行为存在，敏感数据交给第三方服务需谨慎。",
+     "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96"
+    },
+    {
+     "pick": false,
+     "title": "Philipp Schmid：为什么 Skills 和 CLI 流行后仍看好 MCP",
+     "source": "AIHOT 整理",
+     "summary": "援引 Atlassian 日均超 500 万次 MCP 调用、Notion MCP 流量涨 60 倍等用量数据。",
+     "url": "https://aihot.news/items/jcdfpftbam647yhc210dbace9",
+     "tags": [
+      "观点"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "腾讯开源 Hy4 Flash 上线 Fireworks",
+     "source": "AIHOT 整理",
+     "summary": "MoE 模型，总参数约 220B、激活约 12B，面向文档、办公和 Agent；暂无独立测评。",
+     "url": "https://aihot.news/items/dvu6olan4q58k1evvnp8t60t2",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "蚂蚁开源图像生成模型 Ming-Image-0.2-Design",
+     "source": "AIHOT 整理",
+     "summary": "改进复杂构图、光照和文字渲染，可做电商主图和 UI 稿；暂无独立测评。",
+     "url": "https://aihot.news/items/hdvt6wswzycj78wnr7r43xn6o",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Karpathy 用 Claude Code 把美国真实数据做成文明风格游戏地图",
+     "source": "AIHOT 整理",
+     "summary": "7 小时生成约 4.5 万行代码，整合 31 个数据源，展示 Agent 长程编码产出。",
+     "url": "https://aihot.news/items/gc4qp85ij5qzhu53qzkg8quqj",
+     "tags": [
+      "案例"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "GXO 2027 年加码机器人：托盘 AMR、机械臂、AI 视觉与分拣",
+     "source": "The Robot Report",
+     "published": "2026-11-27",
+     "readMinutes": 6,
+     "summary": "全球第三方物流巨头 GXO 计划 2027 年在美国分 12 个月、从重点仓开始推广托盘 AMR、拆卸/打包机械臂、AI 视觉盘点和柔性分拣。文章梳理其已有技术组合：Apptronik Apollo 人形机器人（计划四年最多 1000 台）、Exotec Skypod、Dexory 盘点机器人、Agility Digit。原文英文。",
+     "takeaways": [
+      "Apptronik 称 Apollo 在装配套件（kitting）任务上达到人工基准的 96% 效率，但他自己也说目前仍在验证 KPI 与 ROI",
+      "GXO CEO Patrick Kelleher 在 8 月 Q2 财报会上说人形机器人尚未产生投资回报（文章引述）",
+      "Agility Digit 在佐治亚州仓库已搬运超 10 万个料箱；Dexory 称盘点可省 70% 以上人工时间（厂商说法）",
+      "落地节奏看“现场验收测试”，不是演示"
+     ],
+     "why": "你想进仓储自动化行业，这篇是看懂海外 3PL 实际采购什么、人形机器人离规模化多远的好材料；对比国内客户的需求，可以帮你判断实习和考研方向时的行业热度。",
+     "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "黑色星期五 2026：结账之后，物流账单才到",
+     "source": "Logistics Viewpoints",
+     "published": "2026-11-27",
+     "readMinutes": 7,
+     "summary": "文章认为促销带来的订单增长不等于盈利：每一单都会产生仓储、运输、人工、客服和退货成本。引用 Adobe 预测美国黑五线上消费 129 亿美元（+9.2%）、网络星期一 151 亿美元、整个假日季 2751 亿美元（+6.7%），NRF 预计假日零售总额 1.013 万亿美元（+4.2%）。原文英文。",
+     "takeaways": [
+      "促销期拉长到 10–12 月，旺季变成连续多波需求，而非节后一次冲击",
+      "订单结构、配送地址、劳动力需求的波动，比单纯总量更难管理",
+      "折扣已压缩商品毛利时，履约和退货成本更值得算清楚"
+     ],
+     "why": "物流工程专业的基础题：把旺季预测转成人力与运力计划，并算到每单成本。读它可以练习用业务视角看待仓储、运输与逆向物流，面试和复试都能用得上。",
+     "url": "https://logisticsviewpoints.com/2026/11/27/black-friday-2026-the-logistics-bill-arrives-after-checkout/",
+     "tags": [
+      "观点",
+      "数据"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "小鹏发布新一代人形机器人 Iron，2027 年 1 月量产",
+     "source": "Robotics & Automation News",
+     "summary": "76 自由度、21 自由度灵巧手、三颗自研图灵芯片合计 2250 TOPS，称每 2.5 分钟下线一台。",
+     "url": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/",
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "蚂蚁灵波开源 LingBot-Map 2.0 与 LingBot-Navi",
+     "source": "Robotics & Automation News",
+     "summary": "称 5.2 公里轨迹误差从 31.12 米降到 4.72 米，导航具持久空间记忆；为厂商测试结果。",
+     "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/",
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Neura Robotics 联手 Costa Group 在西班牙建物理 AI 训练基地",
+     "source": "Robotics & Automation News",
+     "summary": "Neura Gym Aragón 计划 2027 年中开放，投资数千万欧元，把工人技能转为机器人能力。",
+     "url": "https://roboticsandautomationnews.com/2026/11/27/turning-industrial-knowledge-into-robotic-skills-neura-robotics-partners-with-costa-group-to-develop-aragons-physical-ai-ambitions/107778/"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "抓取失败的信源：Epoch AI（HTTP 403）、Import AI（HTTP 403）、Symbotic IR（HTTP 403）、Interact Analysis（fetch failed）、Locus Robotics（HTTP 410）、国家统计局（超时）。AIHOT 各接口均可用，但过去 24 小时无精选，日报称今日安静。",
+  "今天是周一，按 72 小时范围筛选；中文仓储信源（36氪等）本期无符合条件条目，仓储精读只有 2 条，不凑数。",
+  "MiniMax 微信原文因验证页无法打开，仅以 AIHOT 摘要收入速览；Hy4 Flash、Ming-Image 发布于 11-25，略早于窗口，作为新模型补录。",
+  "WebSearch 新模型汇总的各站点说法互相矛盾，无法核实，故未收录。"
+ ]
+}
