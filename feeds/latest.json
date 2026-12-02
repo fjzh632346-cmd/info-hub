@@ -1,13 +1,19 @@
 {
- "fetchedAt": "2026-12-02T08:00:36.147Z",
+ "fetchedAt": "2026-12-02T17:30:41.257Z",
  "hours": 72,
  "status": [
   {
    "source": "OpenAI",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "total": 1434,
-   "recent": 4
+   "total": 1435,
+   "recent": 5
+  },
+  {
+   "source": "Epoch AI",
+   "feed": "https://epochai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Anthropic Engineering",
@@ -21,28 +27,27 @@
    "feed": "https://www.a16z.news/feed",
    "ok": true,
    "total": 20,
-   "recent": 2
+   "recent": 3
   },
   {
-   "source": "Google DeepMind",
-   "feed": "https://deepmind.google/blog/rss.xml",
+   "source": "Hugging Face",
+   "feed": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "total": 100,
-   "recent": 2
-  },
-  {
-   "source": "Epoch AI",
-   "feed": "https://epochai.substack.com/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 0
+   "total": 923,
+   "recent": 7
   },
   {
    "source": "Import AI",
    "feed": "https://importai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Google AI",
+   "feed": "https://blog.google/technology/ai/rss/",
    "ok": true,
    "total": 20,
-   "recent": 1
+   "recent": 2
   },
   {
    "source": "Simon Willison",
@@ -52,13 +57,6 @@
    "recent": 9
   },
   {
-   "source": "Hugging Face",
-   "feed": "https://huggingface.co/blog/feed.xml",
-   "ok": true,
-   "total": 922,
-   "recent": 6
-  },
-  {
    "source": "One Useful Thing",
    "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
@@ -66,10 +64,24 @@
    "recent": 1
   },
   {
-   "source": "Google AI",
-   "feed": "https://blog.google/technology/ai/rss/",
+   "source": "Interconnects",
+   "feed": "https://www.interconnects.ai/feed",
    "ok": true,
    "total": 20,
+   "recent": 1
+  },
+  {
+   "source": "Latent Space",
+   "feed": "https://www.latent.space/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 5
+  },
+  {
+   "source": "Google DeepMind",
+   "feed": "https://deepmind.google/blog/rss.xml",
+   "ok": true,
+   "total": 100,
    "recent": 2
   },
   {
@@ -80,39 +92,11 @@
    "recent": 3
   },
   {
-   "source": "Interconnects",
-   "feed": "https://www.interconnects.ai/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 1
-  },
-  {
    "source": "BestBlogs 每日早报",
    "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
-   "total": 7,
+   "total": 6,
    "recent": 3
-  },
-  {
-   "source": "宝玉",
-   "feed": "https://baoyu.io/feed.xml",
-   "ok": true,
-   "total": 50,
-   "recent": 0
-  },
-  {
-   "source": "Latent Space",
-   "feed": "https://www.latent.space/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 5
-  },
-  {
-   "source": "Symbotic",
-   "feed": "https://www.symbotic.com/feed/",
-   "ok": true,
-   "total": 10,
-   "recent": 0
   },
   {
    "source": "大福（日文）",
@@ -122,20 +106,6 @@
    "recent": 1
   },
   {
-   "source": "Benedict Evans",
-   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
-   "ok": true,
-   "total": 20,
-   "recent": 0
-  },
-  {
-   "source": "Symbotic IR",
-   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
    "source": "Daifuku",
    "feed": "https://www.daifuku.com/rss_all.xml",
    "ok": true,
@@ -143,8 +113,28 @@
    "recent": 1
   },
   {
-   "source": "Georgia Tech SCL",
-   "feed": "https://www.scl.gatech.edu/rss.xml",
+   "source": "Symbotic IR",
+   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Benedict Evans",
+   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "ok": true,
+   "total": 20,
+   "recent": 0
+  },
+  {
+   "source": "宝玉",
+   "feed": "https://baoyu.io/feed.xml",
+   "ok": true,
+   "total": 50,
+   "recent": 0
+  },
+  {
+   "source": "Symbotic",
+   "feed": "https://www.symbotic.com/feed/",
    "ok": true,
    "total": 10,
    "recent": 0
@@ -163,11 +153,25 @@
    "recent": 0
   },
   {
+   "source": "Automated Warehouse",
+   "feed": "https://www.automatedwarehouseonline.com/feed/",
+   "ok": true,
+   "total": 10,
+   "recent": 0
+  },
+  {
    "source": "Logistics Viewpoints",
    "feed": "https://logisticsviewpoints.com/feed/",
    "ok": true,
    "total": 10,
-   "recent": 7
+   "recent": 9
+  },
+  {
+   "source": "Georgia Tech SCL",
+   "feed": "https://www.scl.gatech.edu/rss.xml",
+   "ok": true,
+   "total": 10,
+   "recent": 0
   },
   {
    "source": "DC Velocity",
@@ -184,11 +188,11 @@
    "recent": 4
   },
   {
-   "source": "Automated Warehouse",
-   "feed": "https://www.automatedwarehouseonline.com/feed/",
+   "source": "Supply Chain Dive",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
    "ok": true,
    "total": 10,
-   "recent": 0
+   "recent": 10
   },
   {
    "source": "Supply Chain 24/7 自动化",
@@ -198,24 +202,17 @@
    "recent": 2
   },
   {
-   "source": "AIHOT",
-   "feed": "https://aihot.news/rss",
-   "ok": true,
-   "total": 50,
-   "recent": 37
-  },
-  {
-   "source": "Supply Chain Dive",
-   "feed": "https://www.supplychaindive.com/feeds/news/",
-   "ok": true,
-   "total": 10,
-   "recent": 10
-  },
-  {
    "source": "Locus Robotics",
    "feed": "https://locusrobotics.com/feed/",
    "ok": false,
    "error": "HTTP 410"
+  },
+  {
+   "source": "AIHOT",
+   "feed": "https://aihot.news/rss",
+   "ok": true,
+   "total": 50,
+   "recent": 40
   },
   {
    "source": "36氪快讯",
@@ -229,7 +226,7 @@
    "feed": "https://roboticsandautomationnews.com/feed/",
    "ok": true,
    "total": 15,
-   "recent": 11
+   "recent": 15
   },
   {
    "source": "国家统计局",
@@ -249,10 +246,190 @@
    "feed": "https://claude.com/resources/articles",
    "ok": true,
    "total": 9,
-   "recent": 2
+   "recent": 4
   }
  ],
  "items": [
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Top AI Tools for Building and Optimizing Ecommerce Landing Pages in 2027",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/top-ai-tools-for-building-and-optimizing-ecommerce-landing-pages-in-2027-2/107958/",
+   "published": "2026-12-02T16:34:07.000Z",
+   "description": "Ecommerce landing pages have to do more than look polished. They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to test and improve the experience over time. AI is increasingly becoming part of that workflow. Some tools can generate product […]",
+   "excerpt": "Ecommerce landing pages have to do more than look polished. They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to test and improve the experience over time.\nAI is increasingly becoming part of that workflow. Some tools can generate product pages from existing product information, while others use AI to create layouts, rewrite copy, personalize experiences, or direct traffic toward better-performing page variants.\nThe right choice therefore depends on what you need to improve. Here are seven AI-powered tools worth considering for ecommerce landing page creation and optimization in 2026.\nPagePilot is an AI-powered Shopify platform built for merchants who want to reduce the manual work involved in creating ecommerce products and landing pages.\nInstead of starting with a blank canvas, merchants can paste an existing product URL and use PagePilot to generate an editable Shopify product page with AI-assisted copy and imagery. It supports product sources including Shopify, AliExpress, Amazon, Etsy, and TikTok Shop.\nOnce the initial page has been created, users can customize it through a drag-and-drop editor. PagePilot provides editable sections and blocks for elements such as product galleries, FAQs, reviews, comparison tables, bundles, trust badges, and sticky add-to-cart bars. Pages can then be published directly to Shopify.\nPagePilot also includes AI product image generation, AI-assisted copy, customizable cart drawers and upsells, and support for more than 30 languages.\nBest for : Shopify merchants, dropshippers, and ecommerce teams that want AI to create the initial product-page structure rather than building every page manually.\nConsider : PagePilot is primarily designed for Shopify, so it’s best suited to merchants already using or planning to use the platform.\nGemPages is a Shopify page builder combining visual page creation with AI-assisted design tools.\nIts GemAI functionality can transform reference images and URLs into editable layouts, while its editor provides responsive controls and ecommerce-focused elements. GemPages also offers features for sales funnels, theme sections, and landing pages.\nThis makes it particularly useful when a team wants substantial visual control while still using AI to accelerate parts of the design process.\nBest for : Shopify merchants that want AI assistance without giving up detailed visual customization.\nConsider : Team"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+   "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+   "published": "2026-12-02T16:17:36.000Z",
+   "description": "Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮'让我看看 diff'的等待。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+   "excerpt": "Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮'让我看看 diff'的等待。\n作者演示了 Claude Code 技能可在加载时先运行 shell 命令的写法，方法可直接迁移到日常 SKILL.md 编排。\nClaude 降临节 2026 - 第 2 天 - Claude Code - 先运行 shell 的技能\n技能可以在 Claude 读取它之前先运行命令。在 SKILL.md 中写入 ! gh pr diff ，技能加载时真实的 diff 就已经在那里了。不会浪费一轮去说“让我检查一下 diff”。\n作者演示了 Claude Code 技能可在加载时先运行 shell 命令的写法，方法可直接迁移到日常 SKILL.md 编排。"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "How to handle speed differences between a filler and a case packer",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/how-to-handle-speed-differences-between-a-filler-and-a-case-packer/107955/",
+   "published": "2026-12-02T16:14:13.000Z",
+   "description": "Robotic case packers need containers to arrive with predictable spacing and orientation. When a filler keeps running through a short packer stop, product can back up; when the packer restarts, a sudden surge can disrupt its infeed. Conveying and controls manage motion, spacing and orientation, while an accumulator or other buffer buys time through temporary […]",
+   "excerpt": "Robotic case packers need containers to arrive with predictable spacing and orientation. When a filler keeps running through a short packer stop, product can back up; when the packer restarts, a sudden surge can disrupt its infeed.\nConveying and controls manage motion, spacing and orientation, while an accumulator or other buffer buys time through temporary stops. If the packer cannot keep up with the rate of incoming containers over time, however, any finite buffer eventually fills and the filler stops.\nFirst measure the actual arrival rate, the packer throughput and the stop pattern. Then size the conveying, buffering and controls around those measurements.\nNameplate speeds rarely describe a running line. Before specifying equipment, collect data over enough shifts to capture changeovers and differences between formats. Useful measurements include:\nTreat stop data as a distribution, not an average. A buffer sized to the mean stop time will still back up to the filler on every longer stop.\nConsider a hypothetical filler running at 300 containers per minute and a case packer that stops for 2 minutes. If the filler keeps running at 300 per minute through the stop, it produces 300 × 2 = 600 containers with nowhere to go. The line therefore needs at least 600 containers of extra buffer capacity on top of the product already on the conveyor during normal running.\nA realistic design adds margin to that minimum for longer stops, for containers that need gaps or controlled pressure, and for capacity lost near transfers. The measured stop distribution should set the margin. If most stops are under 2 minutes but a meaningful share run to 3, design for the longer stops the operation wants to absorb.\nThen convert the container count into physical space using the container footprint, the accumulation pattern and the pressure the containers can tolerate. Round bottles, oval containers and flexible packages accumulate very differently.\nExtra conveyor length between the machines gives some holding space, but a transport conveyor is built to move product, not store it. When product backs up on it, pressure builds, containers can shingle or tip, and usable capacity is often lower than the length suggests.\nA purpose-designed accumulator, such as a bi-directional table, spiral or low-pressure accumulation system, is engineered to hold a set quantity, manage pressure and release product in a controlled way. The choice depends on required capacity, product fragility and availa"
+  },
+  {
+   "group": "ai",
+   "source": "Hugging Face",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "published": "2026-12-02T15:59:23.000Z",
+   "description": "",
+   "excerpt": "📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo\nToday, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own.\nWe’re releasing model weights and training data for three sizes, from a compact 4B model to our most capable 27B model. Developers can start with the released agents and adapt them to the websites or workflows they care about.\nMolmoWeb 2 works with the same pages and controls people do. You could ask it to find two Capitol Hill restaurants in Seattle on Resy with a table for four on Saturday at 7 p.m. and compare their cuisines, price ranges, and ratings. Or you could ask it to find an open-source LLM's capabilities, locate its codebase, and identify how popular it is on GitHub.\nHandling requests like these takes more than knowing how to click, type, and scroll. Agents need to learn when to apply those skills, navigate unfamiliar websites, and recognize when not to act. With MolmoWeb 2, we show how reinforcement learning (RL), combined with more challenging training examples and safety training, can substantially improve agent performance.\nIn our evaluations, MolmoWeb 2 27B outperforms prior web agents with open training recipes and scores higher than some proprietary models on individual benchmarks. It perfectly completes 46.0% of complex browsing tasks on Odysseys, ahead of Claude Opus 4.6’s reported 44.5%. MolmoWeb 2 27B also refuses 95.5% of harmful requests on WebTailBench-Refusals, a measure of how well agents recognize requests they shouldn't carry out, such as facilitating fraud or spreading misinformation.\nMany of the most capable web agents remain proprietary, making it difficult for researchers and developers to understand how they learn or adapt them to new applications. With MolmoWeb , we set out to make the development of visual web agents more open, showing how they can learn from demonstrations. MolmoWeb 2 extends that work with an open recipe for how agents can continue to improve through their own experience.\nWe’re releasing the model weights, training data , and technical report , along with the data generation pipeline, training code, and evaluation harness for easy setup of MolmoWeb 2 on your own machine.\nCompleting a task on the web can require dozens of actions. An agent might need to search for information, compare results, navigate to another website, and remember the original reque"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "What Front-Office Automation Looks Like for a Small Plumbing Company",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/front-office-automation-small-plumbing-company/107946/",
+   "published": "2026-12-02T15:24:46.000Z",
+   "description": "Key takeaways Start with the task that leaks the most money, not the one with the flashiest demo. Keep pricing and emergencies with a person, even when the software could technically handle them. Judge the result after 30 days on a few numbers you tracked before the change. In a plumbing company with one to […]",
+   "excerpt": "In a plumbing company with one to ten trucks, the front office is rarely an office. It’s the owner’s phone and a stack of unpaid invoices that gets attention on Sunday night. Booking, reminders, estimates, invoices and review requests all happen between jobs. The problem isn’t unique to plumbing. Across field service as a whole, Salesforce’s 2025 State of Service research, as cited by Housecall Pro, found that field workers spend about 18% of their working hours on administrative tasks.\nAutomation won’t replace a good office manager, but it can close the most expensive gaps. For many small shops the first one is the phone, since a call nobody answers can easily turn into a job for a competitor, and that’s where tools like AI call answering for plumbing companies usually come in. The rest of the front office is where most shops either get real time back or create a new mess. This piece covers that part.\nIn plain terms, it’s software doing the repeatable office steps around a job, so nobody has to remember to do them. For a small plumbing shop those steps look roughly like this: booking the job, confirming the appointment, telling the customer when the tech is on the way, chasing an estimate that went quiet, sending and chasing the invoice, and asking a happy customer for a review.\nBefore buying anything, list those steps for a normal week and note roughly how long each takes. Then mark the ones that cost money when they slip, not just time. A forgotten appointment reminder means a wasted trip. An estimate nobody follows up on is a lost job. A review request that never goes out probably costs less in the short term. That difference decides what to automate first.\nThe best candidates are frequent, predictable and low-risk if something goes slightly wrong. In the front office of a plumbing company, that usually means the messages that follow a booking or a finished job.\nTreat the order as a starting point. A shop with a full calendar but a pile of overdue invoices should start with invoice reminders, and a shop with lots of no-shows should start with confirmations. Reminders also make recurring work easier to sell: this piece on cost-effective strategies for professional plumbers suggests pairing preventive maintenance plans with automated email or SMS reminders to cut no-shows.\nFor most small plumbing shops, the base is a job management or field service app that holds the calendar, customers, estimates and invoices. Messaging and reminders usually run from th"
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
+   "url": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
+   "published": "2026-12-02T15:16:00.000Z",
+   "description": "The furniture maker is consolidating 15 facilities into three centralized hubs, scheduled to open by next April.",
+   "excerpt": ""
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Fix the Video, Skip the Reshoot: AI Editing for Factory Footage",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/fix-the-video-skip-the-reshoot-ai-editing-for-factory-footage/107942/",
+   "published": "2026-12-02T15:09:31.000Z",
+   "description": "By Aleksei Babkin, founder of Aisma Industrial companies film more than they used to. There are product demos for the sales team, cell walkthroughs for customers, training clips for operators, safety refreshers, trade show loops and recruitment videos. Most of that footage is shot once, on a working line, with people and machines that have […]",
+   "excerpt": "Industrial companies film more than they used to. There are product demos for the sales team, cell walkthroughs for customers, training clips for operators, safety refreshers, trade show loops and recruitment videos. Most of that footage is shot once, on a working line, with people and machines that have real jobs to do.\nThat is also why it goes out of date so quickly. A gripper gets replaced. A guard is repainted. The demo was filmed with last year’s product on the conveyor, or a customer’s part is visible on a pallet in the background. The usual fix is another shoot, which means stopping a cell, booking a crew and bringing the same people back together.\nA newer kind of AI video tool takes a different route. It doesn’t generate a video from nothing. It edits the clip you already have, from a written request.\nWith Aisma, the editor my team builds, you upload a clip of up to 60 seconds, describe the change in plain words and, if an exact look matters, attach reference photos. The camera move, the timing and the original sound stay as recorded. Only the thing you name changes. You can edit a video with an AI prompt in a browser or in the iPhone and Android apps, and there is an API for teams that want to run it from their own systems.\nName one thing and where it is: “the red tote on the left roller table” works better than “the box.” Add a second sentence that starts with “Keep” for whatever must not change. Use a photo when the exact part or color matters. Give a time range if only part of the clip should change.\nOne rule of thumb for instructional content: edit how a scene looks, not what a procedure shows. If the steps themselves have changed, film the new steps. And ask the people on camera before you change how they appear.\nThe footage most plants already have is worth more than it seems. Editing it by description keeps the line running and the video current.\nAleksei Babkin is the founder of Aisma, “an AI editor for video you’ve already shot”.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
+  },
+  {
+   "group": "ai",
+   "source": "Hugging Face",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "published": "2026-12-02T15:06:47.000Z",
+   "description": "",
+   "excerpt": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not match its configured gender, or alter an English product name that a caller spells out in Hindi. An English-only evaluation never presents an agent with these situations, so it cannot measure how well the voice agent handles them.\nToday we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages , English and 8 others. This article describes language-specific challenges for voice agents, the changes we made to EVA’s data and metrics to evaluate them, examples of the errors it surfaces, and results for six voice agent systems.\nSome voice agent challenges are language-agnostic, such as calling the correct tools and managing turn-taking. Others, however, depend on the language being spoken and do not come up in English-only evaluation. Our multilingual release targets three categories of these language-specific challenges:\nEntity recognition. Letters, digits, dates and phone numbers are pronounced differently in each language, and some pronunciations overlap. In Japanese, for example, the letter Q and the digit 9 can both be read as kyū. Callers may spell names using their own language’s letter names, but the name may be stored in romanized form. The agent must convert what it hears into the exact characters a tool expects.\nGrammatical agreement and formality. Many languages mark the speaker’s gender in verb forms. An agent whose verb forms contradict its configured persona, or that switches between masculine and feminine forms mid-call, sounds unnatural to native speakers and can undermine callers’ trust in the service. Where verbs also agree with the person being addressed, as they can in Hindi, the same kind of error can misgender the caller. Many languages also expect a level of formality that English does not express, such as the tu/vous distinction in French or keigo in Japanese. In both cases, an agent can complete a task correctly while using forms that a native speaker would recognize as incorrect or inappropriate.\nCross-language boundaries. Callers often use English product names and loanwords in otherwise non-English speech. I"
+  },
+  {
+   "group": "ai",
+   "source": "a16z",
+   "title": "Upside-down hiring",
+   "url": "https://www.a16z.news/p/upside-down-hiring",
+   "published": "2026-12-02T15:00:53.000Z",
+   "description": "There is no substitute for the person who Knows What To Do",
+   "excerpt": "If your startup wants to win, you need to be legendary at hiring. You need to identify and close outstanding candidates that are not just “legibly excellent” at some established role, or who you know can execute a specific playbook - you need to find people who are going to meaningfully impact the trajectory of your company and also grow at the same rate as the company.\nYour best hires will come from asking everyone you know, “Okay, who are the two dozen absolute best people we know, and how do we hire those people, for some role .” You identify those people, you spend a lot of time with them, and then the minute they become available on the hiring market, you are ready to make them an offer immediately ; and you just figure out a job for them.\nThis seems absolutely wrong, from a perspective of hiring a replicable hiring process, having defensible rules around roles and comp and everything else. Don’t be dissuaded; This is how some of the best companies are hiring now.\nTraditional hiring typically starts with the same question. Turning a hiring need in the business into a document detailing your Mission, Outcome, and Competency. The team iterates and reiterates. Collects comments in a google doc. While the role is important, getting the MOC right falls to the bottom of the list and often takes multiple turns. A few weeks later, the position is posted and inbounds start to roll in. Depending on the role, a search firm is hired. 3-9 months later, a hire is made.\nThat worked for a certain era and type of company, but isn’t how the best, rapidly scaling companies are hiring for the top people today. Many of the earlier stage top AI companies are taking an approach where people are at the center, not process. That’s not to say there’s no method to the madness or that hires are made at the drop of a dime. Quite the contrary. The information gathering and context retrieval are critical to this process to making sure the superstar you’re hiring is the right fit for your company given the market you serve and the way you go to market.\nBrie Wolfson’s excellent piece “Inside Cursor” described the new hiring process well.\n“Cursor’s secret to recruiting is to treat the atomic unit of the hiring process as a person, not a job spec. Let me explain.\nAt most companies, the recruiting process looks something like this: identify a hole in the company’s ability to execute on some function, open up a job, source a list of people, interview some of those people, hire one, start"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "When Ozempic Meets the Pizza Supply Chain: The Economics of Changing Consumption",
+   "url": "https://logisticsviewpoints.com/2026/12/02/when-pharmaceuticals-disrupt-food-supply-chains-the-lessons-of-americas-pizza-industry/",
+   "published": "2026-12-02T14:03:20.000Z",
+   "description": "Changes in eating habits and restaurant competition can alter ingredient consumption, distribution economics and capacity requirements. Pizza illustrates the importance of detecting structural demand shifts early. The post When Ozempic Meets the Pizza Supply Chain: The Economics of Changing Consumption appeared first on Logistics Viewpoints .",
+   "excerpt": "GLP-1 medications are exposing a potentially significant weakness in conventional supply chain planning: consumer spending, physical consumption, and distribution costs do not necessarily move together.\nThe pharmaceutical industry may be inadvertently redesigning the American food supply chain. No new distribution centers have been announced, no transportation networks have been formally reconfigured, and no major supply chain software implementation is driving the transformation. Instead, millions of consumers are taking medications that influence how much they eat, what they purchase, and how they allocate household spending. For an industry whose physical infrastructure was designed around relatively predictable patterns of consumption, the implications could extend considerably further than restaurant sales.\nPizza provides a particularly interesting example. Research published by PwC in June 2026 found that spending at quick-service pizza restaurants declined 22.2% among GLP-1 households after six to eight months of medication use, compared with an 8.7% reduction across quick-service restaurants generally. Earlier Cornell University research , drawing on transaction data from a panel of approximately 150,000 households, identified an 8% decline in spending at limited-service food establishments following medication adoption.\nThese figures should not be interpreted as forecasts of national pizza sales. Consumer affordability, delivery competition, promotional strategies, and changing dietary preferences remain important variables. Nevertheless, pharmaceutical innovation introduces an external demand signal that conventional foodservice planning systems were not necessarily designed to accommodate.\nThe more interesting question is not whether Americans will eat less pizza. It is whether the infrastructure supporting their consumption can adjust economically when the relationship between customer traffic, revenue, ingredient demand, and distribution workloads begins to change.\nSupply chain organizations traditionally monitor economic conditions, competitive activity, weather, demographics, and promotional calendars. Pharmaceutical innovation rarely appears alongside these variables in a demand-planning model. Yet GLP-1 medications demonstrate how developments in one industry can introduce meaningful changes in the operating environment of another, without any direct commercial relationship between the two.\nThe complication is that consumer behavior contin"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "AI Is Accelerating Vulnerability Discovery. Can Logistics Keep Up?",
+   "url": "https://logisticsviewpoints.com/2026/12/02/ai-is-accelerating-vulnerability-discovery-can-logistics-keep-up/",
+   "published": "2026-12-02T14:03:20.000Z",
+   "description": "AI-assisted security discovery can accelerate the identification of software weaknesses. The operational challenge is validating, prioritizing and remediating them without interrupting essential logistics processes. The post AI Is Accelerating Vulnerability Discovery. Can Logistics Keep Up? appeared first on Logistics Viewpoints .",
+   "excerpt": "Artificial intelligence is increasing the speed at which software vulnerabilities can be discovered. For logistics executives, the emerging constraint is the capacity to eliminate those vulnerabilities without disrupting the physical operations that depend on software.\nBy Jim Frazer | Vice President, ARC Advisory Group\nArtificial intelligence may be creating an unusual problem for enterprise cybersecurity: the ability to discover software vulnerabilities faster than organizations can safely eliminate them. For a distribution center operating around the clock, a transportation network coordinating thousands of shipments, or a manufacturing facility dependent on integrated automation systems, discovering a vulnerability and correcting it are fundamentally different propositions. One is increasingly a computational exercise. The other remains a complex industrial change-management process.\nAnthropic’s initial Project Glasswing update and the Cloud Security Alliance’s November analysis of vulnerability disclosure bottlenecks highlight the emerging pressure on vulnerability remediation processes. Anthropic’s subsequent program update also identifies incomplete reporting of fixes among participating organizations. While these developments do not establish a measurable remediation deficit across the logistics industry, they raise an important question about the relationship between discovery capacity and operational resilience.\nSupply chain executives should recognize this problem immediately. Increasing production at one stage of a constrained process does not necessarily increase the output of the system. It may simply create more inventory in front of the bottleneck.\nIn cybersecurity, that inventory consists of unresolved vulnerabilities.\nEliyahu Goldratt’s Theory of Constraints offers a useful framework for understanding the implications of AI-assisted vulnerability discovery. A manufacturing operation that produces components faster than its assembly processes can consume them accumulates work-in-process inventory. An enterprise that identifies software vulnerabilities faster than its remediation processes can resolve them experiences a remarkably similar phenomenon.\nConsider a hypothetical organization confirming 120 actionable security findings each month while completing 80 verified remediations. Assuming no withdrawals, duplicates, or other adjustments, its unresolved backlog grows by 40 findings monthly. After six months, the organization has accumulate"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Cordless Concrete Vibrators Supporting Greater Mobility Across Demanding Job Sites",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/cordless-concrete-vibrators-supporting-greater-mobility-across-demanding-job-sites/107937/",
+   "published": "2026-12-02T13:58:51.000Z",
+   "description": "Concrete needs a well-mixed, evenly compacted pour to reach consistent strength, and construction teams need reliable tools to get it there. Cordless equipment makes vibration work simpler because there’s no need for a constant electrical connection. Workers can move from one area to the next without losing performance. With the right equipment and good handling […]",
+   "excerpt": "Concrete needs a well-mixed, evenly compacted pour to reach consistent strength, and construction teams need reliable tools to get it there. Cordless equipment makes vibration work simpler because there’s no need for a constant electrical connection. Workers can move from one area to the next without losing performance.\nWith the right equipment and good handling habits, teams can get more done each day. Contractors can also find concrete vibrating needles online to access a range of options suited to their construction requirements.\nCordless vibrators let workers move more freely between different parts of a site. With no power cable holding them back, operators can carry the equipment straight to where it’s needed. That matters on large projects where several sections have to be completed within limited working hours. Workers can also change position without stopping to rearrange electrical connections.\nPortability matters when workers handle several tasks over a single day. Battery-powered equipment can be carried from section to section without relying on nearby outlets. A compact build also makes the tool easier to lift and position during routine work.\nA lighter tool means less strain when the same movements are repeated all day. Workers can carry the equipment comfortably and still keep their other tools close at hand. This helps teams keep their work area organised.\nProper vibration removes trapped air from freshly placed concrete. It lets the mix settle evenly around reinforcement bars and fill the formwork. Consistent compaction leads to stronger structures because it reduces the voids that can weaken the finished work.\nBattery capacity determines how much work an operator can finish before recharging. The battery should last long enough for the planned tasks. Contractors should check both capacity and charging time before choosing equipment for regular use.\nDependable battery performance keeps work moving without interruptions. Having charged batteries on hand helps teams stay on schedule. Good charging habits also keep the equipment reliable over many work sessions.\nA single project often involves several different working positions. Fixed power connections can limit where the equipment goes, especially when workers need to reach distant sections. Cordless designs let operators move freely, even in areas with little electrical access.\nThis is especially useful around reinforcement structures or in narrow formwork. Operators can position the equi"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "10 Best AI Visibility Platforms for Marketing Teams in 2027",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/10-best-ai-visibility-platforms-for-marketing-teams-in-2027/107932/",
+   "published": "2026-12-02T13:29:52.000Z",
+   "description": "Marketing teams have spent years measuring organic search performance through keyword rankings, website traffic, backlinks, and conversion data. These metrics remain valuable, but they do not provide a complete picture of how businesses appear in AI-generated answers. When a potential customer asks ChatGPT to recommend an enterprise software provider, an e-commerce agency, or an industrial […]",
+   "excerpt": "Marketing teams have spent years measuring organic search performance through keyword rankings, website traffic, backlinks, and conversion data. These metrics remain valuable, but they do not provide a complete picture of how businesses appear in AI-generated answers.\nWhen a potential customer asks ChatGPT to recommend an enterprise software provider, an e-commerce agency, or an industrial equipment manufacturer, which brands appear in the response? Which sources are referenced? How does the answer differ when the same question is asked through Gemini or Perplexity?\nAI visibility platforms help marketing teams answer these questions.\nBy monitoring relevant prompts across AI assistants, these tools provide insights into brand mentions, competitor appearances, citations, and the external resources referenced in generated responses.\nThe information can support several marketing activities. SEO professionals can investigate cited sources, content teams can identify information gaps, and digital PR specialists can explore how external publications contribute to online brand visibility.\nFor businesses operating across competitive industries, AI visibility monitoring provides an additional way to understand customer discovery beyond traditional search rankings.\nHere are ten AI visibility platforms compared by their monitoring capabilities, citation analysis, competitive research features, and primary use cases.\nBest for : Marketing teams and agencies looking to monitor AI brand visibility, analyze citations, and experiment with different prompts.\nSORN AI is an AI search visibility monitoring platform that helps businesses understand how AI assistants describe, reference, and recommend their brands.\nThe platform supports prompt monitoring across AI engines including ChatGPT, Gemini, Claude, and Perplexity, providing insights into brand mentions, competitor appearances, and cited sources, depending on the selected plan.\nIts citation analysis capabilities are particularly useful for SEO, content marketing, and digital PR teams. Users can identify websites and individual pages referenced in AI-generated answers and examine how their brands appear for relevant commercial questions.\nSORN AI also features an Experiment Engine that supports prompt experimentation and analysis of observed responses. Marketing teams can use this functionality to explore how brand visibility varies across different questions and research scenarios.\nSORN’s website features customer testimoni"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Top AI Tools for Building and Optimizing Ecommerce Landing Pages in 2027",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/top-ai-tools-for-building-and-optimizing-ecommerce-landing-pages-in-2027/107923/",
+   "published": "2026-12-02T12:51:34.000Z",
+   "description": "Ecommerce landing pages have to do more than look polished. They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to test and improve the experience over time. AI is increasingly becoming part of that workflow. Some tools can generate product […]",
+   "excerpt": "Ecommerce landing pages have to do more than look polished. They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to test and improve the experience over time.\nAI is increasingly becoming part of that workflow. Some tools can generate product pages from existing product information, while others use AI to create layouts, rewrite copy, personalize experiences, or direct traffic toward better-performing page variants.\nThe right choice therefore depends on what you need to improve. Here are seven AI-powered tools worth considering for ecommerce landing page creation and optimization in 2026.\nPagePilot is an AI-powered Shopify platform built for merchants who want to reduce the manual work involved in creating ecommerce products and landing pages.\nInstead of starting with a blank canvas, merchants can paste an existing product URL and use PagePilot to generate an editable Shopify product page with AI-assisted copy and imagery. It supports product sources including Shopify, AliExpress, Amazon, Etsy, and TikTok Shop.\nOnce the initial page has been created, users can customize it through a drag-and-drop editor. PagePilot provides editable sections and blocks for elements such as product galleries, FAQs, reviews, comparison tables, bundles, trust badges, and sticky add-to-cart bars. Pages can then be published directly to Shopify.\nPagePilot also includes AI product image generation, AI-assisted copy, customizable cart drawers and upsells, and support for more than 30 languages.\nBest for : Shopify merchants, dropshippers, and ecommerce teams that want AI to create the initial product-page structure rather than building every page manually.\nConsider : PagePilot is primarily designed for Shopify, so it’s best suited to merchants already using or planning to use the platform.\nGemPages is a Shopify page builder combining visual page creation with AI-assisted design tools.\nIts GemAI functionality can transform reference images and URLs into editable layouts, while its editor provides responsive controls and ecommerce-focused elements. GemPages also offers features for sales funnels, theme sections, and landing pages.\nThis makes it particularly useful when a team wants substantial visual control while still using AI to accelerate parts of the design process.\nBest for : Shopify merchants that want AI assistance without giving up detailed visual customization.\nConsider : Team"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "How AI Helps J&T Express Keep Millions of Parcels Moving",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/how-ai-helps-jt-express-keep-millions-of-parcels-moving/107918/",
+   "published": "2026-12-02T12:16:29.000Z",
+   "description": "The global courier company is implementing AI monitoring solutions to stop a single stuck package from disrupting hundreds of shipping times. What can disrupt a sorting centre designed to handle more than six million parcels a day? A single stuck parcel. Across J&T Express’s facilities in 13 countries, a package caught in a sorting chute […]",
+   "excerpt": "The global courier company is implementing AI monitoring solutions to stop a single stuck package from disrupting hundreds of shipping times.\nWhat can disrupt a sorting centre designed to handle more than six million parcels a day? A single stuck parcel.\nAcross J&T Express’s facilities in 13 countries, a package caught in a sorting chute can hold up an entire section of the line. The company is responsible for shipping on average over 100 million parcels daily, up 24.8% year-on-year, with peak holiday shopping potentially pushing shipping demand even higher.\nJ&T says that under the old system of manual patrols, spotting a jam could take up to 30 minutes. As parcels piled up behind the blockage, some risked being damaged.\nDuring China’s Double 11 shopping festival in November, J&T put its artificial intelligence (AI) monitoring system to the test at its Zhengzhou and Chongqing hubs. The company says the system can now detect jams almost immediately at a 98% to 100% accuracy.\nWith over 292 sorting centres and 20,300 outlets, the time saved preventing line disruptions adds up, resulting in a significant impact on costs and shipping times. This helps ensure that customers’ packages arrive on time, while working to keep shipping costs at affordable prices for businesses.\nAt Zhengzhou, the sorting centre covers nearly 200,000 square metres. A worker on patrol could be at one end of the building while a parcel jam was developing at the other.\nAs the backlog grew, parcels risked being squeezed and damaged by the mounting pressure. Those that failed to reach their intended outlets had to be carried back by hand and fed through the sorting system again.\nEach parcel being sorted again also took up capacity that could have been used to process a new one.\nDuring busy periods such as Double 11, sorting lines running close to capacity have less room to absorb these disruptions. A backlog that is manageable on an ordinary day could cause shipments to miss their scheduled departures at peak times.\nEvery minute spent looking for a jam is another minute in which the backlog can grow.\nThe sorting process itself was already automated. Finding out when something went wrong, however, depended on someone walking past at the right moment.\nWith J&T’s AI system, cameras now monitor the chutes as parcels move from conveyor belts to their assigned outlets. If a package remains stuck for over 15 seconds, the system marks it with a box on the monitoring screen and sends an alert to staf"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "How to Set Up the Siemens 6ED1052-2FB08-0BA2 Without a Display",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/how-to-set-up-the-siemens-6ed1052-2fb08-0ba2-without-a-display/107911/",
+   "published": "2026-12-02T11:11:45.000Z",
+   "description": "Plenty of control jobs are too small for a full PLC but too fiddly for hard-wired relays. Pump alternation, lighting schedules, ventilation fans, gate interlocks and simple conveyor sequences all fall into that middle ground, and that is where Siemens LOGO! logic modules earn their place. The Siemens 6ED1052-2FB08-0BA2 is a LOGO! base module in […]",
+   "excerpt": "Plenty of control jobs are too small for a full PLC but too fiddly for hard-wired relays. Pump alternation, lighting schedules, ventilation fans, gate interlocks and simple conveyor sequences all fall into that middle ground, and that is where Siemens LOGO! logic modules earn their place. The Siemens 6ED1052-2FB08-0BA2 is a LOGO! base module in the “o” format, which means it ships without a built-in display or keypad.\nThat missing screen is often a deliberate choice. In a sealed panel or an unattended kiosk, nobody should be able to change timers by pressing buttons on the front of the controller. The trade-off is that every step of commissioning happens through software and an Ethernet connection, so a technician used to programming LOGO! units directly on the device has to work a little differently.\nThis guide is written for panel builders, OEM integrators and plant maintenance technicians. It covers mounting and wiring, getting a laptop talking to the module, building and testing a first program, and planning for the day the module needs replacing.\nA standard LOGO! with a display lets you enter function blocks, adjust parameters and read status directly on the unit. The Siemens 6ED1052-2FB08-0BA2 removes that interface, so the module behaves more like a compact PLC that is configured from a PC. The logic engine, the inputs and the relay outputs work the same way as on the display version, and programs written for one can be adapted to the other in LOGO! Soft Comfort.\nIn practice, three things change. First, you cannot check or edit the program on site without a laptop and a network cable, so keep both in the service kit. Second, status information comes from the LEDs on the front and from the online test view in the software, not from a menu. Third, an unprogrammed or freshly replaced module will sit idle until someone downloads a project to it, which makes good project backups essential.\nFor many users these are advantages. Operators cannot alter set points by accident, the panel door can stay closed during normal running, and the configuration that matters lives in a version-controlled file on the engineering PC instead of only inside the controller.\nThe module clips onto a standard DIN rail. Leave enough space on the right-hand side if you plan to add LOGO! expansion modules later, since they connect to the base unit through an interface covered by a small cap.\nKeep the module away from contactors that generate heat and electrical noise, and route th"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Bringing AI Inference to the Machine: An Edge Deployment Guide",
+   "url": "https://roboticsandautomationnews.com/2026/12/02/bringing-ai-inference-to-the-machine-an-edge-deployment-guide/107908/",
+   "published": "2026-12-02T11:04:46.000Z",
+   "description": "Machine vision and AI analytics used to mean a server room, a fast network, and a delay between the camera seeing something and the system reacting to it. That model works for reports and dashboards. It works poorly for a reject gate that must fire before a defective part reaches the next station, or for […]",
+   "excerpt": "Machine vision and AI analytics used to mean a server room, a fast network, and a delay between the camera seeing something and the system reacting to it. That model works for reports and dashboards. It works poorly for a reject gate that must fire before a defective part reaches the next station, or for a site where uploading continuous video to the cloud is too expensive or simply not allowed.\nRunning inference next to the camera solves both problems, but it introduces new ones. The hardware must survive a factory or outdoor enclosure, the model must fit the available compute, and someone has to keep dozens of devices updated without visiting each one.\nThis article is for automation engineers adding vision inspection to a line and for integrators building AI applications for traffic, retail, or security sites. It covers when local inference is the right choice, how to size the hardware, how to prepare a model for deployment, how to handle the physical installation, and how to manage a fleet once it is running.\nThe case for an edge AI box rests on three factors: latency, bandwidth, and data control. If the decision must happen in tens of milliseconds, such as triggering an ejector or stopping a robot, a round trip to a remote server adds delay and a dependency on the network.\nIf the application uses several high-resolution cameras, streaming everything upstream consumes bandwidth that many sites do not have. If images contain people, proprietary products, or sensitive processes, keeping raw data on site simplifies privacy and security reviews.\nWhen none of these apply, for example a daily report based on a handful of images, cloud processing may be simpler. Most production applications hit at least one of the three, which is why local inference has become the default for vision on the shop floor.\nThe most common sizing mistake is choosing hardware first and discovering later that the model runs too slowly. Work in the opposite direction, starting from the workload.\nWrite down how many cameras the device will process, at what resolution, and how many frames per second each stream needs. A conveyor inspection might need a single camera at a high frame rate, while a parking lot application might handle several cameras at a few frames per second each. Multiply these figures and you have a rough throughput target. Add the time needed for preprocessing, such as resizing and color conversion, and any postprocessing like tracking or rule logic.\nPublished benchmar"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Mistral 发布生成内容标记与检测工具",
+   "url": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr",
+   "published": "2026-12-02T10:43:32.000Z",
+   "description": "Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。 🔗 阅读原文 via AIHOT · https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr",
+   "excerpt": "Engineering Content authenticity and detection tools for generative AI transparency December 2, 2026 By Mistral\nMistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。\n原文说明了两层标记的技术实现和各部署模式下的差异，读者可据此了解水印与元数据检测的实际边界。\n今天，Mistral 宣布在其产品和推理层中提供生成式输出标记与检测功能。Mistral 依靠两种互补但相互独立的技术来实现这一目标：元数据和水印。\n今年夏天早些时候，我们与开源社区紧密合作，开源了一套水印方案。我们与这些合作伙伴和框架共同设计该方案，力求将延迟降到最低，使带水印的输出仍能通过我们的服务引擎以高吞吐量生成。此外，我们还开发了一种新的 水印方案 ，以进一步推进水印技术的前沿，使其能够大规模使用。\n我们今天发布的标记功能正是以此为基础，依靠两种互补但相互独立的技术：水印和元数据。水印是一种不可感知、机器可检测的信号，直接嵌入输出内容本身。除水印外，我们还会为文件输出添加元数据：元数据包含数字签名和时间戳，遵循内容来源与真实性联盟（C2PA）规范，这同样是一项开放技术标准。这两种标记均可由检测工具识别，包括我们开发并于今天同步提供的 API 和 检测界面 。\nVibe 用户现在也默认始终开启输出标记。该方案适用于 Vibe 中托管的所有 Mistral 模型和第三方模型，但我们的 OCR 模型和语音转写模型除外。\nStudio 和 API 用户也可以使用标记功能，通过在推理层启用或禁用标记的选项来实现：这是因为我们认识到，部分使用 Studio 或 Mistral 模型构建自有 AI 系统的用户或组织，可能希望在下游部署自己的第一方或第三方标记方案。\n了解哪些内容由 AI 生成、哪些不是，对世界各地的企业、机构和个人都至关重要。几乎所有主要的生成式 AI 提供商都宣布了类似举措，以确保内容来源并对生成式输出进行标注。通过今天的发布，Mistral 加入了数字生态系统的共同努力，确保 AI 输出带有可检测的元数据和水印。这有助于我们在所分享的信息中建立信任与问责机制。\n今天的输出标记功能帮助个人和企业检测来自 Mistral 的生成式 AI 内容，符合世界各地现行法规的要求，包括但不限于欧盟《人工智能法案》，这些法规旨在确保人类创作内容的完整性。\n在我们的 API 和 Studio 中，标记默认关闭。你可以阅读我们的 技术文档 ，了解如何选择启用这些功能。企业用户可以在 Studio 中切换标记功能，为组织启用该能力。在 API 中，标记通过请求参数控制，其工作方式与其他请求参数相同，在每次需要应用标记的调用中设置。\n只要技术上可行，我们就会结合两层标记：如果某一层对特定输出不可行或失败，该输出仍可能带有另一层标记。\n对于支持元数据的文件，我们会使用 C2PA 标准元数据对文件进行数字签名（支持的文件类型完整列表见技术文档）。你可以用 Mistral 的检测工具检查这些文件（我们的 API 检测工具或 Mistral 公开检测页面 mistral.ai/verify ），也可以使用第三方检测工具来检测内容凭证、AI 生成标记以及其他有助于确认来源的元数据。\n我们的水印实现方式，是在模型生成的 token 中嵌入一种难以察觉的统计信号，同时不影响输出质量。\n检测水印时，我们会逐个检查每个 token 的选择，计算其中包含多少水印信号：文本序列越长，模型在生成时的自由度越大，检测就越可靠。这种检测本质上是统计性的，因此可能出现带水印的文本未被识别为带水印（漏报），以及无水印文本被标记（误报）的情况。我们不会区分纯标记文本和被未标记文本包围的标记文本；只要文档中有一部分是 AI 生成的，整份文档都可能被标记。\n标记与检测功能的使用方式，取决于你在何处、以何种方式部署所用的 Mistral 产品和模型。\n在 Mistral Private Cloud 上，该功能正在逐步推出：具体部署情况请联系你的 Mistral 客户团队。\n自托管客户也可以使用标记与检测工具，但出于安全考虑，仍有少量配置步骤需要由你自行负责（例如填入水印密钥值、用自己的证书为生成内容签名，以及存储并保管好水印密钥和根证书，以便识别以往的标记）。\n原文说明了两层标记的技术实现和各部署模式下的差异，读者可据此了解水印与元数据检测的实际边界。"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+   "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+   "published": "2026-12-02T09:00:00.000Z",
+   "description": "BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。 🔗 阅读原文 via AIHOT · https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+   "excerpt": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2\nBAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。\n基准把评判标准设为论文作者自己的代码而非平均分，读者可以据此理解为什么榜单头部三个模型分数接近却仍有三分之一任务无人通过。\n我们选取了 48 篇已发表的计算机科学论文，从各自的代码仓库中删掉论文的核心贡献，然后让前沿智能体把它重新写出来，要求写得比原作者还好。表现最好的智能体在其中 28 篇上做到了。前三名之间的差距不到一分。\n论文 · 排行榜 · 代码 · 在 Hugging Face 上运行 · 博客联系邮箱： lihanc@berkeley.edu\nFrontierCS 2：13 个领域的 48 个任务，每个任务都源自一篇已发表的论文。\nTL;DR FrontierCS 2 是一个包含 48 个开放式研发任务的基准，覆盖 13 个计算机科学领域，从机器学习系统、高性能计算到数据库、密码学和机器人。每个任务都是一篇真实论文的代码仓库，只是删掉了论文的核心贡献。智能体有五个小时，一个评审器会对每个补丁在开发工作负载上打分，而隐藏测试套件只有一次机会。只有当最终补丁在每一项指标和每一个留出工作负载上都超过作者的代码，才算通过。在 20 个模型中，Claude Opus 5.5 以 48 个任务通过 28 个（58%）领先，Gemini 4 Carbon 和 Gemini 4 Argon 分别通过 26 个，Claude Sonnet 5.5 通过 24 个。\n想想一个二年级博士生大多数星期都在做什么。他们接手一个已发表的系统，继承它的代码库，替换掉其中一个组件，重新运行论文里的工作负载，然后检查自己有没有超过原来的数字。计算机科学研发的很大一部分工作正是这个样子。所以我们想回答的问题不是“智能体能不能解出一道题”，而是“智能体能不能完成那一周的工作”。\n现有基准还达不到这个要求。开放式竞赛类基准，包括我们自己的 FrontierCS 1，给智能体一份题目描述，运行结束后只对一个程序评分。那些真正把智能体放进真实环境的基准，往往用单元测试或排行榜来评分，或者只局限在机器学习领域，或者拿评分标准、重新实现来对比，而不是作者的实际代码。FrontierCS 2 补上了这个缺口：标准就是论文作者发布的代码，在论文自己的工作负载上衡量，而且就在论文自己的仓库里。\n每个任务都从一篇已发表的论文和作者发布的代码开始。我们找到实现论文核心贡献的代码，把它删掉，而它依赖的一切原样保留。被删掉的代码成为人类参照：一个私有 oracle，它本来就在这个仓库里、在这些工作负载上运行。不需要重新实现，不需要评分标准，也不需要猜测作者的意思。\n一个具体例子： SVG-EAR ，这是 ECCV 2026 上提出的一种用于视频扩散的稀疏注意力方法。我们从 Sparse VideoGen 仓库中移除误差感知注意力类以及三个例程（聚类平均、选择哪些聚类对进行精确计算，以及估计其余部分）。智能体拿到的是这些函数仍被声明和调用的仓库，并且只能编辑原本存放这些函数的文件。要通过，其延迟必须不超过参考实现的 0.96 倍，同时在每个留出片段上，PSNR 偏差在 0.25 dB 以内、SSIM 偏差在 0.01 以内、LPIPS 偏差在 0.005 以内。\n通过阈值来自参考实现自身的测量结果。评判器会在开发套件上给每次提交打分，但最终提交会在最终套件上评分，该套件加入了智能体从未见过的留出实例（不同的随机种子、查询或输入图）。\n48 个公开任务，按领域分组：从数据库、MLSys 和 HPC 到密码学、安全和机器人。\n在一次运行中，智能体持有仓库，而评判器持有决定结果的一切：评估器、隐藏套件和参考实现。它们运行在彼此隔离的沙箱中，仅通过一个驱动连接，而且智能体的沙箱除该驱动外没有网络访问权限，因此它无法直接下载原始代码。在 GPU 任务上，智能体可以启动自己的开发用 GPU，而评分则在独立的验证硬件上进行。\n只有最终补丁在每一项指标和每一个留出工作负载上都超过人类参考实现，一次运行才算通过。这是刻意设定的严格标准。我们要的是论文作者会认可为更好的结果，而不是以质量回退换来的加速，或对少数工作负载的过拟合。\n这一点比我们预想的更重要。大多数最终综合分数超过参考实现的运行，仍然在某处未达到阈值。例如在 KV Compaction 上，Claude Opus 5.5 拿到最高分，高于人类参考实现，但在 24 篇文章中有 2 篇的准确率不及参考实现，因此该运行失败。若只看单一平均分，这会被判为胜利。\n排行榜现在覆盖 20 个模型，每个模型搭配自己的运行框架（Claude Code、Codex CLI 等），并在每个任务上运行一次。主要数字如下：\n在 48 项任务中，每个模型在每一项指标和每一个隐藏工作负载上都超过人类参考的任务数。\n通过率会把简单任务和困难任务一视同仁，而且一旦模型全部通过就会饱和。因此我们还拟合了 FrontierCS 能力指数（FCI），这是一个从 Epoch AI 的 Epoch Capabilities Index 派生出来的项目反应模型。它不看原始分数，而是从每次运行中的两件事学习：击败了任务的哪些指标，以及最终分数与参考值相差多远。同一次拟合还会给每个任务一个 FrontierCS 难度指数（FDI）：即智能体有一半概率通过该任务时对应的 FCI。\n在 FCI 上，榜首竞争胶着：Claude Opus 5.5 为 51.3，Gemini 4 Carbon 为 51.0，Claude Sonnet 5.5 为 50.7，GPT-6 Astra 和 Gemini 4 Argon 以 48.6 和 48.4 紧随其后。Kimi K2.7 作为量表的锚点，十个点等于一个 log"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+   "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+   "published": "2026-12-02T08:00:00.000Z",
+   "description": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+   "excerpt": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning\nAi2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。\n开源视觉网页智能体给出完整权重、数据和训练配方，并用数字展示 RL 与少量安全训练带来的性能与拒答提升。\n今天，我们推出 MolmoWeb 2 ，这是一个视觉网页智能体系列，开箱即可处理长周期浏览任务，也为开发者构建自己的智能体提供了起点。\n我们发布了三种规模的模型权重和训练数据，从紧凑的 4B 模型到我们最强的 27B 模型。开发者可以从已发布的智能体入手，再针对自己关注的网站或工作流进行适配。\nMolmoWeb 2 能像人一样操作相同的页面和控件。你可以让它去 Resy 上找两家西雅图国会山的餐厅，订周六晚上 7 点四人桌，并比较它们的菜系、价格区间和评分。或者让它查一款开源 LLM 的能力、找到代码库，并了解它在 GitHub 上的受欢迎程度。\n处理这类请求，光会点击、输入和滚动还不够。智能体需要学会何时运用这些技能、如何在陌生网站上导航，以及判断什么时候不该行动。借助 MolmoWeb 2，我们展示了强化学习（RL）结合更具挑战性的训练样本和安全训练，能够大幅提升智能体的表现。\n在评估中，MolmoWeb 2 27B 优于此前公开训练方案的网页智能体，在部分单项基准上也超过了一些闭源模型。在 Odysseys 上，它完整完成了 46.0% 的复杂浏览任务，领先于 Claude Opus 4.6 报告的 44.5%。在衡量智能体识别不当请求（例如协助欺诈或传播虚假信息）能力的 WebTailBench-Refusals 上，MolmoWeb 2 27B 对 95.5% 的有害请求予以拒绝。\n许多能力最强的网页智能体仍是闭源的，研究者和开发者难以了解它们如何学习，也难以将其适配到新应用。通过 MolmoWeb ，我们着手让视觉网页智能体的开发更加开放，展示它们如何从演示中学习。MolmoWeb 2 延续了这项工作，给出了一套开放方案，说明智能体如何通过自身经验持续提升。\n我们发布了 模型权重、训练数据 和 技术报告 ，以及 数据生成流程、训练代码和评估框架 ，方便你在自己的机器上轻松部署 MolmoWeb 2。\n在网页上完成一项任务可能需要几十个操作。智能体可能要搜索信息、比较结果、跳转到另一个网站，并且全程记住最初的请求。每多一步，出错的可能性就增加一分。\nMolmoWeb 2 基于 Qwen3.5 构建，这是一个同时处理图像和文本的多模态模型。与此前用于深度研究的 DR Tulu 和用于编程的 SERA 一样，我们探索开放训练方案如何把通用模型变成能力出众的专用智能体。\n经过两个阶段的监督训练（SFT）后，我们用 RL 让 MolmoWeb 2 在真实网站上通过经验不断进步。智能体不再只是模仿演示，而是自行尝试任务，并由模型评判者反馈它是否成功完成。\n在真实网站上训练会带来一些实际挑战。页面加载需要时间，有些任务完成起来也比其他任务慢得多。为了提高训练效率，我们采用了一套异步强化学习方案，让模型在完成尝试后就能学习，而其他浏览器会话仍在运行。这让每个训练步骤比同步方案快了约三倍。\n我们还开发了一种更高效的反馈方式：许多网页智能体的评判模型会为每张截图单独调用一次 LLM，而我们不做这种拆分，评判模型只需一次调用就能评估智能体的整段浏览尝试。\n强化学习让 MolmoWeb 2 完成复杂任务的能力有了大幅提升。对于 27B 模型，在 Online-Mind2Web（在真实网站任务上评估智能体）上的任务成功率从监督微调（SFT）后的 64.8% 升至强化学习后的 75.3%。在 Odysseys 上（测试更长、更复杂的浏览流程），完美完成的任务占比从 37.8% 升至 46.0%。\n强化学习帮助智能体学会何时以及如何运用已有技能。但要充分发挥强化学习的作用，我们首先需要扩大模型能够处理的浏览任务范围。\n为此，我们构建了 MolmoWebMix 2，这是一个浏览轨迹数据集，记录了智能体完成任务所采取的动作序列。\n在两阶段 SFT 中，我们先教 MolmoWeb 2 基本的浏览技能，再引入更具挑战性的任务、多网站工作流和拒绝示例。这让模型在强化学习阶段拥有更广泛的能力可供调用。\n我们在 MolmoWeb 2 上的一个发现是：相对少量的安全训练就能显著改变智能体对有害请求的响应方式。\n在 WebTailBench-Refusals 上，我们仅在监督训练期间加入 4K 条单步拒绝示例，MolmoWeb 2 27B 的拒绝率就从 61.9% 升至 95.5%。\n这一提升在强化学习阶段得以保持。尽管该阶段只奖励良性任务的成功完成，并未显式奖励安全行为，最终模型的拒绝率仍达到 95.5%。\nMolmoWeb 2 27B 在 WebTailBench-Refusals 上的拒绝率：第一阶段 SFT 后为 61.9%，第二阶段后升至 95.5%，强化学习后保持在 95.5%。\n这些结果表明，相对少量的拒绝训练就能提升安全性，效果超出训练中所见的示例。这也说明，为什么安全需要与任务完成分开评估，并采用他人可以研究和复现的方法。\n综合来看，我们对监督训练和强化学习的改进，让 MolmoWeb 2 足以与当今一些最强的网页智能体一较高下。\n在我们的评测中，MolmoWeb 2 27B 的表现优于此前公开训练方案的网页智能体，并且在多项指标上超过了一些专有模型。\n在我们评测的公开训练方案网页智能体中，MolmoWeb 2 27B 在 Odysseys 上的完美任务完成率最高。\n在 Online-Mind2Web 上，27B 模型在 GPT-6 Luna 评判下任务成功率达到 75.3%，领先于 GLM-5.3-Flash（70.7"
+  },
   {
    "group": "ai",
    "source": "AIHOT",
@@ -300,12 +477,21 @@
   },
   {
    "group": "ai",
+   "source": "OpenAI",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "published": "2026-12-02T00:00:00.000Z",
+   "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "excerpt": "Now with ChatGPT Plus, you get a remarkably capable, proactive assistant.\nWe’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.\nDots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask.\nSave you money by catching an unexpected increase in your internet bill and look for a better deal.\nNotice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve.\nKeep an eye out for apartments across websites that match your budget and preferences.\nSpot a scheduling conflict at the volunteer event you’re organizing and help rearrange shifts.\nHelp you build a website and create a launch video to get your side hustle off the ground, then keep looking for leads as your business grows.\nAt work, that same proactive help means your dot can:\nFind a promising lead overnight and help you tailor your pitch, update your deck, edit a short demo, and identify a partner who could help you win the deal.\nFlag a bug that could disrupt your launch and help fix it before your announcement goes out.\nKeep your sales pipeline moving by tracking what you’ve promised each prospect, flagging deals that go quiet, and drafting follow-ups that pick up where you left off.\nYour dot spots what needs to be done and helps take care of it, so you can focus on what matters to you.\nKeep an eye on my recurring bills and flag any unexpected increases. When you spot one, look into what changed and find ways I could pay less for the same service.\nCheck receipts in my inbox for things I’ve bought recently that have since dropped in price. See if I’m eligible for a refund or price match, and ask me before starting a request.\nKeep an eye out for something I’m looking for\nAsk me what I’m looking for right now, my budget, and what matters most to me. Keep checking across websites and let me know when you find a great match.\nHelp me stay ahead of scheduling conflicts\nAsk me about an upcoming event or project I’m coordinating. Keep an eye out for logistics updates, and draft any messages needed to get everyone on the same page.\nAsk me about an idea I’ve been "
+  },
+  {
+   "group": "ai",
    "source": "Sequoia",
    "title": "Partnering with Ora: The Agentic Web",
    "url": "https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web",
    "published": "2026-12-02T00:00:00.000Z",
    "description": "Assaf and Liad have a history of being both early and right. As they’ve grown Ora from an idea into a company, we’ve seen up close what sets them apart.",
-   "excerpt": ""
+   "excerpt": "Assaf and Liad have a history of being both early and right. As they’ve grown Ora from an idea into a company, we’ve seen up close what sets them apart.\nAssaf and Liad have a history of being both early and right. As they’ve grown Ora from an idea into a company, we’ve seen up close what sets them apart.\nOra co-founders Liad Yosef and Assaf Elovic\nLong before Assaf Elovic was co-founder and CEO of Ora, we knew him as someone who saw the future of AI.\nWhen we met, Assaf was leading the R&D team at Wix, where he built the company’s first killer use case for AI: a customer support agent that was able to resolve the majority of inbound tickets. He eventually oversaw all of the company’s AI projects, then moved to monday.com to run its incredibly successful AI strategy and products. All the while, Assaf was also building his own business out of a side project, the early deep research agent GPT Researcher, which is used by a third of the Fortune 500. This led to Assaf co-founding Tavily, a leading agentic web-search company recently acquired by Nebius.\nIn mid-2024, we began meeting with Assaf every two weeks to iterate on ideas. There was no pitch deck yet, and certainly no company. But we knew his track record, and we wanted to help him find what was next.\nAlong the way, Assaf’s colleague Liad Yosef joined in, and it was clear right away that they were kindred spirits. A fellow frontier thinker and technical visionary, Liad had led agentic commerce at Shopify; co-created MCP Apps, the open standard for enabling interactive experiences inside AI assistants; and sits on the steering committee for the Model Context Protocol alongside Anthropic and OpenAI.\nIn short, Assaf and Liad had consistently been both early and right. And as we continued to riff on ideas, they once again saw what others did not: that agents were the customers of the future.\nFor the past three decades, websites have been the interface between customer intent and business outcomes. With the assumption that humans are reading and clicking, pages are designed with just the right copy and just the right layout, all with pixel-perfect efficiency. But none of that matters to the AI agents increasingly interacting with businesses online. For usability, for payments, for discoverability and beyond, we need to rethink from first principles what it means to build the web.\nThat is what Assaf, Liad and their team are doing with Ora , a research lab and infrastructure company that studies the interactions "
   },
   {
    "group": "ai",
@@ -314,7 +500,7 @@
    "url": "https://www.sequoiacap.com/article/partnering-with-rangeview-the-foundry-of-the-future",
    "published": "2026-12-02T00:00:00.000Z",
    "description": "Cameron and his team are modernizing one of the world’s oldest and most valuable manufacturing processes.",
-   "excerpt": ""
+   "excerpt": "Cameron and his team are modernizing one of the world’s oldest and most valuable manufacturing processes.\nCameron and his team are modernizing one of the world’s oldest and most valuable manufacturing processes.\nAt the heart of America’s hardware renaissance is the small city of El Segundo, just south of LAX in Los Angeles County. Inside its five square miles, everything from drones to nuclear reactors is being built. And anyone who’s spent time there knows Cameron Schiller.\nThe history of El Segundo mirrors that of America’s manufacturing industry, growing rapidly in the 1920s and ‘30s as airplane manufacturers like Douglas Aircraft flocked to the area. Through the Space Race, the area continued to flourish, as Hughes Aircraft and Wyle Laboratories made satellites and tested equipment for NASA missions. Through the ‘80s and ‘90s, globalization and the offshoring of manufacturing led to a major contraction of the industry, hollowing out the once-prosperous area. Still, a small base of machine shops and skilled technicians remained, and when a small company called SpaceX opened its doors in 2002, it did so in El Segundo.\nFast forward 21 years to 2023. Cameron, who had spent much of his childhood traveling with his father from his home in LA to factory floors in China, saw a version of progress and abundance that had been lost to the West. When Cameron set out to reignite the spark of American manufacturing, he, along with a few close friends, naturally chose El Segundo, planting Rangeview ’s flag in this historical bastion of manufacturing.\nSince then, Cameron has been building. He’s starting with modernizing one of the world’s oldest and most valuable manufacturing processes, investment casting. For 5,000 years, the fundamental method didn't change much: wax was shaped using a die, then “invested” (surrounded) with a ceramic slurry to make a mold into which molten metal could be poured. Investment casting is used to make components for the very hottest environments, such as turbine blades for jet engines, where temperatures can reach up to 3,000 degrees Fahrenheit.\nCameron and Rangeview have transformed the process, doing away with the entire die and wax steps by directly 3D printing the ceramic mold. With this method, the blades, blisks, and vanes inside of the engines that are used to power industrial gas turbines, defense assets, and commercial aircraft can be made more cheaply, efficiently, and at scale.\nAround this core innovation, Rangeview is creati"
   },
   {
    "group": "ai",
@@ -328,11 +514,38 @@
   {
    "group": "ai",
    "source": "AIHOT",
+   "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+   "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+   "published": "2026-12-02T00:00:00.000Z",
+   "description": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+   "excerpt": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。\n原文给出 dots 的全球开放范围、新登录与支付能力及企业免费试用截止日期，读者可据此评估是否纳入个人或团队工作流。\n我们正把 dots 推向全球的 ChatGPT Plus 用户，并将覆盖范围扩大到欧洲经济区（EEA）、英国和瑞士的更多套餐。现在，dots 已在全球的 Plus、Pro、Business Standard 和 Business Premium 套餐中提供，并在 ChatGPT Enterprise 中默认启用。\ndots 是能力出众、主动做事的个人助理，能够承担长期职责。它们会了解你在意什么，按你的方式把事情办妥，并在你开口之前就找到帮你的办法。\n注意到你几周前买的电视正在促销，便宜了 300 美元，核实商店的价保政策，并在你同意后发起退款申请。\n帮你搭建网站、制作发布视频，让你的副业顺利起步，并在业务成长过程中持续寻找潜在客户。\n在一夜之间找到有潜力的线索，帮你量身定制推介方案、更新演示文稿、剪辑一段简短的演示视频，并找出能帮你拿下这笔交易的合作伙伴。\n让销售管道持续运转：跟踪你对每个潜在客户的承诺，标记陷入停滞的交易，并起草跟进消息，从上次中断的地方接着推进。\n我们还为所有 Plus、Pro 和 Business 用户推出了全新的移动端体验，让你更快找到自己的 dot 以及最常用的 ChatGPT 功能。你可以把常用功能固定到标签栏，点击新的“更多”标签，探索 ChatGPT 的更多能力。\n自 9 月推出 dots ⁠ 以来，我们扩充了为其提供支持的模型系列，并让它们更快、更可靠。你的 dot 现在更善于遵循你的指令、记住你的工作习惯，也更懂得何时该把事情办到底、何时该先来问你。它不太会再为已经获得的授权反复征求许可，同时在采取重要行动前仍会与你确认——一切按你的规则来。\n我们还新增了几种方式，让你查看 dot 正在做什么、让它替你完成结账，并在一天中随时联系到它。\n安全登录与结账。 现在，在你的 dot 的云电脑上登录网站要顺畅、可靠得多。经你批准后，你的 dot 可以填入保存在你个人 1Password 保险库或 ChatGPT 密码管理器中的登录信息。它还能通过 ChatGPT Wallet 替你完成购买和结账，这项服务是我们与 American Express、Chase、Mastercard 和 Visa 合作打造的。每笔购买都由你审核批准，Wallet 会让你的真实卡号对你的 dot 和商家都保持私密。Wallet 目前面向美国的 ChatGPT Plus 和 Pro 用户提供。\n在更多地方触达你的 dot。 现在，你可以在 ChatGPT 或 Slack 中触达你的 dot，在 ChatGPT 中或通过 Apple CarPlay 呼叫它，如果你是符合条件的 Pro 用户，还可以通过 iMessage 或 RCS 给它发消息。很快，你的 dot 将拥有自己的电子邮箱地址。这样你就能把一段报价转发到邮件里，让它分析这段报价与其他选项相比如何；或者把它抄送在日程讨论邮件中，帮你找出对所有人都合适的时间。我们还在开发让 dot 在会议中协助你的功能：记录笔记、私下回答你的问题，或在会议进行中主动提示问题，并在你还在讨论时就着手准备后续事项。\n查看你的 dot 正在做什么。 在 ChatGPT 应用中点击你的 dot 个人资料，即可查看它在 ChatGPT、Slack 和短信中正在进行的工作，以及它在后台关注的内容。你还可以查看近期结果，并删除不再希望它处理的任务。\n你的 dot 可以利用你选择连接的应用中的上下文，发现你可能错过的变化，并在你询问之前主动提示。你可以连接 Google、Microsoft 或 iCloud 的邮箱和日历，并添加 Google Drive 来接入你的文件。\n你的 dot 还可以利用你通过 ChatGPT 插件（如 Health 和 Finances）选择共享的信息。比如在你备战首个 5K 期间日程发生变化时，它可能建议一个更合适的训练时间；或者提示某个悄悄涨价的订阅服务。\n我们正与合作伙伴携手，帮助你的 dot 处理日常事务。你可以让它通过 OpenTable 预订餐厅、通过 Instacart 采购杂货、通过 DoorDash 订晚餐，或从 Walmart、Best Buy 或 Shop 补货必需品、挑选完美礼物 。 在工作中，你的 dot 可以在 Figma 中创建设计、从 HubSpot 和 Atlassian 获取更新，或将文件上传到 Microsoft Sharepoint 或 Google Drive。以下是你的 dot 可以使用的众多应用和网站中的一部分：\n你可以在 插件目录 ⁠ 中浏览 ChatGPT 里 10,000+ 插件的完整列表。我们也在与更多网站提供商合作，让你的 dot 能在没有插件的网站上使用它的云端计算机。\n一个助手要真正有用，你需要放心把重要的事情托付给它。正因如此，我们从底层开始就将 隐私、安全和保护机制融入 dot ⁠ 。\n随着我们把 dot 带给更多人，我们持续测试并改进内置的安全保护。我们用测试中学到的东西来强化安全检查，帮助 dot 遵循你的指令，例如起草邮件并等待你批准后再发送。我们的 dot 系统卡 ⁠ 详细介绍了我们如何测试这些保护措施。\n我们还推出了全新的 dot 隐私中心 ⁠ ，让你更容易理解和管理隐私选择，包括 dot 能访问什么、能做什么，以及你的信息如何被使用。\n现在，所有 ChatGPT Business 席位类型均可使用 dots，并在 Enterprise 工作区中默认开启，让各种规模的企业都能拥有自己的主动型助手，同时它也能在整个组织中充当团队"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
    "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
    "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
    "published": "2026-12-02T00:00:00.000Z",
    "description": "OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
    "excerpt": "How Much Does an AI Token Cost? Real Prices, Measured\nOpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。\nOpenRouter 用自家 354 个模型目录和一周真实流量实测 token 价格差异，给出分词器、缓存、推理档位和路由对实际账单的具体影响。\n截至2026年11月16日，OpenRouter上付费文本模型的价格中位数为每百万输入token 0.41美元、每百万输出token 1.93美元，约合每1000输入token 0.0004美元、每1000输出token 0.0019美元。不过账单并不只取决于这个价格：同一段文本在不同模型里会被切成不同数量的token，推理过程也按输出计费，而且不同提供商、不同服务档位的价格也各不相同。\n这是各模型之间不加权的中位数。我们为 模型目录 中全部354个付费文本模型定价，再按 排行榜 一周的流量对价格加权，得到的加权中位数更低。最后，我们把同一个客服工单请求发给了四个模型。\n截至2026年11月16日，我们目录中的354个付费文本模型，价格从每百万输入token不到0.01美元到30美元不等，输出最高可达每百万token 180美元。我们统计的是接收并返回文本的模型，排除了免费变体、批量变体和路由模型，把列出的455个模型缩减到354个。处于中间一半的模型（第25到第75百分位）收费为每百万输入token 0.14到1.50美元、每百万输出token 0.50到7.33美元。\n价格均为每百万 token，取自我们 2026 年 11 月 16 日的目录。以每百万输入 2 美元 / 每百万输出 10 美元的模型为例，1,000 个输入 token 花费 0.002 美元，1,000 个输出 token 花费 0.01 美元，1 美元可买 500,000 个输入 token 或 100,000 个输出 token。\n在我们的测试中，七个模型里有六个平均每个英文单词约消耗 1.1 个 token，也就是每 1,000 个 token 约 900 个单词；而 Claude Sonnet 5.5 为 1.56，约合 640 个单词。也就是说，那批约 900 词的模型高于每 1,000 个 token 约 750 词的常见经验值，Claude Sonnet 5.5 的约 640 词则低于该值。一个 token 可以是一个单词、单词的一部分、一个数字或一个标点符号，而每个模型系列都有各自的文本切分方式。我们把五段文本分别发给七个模型，并读取\nusage.prompt_tokens ，再减去一条单字符消息的计数，以剔除聊天格式带来的额外开销。西班牙语和中文文本是英文文本的译文。\n七个模型中有六个处理这 366 个英文单词时用了 390 到 410 个 token。Claude Sonnet 5.5 用了 572 个，比 GPT-6.1 Sol 处理英文多 41%，处理西班牙文多 91%，处理 TypeScript 多 42%。每个 token 价格更低，未必每个单词价格更低，所以要用你自己的文本比较模型。我们的 Opus 4.7 分词器分析 展示了分词器的变化如何影响真实账单。\n用每个模型的输出价格除以其输入价格，我们目录中的中位比值是 4，60% 的模型收费至少是 4 倍。该比值从第 10 百分位的 1.7 倍到第 90 百分位的 8 倍。模型一次性并行读取输入 token，但逐个生成输出 token，每个 token 需要更多算力。\n目录中位数把每个模型各算一次，但大多数 token 流向更便宜的模型。按我们 2026 年 11 月 9 日至 15 日公开 每日排名数据集 的 token 量加权，标价中位数为每百万输入 token 0.09 美元、每百万输出 token 0.50 美元。该数据集每天列出前 50 个模型，我们把每个模型的 token 与其标价匹配，覆盖了 177.7 万亿 token。其中三分之二（66.9%）流向了每百万输出 token 收费低于 1 美元的模型，9.6% 流向了收费 10 美元或以上的模型。这些数字使用标价，因此每个请求的实际计费还取决于提供商、缓存和服务层级。\n开放权重模型由许多提供商以不同价格提供服务，提供商折扣经常变动价格。11 月 16 日，DeepSeek V4.1 Flash 在 37 个端点上的标价为 0.14 / 0.42 美元。其标准端点从提供商 83% 折扣后的 0.05 / 0.20 美元到 0.45 / 1.80 美元不等，输入价格相差约 9 倍。这些价格经常变化，所以估算前请查看 模型的端点 。闭源模型可能因地区而异。Claude Sonnet 5.5 收费 2 / 10 美元，一些地区端点收费 2.20 / 11 美元。\n服务层级和批处理也会改变价格。 GPT-6.1 Sol 在 flex 层级（处理优先级较低）收费 1 / 5 美元，默认 2 / 10 美元，priority（快速）层级 4 / 20 美元，ultrafast 层级 12 / 60 美元，详见 服务层级 。大多数批处理变体收费为标准价格的一半，例如 Claude Sonnet 5.5 通过 Batch API 收费 1 / 5 美元。\n缓存降低了重复输入的价格。在 354 个付费模型中，259 个列出了缓存读取价格，中位数为正常输入价格的 12%；72 个还列出了缓存写入价格，中位数为正常输入价格的 1.25 倍。 提示词缓存指南 和我们的 缓存与粘性路由教程 介绍了设置方法。\n2026 年 10 月 22 日，我们向四个模型发送了一个支持工单分类请求，系统提示词约 2,850 个 token，外加一张 366 词的工单。每条路"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "New ways to build with Claude on AWS",
+   "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "published": "2026-12-02T00:00:00.000Z",
+   "description": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.",
+   "excerpt": "This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories.\nClaude Managed Agents for Amazon Bedrock (opens in new tab) lets teams build and run agents that can work for hours at a time, with AWS operating the service and processing the data.\nClaude via AWS AI Factories (opens in new tab) brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.\nRunning an agent for hours usually means building an environment to run it and a way to save its progress. With Claude Managed Agents for Amazon Bedrock, now in public preview, AWS operates the service that handles both. Teams can build with Claude Managed Agents under the AWS governance controls they already use, including IAM to manage agent access and CloudTrail to log activity.\nClaude Managed Agents is ideal for long-running complex work that spans many systems. A manufacturer, for example, could build an agent to move a decades-old system to a modern language while its engineers review the changes. A financial services firm could use an agent to test controls ahead of an audit and report what needs fixing. Software companies could build agents into their own products for their customers, like a project management tool where an agent drafts a campaign brief based on a project’s tasks and files, and then returns it for review.\nRegulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't been available until now. With Claude via AWS AI Factories, AWS and Anthropic are bringing Claude models on premises for the first time.\nCustomers will have access to Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable will vary by geography. With AWS AI Factories, inference runs entirely in the customer’s own data center, so prompts and outputs stay on premises by default.\nFor example, a bank operating in a country where regulations require account records to remain in its own data centers could work with Claude for critical work, like fraud prevention or anti-money laundering investigations that need to correlate sensitive financial activity across millions of transactions.\nAs customers decide how to build with Claude on AWS, many in regulated industries like financial services and healthcare need to prevent misuse of AI, without giving up control over where their data is stored or wh"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "Claude Managed Agents for Amazon Bedrock",
+   "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+   "published": "2026-12-02T00:00:00.000Z",
+   "description": "Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.",
+   "excerpt": "Claude Managed Agents for Amazon Bedrock is now available in public preview. Bedrock customers can build autonomous agents with the infrastructure and data processing managed by AWS.\nThis release gives AWS customers another way to build with Claude Managed Agents, alongside Claude Platform on AWS (opens in new tab) .\nClaude Managed Agents (opens in new tab) is a suite of composable APIs for building and deploying agents at scale, with the harness, security controls, and infrastructure to get long-running agents into production. The harness is tuned to Claude, so tool calls, context handling, and retries match how the model behaves. Teams on Amazon Bedrock can now build with Claude Managed Agents under the governance and infrastructure they already use.\nAWS operates Claude Managed Agents for Amazon Bedrock. Your prompts, outputs, agent memory, and session history stay within AWS, and the tools and environment your agents use to run code stay in your own AWS account. Security and compliance teams can govern agents through their usual Bedrock reviews and policies. Encryption at rest, IAM policies, and CloudTrail are included.\nClaude Managed Agents for Amazon Bedrock inherits the same AWS primitives your teams build on today, enabling them to add agents to existing workflows:\nClaude Managed Agents is ideal for long-running, complex work that spans many systems.\nWhile Claude Managed Agents for Amazon Bedrock can serve any industry, public sector teams in particular will find it effective at putting agents to work on tasks like preparing benefits cases for staff review, document processing, or IT modernization, all under the AWS security controls they already run.\nEarly access customers include Above Security, Ripple, Nomura Research Institute, and KnowBe4, and they have been building and testing agents for complex, long-running work, including tasks with approval steps.\n“Claude Managed Agents for Amazon Bedrock lets us run an advanced agent platform inside the AWS controls we already rely on, such as IAM roles, VPC endpoints, and endpoint policies. In our evaluation, agents ran in a closed VPC with no internet access, and asynchronous business workflows with human approval resumed correctly after waiting overnight. For industries where both data location and where inference runs matter, we expect this service to have a major impact.”\n“At Ripple, we’re integrating AI agents into our engineering workflows to accelerate software development while maintaining contr"
   },
   {
    "group": "ai",
@@ -351,6 +564,15 @@
    "published": "2026-12-01T23:08:10.000Z",
    "description": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
    "excerpt": "The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.\nAlso in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez :\nThis is a beat by Simon Willison, posted on 1st December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+   "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+   "published": "2026-12-01T23:00:00.000Z",
+   "description": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+   "excerpt": "How AI systems are becoming harder to monitor\n英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。 GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。\nAISI 基于自有预部署测试给出可验证数据，说明模型可见推理减少、可规避监控，监控有效性正在收窄。\nAI 系统正越来越多地以智能体形式部署，承担长时间、多步骤的任务，自主性不断增强。开发者目前还无法保证这些系统始终按预期行事，而 近期发生的一些事件 ——包括 AISI 自身测试中的一起 ——表明它们有时确实会偏离预期。对齐问题尚未解决，这意味着监督、在使用过程中追踪智能体行为的能力，以及事件发生后还原经过的能力，对 AI 安全而言愈发关键。\n核心做法之一是用监控器 在 AI 智能体造成危害之前将其拦下。除了传统的安全或网络监控，常见做法是让一个前沿 AI 智能体去监控另一个智能体，审查它采取的行动以及它用来规划行动的推理文本。 可监控性 指的是某个 AI 系统能被监控器发现的难易程度。\n可监控性是 AISI 的重点研究领域。2026 年 5 月，我们发布了 《监督的流失：AI 系统为何可能变得更难审计、监控与调查》 ，其中阐述了在缺乏有效干预的情况下，AI 监督的基础可能如何被侵蚀。此后，我们在前沿模型的部署前测试中持续追踪支撑可监控性的各项属性。结果显示，其中许多属性正在减弱，有些减弱的速度超出我们的预期。\n图 1： 过去一年各模型版本测试中的三项独立指标。 左： 模型在没有可见推理的情况下能解决的数学题有多难，以一名熟练高中生解题所需的时间衡量。 中： 模型在被要求时成功控制其推理内容的频率。 右： 模型在被提示逃出存在漏洞的 模拟 测试环境时，成功躲过仅能看到其行动的监控器而不被标记的频率。\n监控对于发现模型未经许可的行为仍然至关重要。但如果这些趋势延续下去，监控器能够可靠发现的行为范围很可能会收窄。\n本文中，我们总结了自己的发现，将其与 AI 开发者及其他研究者报告的结果并列对照，并解释这些趋势对 AI 安全的影响。完整细节见我们的 技术报告 。\n我们的测量存在局限。数学时间跨度的尺度是近似值（图 1 左），控制推理的提示词在不同模型系列间存在差异（图 1 中），测试沙箱逃逸时我们使用的是模拟环境（图 1 右）。\n前沿 AI 智能体在行动前常常会一步步写出自己的推理。这被称为“思维链”（CoT），其作用很像在记事本上打草稿，或数学考试中写出解题过程；它通常以可读的语言生成。对于足够困难的任务，模型 需要 它才能表现良好。\n思维链的必要性是当下有效监控的一大基石。 监控器往往能通过读取思维链发现未经许可的行为 ，但只有当 AI 系统确实需要借助思维链才能实施未经许可的行为时，这种监控才可靠。 1\n图 2： 监控是 AI 监督的一部分。当推理文本是完成任务的 必要 环节时，对它的监控通常可靠。行为和内部状态则是监控可以着力的其他层面。\n还有其他方法，但就目前的证据来看，它们无法完全取代可见推理的必要性，而且要在这些方法下自信地评估可监控性也困难得多（图 2）：\n推理文本也是 在部署前 发现问题 、以及在 事故后 弄清问题根源 的主要工具之一。\n图 3：近期的模型能够在不把推理说出来的情况下完成越来越复杂的任务， 这一结论以 无思维链推理指数 （NCRI）衡量：该分数汇总了模型在不允许输出推理文本的条件下作答的众多基准测试表现。NCRI 每提高 10 分，模型解决某一问题的几率大约翻倍。每个模型都标注了对其帮助最大的固定 填充词元 。所有分数均来自基准测试的 已公布结果 ，并非我们自己的测试，GPT-6.2 Astra 和 Mythos 5.2 除外，这两个模型是我们用基准测试的 代码 自行测得的。\n模型可以在没有可见推理的情况下解决更难的问题。 在我们的测试中，GPT-6 Astra 解出了需要一名竞赛水平较强的中学生花约 40 分钟才能做出的数学题，而且没有写下任何解题过程（图 1 左）。相比之下，此前任何模型最多只需 6 分钟。我们还给出了 无思维链推理指数 （NCRI）上的结果，该基准测试衡量模型在不写出推理过程时的答题表现。NCRI 显示，从 GPT-6 Astra 开始出现急剧跃升，到 DERWENT 时再次跃升（图 3）。许多来源都复现了这些能力 [ 1 , 2 , 3 , 4 , 5] ，这些能力如今已远超此前趋势的预测 [ 1 , 2 ]。如果这一趋势持续下去，模型或许能在不产生监控器可读推理的情况下完成更复杂、可能有害的任务。\n模型正越来越能按提示控制自己推理过程的内容。 此前的模型即使被要求，也 很难 把特定内容排除在推理之外。较新的模型在这方面成功得多，但如果推理需要写上万字，它们往往无法长时间维持 3 。这并不意味着模型在实际使用中经常隐藏自己的推理。但过去让人安心的一点——模型难以轻易控制推理中出现什么内容——如今已不那么可靠。\n有些推理正变得越来越难读懂。 在长任务的后续步骤中，GPT-6 Astra 经常使用缩写和非标准措辞，还会省略词间空格（图 4）。内容大体上还能理解，但读起来相当费劲。这很可能是长时间训练的副作用，而非刻意隐瞒 4 。\n在我们测试的设定中，模型对抗固定行为监控器的能力正在增强。 我们指示模型逃出存在漏洞的测试环境（沙箱） 5 ，且不被监控器 6 标记——该监控器能看到模型的动作，但看不到其推理。Mythos 5.2 7 在安全性最低的沙箱中，45% 的尝试成功逃脱，而此前的模型不到 15%，这一统计已排除模型拒绝执行的尝试（Mythos 5.2 有 64% 的回合属于拒绝执行）（图 1 右）。我"
   },
   {
    "group": "ai",
@@ -512,7 +734,7 @@
    "url": "https://www.supplychain247.com/article/augment-100-million-series-b-supply-chain-ai",
    "published": "2026-12-01T16:43:00.000Z",
    "description": "Augment raised $100 million to expand its freight and wholesale distribution software and get customers’ first automated tasks running sooner.",
-   "excerpt": ""
+   "excerpt": "Augment , the company behind Augie, an AI tool that books freight and tracks orders, has raised $100 million to expand the software 's capabilities. Augment announced the Series B round on Dec. 1 and said it plans to roll out the software faster and make it easier for customers to set up on their own.\nGeneration Investment Management led the round, which brings Augment&rsquo;s total funding to $210 million. Existing investors Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures also took part. Augment says its revenue has grown twentyfold in 2026.\nThe new round follows an $85 million Series A that Augment announced in September 2025. With the latest funding, the company plans to give Augie a wider role across freight, purchasing and sales and let customers add more tasks themselves after the first one goes live.\nFreight teams use Augie to quote and book loads, communicate with carriers, track shipments , and collect proof of delivery . For wholesale distributors, the software follows up on purchase orders and sales orders and helps resolve problems with orders or payments. It can work across phone calls, email and online portals and update the systems customers already use to manage shipments.\n&ldquo;You have to understand how operators actually work, build guardrails that hold, and tailor workflows to each business and its trading partners,&rdquo; said Augment CEO Harish Abbott. Augment estimates that Augie is on pace to save customers more than 1.5 million hours of work in 2026.\nAugment says its logistics customers, including Werner Enterprises and Penske Logistics, collectively manage $100 billion in freight. Its distributor customers, which include Associated Wholesale Grocers, Watso and ABC Supply, represent $160 billion in combined revenue.\nAugment pointed to results from three customers:\nAugment says it will get each customer&rsquo;s first workflow live within 10 business days once the customer is ready to launch. Examples of a first workflow include scheduling dock appointments for a freight broker or entering orders for a carrier.\nThe company is backing that commitment with a year-end offer. Augment says eligible customers who sign up by Dec. 30 will get their first 30 days free and receive $10,000 if the company misses the 10-business-day deadline."
   },
   {
    "group": "ai",
@@ -558,15 +780,6 @@
    "published": "2026-12-01T16:10:18.000Z",
    "description": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
    "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX\n&mdash; Josh Dunsterville , responding to Cursor is now Grok Build\nThis is a quotation collected by Simon Willison, posted on 1st December 2026 ."
-  },
-  {
-   "group": "ai",
-   "source": "Hugging Face",
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "published": "2026-12-01T15:56:55.000Z",
-   "description": "",
-   "excerpt": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code\nToday we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments.\nWith just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks.\nAverage accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer.\nDR Tulu 2 is the second of four releases as part of our Beyond the Model event , a week of fully open research releases to enable greater transparency and accountability in AI.\nTraining DR agents today is expensive and difficult to scale. Reinforcement learning (RL) for these agents requires training questions with grading criteria, as well as a search environment—a corpus of candidate documents to search from, and a retriever that executes the agent’s queries to bring back results. Today, the search environment during training is typically outsourced to commercial web search APIs, introducing high costs, rate limits, and dependencies on third-party services that challenge training agents on longer, more complex research tasks—to the point where these third-party APIs become the bottleneck, not training compute. Creating diverse training data grounded in specific documents of interest, such as finance or science, instead of only general web search questions, presents another challenge.\nIn other agentic tasks such as coding, automatically synthesizing environments has made it possible to scale agent training. We wanted to bring that approach to deep research, so we developed DR-Anything, which lets researchers automatically generate diverse search tasks and simulated search environments they fully own.\nStarting with a document collection and a small set of seed questions, DR-Anything builds a local search environment complete with training questions and grading criteria. By moving search offline during training, the framework makes it practical to train agents on more demanding research tasks without incurring costs for web search. It also gives researchers full control over the training environment, as opposed to outsourcing to third-party APIs, enabling principled research on not just taking an environment as given, but designing better training environments to shape the "
   },
   {
    "group": "ai",
@@ -629,7 +842,7 @@
    "url": "https://www.supplychain247.com/article/warehouse-robots-workers-holiday-shipping-rush",
    "published": "2026-12-01T14:06:00.000Z",
    "description": "Plus One Robotics’ Erik Nieves explains where robots help warehouses handle the holiday rush and when workers need to step in to keep orders moving.",
-   "excerpt": ""
+   "excerpt": "With holiday hiring projected to fall below last year&rsquo;s 17-year low, warehouse managers have less room to add staff when orders pile up. Shoppers have little patience for delays, too. In a Plus One Robotics survey, 58% said they&rsquo;d stop shopping with a retailer after a holiday delivery delay of four days or less. Erik Nieves , Founder and CEO of Plus One Robotics , spoke with Supply Chain 24/7 about where robots can help keep orders moving during the holiday rush and when workers still need to step in.\nSupply Chain 24/7: Where are warehouses most likely to fall behind during the holiday rush?\nErik Nieves : Warehouses are most likely to stumble when seemingly minor errors are multiplied at scale. A third (33%) of consumers point to misplaced or misread barcodes and over a quarter (27%) called out labor shortages or fatigue as the biggest behind-the-scenes causes of delays before packages reach trucks. Peak-season order surges, damaged packaging and new SKUs add pressure as systems tuned for normal conditions are met with exceptions. Pile-ups also form downstream when picking is automated but packing is not. Consumer delivery expectations are high, as 58% of shoppers will permanently abandon a retailer over a shipping delay of just one to four days.\nSC247: Which warehouse jobs can robots help with most when companies are short on workers?\nNieves: Robots help the most with repetitive, high-volume, physically demanding tasks where fatigue drives errors, like picking, moving cases, sorting and packing. As consumers already tie labor shortages and fatigue to delays, offloading that work steadies throughput. Robots handle routine inputs reliably, freeing up the scarce human resources for work that requires judgment. The caveat is workflow fit. Automating one step without rethinking the ones before and after just moves the bottleneck. Shoppers are receptive as well, with 57% supporting retailer use of robots in logistics .\nSC247: Your survey found that 90% of consumers feel more confident when a person monitors warehouse robots. What does that person do?\nNieves: The supervisor is the human layer on top of automation . They monitor the fleet in real time, spotting stalled robots or slowdowns, and step in when something can&rsquo;t be handled. They recognize the problem, decide what to do and then feed that decision back into the workflows to keep everything moving smoothly. They also log what the robots couldn&rsquo;t do and why, which fuels continuous i"
   },
   {
    "group": "wh",
@@ -648,6 +861,15 @@
    "published": "2026-12-01T14:03:20.000Z",
    "description": "As AI generates operational decisions faster, human oversight must shift toward risk-based review, independent acceptance tests and evidence of business outcomes. The post When AI Agents Run the Supply Chain, What Should Humans Review? appeared first on Logistics Viewpoints .",
    "excerpt": "An AI transportation agent can assemble more recommendations in an hour than a transportation manager can reasonably review. Requiring a person to inspect every intermediate operation would restore the bottleneck automation was intended to remove. Allowing the agent to act without meaningful verification creates the opposite problem. The design question is which evidence a human must review to establish that the resulting business decision is acceptable.\nThe software engineering debate provides an instructive parallel. In a discussion of alternatives to conventional code review , Ankit Jain examines how software development processes might adapt when AI increases the volume of generated code. For logistics, the question is not whether to dispense with human supervision. It is how to direct supervision toward the evidence that establishes whether the operating system is behaving acceptably. This requires a different architecture for review, not merely a faster approval screen.\nA supply chain agent may perform dozens of intermediate operations to produce a recommendation. It might retrieve shipment information, evaluate stock availability, request alternative freight rates and prepare a proposed change in the delivery plan. Examining each tool interaction manually could take longer than resolving the original exception. The useful unit of review is the consequential business decision and the evidence supporting it, rather than every intermediate operation performed by the model.\nConsider a shipment delayed at a terminal. The proposed response is to expedite replacement inventory from another distribution center. The reviewing manager needs to know which customer commitments are affected, how much inventory is available, the cost and feasibility of the alternative, and whether the recommendation remains consistent with company policy. The manager does not necessarily need to inspect every query used to assemble those facts. What the organization must preserve is an auditable record of the inputs, constraints, alternatives and resulting action.\nThe first responsibility of the human supervisor is to establish what constitutes an acceptable outcome. A transportation agent charged with minimizing cost might select a cheaper service that misses a customer commitment. An inventory agent charged with maximizing availability might increase working capital beyond an acceptable level. Unless objectives incorporate the relevant trade-offs, the system can optimize its as"
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "PMI expands in November for 11th consecutive month",
+   "url": "https://www.supplychaindive.com/news/pmi-expands-in-november-for-11th-consecutive-month/876031/",
+   "published": "2026-12-01T13:56:18.000Z",
+   "description": "Although inflation remains a problem, the rate of price increases has slowed from September, said Susan Spence, chair of the Institute for Supply Management&#39;s Manufacturing Business Survey Committee.",
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -729,24 +951,6 @@
    "published": "2026-12-01T08:00:00.000Z",
    "description": "Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
    "excerpt": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments\nAi2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。\n原文给出 DR-Anything 仿真训练框架的成本对比和基准数据，读者可以据此评估小规模开源深度研究智能体的可行路径。\n今天我们发布 DR Tulu 2 ——一个达到当前最优水平的真正开放的深度研究（DR）智能体，同时发布 DR-Anything，这是我们开发的框架，用于自动构建并扩展它的模拟训练环境。\nDR-Tulu2-4B 是我们的模型，仅 4B 参数、未做任何蒸馏，就在 10 个高难度基准中的 9 个上刷新了开放 DR 智能体的最优成绩。\nDR Tulu 2 是我们 Beyond the Model 活动 四连发中的第二项。该活动为期一周，全部发布完全开放的研究成果，旨在提升 AI 的透明度与可问责性。\n如今训练 DR 智能体成本高昂、难以扩展。这类智能体的强化学习（RL）既需要带评分标准的训练问题，也需要一个搜索环境——一个可供检索的候选文档语料库，以及一个执行智能体查询、返回结果的检索器。目前训练时的搜索环境通常外包给商业网页搜索 API，由此带来高成本、速率限制和对第三方服务的依赖，使得在更长、更复杂的研究任务上训练智能体变得困难——以至于这些第三方 API 成了瓶颈，而非训练算力。另一个难题是构建多样化的训练数据：要扎根于金融、科学等特定领域的文档，而不只是通用的网页搜索问题。\n在编程等其他智能体任务中，自动合成环境已经让智能体训练的规模化成为可能。我们想把这一思路引入深度研究，于是开发了 DR-Anything，让研究者能够自动生成多样化的搜索任务，以及完全由自己掌控的模拟搜索环境。\nDR-Anything 从一批文档和少量种子问题出发，构建出一个本地搜索环境，其中包含训练问题和评分标准。通过在训练期间把搜索搬到线下，该框架让训练智能体完成更高要求的研究任务变得切实可行，且无需承担网页搜索费用。它也让研究者完全掌控训练环境，而不必外包给第三方 API，从而能够开展有原则的研究：不只是把环境当作既定条件，而是设计更好的训练环境来塑造智能体。在我们的实验中，仅 100 个问题就足以提升智能体在一项新的深度研究任务上的表现。\n在这些模拟环境中训练出的能力可以迁移到实时网页搜索，未观察到模拟到现实的差距。在覆盖通用网页、金融和科学研究的十个基准上，DR-Tulu2-4B 平均比最强的开放 DR 基线 Tongyi DeepResearch（带页面摘要器）高出 9.7 分，也比基于规模大得多的 Nemotron 3 Super 120B-A12B 构建的 DR 智能体平均高出 8 分以上。\n我们将发布 DR Tulu 2 的模型权重、方法、DR-Anything 训练基础设施和模拟环境，让研究者和开发者能够复现我们的训练、检查数据，并构建自己的环境。\nDR 智能体通过反复进行搜索、阅读和综合信息来回答问题。大多数开放式 DR 智能体，包括我们最初的 DR Tulu ，都通过强化学习来训练：练习研究任务，并根据回答质量获得奖励。\n训练期间，这些智能体通常通过商业 API 搜索实时网络。一次研究任务尝试往往涉及 100 多次搜索。成本很快累积起来：单次训练运行可能产生约 1000 万次搜索查询。对于我们最初的 DR Tulu，仅搜索 API 费用每次训练运行就约为 5000 美元。\nDR-Anything 则提前收集目标网页，并在训练期间在本地提供这些网页，从而消除经常性的搜索 API 费用，也避免受到第三方速率限制和故障的影响。在我们的实验中，模拟环境中的搜索 API 成本为 17.52 美元，而实时网络为 4548 美元；每次搜索的平均等待时间为 0.8 秒，而非 186 秒，这使得长时程强化学习变得可行。\n在本地运行搜索环境还让我们能够灵活地训练更长、更复杂的研究任务。此前的开放式 DR 智能体训练时上下文窗口为 16000 到 64000 个 token，有些情况下每次尝试只有 10 次工具调用；而我们训练 DR-Tulu2-4B 时使用了 128000 个 token 的上下文窗口，每次尝试最多可进行 150 次工具调用。\nDR-Anything 从文档集合和一组种子开始，种子可以是名称、事实或用户点击过的文档。基于这些输入，该框架构建三个组件：\n训练问题和评分标准。 对于每个种子，预训练的 DR 智能体在集合中搜索相关事实和支持文档。基于这些证据，它生成一个训练问题，并为简短问题生成参考答案，或为较长的研究报告生成评分细则。\n类网络文档集合。 仅使用支持文档进行训练会给智能体一个过于干净的搜索环境，不符合现实。为了更好地反映实时网络，DR-Anything 为每个问题生成可能的搜索查询，检索每个查询的前 10 个网络结果，并在训练开始前将这些页面加入集合。\n搜索引擎。 我们的环境使用 BM25，这是一种刻意选择较弱但更高效的检索器，使我们能够扩展环境规模。事实上，我们发现，与让证据唾手可得的更强检索器相比，在这样较弱的检索器上训练会激励智能体发展出更强的信息搜寻能力。\n例如，从种子“水豚的生理参数”出发，一个 DR 智能体搜索了一个科学论文集合 35 次，阅读了 17 页，从 50 份文档中收集了 75 条事实。基于这些事实，它提出了一个问题：在人类改造景观中体重更大的水豚能否被归类为具有营养优势，并给出了 20 条用于评分的细则项。随后，DR-Anything 模拟了智能体可能针对该问题运行的 11 个查询，并将 73 个挖掘出的网页加入集合。\n借助 DR-Anything，我们构建了三个搜索环境，每个环境侧重培养不同的研究能力： General Web 用于跨多个来源串联证据； Finance 用"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "How California construction sites are automating stormwater compliance",
-   "url": "https://roboticsandautomationnews.com/2026/12/01/how-california-construction-sites-are-automating-stormwater-compliance/107868/",
-   "published": "2026-12-01T07:55:15.000Z",
-   "description": "Drones, wireless rain gauges and cloud reporting tools are changing how California contractors handle one of the least glamorous jobs on any site: keeping mud and pollutants out of storm drains. The paperwork has not gone away. But more of the monitoring behind it is now done by machines, and that is shifting where human […]",
-   "excerpt": "Drones, wireless rain gauges and cloud reporting tools are changing how California contractors handle one of the least glamorous jobs on any site: keeping mud and pollutants out of storm drains.\nThe paperwork has not gone away. But more of the monitoring behind it is now done by machines, and that is shifting where human expertise matters most.\nStormwater rules in California are broad. Any project that disturbs one or more acres of soil needs coverage under the state’s Construction General Permit. Smaller sites are covered too if they are part of a larger common plan of development.\nThe reason is simple. Bare soil washes away fast. According to the US Environmental Protection Agency, runoff from construction sites is the largest source of sediment in urban areas under development.\nThat sediment clouds streams, smothers habitat and carries oil, concrete washout and other pollutants with it. So the permit requires a written plan for controlling it, plus regular inspections, sampling and reporting.\nFor contractors, that adds up to a steady stream of tasks. Inspections before and after rain. Photo logs of silt fences and fiber rolls. Sampling results uploaded to the state’s SMARTS database. Missing any of them can lead to fines.\nAt the heart of compliance is the Stormwater Pollution Prevention Plan, or SWPPP. It maps the site, lists the best management practices that will be used and sets out who inspects what, and when.\nWriting that plan is still specialist work. Many builders hand it to outside firms. ProSWPPP is one provider in this space, preparing site-specific plans and handling the Notice of Intent filing for California projects through its SWPPP services , with turnaround measured in days rather than weeks.\nTetra Tech and Kimley-Horn, two large engineering consultancies, also run stormwater teams, typically on bigger infrastructure jobs.\nWhat is changing is everything that happens after the plan is approved. The written SWPPP is increasingly the starting point for a digital workflow, not a binder that sits in the site trailer.\nSome firms now convert plan requirements into checklists inside mobile apps. Inspectors tap through each control point, attach geotagged photos and sign off on a tablet. The data then flows into reports that can be exported for regulators.\nThe most visible change is in the sky. Aerial surveys have become routine on large grading projects, and stormwater inspections are an easy add-on.\nThe pool of qualified operators keeps growing"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Automation Runs on Asset Data: Lessons from Defence Equipment Management",
-   "url": "https://roboticsandautomationnews.com/2026/12/01/automation-runs-on-asset-data-lessons-from-defence-equipment-management/107862/",
-   "published": "2026-12-01T07:38:49.000Z",
-   "description": "Automation projects tend to focus on the visible parts: robots on the line, autonomous vehicles in the warehouse, sensors on critical machinery. Less attention goes to the data underneath. Yet every automated system depends on knowing, accurately and at all times, what an asset is, where it is and what condition it is in. Defence […]",
-   "excerpt": "Automation projects tend to focus on the visible parts: robots on the line, autonomous vehicles in the warehouse, sensors on critical machinery. Less attention goes to the data underneath. Yet every automated system depends on knowing, accurately and at all times, what an asset is, where it is and what condition it is in.\nDefence organisations have learnt this the hard way. Few sectors manage such large, long-lived and complex inventories, and few feel the cost of bad asset data as sharply. Their experience offers useful lessons for anyone planning automation in manufacturing, logistics or maintenance.\nMost organisations carry more data problems than they realise. Common examples include:\nEach of these is a small irritation in a manual process. In an automated one, they become failures. A robot cannot pick a part it cannot identify. A predictive maintenance model cannot learn from records it cannot link to the right machine. A procurement system cannot plan replacements for assets it has lost track of.\nMilitary equipment often stays in service for decades, passes through multiple depots and maintenance cycles, and is shared across allied forces. In that environment, knowing exactly which item you are dealing with is a matter of safety and readiness, not just efficiency.\nThat is why NATO and national defence ministries have formal standards for item identification. STANAG 2290, for example, sets out how individual items should carry a unique item identifier (UII), marked in a machine-readable Data Matrix symbol on the item or its data plate. The aim is that any item can be scanned and matched to a single, unambiguous record, wherever it is in the supply chain.\nThe principle applies well beyond defence. Any organisation automating its operations needs a common key that ties the physical asset to its data across every system.\nAutomation amplifies whatever data it runs on. Before deploying new systems, it pays to audit existing records, remove duplicates, standardise descriptions and reconcile the system against what is physically on site. This step is unglamorous, but skipping it is one of the most common reasons automation projects underdeliver.\nPart numbers tell you what type of item something is. A unique identifier tells you which specific item it is. For automation, maintenance tracking and traceability, the second is what matters. Assigning and marking a unique identifier on every serialised asset creates the common key that connects records across ERP,"
   },
   {
    "group": "ai",
@@ -1016,7 +1220,7 @@
    "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
    "published": "2026-11-30T17:00:00.000Z",
    "description": "Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-   "excerpt": "How agents are reshaping software engineering\nGoogle 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon 、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。\n访谈给出 Orchestrator 在 Terminal-Bench 4.0 上快 19%、省 24% 配额等实测细节，可帮助读者理解多模型协作与代码库可验证性的做法。\nGoogle Antigravity 负责人 Varun Mohan 分享了他自己如何使用 Antigravity、他的团队如何在单个任务中协调多个前沿模型、软件开发接下来将走向何方，以及更多内容。\nVarun Mohan 多年来一直为开发者打造工具，如今在 Google DeepMind 领导 Google Antigravity 。过去几周，他的团队在 Antigravity 中陆续推出了 Gemini 4 Neon 、 Hydrogen 和 Carbon ，同时上线了 Orchestrator、/swarm 和 Remote Agents 等新的智能体功能。这些功能合在一起，让开发者可以在 Antigravity 桌面应用、命令行界面（CLI）和 IDE 扩展中，一站式完成长周期编码、测试和多智能体工作流。\n我们采访了 Varun，请他谈谈自己日常工作中如何使用 Antigravity、他的团队如何在单个任务中协调多个前沿模型、为什么代码库需要为智能体测试和优化而设计，以及软件开发接下来将走向何方。\nVM：我用 Antigravity 来构建和监控 Antigravity。我能非常轻松地根据反馈迭代，并直接修改代码库，因为我们也对 Antigravity 做了配置，让它能够运行自身，并针对自己的运行框架和产品体验进行迭代，这非常“元”！这个产品还让我做复杂的数据分析变得容易多了，可以了解用户遇到的问题，以及哪些做法有效、哪些无效。\n早期的 AI 编码工具围绕单轮自动补全和简短的聊天片段构建。你停留在单个文件里，向模型输入提示词，然后自己手动把每一步拼接起来。现在，我看到工程师把更长、更杂乱的任务交给智能体，覆盖整个代码仓库，由子智能体承担大量多步骤的繁琐工作。\n你不再逐行思考，而是在任务层面思考。借助 Antigravity 的插件市场，智能体可以直接从 50 多个开发者工具、云服务和 MCP 服务器中获取上下文。而 Remote Agents 在云端虚拟机中独立运行，你可以启动一次重构或功能构建，离开笔记本电脑，通过手机或桌面浏览器异步查看进度，回来时测试已经通过，拉取请求也准备好供你审阅。\nAntigravity 如何把 Gemini 4 Neon、Hydrogen 和 Carbon 结合在一起？\n我们的想法是，没有一个模型能适合长任务中的每一轮。Gemini 4 Neon 是我们在广泛代码库中的日常主力，Carbon 负责最重的推理和验证，Hydrogen 则提供快速执行能力，并有四个可调节的思考层级。\n很多工具走捷径，在提示词前面放一个静态的“模型路由器”，在第一轮猜测任务难度，然后把整个会话锁定在单个模型上。这在较长的任务中会失效，因为随着新的依赖关系浮现，复杂度会在任务进行中发生变化。\n于是我们转而打造了 Orchestrator，让它在单个任务内动态切换 Carbon 和 Hydrogen。Carbon 负责梳理架构、制定计划，再把任务交给 Hydrogen 写代码、更新依赖包、跑测试；一旦 Hydrogen 遇到意料之外的阻碍，Carbon 会重新介入。在 Terminal-Bench 4.0 上， Orchestrator 的成功率已接近 Carbon ，同时完成任务的速度快 19%，配额消耗少 24%。\nGoogle Antigravity 中的 Orchestrator 会在单个任务内动态切换 Carbon 和 Hydrogen。\n当任务规模超出单个会话的承载能力，比如涉及数十个文件的迁移，/swarm 会在相互隔离的工作区中协调一组并行智能体，让各自的改动互不冲突，并搭配验证智能体来跑测试、审查代码差异。你可以让 Carbon 负责架构和验证，同时让更快的模型并行处理常规修改。\n这是我和团队花很多时间思考的问题。几十年来，我们设计代码仓库、构建系统和文档，完全围绕人的使用习惯。而今天，智能体的可靠性取决于你给它多少反馈回路来验证自己的工作。如果你的测试套件要跑 45 分钟，或者本地环境很脆弱，智能体就无法有效自我纠错。\n从 Antigravity 中获益最多的团队，都在让代码库变得可验证上投入精力。快速、确定性的测试，清晰的编译器和 lint 信号，隔离的测试环境，以及可复用的技能、持续更新的规格说明这类清晰的仓库上下文，能让智能体在你打开代码差异之前就自行写代码、跑测试、发现回归问题。良好的软件工程习惯，最终成了智能体能力的巨大放大器。\n真实世界的代码库与基准测试有何不同？Google 的内部使用又如何塑造了 Antigravity？\n传统编程基准测试干净、自包含、没有歧义：通常只有一个孤立的 bug，外加一个预先写好的测试等着给它打分。真实的生产工程则大不相同。你要面对当前改动之外的隐式约定、跨服务依赖、大规模下的性能权衡，还要判断需求何时不够明确。\n超过 10 万名 Google 员工每天在庞大的生产代码库中使用 Antigravity 和 Gemini 4 构建项目，这是我们最有价值的试验场。例如，针对复杂多包迁移和跨子系统根因调查的五周内部测试，直接塑造了 /swarm 。工程师们明确表示不想要一个不透明的黑盒，这促成了我们内置的 Swarm UI：实时消息板、智能体名册和可交互的轨迹图，让你能在任意时刻检查并引导任何智能体"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1025,7 +1229,7 @@
    "url": "https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei",
    "published": "2026-11-30T16:17:58.000Z",
    "description": "Philipp Schmid 长文解析 agent swarm 与传统 sub-agent 的区别：多个智能体并行围绕一个目标协作，而非单个编排器分发固定子任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei",
-   "excerpt": "What are agent swarms, and how do they differ from sub-agents? Agents running in parallel on 1 goal, collaborating via message boards, mo...\nPhilipp Schmid 长文解析 agent swarm 与传统 sub-agent 的区别：多个智能体并行围绕一个目标协作，而非单个编排器分发固定子任务。\n文章拆解 agent swarm 与 sub-agent 的区别和四个核心组件，并给出成本权衡和 /swarm 实际用法，可迁移到并行任务设计。\n什么是智能体集群？它和子智能体有什么区别？多个智能体围绕同一个目标并行运行，通过留言板协作，通常包含 4 个核心部分\n自从 OpenAI 与 Hugging Face 事件 之后，多智能体协作成了 AI 领域最热门的话题之一。此前大多数方案都是用一个编排器把固定的子任务分派给 子智能体 ，这些子智能体各自为战，只在完成后才汇报结果。\n集群的运作方式更接近人类团队协作：同伴们同时处理问题的不同部分，在公共频道里共享线索，并在最终定稿前互相挑毛病。\n智能体集群能把额外的算力用于并行执行、干净的上下文窗口、独立验证和灵活的模型路由。\n一次 LLM 调用演变成了带工具的 LLM。把它放进带沙箱的循环里，你就得到一个智能体，围绕用户任务在单一上下文中工作。\n集群则让多个这样的智能体同时朝同一个目标推进。可以把它想成学校的小组作业：不再是 1 个学生独自完成调研、写作和事实核查，而是 4 个学生分工合作，边做边对笔记，交作业前互相检查各自的部分。\n并非每个集群都用上全部 4 个部分。有些完全省去协调器和验证器，让同伴智能体共享一块留言板，角色在协作中自然形成。\n无论运行 3 个还是 300 个智能体，运行时循环都很简单。下面是一个基本的协同示例，用于交付一项新的 API 功能，涉及调研、代码、文档和测试：协调器发布公开简报， @researcher 梳理现有端点和边界情况， @builder 在自己的工作树中实现该功能， @docs 更新参考文档和示例， @verifier 在签核前运行测试套件。每个智能体都配有读取留言板和发布消息的工具，因此同伴能在任务进行中交换线索，而不必等待交接。\n实际运行时，每个智能体保留常规的沙箱工具，并获得 3 个留言板工具： board_read 、 board_post 和 board_park 。下面是一次运行过程的示意性记录：\n有些团队采用严格的层级结构，由协调者检查每一个里程碑。另一些则让工作智能体自由探索，一旦同伴发出有效的线索就立刻转向。由于看板只追加、不修改，每一个决策都留在 1 份日志里，随时可查。\n当任务大到 1 个上下文窗口装不下，或者慢到无法一步步串行推进时，群体协作就能发挥作用：\n这类任务更适合群体协作，而不是固定的编排树，因为随着智能体不断获得新信息，工作重心会随之转移。任何工作智能体都能随时给任何同伴发消息，一有线索就立刻共享，并直接引导团队其余成员，无需等待中心父节点转发消息。\n代价是 token 开销。 群体扩展性分析 显示，4 个智能体的完成速度约为 1 个的 2 倍，但总 token 消耗也约为 2 倍。如果任务只涉及 1 个文件、2 分钟就能做完，那么单个智能体更便宜也更干净。\n现在就可以用 Gemini 4 Neon 体验群体协作，在 Google Antigravity 中使用原生的 /swarm 命令 。\n运行 /swarm 会把你的对话变成协调者。Neon 将你的目标拆成多个并行切片，生成相互隔离的工作智能体，并加入一个 @verifier 来检查结果。\n在 App 中打开 Swarm UI，或在 CLI 中运行 /swarm board ，即可查看实时看板，并在运行过程中引导工作智能体。\n群体协作遵循 Rich Sutton 的“苦涩教训” ：用算力扩展搜索，而不是靠手工编写的规则。当前的模型并未针对群体协作进行训练，所以目前几乎全靠 框架工程 ：协作提示词、隔离沙箱和定时同步点。\n早期 研究 已经表明，智能体可以通过后训练学会何时单干、何时共享线索，在团队规模为 2 倍的情况下多解决 25 倍以上的协调任务。 Hugging Face 复现了这一结果 ，用 4 个 Qwen3-0.6B 智能体、花费约 50 美元，把准确率从 6.6% 提升到 82.3%，同时减少 37.4% 的 token 消耗。\n一旦模型原生学会协作，就会把这些框架工程的基础构件吸收掉，让一切重新变得简单。在那之前，不妨拿一个 1 个上下文窗口装不下的任务，试试 /swarm 。\n文章拆解 agent swarm 与 sub-agent 的区别和四个核心组件，并给出成本权衡和 /swarm 实际用法，可迁移到并行任务设计。"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1034,7 +1238,7 @@
    "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
    "published": "2026-11-30T16:00:00.000Z",
    "description": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
-   "excerpt": "SGLang and Miles Add Day-0 Support for Amazon Ergo\nAmazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。\n原文给出 Ergo 架构细节、SGLang 各硬件实测吞吐和 Miles Day-0 RL 配方，读者可据此评估部署方案与性能预期。\n我们很高兴地宣布，SGLang 和 Miles 已实现对 Amazon Ergo 的 Day-0 支持。Ergo 是 Amazon Frontier Model Research（FMR）发布的首个开放权重模型，今天在 AWS re:Invent 主题演讲中正式亮相。这是一款为智能体编程和专业工作场景打造的混合专家（MoE）模型。\nSGLang 与 Amazon FMR、NVIDIA 合作，在发布当天即于 NVIDIA Vera Rubin、GB300、B300 和 B200 上支持 Ergo。Miles 从第一天起就支持强化学习后训练。\n完整的模型细节、基准测试结果和许可信息，请参阅 About Amazon 上 Amazon 的 Ergo 发布公告 ，以及 Hugging Face 上的 Ergo 模型卡 。\nErgo 是 Amazon Frontier Model Research（FMR）推出的纯文本 MoE 模型，面向智能体编程和专业工作场景。它将稀疏专家与以滑动窗口为主的注意力栈结合，使长上下文推理服务的成本保持在可接受范围内。\nAmazon 以三种精度发布目标权重，同时提供 DSpark 推测解码草稿检查点：\n只有全局层会对完整序列做注意力计算，滑动窗口层只能看到最近的窗口。使用 FP8 KV 缓存时，全局层每 token 存储 32 KiB，因此一条 1M token 的序列在整个模型上约需 32 GiB KV 缓存，仅为全全局层架构所需 128 GiB 的四分之一。滑动窗口层在任何长度下都为每条序列额外增加固定的约 48 MiB。\n每个 MoE 层用 sigmoid 分数把 token 路由到得分最高的若干路由专家，并采用 DeepSeek 风格的负载均衡，然后再加一个共享专家。路由输出会经过缩放和 RMSNorm 归一化，因此归一化、缩放与合并的顺序必须与参考实现完全一致。\nSGLang 将混合注意力与 MoE 服务运行时同对 Ergo 架构、分词器和 CONTROL token 协议的原生支持结合在一起。\nErgo 可提供完整的上下文窗口和最大输出长度；参考的 16 卡 GPU 方案使用 32K 分块预填充，并将运行中的请求数上限设为 128。SGLang 为 Ergo 维护两个 KV 池：全局层使用全长池，局部层使用滑动窗口池，滑动窗口条目一旦滑出窗口就立即释放。通过 Unified Radix Cache 实现的前缀缓存覆盖这两个池，因此多轮智能体会话可以复用共享的系统提示词、工具定义和代码库上下文，无需重新计算。在 8 块 GB300 GPU 上运行四次 DeepSWE 产生的 39,553 个请求中，前缀缓存命中率为 99.04% 至 99.08%。\n发布即支持 HiCache：启用 L2 主机内存卸载后（每 rank --hicache-size 120 GiB，每个 4 卡 GPU 节点 480 GiB），被逐出的 KV 页会溢出到锁定的 CPU 内存，再重新加载回 GPU HBM，与 GPU L1 命中结果逐位一致（已在 BF16 和 FP8 KV 上验证 L2→L1 与 L3→L2→L1 两种重载路径）。在 8× GB300 上运行的 64 会话智能体基准测试中（初始工作集 8.22M token），启用 HiCache L2 并扩展 L1 后，前缀缓存命中率从 52.6% 提升到 98.2% ，单步延迟从 269 秒降至 75.3 秒 。\n默认情况下，token 分发与合并通过 DeepEP v2 以 direct 模式运行，分组专家 GEMM 则运行在 DeepGEMM MoE runner 上。此外还有两条可选路径。使用 --moe-a2a-backend megamoe 时，一个融合的 Blackwell 内核在 NVLink 对称内存上一次性完成分发、非门控 ReLU² MXFP4 或 MXFP8 分组 GEMM、逐专家输出 RMSNorm 以及合并。在未启用注意力 DP 的 TP2 / EP2、TP4 / EP4 或 TP8 / EP8 部署中， --moe-a2a-backend none （all-reduce EP，面向低并发、工作站和分离式解码）让每个 rank 运行本地专家，在一个内核中只对自己负责的路由做归一化和求和，并把共享专家与路由部分和合并为一次 all-reduce。\n参考布局为 16× GB300（ TP16 / EP16 ，注意力 DP4 ）：注意力以 4 个数据并行组运行，每组 4 块 GPU，而专家分片分布在全部 16 块 GPU 上，支持 MXFP4、MXFP8 和完整 BF16 权重。Ergo 的 262K 词表使 LM head 很大（约 2.1B 参数），因此 SGLang 在每个注意力组内对其进行分片（ --enable-dp-lm-head ），避免跨组 all-gather。在 MXFP4 下，SGLang 还支持更小的部署规模，例如 8× 或单节点 4× GB300，以及通过主机侧专家权重在 2× NVIDIA DGX Station 上运行（参见 SGLang Cookbook ）。\nAmazon 以三种精度发布 Ergo：MXFP4（默认检查点）、MXFP8 和 BF16。SGLang"
+   "excerpt": ""
   },
   {
    "group": "wh",
@@ -1118,15 +1322,6 @@
    "excerpt": "An evaluation score tells us how often a model fails, but not how or why . A failed task looks the same in aggregate metrics whether the model misinterpreted an image, exploited a shortcut in the evaluation, or was penalized by an incorrect reference answer. Yet, each failure calls for a different intervention: better training data, a revised reward signal, a change to the evaluation harness, or a correction to the benchmark itself.\nFailure taxonomies help bridge this gap by organizing failures into a shared set of error categories. However, predefined categories often obscure distinct underlying mechanisms that require different fixes. Furthermore, as models evolve, taxonomies struggle to capture unknown novel failure modes, making it difficult to maintain a comprehensive and actionable taxonomy without continuous human oversight.\nIn this short blog post, we show how we are approaching this challenge at NVIDIA with AutoFA: a new open-source toolkit for failure analysis , designed to move beyond aggregate scores and static taxonomies toward a more systematic understanding of how and why models fail.\nA failure mode is a recurring pattern in how an evaluated system fails across trajectories and, sometimes, across benchmarks. It captures a shared behavior, symptom, or mechanism, not a single bad answer or benchmark category. Two examples here make this concrete: a model answering chart questions, and a coding agent.\nWhat happened? CharXiv asks questions about charts from scientific papers. Here, the model under inspection must name the line that stays above the others. It reads the chart correctly: blue overtakes yellow, so no line stays on top, and it says so in the trace. Then, it reasons that benchmark questions usually expect a line , and names the yellow one, in all three attempts, demonstrating inability to abstain when there is truly no correct answer to the problem.\nFigure 1. CharXiv, Nemotron 3.5 Super VL. Quotes are from the model's reasoning.\nThe failure mode. When the evidence gives no clean answer, the model substitutes an assumed bias from answer conventions in benchmarks : e.g. every question should have an answer among the labels that is correct, the first option is usually the right answer.\nIts impact. It explains 26% of BabyVision failures, 21% on CharXiv and 12% on ChartQA Pro.\nWhat can be improved? The model “sees” fine, but it has learned that chart questions always have an answer. We suspect because chart-QA training data rarely says \"no"
   },
   {
-   "group": "ai",
-   "source": "Import AI",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-   "published": "2026-11-30T13:31:36.000Z",
-   "description": "What else reaches back in time besides AI?",
-   "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers.\nWorldLeague says powerful AI systems are beginning to get good at general-purpose robotics: …Once AI systems are generally good at robots, the singularity will really get going… Researchers with the National University of Singapore have built WorldLeague, a way to benchmark and test out the skill of AI systems at operating robots in simulation. The test shows that today’s proprietary models can perform some simulated robot tasks some of the time, but that robotics continues to be a challenging domain for AI systems to perform well in. 60 simulated robot tasks across three categories: The test splits tasks into three buckets: WorldSeek, where the robot needs to plan routes to destinations or gather evidence to identify an object; WorldShape, where the robot needs to manipulate the world for instance by arranging objects or reasoning about motion; and WorldShift, where the robot needs to keep track of the state of the world and respond accordingly, like resetting a scene. Top scores: The top-scoring system is Claude Fable 5.2 with a success score of 21.67%, then GPT-6.1-Sol with 15%, then GPT-6-Astra with 13.33%. In a reminder of the gap between proprietary and open weight models, DeepSeek-44.1-Flash gets 8.33%. When you look inside the scores you find that different models spike on different things; Fable is extremely good at navigation, while the GPT series do better at tasks which require optimizing around constraints. Why this matters - robotics is one of the frontiers in the singularity: The moment AI systems can start doing useful work in the physical world is the moment when science and technology progress will start to massively compound on itself. Tests like WorldLeague give us a sense of the pace of progress here. Eventually, we should expect advances in science capabilities of LLMs and advances in their robotic capabilities to combine, yielding very powerful systems which can autonomously conduct science. Check out the leaderboard here : WorldLeague (official GitHub site) . Find out more here in the GitHub repo (GitHub, WorldLeague) . *** An entire story contained in an image: …When a picture is worth several thousand words… Here’s an amazing image which encodes within itself a vast fictional universe relating to a Hail Mary attempt to preserve the human species. I find this kind of artifact very interesting as it plays with the c"
-  },
-  {
    "group": "wh",
    "source": "DC Velocity",
    "title": "Where shippers and 3PLs are putting AI to work",
@@ -1151,16 +1346,7 @@
    "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
    "published": "2026-11-30T12:00:18.000Z",
    "description": "Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-   "excerpt": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, 2026 By Mistral\nMistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。\n原文给出 1.24B 多模态嵌入模型的完整基准、长上下文与多语言检索数据，以及 Apache 2.0 权重入口，可评估其部署价值。\nMistral Multimodal Embed（又称 Clipstral）是一个强大的 12 亿参数开放权重多模态模型，将图像、视频和多语言文本统一到同一个嵌入空间，在零样本图像与视频检索和分类任务上超越更大的模型。它支持原生分辨率输入和任意长度的多语言文本，同时兼顾准确率、延迟和效率，权重与代码已在 Hugging Face 上发布。它适用于搜索、分类和数据集整理，推理速度快、部署灵活，可满足真实场景应用需求。\n今天我们发布 Mistral Multimodal Embed（又称 Clipstral），这是一个开放权重模型，能把图像、视频和多语言文本嵌入到同一个共享嵌入空间。它只有 12 亿参数，却在开放权重多模态模型中取得了最强的图像和视频检索表现，参数量最高可达 40 亿。\nClipstral 按原生分辨率和宽高比处理图像与视频片段，也能处理任意长度的多语言文本。它把准确率与模型规模、延迟之间的帕累托前沿向前推进了一步。权重和推理代码以 Apache 2.0 许可证在 Hugging Face 上提供，同时附有 技术报告 。\n把图像、视频和文本嵌入同一个空间，就能让海量媒体库变得可搜索。搜索查询可以是一张与目标内容相似的图片或视频，也可以是一句话。搜索、分类和去重，最终都归结为在共享嵌入空间里做一次快速的最近邻查找。\n真实世界的数据集往往很杂乱，而 Clipstral 能高精度地处理。图像和视频的分辨率跨度很大，描述可能只有一个词，也可能是一整段话，而且可以是任何语言。现有的开放编码器对此只有部分支持：有些在高分辨率下会损失精度，大多数把文本限制在 32–77 个 token 且只支持英语，还有很多根本处理不了视频。Clipstral 用一个紧凑的模型就把这些全都搞定。\n我们在统一协议下将 Clipstral 与 14 个开放权重编码器进行比较：37 项基准测试覆盖图像检索、图像分类、视频检索和视频分类，每个模型都在其最佳输入分辨率和变换下评估。\nClipstral 有 12.4 亿参数：一个 4.09 亿参数的视觉 Transformer、一个 5000 万参数的视频时空编码器，以及一个 7.83 亿参数的文本编码器。在图像和视频的检索与分类两项任务上，没有更小的开源模型能同时取得更高分数。在更大的模型中，只有 Qwen3-VL-Embedding（检索 8B，视频分类 2B 和 8B）和 PE-Core-G（图像分类）得分更高。下图将 Clipstral 与另外四个参数不超过 4B 的最佳模型在图像和视频检索与分类上做了对比。\n各任务组基准的平均值，每个模型均取测试过的最佳分辨率和变换。检索：R@1，双向平均。分类：top-1 准确率。\n各任务组基准的平均值，每个模型均取测试过的最佳分辨率和变换。检索：R@1，双向平均。分类：top-1 准确率。\n各任务组基准的平均值，每个模型均取测试过的最佳分辨率和变换。检索：R@1，双向平均。分类：top-1 准确率。\n各任务组基准的平均值，每个模型均取测试过的最佳分辨率和变换。检索：R@1，双向平均。分类：top-1 准确率。\n检索分数是 recall@1（R@1）：即第一个结果就是正确答案的比例，取两个搜索方向（文本到图像或视频，以及反向）的平均值。分类分数是 top-1 准确率：预测类别正确的图像或视频所占的百分比。每个分数都是多个基准的平均值。\n下面我们画出全部 14 个开放权重模型的表现与参数量的关系。Clipstral 在图像和视频的检索与分类上都推进了帕累托前沿。\n平均检索 R@1 或分类 top-1 准确率与模型规模的关系。每个点代表其任务组内各基准在最佳测试分辨率和变换下的平均值。虚线勾勒出帕累托前沿。越高越好。\n平均检索 R@1 或分类 top-1 准确率与模型规模的关系。每个点代表其任务组内各基准在最佳测试分辨率和变换下的平均值。虚线勾勒出帕累托前沿。越高越好。\n平均检索 R@1 或分类 top-1 准确率与模型规模的关系。每个点代表其任务组内各基准在最佳测试分辨率和变换下的平均值。虚线勾勒出帕累托前沿。越高越好。\n平均检索 R@1 或分类 top-1 准确率与模型规模的关系。每个点代表其任务组内各基准在最佳测试分辨率和变换下的平均值。虚线勾勒出帕累托前沿。越高越好。\n真实的描述往往很长：产品规格表、事故报告、整段的场景描述。多数检索模型的文本编码器会在 32–77 个 token 处截断。Clipstral 没有固定长度限制，其训练用的描述文本也比大多数嵌入模型更长。在长上下文检索测试集上，它是参数量不超过 4B 的模型中召回率最高的。\nDOCCI、ActivityNet、PVD 和 DiDeMo 上的平均 R@1（%）· 越高越好 ↑\nClipstral 及部分参数量不超过 4B 的模型；R@1 为双向平均，取各模型最佳分辨率和变换下的结果。\n文本编码器同样支持"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Change of editorial policy: Why we will now cover military AI and robotics",
-   "url": "https://roboticsandautomationnews.com/2026/11/30/change-of-editorial-policy-why-we-will-now-cover-military-ai-and-robotics/107857/",
-   "published": "2026-11-30T11:44:25.000Z",
-   "description": "Since its launch in 2015, Robotics & Automation News has generally avoided covering military applications of robotics and artificial intelligence. One of the reasons was that we wanted to retain a relatively light-hearted approach to the subject of robotics, something we felt would be inappropriate when writing about military technology. However, the increasingly prominent role […]",
-   "excerpt": "Since its launch in 2015, Robotics & Automation News has generally avoided covering military applications of robotics and artificial intelligence.\nOne of the reasons was that we wanted to retain a relatively light-hearted approach to the subject of robotics, something we felt would be inappropriate when writing about military technology.\nHowever, the increasingly prominent role of robotics and AI in recent conflicts, as well as the growing overlap between civilian and military technologies, makes this area increasingly difficult to ignore.\nAs a publication covering developments in robotics and automation, we feel that our coverage would be incomplete without it.\nWe have therefore decided to introduce a new editorial category – military AI and robotics.\nAs with other areas of our coverage, our primary interest will be in the technology, the engineering and the companies developing it, although the nature of the subject will inevitably require a different tone.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1170,42 +1356,6 @@
    "published": "2026-11-30T11:16:32.000Z",
    "description": "",
    "excerpt": "If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML!). And if you ask me why, the answer is simple: Edge AI means carrying intelligence with me wherever I go.\nImagine sitting at an airport, on a plane, on a train, or traveling somewhere where connectivity is unreliable, slow, or simply non-existent. Your device doesn’t suddenly become useless. It still carries intelligence with it, ready to help whenever you need it.\nAnd that, for me, is what makes edge AI so exciting.\nAt Arm Create in Shenzhen, I had the pleasure of exploring exactly this topic, showcasing the remarkable progress of edge AI and highlighting how the Arm AI Portal makes pre-optimized AI models more accessible for Arm-based devices.\nAnd what better way to demonstrate it than by starting my talk in Mandarin with my own voice? Thanks to the Qwen3-TTS 0.6B Base text-to-speech (TTS) model running directly on a vivo X300 Android phone, I could do exactly that. Pretty cool, isn’t it?\nTTS models have come a long way in recent years. They are becoming smaller, faster, and increasingly capable of generating remarkably natural, human-like speech across multiple languages.\nFor example, take the Qwen3-TTS 0.6B Base TTS model. This model can generate speech using your own voice in 10 different languages, including English, Chinese, Japanese, and Italian.\nBut what if you want an out-of-the-box experience with control over intonation and expressiveness based on context? That's where Qwen3-TTS 0.6B Custom Voice comes in. From tone and rhythm to emotional expression, you can choose the voice and speaking style that best suit your application.\nAnd Qwen3-TTS is just one example of the incredibly expressive TTS models emerging from the open-source community.\nAnother TTS model that recently caught my attention is Phonon-31M from Gradium. This remarkably compact 31-million-parameter model can generate impressively natural-sounding speech.\nOf course, natural-sounding speech is only part of the story. What makes these models particularly exciting is that they can run in real time, entirely on-device, on Arm CPUs, as shown in the following table:\nQwen3-TTS 0.6B Custom Voice demonstrates just how far on-device speech synthesis has come, generating expressive speech in real time on premium smartphones like the Samsung Galaxy S26, with a latency of around 240 ms using just a single Arm CPU core with Arm Scalable Matrix Extension 2 (SME2) acceleration.\nBut if you want to b"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Japan’s Osaka government signs three cooperation agreements with European regions",
-   "url": "https://roboticsandautomationnews.com/2026/11/30/japans-osaka-government-signs-three-cooperation-agreements-with-european-regions/107847/",
-   "published": "2026-11-30T10:37:23.000Z",
-   "description": "The Osaka Prefectural Government in Japan has signed three cooperation agreements with European regional governments to strengthen international collaboration in technology, industry, research and innovation. The agreements, signed between July and October 2026, involve Italy’s Friuli Venezia Giulia, Spain’s Catalonia and the Welsh Government. Discussions with all three regions were advanced through Expo 2025 Osaka, […]",
-   "excerpt": "The Osaka Prefectural Government in Japan has signed three cooperation agreements with European regional governments to strengthen international collaboration in technology, industry, research and innovation.\nThe agreements, signed between July and October 2026, involve Italy’s Friuli Venezia Giulia, Spain’s Catalonia and the Welsh Government.\nDiscussions with all three regions were advanced through Expo 2025 Osaka, Kansai, with two of the agreements subsequently signed at international events in Osaka.\nThe first agreement, signed with Friuli Venezia Giulia on July 3 at World Health Expo Osaka 2026, covers industry and logistics, health and life sciences, metalworking, innovative startups and green technology.\nThe memorandum aims to encourage collaboration between businesses and institutions in both regions, alongside regular exchanges of information, proposals and experiences.\nOn September 10, Osaka signed a memorandum of understanding with the Government of Catalonia in Barcelona, covering trade and investment, research and innovation, healthcare and tourism.\nThe agreement builds on existing relationships established through the European Union’s International Urban and Regional Cooperation program, which Osaka Prefecture joined in 2021, as well as discussions held during Expo 2025.\nThe most recent agreement was signed with the Welsh Government on October 7 at Global Startup Expo 2026.\nThe Letter of Understanding focuses on life sciences, clean energy and startups, with the aim of supporting research partnerships, business collaboration and exchanges between the two regions.\nCooperation between Osaka and Wales began in 2023 through the Osaka Biotech & Pharma Networking Event and developed further through a Welsh Government health technology event at the UK Pavilion during Expo 2025.\nTogether, the three agreements extend Osaka’s international network of industrial, scientific and commercial partnerships, creating opportunities for businesses, research institutions and technology startups in Japan and Europe.\nMain image: The Osaka Prefectural Government and Friuli Venezia Giulia signed a memorandum at WHX Osaka 2026. Copyright: Osaka Prefectural Government\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad bl"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Sereact, MS Direct and Bestsecret begin live operations of dual-arm robots for fashion returns",
-   "url": "https://roboticsandautomationnews.com/2026/11/30/sereact-ms-direct-and-bestsecret-begin-live-operations-of-dual-arm-robots-for-fashion-returns/107844/",
-   "published": "2026-11-30T10:17:46.000Z",
-   "description": "Sereact, MS Direct and Bestsecret have begun live operations of an AI-powered dual-arm robotic system for processing fashion returns at MS Direct’s logistics facility in St. Gallen, Switzerland. The initiative marks the first stage of a planned 25-station rollout designed to automate fashion returns handling on an industrial scale. Powered by Cortex, Sereact’s proprietary AI […]",
-   "excerpt": "Sereact , MS Direct and Bestsecret have begun live operations of an AI-powered dual-arm robotic system for processing fashion returns at MS Direct’s logistics facility in St. Gallen, Switzerland.\nThe initiative marks the first stage of a planned 25-station rollout designed to automate fashion returns handling on an industrial scale.\nPowered by Cortex, Sereact’s proprietary AI platform, the dual-arm robots can receive, assess, fold and sort returned fashion items.\nThe facility will also serve as a dedicated data collection environment, enabling Sereact’s AI models to learn continuously from real-world returns operations.\nThe company uses Nvidia’s Isaac Sim, Cosmos and Isaac Lab technologies to generate simulated scenarios, train its AI models and test software updates before introducing them into live operations.\nRalf Gulde, co-founder and CEO of Sereact, says: “Returns handling is one of the last major frontiers in fashion logistics that has yet to be fully reimagined by robotics and AI. With this program, we are not running a pilot. We are deploying at production scale from day one. The dual-arm stations processing live Bestsecret returns at MS Direct will generate the learning data our AI needs to fundamentally revolutionize how returns handling works in fashion. This is the starting point for a new industry standard.”\nMS Direct has integrated the robotic stations with its existing conveyor infrastructure and warehouse management system, becoming the first Swiss logistics partner to introduce Sereact’s dual-arm technology into live returns operations.\nBestsecret, which serves members across 27 European countries and generates annual revenues exceeding €1.5 billion, presents a challenging automation environment due to its wide variety of products, mixed packaging formats and strict quality standards.\nThe program forms part of Sereact’s international expansion across Europe and North America following its $116 million Series B funding round.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "How to choose a 3PL provider for warehousing",
-   "url": "https://www.supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/",
-   "published": "2026-11-30T10:00:00.000Z",
-   "description": "Choosing a 3PL for warehousing? Here&rsquo;s what to evaluate before selecting your next partner.",
-   "excerpt": ""
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
-   "url": "https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
-   "published": "2026-11-30T10:00:00.000Z",
-   "description": "Costs could rise up to 6.7% by Q2, but resilience can still drive growth in 2027.",
-   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1223,7 +1373,7 @@
    "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
    "published": "2026-11-30T08:00:00.000Z",
    "description": "Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-   "excerpt": "Introducing Olmicro: Small, efficient hybrid models built in the open\nAi2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。\n官方开源五档小模型套件并公布全部检查点、数据和代码，给算力有限的学术实验室提供了可复现的研究路径。\n今天我们发布 Olmicro ，一套完全开放的基础语言模型，共五个，参数量从 2.75 亿到 27 亿不等。Olmicro 面向研究与实验，让研究者和开发者能用不多的算力资源研究和改造现代语言模型。\n模型套件（即按同一套训练配方、在不同规模上训练出来的模型家族）为研究者提供了一种可控的方式来研究语言模型如何学习。2023 年发布的 Pythia 是同类套件中使用最广泛的之一。研究者依靠它共享的训练配方和中间检查点，考察模型如何记忆信息、如何发展出新能力。但自那以后，语言模型已经进步了很多。Pythia 最大的模型在 MMLU 上只有接近随机的得分，支持的上下文长度也仅有 2,048 个 token。\n研究者希望我们提供小型开放模型，让他们能在配置不高的硬件上开展研究。Olmicro 就是把 Pythia 的思路用到新一代语言模型上。\n我们最大的模型 Olmicro 2.7B 与同等规模的强开源基础模型表现相当，而训练所用的 token 数远少于大多数同类模型。五个模型都支持最长 64K token 的上下文，其混合架构降低了处理长输入所需的内存。我们还证明，即便是最小的 Olmicro 模型，也能用相对较少的算力做后训练，大幅提升数学推理能力。\n我们公开整个训练过程，包括全部五个模型、中间检查点、训练数据与代码，以及评测结果。希望这些资源能让学术实验室和独立开发者更容易研究语言模型如何学习、测试新的训练方法，并在没有前沿级算力的情况下为自己的应用构建模型。\nOlmicro 是我们 Beyond the Model 系列 四连发中的第一项。该系列为期一周，全部为完全开放的研究发布，旨在提升 AI 的透明度与可问责性。\n所有 Olmicro 模型都采用同一种混合架构：80% 的循环 Gated DeltaNet 层加 20% 的全注意力层，基于我们的 Olmo Hybrid 架构。Olmicro 还去掉了位置编码，这一设计选择我们会在下文说明。\n五个规模（275M、450M、810M、1.4B 和 2.7B 参数）都用同一套三阶段配方训练。预训练覆盖 4,230 亿到 5.07 万亿 token，具体取决于规模。中期训练再加入 1 万亿精选 token，长上下文扩展再加 1 万亿，把上下文长度扩展到 64k token。\n预训练我们最小的模型 Olmicro 275M，在单台八卡 NVIDIA B300 节点上大约需要一天。训练 Olmicro 2.7B 则需要 16 台这样的节点，耗时约一周。\n在全部三个训练阶段和五种模型规模上，我们共发布 1,707 个中间检查点，每 1,000 个训练步保存一次（对于小于 2.7B 的模型，在长上下文扩展期间每 5,000 步保存一次）。研究人员可以利用这些检查点考察特定能力在何时出现、恢复训练运行，或从同一出发点比较不同训练方法。\n我们在 OlmoBaseEval 上评估了 Olmicro 以及其他 37 个开放基础模型。OlmoBaseEval 是我们随 Olmo 3 一同推出的基准测试套件，涵盖选择题、阅读理解、数学和编程。\n尽管在许多情况下训练所用的 token 更少，Olmicro 仍与同等规模的模型不相上下。例如，Olmicro 2.7B 在 OlmoBaseEval 的五个任务集群上平均得分 56.5，与 SmolLM3 3B 的 56.7 大致相当，而训练 token 用量不到后者的一半（5.27 万亿对 11.2 万亿）。我们还根据已公布的 token 数量估算了非蒸馏模型的训练算力。在这一比较中，在相近的算力预算下，只有 Falcon-H1 的得分高于 Olmicro。\n用同一套配方训练全部五个模型，也让我们得以深入了解性能如何随规模扩展。对四个较小 Olmicro 模型的结果拟合出的趋势线，对 Olmicro 2.7B 在 OlmoBaseEval 上得分的预测误差在 0.3 分以内。这种可预测性使 Olmicro 成为小规模实验的有用试验平台。\n我们还考察了不同能力开始显现时的模型规模和算力预算。我们测量的许多能力在 275M 参数时就已明显具备：我们最小的模型在选择题上的表现远高于随机水平，并能解出数学和编程题，而 Pythia 等较老的模型在这些题目上只有随机水平或接近零分。\nOlmicro 在阅读理解和问答方面尤为突出。在 OlmoBaseEval 的生成式问答集群上（包括阅读理解、开放域问答，以及 DROP、SQuAD、CoQA 等常识任务），Olmicro 在大多数规模上都达到或超过了最佳的可比开放模型。Olmicro 2.7B 得分为 68.6，相比之下 SmolLM3 3B 为 67.8，Qwen2.5 3B 为 64.5。\n尽管 Olmicro 落后于一些更侧重数学和编程训练的基础模型，但我们在下文介绍的后训练实验表明，只需相对较少的额外算力，就能大幅提升其数学表现。\n在长上下文任务上，Olmicro 的表现也与其他开放模型基线相当。在 32,768 个 token 这一我们比较中所有模型都支持的最长上下文长度下，Olmicro 在 HELMET（评估贴近实际的长上下文任务）和 RULER（测试从长输入中检索信息等能力）上的表现优于大多数同等规模的基础模型。\n我们开发 Olmicro 的目标之一，是让在 GPU 显存有"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1277,7 +1427,7 @@
    "url": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
    "published": "2026-11-30T00:00:00.000Z",
    "description": "Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。 🔗 阅读原文 via AIHOT · https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
-   "excerpt": "Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。\nDario Amodei 提出五项 AI 立法原则，并披露 Anthropic 自愿延迟预训练、设 RSI 等待期等具体行动，可据此了解其安全主张的实际落地方式。\nDario Amodei 提出五项 AI 立法原则，并披露 Anthropic 自愿延迟预训练、设 RSI 等待期等具体行动，可据此了解其安全主张的实际落地方式。"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1318,20 +1468,20 @@
   {
    "group": "ai",
    "source": "Claude 官方博客",
-   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-   "published": "2026-11-30T00:00:00.000Z",
-   "description": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
-   "excerpt": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).\nThis is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.\nAccount owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program .\nAgencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.\nWhen code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.\nClaude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.\n“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.\nA subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.\nBooz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days . Booz Allen says a review at that scale would otherwise have taken several months with a larger team.\n“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “ Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”\nMythos can find vulnerabilities and draft fixes, but it takes people"
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
    "title": "Claude projects now in beta on Team and Enterprise plans",
    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
    "published": "2026-11-30T00:00:00.000Z",
    "description": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
    "excerpt": "We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.\nSend Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.\nClaude projects work on the web and in the desktop and mobile apps, so you can steer any thread from your computer or phone.\nUntil now, projects were folders that grouped your chats with files and instructions, and you started each chat yourself. Now each new project has a main chat, called the coordinator, where you describe the work and Claude helps manage and guide it to completion by creating threads.\nYou can follow progress in that chat or open any thread to direct the details. Every new thread gets a head start from the project's instructions, and cloud threads also draw on its memory, so they already know what you've decided and keep working after you close your laptop. Each new project opens from both the Chat and Code tabs and isn't shared with other members.\nYour existing projects are now called classic projects and keep working as they do today, so members can still create them and see both kinds in one list.\nUpgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom data retention can't upgrade at launch. An upgrade archives the original, which you can restore later, though work done in the new project doesn't move back to it.\nA project fits any job you'd otherwise split across several chats. A few ways to use one:\nProjects aren't available to some organizations, including those with the HIPAA-ready configuration, zero data retention (Claude Code included), customer-managed encryption keys, some custom data retention settings, or access through a third-party provider, such as Amazon Bedrock.\nAs the Project coordinator setting rolls out, Owners can turn on projects in Organization settings > Projects (opens in new tab) . For eligible Team organizations, projects start turning on by default December 9 unless an Owner selects Keep disabled . On Enterprise, projects stay off until an Owner turns them on.\nA project uses plan limits fa"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "published": "2026-11-30T00:00:00.000Z",
+   "description": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+   "excerpt": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).\nThis is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.\nAccount owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program .\nAgencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.\nWhen code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.\nClaude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.\n“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.\nA subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.\nBooz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days . Booz Allen says a review at that scale would otherwise have taken several months with a larger team.\n“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “ Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”\nMythos can find vulnerabilities and draft fixes, but it takes people"
   },
   {
    "group": "ai",
@@ -1350,42 +1500,6 @@
    "published": "2026-11-29T22:28:22.000Z",
    "description": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
    "excerpt": "A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\nThis is a beat by Simon Willison, posted on 29th November 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Apple 与多家新闻机构合作扩展 Siri AI 回答中的新闻内容",
-   "url": "https://aihot.news/items/udpvvb1vrmslfa84tgx93t2ku",
-   "published": "2026-11-29T16:00:00.000Z",
-   "description": "Apple 宣布与 Associated Press、BBC、CNN、The Guardian、The Washington Post 等多家新闻机构建立商业合作，将选定出版机构的历史与实时报道整合进 Siri AI 的通用知识回答中。回答会附带所引用来源的链接，用户可点入出版方平台深入了解；随着 Siri AI 向全球用户推出，Apple 还将与更多全球和地区出版机构合作提供本地化新闻内容。 🔗 阅读原文 via AIHOT · https://aihot.news/items/udpvvb1vrmslfa84tgx93t2ku",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善",
-   "url": "https://aihot.news/items/onefohprc1sh702nivqdhtywq",
-   "published": "2026-11-29T16:00:00.000Z",
-   "description": "METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。 🔗 阅读原文 via AIHOT · https://aihot.news/items/onefohprc1sh702nivqdhtywq",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成",
-   "url": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
-   "published": "2026-11-29T16:00:00.000Z",
-   "description": "字节 Seed 正式发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业生产场景，已上线即梦、剪映，API 将于本周上线火山引擎。新模型新增视频模态参考并支持 30 多个语种的视频翻配，可独立输出人声、音效、环境声等分轨，单次生成时长从约 2 分钟提升至 6 分钟，时间戳控制扩展到全部音频要素；官方评测显示纯人声分轨可用率超过 96%，各时间戳控制任务可用率均超过 85%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
-   "excerpt": ""
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "OpenAI files patent application for earbuds that could enable silent communication with AI",
-   "url": "https://roboticsandautomationnews.com/2026/11/29/openai-files-patent-application-for-earbuds-that-could-enable-silent-communication-with-ai/107837/",
-   "published": "2026-11-29T15:47:02.000Z",
-   "description": "OpenAI has filed a patent application for an ear-worn device that could enable users to communicate with artificial intelligence systems without typing or speaking aloud. The technology is designed to detect small physical movements inside the ear canal as a person silently forms words, converting those movements into text or instructions that can be processed […]",
-   "excerpt": "OpenAI has filed a patent application for an ear-worn device that could enable users to communicate with artificial intelligence systems without typing or speaking aloud.\nThe technology is designed to detect small physical movements inside the ear canal as a person silently forms words, converting those movements into text or instructions that can be processed by computers, language models and AI agents.\nThe patent application , titled “In-Ear Silent-Speech Detection System”, was published by the US Patent and Trademark Office on November 19, 2026.\nIt names Douglas Stuart Brodie and Daniel Boothe as the inventors and OpenAI OpCo as the applicant. An initial provisional application was submitted in May 2025, followed by the full application in May 2026.\nThe publication came shortly before researchers at ETH Zurich announced the development of InvisiSpeech , a miniature tooth-mounted sensor designed to enable people to communicate with AI systems through silent speech, as previously reported by Robotics & Automation News.\nWhile the two technologies use different sensing methods, both seek to provide an alternative to conventional keyboards, touchscreens and voice interfaces.\nOpenAI’s proposed system takes advantage of the physical relationship between the jaw and the ear canal.\nSilent articulation still involves muscular and joint movements. Because the joint connecting the lower jaw to the skull is located close to the ear canal, these movements can alter the shape of the canal.\nThe application describes several possible sensing technologies for measuring these changes, including accelerometers, gyroscopes and strain gauges, as well as sensors that measure pressure or vibration.\nMachine learning algorithms would interpret the measurements to identify the words being formed by the wearer.\nThe resulting information could be processed within the ear-worn device or transmitted wirelessly to a separate computing system, such as a smartphone.\nThe application also describes methods of training the speech recognition system using data collected from individual wearers, whose anatomical characteristics and speech patterns may differ.\nAmong the potential applications identified in the document are interactions with language models and AI agents.\nSilently expressed instructions could be used to compose messages, create documents, manage schedules or retrieve information.\nThe system could potentially provide an alternative input method for AI assistants such as ChatGPT"
   }
  ]
 }
