@@ -1,0 +1,344 @@
+{
+ "type": "daily",
+ "date": "2026-12-04",
+ "headline": "NSA 要求立即迁移后量子密码、Molmo 3 开放 3D 空间理解；仓储侧 Boston Dynamics Stretch 累计卸货 5000 万箱，软件调度成为自动化仓库的核心话题。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "Molmo 3：开放权重的 3D 空间理解视觉语言模型",
+     "source": "Ai2（Hugging Face 博客）",
+     "published": "2026-12-03",
+     "readMinutes": 8,
+     "summary": "Ai2 发布 Molmo 3（4B 和 8B 两个规格），权重、数据、训练代码全部开放。它能估计物体距离、表面朝向、跨视角追踪同一个点，还能用点、分割掩码或 3D 框定位物体。官方称在点到深度、点到法向预测上优于闭源模型，作为机器人动作策略骨干与同级 Qwen 持平。原文英文。",
+     "takeaways": [
+      "视觉语言模型（能看图说话的 AI）以前不擅长‘物体有多远、朝哪’，Molmo 3 专门补这块",
+      "指向用专门 token 而不是文字坐标，这是它定位更准的关键设计",
+      "评测结果主要是 Ai2 自己的对比，暂无独立测评",
+      "数据和代码全开放，可直接复现或微调"
+     ],
+     "why": "3D 定位和空间推理是机器人抓取、拆码垛、AMR 避障的底层能力，读它能看清‘视觉大模型进入仓储机器人’的技术路径，对比较机械·机器人方向有参考价值。",
+     "url": "https://huggingface.co/blog/allenai/molmo3",
+     "tags": [
+      "新模型",
+      "开源"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "OpenAI 经济研究：企业对前沿推理模型的需求",
+     "source": "OpenAI",
+     "published": "2026-12-02",
+     "readMinutes": 6,
+     "summary": "OpenAI 经济研究团队分析 ChatGPT Business/Enterprise 用户在 GPT‑5.5、5.6、GPT‑6 发布前后的使用变化：4 月 20 日至 11 月 22 日，每位活跃商业用户每周发给前沿推理模型的请求增长 3.5 倍，而总体请求仅增长 1.4 倍。工程、IT 等技术岗位使用更多；基准提升越大的部门使用增长越快（相关系数 0.34，覆盖 19 个部门）。原文英文，篇幅较短。",
+     "takeaways": [
+      "企业用户正把更难、更长的任务交给推理模型，而不只是用得更多",
+      "技术岗位最先用，说明 AI 先渗透在工程场景",
+      "基准与使用增长只有中等相关，基准不能解释全部"
+     ],
+     "why": "想做 AI 产品经理或 FDE（交付给客户的工程师），需要知道企业到底在为哪类能力付钱；这是一手数据，但是 OpenAI 自己的样本，注意只覆盖自家用户。",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "tags": [
+      "报告",
+      "数据"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "NSA 要求‘立即’迁移后量子密码，前沿实验室密码学传闻获证实",
+     "source": "Latent Space（AINews）",
+     "published": "2026-12-03",
+     "readMinutes": 8,
+     "summary": "NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（抗量子计算破解的）密码，理由是前沿 AI 实验室私下披露了关于现有密码学的发现。亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 等联合声明支持加快采用 NIST 后量子标准；NSA、CISA 和白宫另称目前尚非‘迫在眉睫且大范围的威胁’。受影响的算法尚不明确，多数人认为不是 RSA/ECDSA 被完全攻破。原文英文，为资讯汇总。",
+     "takeaways": [
+      "事实：NSA 警告 + 多家公司联合声明；具体受影响算法未公开",
+      "官方评估：暂无迫在眉睫的大范围威胁",
+      "Cloudflare 称其网络 73% 人类流量已用后量子加密",
+      "落地难点在于库、证书机构、操作系统、固件需先更新"
+     ],
+     "why": "AI 能力开始影响基础安全设施，是今天圈内最大的新闻；文章把传闻、事实和各方回应理清，读一遍就够，不必焦虑。",
+     "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "tags": [
+      "观点",
+      "安全"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "理解 Claude Code 的商业价值（IDC 研究）",
+     "source": "Claude 官方博客",
+     "published": "2026-12-03",
+     "readMinutes": 5,
+     "summary": "Anthropic 赞助 IDC 访谈了金融、制造、医疗、专业服务 4 家美国企业的工程负责人。报告称使用 Claude Code 的团队平均节省 46.7% 时间（约每位开发者每周 18.7 小时），折合每家公司每年约 4960 万美元的开发者工时价值（平均 1063 名开发者）。访谈在 2026 年一季度到二季度初，样本仅 4 家。原文英文。",
+     "takeaways": [
+      "节省比例是受访者自我报告，不是对照实验",
+      "企业把省下的时间用于积压需求、技术债和系统现代化",
+      "常规 SDLC（软件开发周期）工作交给 AI，产品方向、合规决策仍由人定"
+     ],
+     "why": "你日常用 Claude 写代码，这篇可以看企业怎么衡量 AI 编程的价值，对 FDE 和 AI 产品岗的‘讲价值’有参考；但是厂商赞助，数字要打折看。",
+     "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+     "tags": [
+      "报告",
+      "案例"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "MiniMax 发布开源权重多模态模型 M4",
+     "source": "MiniMax / AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "总参数 2.74T、激活 66B、1M 上下文，支持图像视频输入，权重即将开放；暂无独立测评。",
+     "url": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "MiniMax M4 上线 OpenRouter，支持视频输入",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "海外可通过 OpenRouter 调用，视觉编码器对最多八帧做跨帧注意力。",
+     "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+     "tags": [
+      "新模型"
+     ]
+    },
+    {
+     "title": "Black Forest Labs 发布 FLUX 3.1 Image",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "官方称 1MP 出图约 3 秒，第三方 Elo 排名升 14 位并超过 Nano Banana 2.1；厂商说法。",
+     "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "微软发布语音识别模型 MAI Transcribe 2.5",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "支持 65 种语言，每小时音频 0.10 美元，官方称一小时音频 6 秒转写完。",
+     "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 模型",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "总参数 15B、激活仅 2.5B，面向端侧智能体，国产开源。",
+     "url": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68",
+     "tags": [
+      "新模型"
+     ]
+    },
+    {
+     "title": "Google 发布 MedGemma 2 开源医疗模型",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "基于 Gemma 4，结合链式推理与函数调用，可作临床智能体骨干。",
+     "url": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8",
+     "tags": [
+      "新模型"
+     ]
+    },
+    {
+     "title": "Gemini API 支持对话中途更新系统指令和工具",
+     "source": "Google AI",
+     "published": "2026-12-03",
+     "summary": "通过 Interactions API 的 system_input 步骤修改规则，同时保持提示缓存不失效（预览）。",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "tags": [
+      "教程"
+     ]
+    },
+    {
+     "title": "Cognition 融资超 30 亿美元，估值 780 亿美元",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "Founders Fund 等领投，Devin 编码智能体企业落地加速。",
+     "url": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
+     "tags": [
+      "行业"
+     ]
+    },
+    {
+     "title": "Meta 用 AI 辅助密码分析，推进 AEGIS-128L 弱化版结果",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "可观测区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶。",
+     "url": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy",
+     "tags": [
+      "论文"
+     ]
+    },
+    {
+     "title": "国内首起 AI 服务提供者涉黄案二审宣判",
+     "source": "AIHOT 整理",
+     "published": "2026-12-03",
+     "summary": "AI 伴侣应用 Alien Chat 案，两被告分获刑四年、一年半，刑期不变。",
+     "url": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
+     "tags": [
+      "行业"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "仓储管理系统的角色之变：从记账到‘指挥’",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-01",
+     "readMinutes": 8,
+     "summary": "文章指出传统 WMS（仓库管理系统）按批次波次计划，早上 8 点排好的波次 8:15 就可能过时；自动化普及后，软件要实时决定‘哪个资源现在做什么’，从记录系统变成行动系统。WMS、WES（仓库执行系统）、设备自带控制软件的边界正在模糊，核心问题是哪一层能看到全部资源并有权调度。原文英文。",
+     "takeaways": [
+      "System of Record → System of Action 是理解 WMS/WES 演进的主线",
+      "多品牌设备（AS/RS、AMR 等）并存时，协调是最难的问题",
+      "选型不看缩写，看谁有全局视图和调度权"
+     ],
+     "why": "对物流工程专业，这是把课本里的 WMS 和北自、今天国际、极智嘉等公司做的调度软件连起来的好材料，面试和选考研方向都用得上。",
+     "url": "https://logisticsviewpoints.com/2026/12/01/the-changing-role-of-warehouse-management-systems/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "AI 代理运行供应链时，人该审查什么？",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-01",
+     "readMinutes": 7,
+     "summary": "文章认为让人检查智能体的每一步操作会重新制造瓶颈，合理的审查单位是‘有后果的业务决策及其证据’：受影响的客户承诺、库存、替代方案成本、是否符合政策，并保留可审计的输入、约束、方案记录。例子是延误货件的加急补货决策。原文英文。",
+     "takeaways": [
+      "审查对象是决策和证据，而不是每个工具调用",
+      "先定义什么是可接受结果，否则只降成本的智能体可能牺牲交期",
+      "需要的是新的审查架构，不只是更快的审批界面"
+     ],
+     "why": "想做 AI 产品经理或 FDE，物流是很好的落地场景；这篇给了一个可用于设计‘人在回路’流程的思路。",
+     "url": "https://logisticsviewpoints.com/2026/12/01/when-ai-agents-run-the-supply-chain-what-should-humans-review/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "加密时钟在走：AI 改变了供应链网络安全的经济账",
+     "source": "Logistics Viewpoints（ARC）",
+     "published": "2026-12-03",
+     "readMinutes": 6,
+     "summary": "ARC 的 Jim Frazer 以 NSA 12 月 2 日的后量子密码警告为引子：今天买的 1 亿美元自动化配送中心，其机器人、工业控制器和通信所依赖的密码保护可能在几年后失效，而设备本身还在正常运转。联邦联合评估称这些进展目前不构成迫在眉睫的威胁。原文英文，观点文。",
+     "takeaways": [
+      "自动化设备寿命长于密码算法寿命，采购要考虑可升级",
+      "信任根固化在硬件里的设备迁移最难",
+      "目前官方判断并非紧急威胁"
+     ],
+     "why": "把 AI 圈的大新闻落到仓储自动化的资产生命周期上，视角新；可作为课程论文或面试的‘自动化系统安全’话题。",
+     "url": "https://logisticsviewpoints.com/2026/12/03/the-encryption-clock-is-ticking-ai-just-changed-the-economics-of-supply-chain-cybersecurity/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "title": "Boston Dynamics：Stretch 机器人已自主卸载 5000 万箱",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-03",
+     "summary": "全球车队每周约卸 80 万箱，客户含 DHL、Gap、DSV 等；厂商数据。",
+     "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/",
+     "tags": [
+      "数据"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "Walmart 门店内 Symbotic 履约系统 2027 年上线",
+     "source": "Supply Chain Dive",
+     "published": "2026-12-01",
+     "summary": "沃尔玛店内 Symbotic 自动化履约系统计划 2027 年投入运行。",
+     "url": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/"
+    },
+    {
+     "title": "Olivaw 获种子轮，做跨品牌机器人与楼宇设施的调度平台",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-03",
+     "summary": "已支持 20 多家厂商机器人、24 家电梯厂商，客户为机场、医院等。",
+     "url": "https://roboticsandautomationnews.com/2026/12/03/olivaw-raises-seed-funding-to-coordinate-commercial-robot-fleets-and-building-infrastructure/107853/",
+     "tags": [
+      "案例"
+     ]
+    },
+    {
+     "title": "Cenotian 获 4800 万美元，为工业机器人项目提供融资",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-03",
+     "summary": "用 AI 核保加技术核验，解决自动化项目融资难；Plural 领投。",
+     "url": "https://roboticsandautomationnews.com/2026/12/03/cenotian-raises-48-million-to-finance-industrial-robotics-and-automation-projects/107994/"
+    },
+    {
+     "title": "美国仓库利用率降至 10 个月低点，价格仍高",
+     "source": "DC Velocity",
+     "published": "2026-12-01",
+     "summary": "WOW 指数 10 月为 42.4，仍在收缩区间；仓储价格涨 7.2 点。",
+     "url": "https://www.dcvelocity.com/logistics/warehousing/warehouse-utilization-drops-to-10-month-low-but-prices-stay-high",
+     "tags": [
+      "数据"
+     ]
+    },
+    {
+     "title": "感恩节至网络星期一美国 2.197 亿人购物，创纪录",
+     "source": "MH&L",
+     "published": "2026-12-03",
+     "summary": "NRF 调查：线上 1.32 亿人，高于去年 2.029 亿的总记录。",
+     "url": "https://www.mhlnews.com/global-supply-chain/news/55422468/219-million-consumer-shopped-over-thanksgiving-weekend",
+     "tags": [
+      "数据"
+     ]
+    },
+    {
+     "title": "Plus One Robotics 谈旺季机器人帮得上什么",
+     "source": "Supply Chain 24/7",
+     "published": "2026-12-01",
+     "summary": "调查称 58% 消费者遇延误 4 天内也会弃用零售商；厂商观点。",
+     "url": "https://www.supplychain247.com/article/warehouse-robots-workers-holiday-shipping-rush",
+     "vendorClaim": true
+    },
+    {
+     "title": "KNAPP 高管：自动化加机器人与 AI 是下一步",
+     "source": "DC Velocity",
+     "published": "2026-12-02",
+     "summary": "KNAPP 北美在波士顿设机器人与 AI 中心，视频访谈。",
+     "url": "https://www.dcvelocity.com/video/dcv-tv-1-news/supply-chain-short-takes/complexity-is-not-going-away-how-automation-can-help-create-certainty-insights-from-a-knapp-north-america-executive"
+    },
+    {
+     "title": "TGW、E80 为 Stergiou 建深冻自动化方案",
+     "source": "DC Velocity",
+     "published": "2026-12-02",
+     "summary": "每日支持最多 600 托盘，为冷链连续性设计。",
+     "url": "https://www.dcvelocity.com/video/dcv-tv-4-viewer-contributed/integrated-intralogistics-for-cold-chain-growth"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "抓取失败：Epoch AI（HTTP 403）、Import AI（403）、Symbotic IR（403）、Interact Analysis（fetch failed）、Locus Robotics（410）、国家统计局（超时）。",
+  "北京时间周五，范围按 24 小时；仓储方向当日原创深度文章少，精读用了 12 月 1 日的两篇，速览里有几条 12-01/02 的内容。",
+  "MiniMax M4 等 AIHOT 条目只读到摘要，未读原文，放速览；Supply Chain Dive 条目无正文，仅依标题。",
+  "未发现 36氪快讯里的相关条目。"
+ ]
+}
