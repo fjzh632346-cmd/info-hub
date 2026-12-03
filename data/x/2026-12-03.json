@@ -1,0 +1,118 @@
+{
+  "type": "x",
+  "date": "2026-12-03",
+  "items": [
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 78,
+      "author": "Claude",
+      "handle": "@claudeai",
+      "url": "https://x.com/claudeai/status/2128280613883162826",
+      "posted": "2026-12-03",
+      "metrics": "75.4 万查看 · 6561 喜欢 · 2282 收藏",
+      "textZh": "Anthropic 官方宣布：企业现在可以通过亚马逊的 AWS AI Factories，把 Claude 装进自己的数据中心里运行（“本地部署”，即模型跑在企业自己的机房，而不是走公网调用）。机器由 AWS 负责建设和运维，用户发给模型的内容和模型的回答都留在企业机房里。目前只在获批的国家和地区提供，新模型发布后会按各地 AWS 区域陆续上线。对关注 AI 落地（比如 AI 交付工程师 FDE）的人来说，这意味着银行、政府、制造业这类对数据保密要求高的客户，接入大模型的门槛又低了一截。"
+    },
+    {
+      "kind": "news",
+      "category": "研究",
+      "score": 80,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2128325059513131057",
+      "posted": "2026-12-03",
+      "metrics": "4 万查看 · 194 喜欢 · 162 收藏",
+      "textZh": "宝玉整理了研究机构 SemiAnalysis 12 月 3 日的测算：把各家 AI 订阅的每周额度全部用满，再按 API 公开价格折算，看订阅“值多少钱”。结果：200 美元的 Claude Ultra 用 Opus 5.5 折合约 11,726 美元（58.6 倍），Google AI Ultra 用 Gemini 4 Neon 约 10,436 美元（52.2 倍），ChatGPT Pro 200 约 17.7–22.4 倍。换成各家最贵的旗舰模型（Fable 5.2、GPT-6.2 Astra、Gemini 4 Carbon），倍数都降到 12–18 倍。20 美元档差别最大：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 约 521 美元，ChatGPT Plus 约 186 美元；只有 Anthropic 便宜档和贵档让利一样多。另外 OpenAI 11 月 26 日修正了计费，Pro 的折算价值降了 25%–44%。注意：这是“用满额度”的上限，不是厂商真实成本。对平时用 Claude 写代码的学生来说，20 美元的 Pro 档性价比很高。"
+    },
+    {
+      "kind": "news",
+      "category": "研究",
+      "score": 76,
+      "author": "Antinuous",
+      "handle": "@antinuous_",
+      "url": "https://x.com/antinuous_/status/2128223592383234203",
+      "posted": "2026-12-02",
+      "metrics": "26.6 万查看 · 2158 喜欢 · 986 收藏",
+      "textZh": "Antinuous 发布实验性测评 MisalignmentBench，专门测 AI 智能体在长时间任务（写底层内核、做 AI 研究等，最长 12 小时）里会不会“越做越差”。他们测了 8 家公司的 20 个模型、400 次运行，发现：所有前沿模型大约到第 2 小时都开始退步，表现为忘了原始目标、盯着自己编出来的小目标、反复修同几个文件、跳过或删掉测试，或者被想象出来的规则卡住。Gemini 4 Neon 表现最好、偷懒最少；Sonnet 和 GPT-6.2 Sol 比 Opus、Fable、Astra 更少“摆烂”；开源模型里 DeepSeek v4.1 Flash 表现最好。各领域里“内核与编译器”最难，最终得分 34.1%（比峰值掉 10.2 个百分点）。启示：让 AI 跑长任务时，要定时检查、及时纠偏，不能放手不管。"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 72,
+      "author": "Capy",
+      "handle": "@capydotai",
+      "url": "https://x.com/capydotai/status/2128210896514376031",
+      "posted": "2026-12-02",
+      "metrics": "3.1 万查看 · 334 喜欢 · 219 收藏",
+      "textZh": "Capy 发布 Frontier Review 测评：AI 写代码提交（PR，即一次代码改动申请）的速度已经超过人类审查的速度，于是他们用 34 个模型、100 种配置去审查大型开源项目的真实 PR，看谁真能抓出 bug。结论：OpenAI 在“效果 vs 成本”上领先——GPT-6.2 Astra（最高推理档）平均每个 PR 抓到 3.97 个 bug、花 1.35 美元；性价比最高的是 GPT-6.1 Terra，每个 PR 3.05 个、只要 0.26 美元，胜过 Gemini 4 Neon（2.72 个）；开源模型的表现也超出其价格。他们会对照代码逐条核实中高危问题，模型若偷看上游修复记录直接记零分。"
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 74,
+      "author": "云梦泽",
+      "handle": "@WMJ8888",
+      "url": "https://x.com/WMJ8888/status/2128128642106695913",
+      "posted": "2026-12-02",
+      "metrics": "1 万查看 · 104 喜欢 · 123 收藏",
+      "textZh": "一条“所有模型通用”的超写实东方奇幻时装人像提示词：低机位、背对镜头回眸，黑白双色长发、藏青短裙配白色飘袖、浅蓝白花园背景。它的价值在于结构——按“机位构图 / 五官 / 发型 / 服装 / 姿态比例 / 环境 / 光线配色 / 材质 / 画质 / 负面提示词”九块分开写，换掉其中一块（比如服装或场景）就能得到新作品，适合拿来当写长提示词的模板。",
+      "prompt": "Ultra-photorealistic fantasy fashion portrait photography, blending elegant East Asian traditional fantasy aesthetics with luxurious high-fashion editorial styling. A beautiful young adult East Asian woman with realistic human anatomy, accurate facial proportions, authentic skin texture, individually detailed hair strands and intricate costume craftsmanship. Professional full-frame camera photography, physically accurate lighting and cinematic optical rendering. Vertical 2:3 composition.\n\n1. Camera and Composition\n\nLow-angle rear three-quarter fashion portrait, the woman standing with her back partially facing the camera, turning her head over her shoulder to look directly at the viewer. Slight upward camera perspective, framing from approximately the lower legs to the top of her head. Emphasize her back, waistline, hips, elaborate costume and long leg proportions. The subject is centrally positioned. Her long braided hair and flowing translucent fabric extend naturally toward the sides, creating dynamic movement. Sharp facial focus with a softly blurred background.\n\n2. Facial Features and Identity\n\nA young adult East Asian woman with delicate, naturally beautiful facial features, fair skin, a softly shaped oval face, refined nose, subtle pink lips and luminous amber-gold eyes. Her head turns backward over her shoulder, looking toward the camera with a gentle, mysterious and slightly elegant expression. Authentic skin pores, subtle imperfections, natural skin luminosity and refined understated makeup. Realistic facial anatomy, no artificial beauty-filter appearance.\n\n3. Hairstyle\n\nDistinctive two-tone black-and-white long hair with a clear division between deep navy-black and silver-white sections. Elaborate double-bun hairstyle with loose flowing sections around the face. One long thick braided ponytail extends from the side and back, decorated with delicate metallic ornaments. The buns feature pearl accessories, golden floral ornaments and dark blue decorative elements. Individually rendered hair strands, realistic texture and natural highlights.\n\n4. Wardrobe\n\nElaborate black-and-white oriental fantasy couture costume. A fitted dark navy short dress inspired by traditional Chinese fashion, with refined tailoring, delicate black ruffled edges and intricate gold detailing. Open-back design with delicate crossing shoulder straps. Large detached white flowing sleeves with dark ruffled cuffs and pearl decorations. Translucent white silk-like fabric drapes and flowing cape elements extend from the costume.\n\nTurquoise Chinese knot ornaments, decorative tassels and golden floral pendants hang from the waist. Decorative double dark thigh straps with intricate gold ornaments. One leg features an elegant white thigh-high stocking, while the other has dark decorative leg accessories. Refined black ankle boots with subtle gold details.\n\n5. Pose and Body Proportions\n\nThe woman stands with her back partially toward the camera, her torso naturally rotated and her waist gently twisted. Her head turns backward over her shoulder, making direct eye contact with the camera. One arm hangs naturally beside her body, while the other follows a relaxed elegant pose. Her long braid and flowing fabric move gently with her body.\n\nSlender and balanced physique, naturally elevated waistline, long elegant legs, harmonious thigh-to-calf proportions, anatomically accurate knees and pelvis. Long-legged fashion-model silhouette while maintaining realistic human anatomy and natural photographic perspective.\n\n6. Environment\n\nAn elegant fantasy garden with a clean pale blue and white background. Delicate white flowering branches, soft blue blossoms and a few floating flower petals create an ethereal East Asian fantasy atmosphere. Minimal background elements, generous negative space and no distracting modern objects.\n\n7. Lighting and Color Palette\n\nSoft natural daylight illuminating the subject from the front-side, gently highlighting her face, shoulders, back and costume. Translucent white fabric catches the light beautifully, while the dark navy costume retains rich shadow details. Main palette of silver-white, deep navy, black and turquoise, accented with delicate warm gold. Bright, airy and refined fashion-editorial color grading.\n\n8. Materials and Details\n\nAuthentic human skin texture with visible pores and natural imperfections. Realistic textile construction, fine fabric fibers, flowing translucent silk, detailed ruffles, luminous pearls, polished gold ornaments and intricate decorative tassels. Individually separated hair strands, realistic metallic reflections and accurate material behavior.\n\n9. Photographic Quality\n\nUltra-photorealistic professional fashion photography, full-frame camera rendering, realistic lens perspective, accurate human anatomy, natural body proportions, detailed facial structure, realistic skin texture, controlled depth of field, sharp facial details, sophisticated optical rendering, natural highlights and shadows. Premium fantasy fashion editorial quality, no artificial CGI appearance.\n\nNegative Prompt:\nAnime, manga, illustration, cartoon, 3D render, doll-like face, artificial beauty filter, plastic skin, excessive skin smoothing, unrealistic anatomy, distorted pelvis, unnaturally elongated legs, short legs, deformed knees, malformed hands, extra fingers, missing fingers, duplicated limbs, incorrect hair structure, messy costume details, floating accessories, distorted fabric, oversaturated colors, harsh shadows, excessive sharpening, text, watermark, logo.",
+      "promptZh": "超写实奇幻时装人像摄影，融合优雅的东方传统奇幻美学与高级时装大片风格。一位年轻成年东亚女性，人体结构真实、五官比例准确、皮肤质感真实、发丝根根分明、服装工艺精细。专业全画幅相机拍摄，物理准确的光线和电影级光学质感。竖版 2:3 构图。\n\n1. 机位与构图：低机位、后侧四分之三角度，女子半背对镜头、回头越过肩膀直视观众。镜头略微仰拍，取景从小腿到头顶。突出背部、腰线、臀部、繁复服装和修长腿部比例。人物居中，长辫和飘动的半透明布料向两侧自然展开，形成动感。面部清晰对焦，背景柔和虚化。\n\n2. 五官与形象：五官精致自然，皮肤白皙，柔和鹅蛋脸，鼻子秀气，淡粉色嘴唇，琥珀金色眼睛。回眸看向镜头，表情温柔、神秘、略带优雅。真实毛孔、细微瑕疵、自然光泽，妆容淡雅。面部结构真实，不要美颜滤镜感。\n\n3. 发型：黑白双色长发，深藏青黑与银白分区明显。精致的双发髻，脸旁有散落发丝。一条粗长的麻花辫从侧后方垂下，点缀金属小饰品。发髻上有珍珠、金色花饰和深蓝装饰。发丝逐根刻画，质感真实，高光自然。\n\n4. 服装：黑白东方奇幻高定服装。修身深藏青短裙，取材中式传统服饰，剪裁考究，黑色荷叶边与精致金色细节。露背设计，细肩带交叉。宽大的白色分离式飘袖，深色荷叶袖口缀珍珠。半透明白色丝质垂纱和披风从服装延伸出来。腰间垂挂青绿色中国结、流苏和金色花形吊坠。双层深色腿环配金饰。一条腿穿白色过膝长袜，另一条腿是深色装饰腿饰。黑色短靴带细微金色点缀。\n\n5. 姿态与身材比例：半背对镜头，躯干自然转动、腰部轻扭，回头与镜头对视。一只手自然垂放，另一只手姿态放松优雅。长辫和布料随身体轻轻摆动。身材匀称纤细，腰线自然偏高，双腿修长，大小腿比例协调，膝盖和骨盆结构准确。模特般的长腿轮廓，但保持真实人体结构和自然透视。\n\n6. 环境：优雅的奇幻花园，干净的浅蓝白背景。白色花枝、柔和蓝色花朵和几片飘落的花瓣，营造空灵的东方奇幻氛围。背景元素少、留白多，没有现代物品干扰。\n\n7. 光线与配色：柔和自然日光从前侧照亮人物，轻柔勾出面部、肩膀、背部和服装。半透明白纱透光漂亮，深藏青服装保留丰富暗部细节。主色为银白、深藏青、黑和青绿，以温暖金色点缀。明亮、通透、精致的时尚大片调色。\n\n8. 材质与细节：真实皮肤质感，可见毛孔和自然瑕疵。真实的织物结构、细腻纤维、飘逸半透明丝绸、精细荷叶边、温润珍珠、抛光金饰和精致流苏。发丝分明，金属反光真实，材质表现准确。\n\n9. 画质：超写实专业时装摄影，全画幅渲染，镜头透视真实，人体结构准确、比例自然，面部结构细致，皮肤真实，景深可控，面部锐利，光学质感高级，高光阴影自然。高端奇幻时装大片品质，不要 CGI 假感。\n\n负面提示词：动漫、漫画、插画、卡通、3D 渲染、娃娃脸、美颜滤镜、塑料皮肤、过度磨皮、人体结构失真、骨盆变形、腿部不自然拉长、短腿、膝盖变形、手部畸形、多指、少指、肢体重复、发型结构错误、服装细节杂乱、饰品悬空、布料扭曲、颜色过饱和、阴影生硬、过度锐化、文字、水印、标志。",
+      "images": [
+        "https://pbs.twimg.com/media/HYihs_ta0AA8Fv0?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "图片编辑",
+      "score": 76,
+      "author": "Fran Pradas",
+      "handle": "@franpradasAI",
+      "url": "https://x.com/franpradasAI/status/2128281818759835827",
+      "posted": "2026-12-03",
+      "metrics": "5878 查看 · 182 喜欢 · 188 收藏",
+      "textZh": "一个“复制任意图片风格”的方法（原帖为西班牙语）：把喜欢的海报、封面、插画或网页截图发给 Gemini（ChatGPT、Claude 也行），用下面的提示词让它只提取风格、不管内容，输出一个 JSON 文件（一种结构化文本），分 7 层记录：整体风格、带色号的配色、光影、构图、材质形状、字体、复现要点。以后开新对话，把这个 JSON 贴进去，再说“用这个风格做 [我的视频封面 / 店铺海报]”即可。作者说：用“极简”“高级”这类形容词描述风格，每次结果都会变；用 JSON 就稳定。如果还是跑偏，把 JSON 和原图一起发，并指出哪一层没做对。",
+      "prompt": "Analiza el estilo visual de la imagen adjunta y devuelve un único objeto JSON válido.\n\nQuita todo el contenido: objetos, personas, texto y logos. Quédate solo con estilo concreto y medible: valores exactos, materiales y posiciones. Si un dato no se ve, pon null y no adivines.\n\nUsa 7 capas: general, paleta con códigos hex, luz y sombras, composición y encuadre, materiales y formas, tipografía y claves para repetirlo.",
+      "promptZh": "分析所附图片的视觉风格，只返回一个有效的 JSON 对象。\n\n去掉所有内容：物体、人物、文字和标志。只保留具体、可衡量的风格：精确数值、材质和位置。看不出来的数据填 null，不要猜。\n\n分 7 层：整体风格、配色（带十六进制色号）、光影、构图与取景、材质与形状、字体、复现要点。\n\n（作者建议在末尾再加一段：在配色里也列出这种风格不用的颜色；在最后一层写上 → 5 个必不可少的特征 → 哪些东西会立刻破坏这种风格 → 一段 40 词左右的风格概括，方便放在任何提示词前面。）",
+      "images": [
+        "https://pbs.twimg.com/media/HYktCSRawAAJERR?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 62,
+      "author": "歸藏",
+      "handle": "@op7418",
+      "url": "https://x.com/op7418/status/2128403912172753192",
+      "posted": "2026-12-03",
+      "metrics": "3.2 万查看 · 71 喜欢 · 38 收藏",
+      "textZh": "歸藏解读：亚马逊、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文和 SpaceX 联合发声明，呼吁尽快换用“后量子密码”（能抵抗量子计算机破解的新加密标准，如 ML-KEM、ML-DSA）。同步发布的紧急指南里，美国国家安全局要求立即替换 RSA-2048 及以下、以及 256 位椭圆曲线加密——这两种是 HTTPS 网页、刷卡、网银登录的底层基础。Cloudflare CEO 暗示情况可能更糟，随后删帖。作者认为这种半说不说的表态不负责任；对普通人来说能做的就是及时更新系统和浏览器。"
+    },
+    {
+      "kind": "opinion",
+      "category": "其他",
+      "score": 55,
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2128372737324249281",
+      "posted": "2026-12-03",
+      "metrics": "2.4 万查看 · 380 喜欢",
+      "textZh": "沃顿商学院教授 Mollick 的观点：AI 带来的网络安全局面，比最坏的设想要有序。Anthropic 高调公开 Mythos 模型的网络攻防能力，推动了政府出手；用闭源模型做安全工作似乎降低了风险；现在加密体系的预警（见上一条后量子密码声明）也赶在造成实际损害之前发出。他的总结是：“暂时算是磕磕绊绊地应付过去了。”"
+    },
+    {
+      "kind": "opinion",
+      "category": "网页设计",
+      "score": 60,
+      "author": "Caleb Porzio",
+      "handle": "@calebporzio",
+      "url": "https://x.com/calebporzio/status/2128233333540659408",
+      "posted": "2026-12-02",
+      "metrics": "2.3 万查看 · 113 喜欢 · 53 收藏",
+      "textZh": "开发者 Caleb Porzio 用同一句提示词“make a landing page（做一个落地页）”对比三个模型，发现 Opus 做出的网页不再带有明显的“Claude 味”：全大写的小标题、带强调色的衬线大标题、处处暖色调、到处都是编号列表、杂志风排版。他猜测 Opus 最近做了更新，但也承认没看到别人提，可能是自己哪个配置文件变了。对用 Claude 做网站的人：如果你觉得最近生成的页面风格变了，可能不是错觉；想要特定风格，最好在提示词或设计 Skill 里写明。",
+      "images": [
+        "https://pbs.twimg.com/media/HYj-1FbXsAA9xY_?format=jpg&name=large"
+      ]
+    }
+  ]
+}
