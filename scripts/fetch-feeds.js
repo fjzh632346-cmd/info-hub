@@ -124,7 +124,29 @@ async function pool(list, n, fn) {
 const PAGES = [
   { group: 'ai', source: 'Claude 官方博客', list: 'https://claude.com/resources/articles', base: 'https://claude.com', re: /\/resources\/articles\/([a-z0-9][a-z0-9-]+)/g },
   { group: 'ai', source: 'Anthropic 新闻', list: 'https://www.anthropic.com/news', base: 'https://www.anthropic.com', re: /\/news\/([a-z0-9][a-z0-9-]+)/g, prefix: '/news/' },
+  // 官方更新日志（2026-12 上线）：Claude、Claude Code、API 等所有产品的更新按日期列在一页，没有 RSS。
+  // 列表页本身就有日期、标题、摘要和标签，不用再逐篇打开。
+  { group: 'ai', source: 'Claude 更新日志', list: 'https://claude.com/changelog', base: 'https://claude.com', custom: scrapeChangelog },
 ];
+async function scrapeChangelog(cfg, since) {
+  const raw = await get(cfg.list, 25000);
+  const posts = raw.match(/<article[\s\S]*?<\/article>/gi) || [];
+  const all = posts.map(b => {
+    const date = text((b.match(/postDate[^>]*>([^<]+)</) || [])[1]);
+    const a = b.match(/<h2[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+    if (!a || !date) return null;
+    const t = Date.parse(date + ' 00:00 UTC');   // 页面只给日期，按当天 0 点（UTC）算
+    const tags = [...b.matchAll(/__tag[^"]*"[^>]*>([^<]+)</g)].map(m => text(m[1])).filter(x => !/^\+\d+$/.test(x));
+    const summary = text((b.match(/summary[^"]*">([\s\S]*?)<\/div>/) || [])[1]);
+    return {
+      title: text(a[2]),
+      url: a[1].startsWith('http') ? a[1] : cfg.base + a[1],
+      published: isNaN(t) ? '' : new Date(t).toISOString(),
+      description: (summary + (tags.length ? '（标签：' + tags.join('、') + '）' : '')).slice(0, 600),
+    };
+  }).filter(x => x && x.title && x.published);
+  return { all, recent: all.filter(x => Date.parse(x.published) >= since) };
+}
 function meta(html, re) { const m = html.match(re); return m ? decode(m[1]).trim() : ''; }
 async function scrapePage(cfg, since) {
   const raw = await get(cfg.list, 25000);
@@ -188,7 +210,7 @@ async function fetchAihot() {
   });
   await pool(PAGES, 2, async cfg => {
     try {
-      const { all, recent } = await scrapePage(cfg, since);
+      const { all, recent } = await (cfg.custom || scrapePage)(cfg, since);
       if (!all.length) throw new Error('列表页里没找到带日期的文章，页面结构可能变了');
       recent.forEach(x => items.push(Object.assign({ group: cfg.group, source: cfg.source }, x)));
       status.push({ source: cfg.source, feed: cfg.list, ok: true, total: all.length, recent: recent.length });

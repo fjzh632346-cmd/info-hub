@@ -9,7 +9,7 @@
 
 ## 第二步：读材料
 1. 用 `TZ=Asia/Shanghai date` 获取北京时间，范围 = 过去 24 小时（周一放宽到 72 小时）。
-2. feeds/latest.json：每天 06:20 和 18:20 自动抓好的 30 多个信源（AI 一手、研究者、中文精选、仓储物流一手和行业媒体），每条有 group（ai 或 wh）、source、title、url、published（UTC）、description、excerpt（原文正文前约 2500 字）。用 python 或 node 读，按 group 和时间筛。
+2. feeds/latest.json：每天 06:20 和 18:20 自动抓好的 30 多个信源（AI 一手、研究者、中文精选、仓储物流一手和行业媒体），每条有 group（ai 或 wh）、source、title、url、published（UTC）、description、excerpt（原文正文前约 2500 字）。用 python 或 node 读，按 group 和时间筛。其中 source 为「Claude 更新日志」的条目来自 claude.com/changelog（Claude、Claude Code、API 的官方更新），只有日期没有具体时间；挑和读者相关的（新功能、模型上下线、价格和额度变化）写进 AI 部分。
 3. feeds/aihot.json：AIHOT（aihot.news）的精选接口结果（endpoints.latest24h、daily 等，data 是 markdown，每条有标题、来源、摘要、推荐理由、"原文："链接）。它是别人已经精选过一遍的 AI 资讯，用来：①补漏，②判断哪些事情在圈内真正重要。有原文链接的优先读原文；只有 AIHOT 摘要、打不开原文的，只能放进速览，source 写"AIHOT 整理"，url 用 AIHOT 的链接。
 4. excerpt 就是原文正文，可以作为"读过原文"的依据。想读全文用 WebFetch 打开 url；失败就直接用 excerpt。excerpt 为空且打不开原文的条目，不能当精读。
 5. 再用 WebSearch 搜一两次当天的 AI 大新闻，确认没有漏掉重大新模型；搜到的链接可以用 WebFetch 打开核实。
