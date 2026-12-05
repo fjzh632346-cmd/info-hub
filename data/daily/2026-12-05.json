@@ -1,0 +1,215 @@
+{
+ "type": "daily",
+ "date": "2026-12-05",
+ "headline": "MiniMax M4 与 Qwen4 小模型同日亮相；仓储侧值得看 DHL 与 GXO 的“自适应仓库”两种路线。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "Ode 内幕：Anthropic 参投的 15 亿美元 AI 服务公司怎么接项目、控团队、定价",
+     "source": "Latent Space",
+     "published": "2026-12-04",
+     "readMinutes": 40,
+     "summary": "Latent Space 访谈 Ode 的 CTO Eddie Siegel 和工程师 Hugh Wimberly。Ode 由 Fractional AI 团队创办，7 月获 Anthropic、Blackstone 等共 15 亿美元投资，押注“代码变便宜后，服务业会被重做”。访谈谈到如何选项目、保持小团队、按成效定价为什么在实践中很麻烦，以及什么样的工程师适合 forward deployed（前线交付）工作。原文英文。",
+     "takeaways": [
+      "Ode 不做平台，认为“模型本身就是平台”，靠小团队直接交付结果",
+      "按成效收费在实践中很复杂；按小时计费的服务公司处境困难",
+      "前线交付（FDE）岗位看重的工程师特质，是访谈的一个专门话题"
+     ],
+     "why": "你关注 AI 交付工程师（FDE）和 AI 产品经理，这是少见的一线讲清这类公司怎么运转、怎么选人的长访谈。原文英文，可先读文字稿开头再选段听。",
+     "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+     "tags": [
+      "案例",
+      "观点"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "Artificial Analysis 智能指数 v5 重构：60% 权重来自私有测试集",
+     "source": "Latent Space",
+     "published": "2026-12-04",
+     "readMinutes": 35,
+     "summary": "Artificial Analysis（常被工程师用来查新模型排名的榜单）两位联合创始人讲解 Intelligence Index v5 的重做。动机是各实验室开始针对公开测试题训练，所以 v5 中 60% 权重来自私有或不公开答案的评测，编码、科学、知识工作、通用能力各占四分之一。原文英文。",
+     "takeaways": [
+      "公开榜单可能被“刷题”，私有测试集是应对办法",
+      "v5 按编码、科学、知识工作、通用能力四项等权",
+      "能用 AA-Briefcase 这类任务观察智能体做完整工作（如做投委会 PPT）的表现"
+     ],
+     "why": "你选模型、看榜单时经常会用到这个指数，了解它怎么算、哪里可能失真，之后看“某模型登顶”类新闻会更有判断力。原文英文。",
+     "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+     "tags": [
+      "观点",
+      "数据"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "Ash：把 π0.5 机器人模型压缩到可在设备端运行",
+     "source": "Hugging Face（Multiverse Computing）",
+     "published": "2026-12-04",
+     "readMinutes": 10,
+     "summary": "机器人的“大脑”常用视觉-语言-动作模型（VLA，输入画面和指令、输出动作），但板载算力有限，上云又有延迟和断网风险。Multiverse 用自家 CompactifAI 压缩技术处理开源的 π0.5，得到小型 VLA Ash，分两个版本。原文英文，且是厂商自述，未见独立测评。",
+     "takeaways": [
+      "设备端运行 VLA 的难点：与控制、感知等程序抢算力和内存",
+      "压缩开源模型是绕开云端延迟的一条路线"
+     ],
+     "why": "仓储机器人走向“物理 AI”时，云端还是本地算是绕不开的问题，这篇可作入门例子，与你的机器人考研方向相关。原文英文。",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "MiniMax 发布 M4：2.74T 参数、百万上下文",
+     "source": "AIHOT 整理",
+     "summary": "总参数 2.74 万亿、激活 660 亿，官方称在国产芯片上训练推理；发布时闭源，AA 评测智能指数 47 分，追平 Kimi K3.1 Pro 且成本不到一半。",
+     "url": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "Qwen4-35B-A3B 开源：AA 称其为 150B 以下最智能",
+     "source": "AIHOT 整理",
+     "summary": "Apache 2.0、35B 总参数 3B 激活、1M 上下文，指数 25 分，API 价 $0.06/$0.36 每百万 token。",
+     "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+     "tags": [
+      "新模型"
+     ]
+    },
+    {
+     "title": "Claude Code 用工具搜索把多 MCP 定义开销削减 85% 以上",
+     "source": "AIHOT 整理",
+     "summary": "加 tool_search_tool_bm25 并对少用工具设 defer_loading，按文档五服务器 MCP 定义约占 55k token。",
+     "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+     "tags": [
+      "教程"
+     ]
+    },
+    {
+     "title": "WSJ：OpenAI 年化收入 500 亿美元，低于内部预测近 20%",
+     "source": "The Decoder（经 AIHOT）",
+     "summary": "主因 GPT-6.2 反响平淡，数字与两个月前基本持平。",
+     "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+    },
+    {
+     "title": "Copilot Fusion 登顶 AA 编码智能体指数",
+     "source": "AIHOT 整理",
+     "summary": "纳德拉称其 60 分居首，多模型编排，每任务成本最多低 67%，属厂商转述。",
+     "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+     "vendorClaim": true
+    },
+    {
+     "title": "腾讯混元开放 Hy4 数学模型权重",
+     "source": "AIHOT 整理",
+     "summary": "发布 HYM140 开放问题评测，Hy4 通过率 26.4%，并开源 HyProver。",
+     "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+     "tags": [
+      "新模型"
+     ]
+    },
+    {
+     "title": "Anthropic 推出 Claude 平台 Terraform provider（测试版）",
+     "source": "Claude 更新日志",
+     "summary": "可用代码管理 Claude Platform 资源。",
+     "url": "https://claude.com/changelog/manage-claude-platform-with-terraform"
+    },
+    {
+     "title": "Inference hooks 可检查 claude.ai 上传文件（测试版）",
+     "source": "Claude 更新日志",
+     "summary": "组织端点可在 Claude 存储前拒绝受限文件上传。",
+     "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "DHL Supply Chain 与 GXO：通往“自适应仓库”的两条路",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-04",
+     "readMinutes": 8,
+     "summary": "两家最大的合同物流公司 11 月相隔十天各发布了仓库未来规划，都说“自适应”，赌注不同。DHL 11 月 9 日的重点是把已有设备编排起来：全球部署超 9000 台机器人，累计 15 亿次机器人拣选，Stretch 卸箱机器人卸货超 1000 万箱，超 95% 仓库已有自动化。文章讨论下一笔钱该投机器还是投调度软件。原文英文。",
+     "takeaways": [
+      "DHL 路线偏“编排”：连接已有机器与软件",
+      "行业问题从“买多少机器”转向“谁来调度机器和人”",
+      "用 DHL 的具体部署数字可作规模参照"
+     ],
+     "why": "你瞄准仓储自动化就业，调度软件（WES/WCS 一类）比单机更像未来竞争点，对比两家思路能帮你理解岗位方向。原文英文。",
+     "url": "https://logisticsviewpoints.com/2026/12/04/dhl-supply-chain-and-gxo-two-paths-to-the-adaptive-warehouse/",
+     "tags": [
+      "观点",
+      "案例"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "Vecna Robotics COO 访谈：移动机器人将成为工业基础设施",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-04",
+     "readMinutes": 8,
+     "summary": "访谈从汽车业切入：据路透报道，通用汽车计划到 2028 年把北美工厂的机器人和自动化使用提高 20%，AMR（自主移动机器人）是其中一部分，并可能把供应商的自动化能力纳入授标考量。Vecna 是美国厂内物料搬运自动化公司。原文英文，为访谈性质。",
+     "takeaways": [
+      "厂内物料搬运自动化被视为尚有大量空间",
+      "大客户对供应商自动化水平的要求可能传导到整条供应链"
+     ],
+     "why": "厂内物流（线边配送）是物流工程专业的对口场景，可了解 AMR 厂商怎么看需求。原文英文。",
+     "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-vecna-robotics-coo-mobile-robots-will-become-part-of-industrial-infrastructure/108050/",
+     "tags": [
+      "案例"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "机器人干更多仓库活后，谁来发现隐患？AI 摄像头问答",
+     "source": "Supply Chain 24/7",
+     "published": "2026-12-04",
+     "readMinutes": 6,
+     "summary": "Hanwha Vision 的物流安防专家称，乔治梅森大学研究显示机器人可减少严重工伤，但可能增加轻伤；AMR/AGV 与人共用空间，传感器故障或人为失误都会引发事故；大量大功率充电系统增加火灾风险。文章还讲 AI 摄像头能识别什么、报警后管理者怎么处理。原文英文，作者为安防厂商人员。",
+     "takeaways": [
+      "自动化改变的是伤害类型，不是简单消除",
+      "人机混行与充电区是两个主要风险点"
+     ],
+     "why": "安全设计是仓储自动化项目落地的实际问题，做毕设或面试时可作为案例补充。原文英文。",
+     "url": "https://www.supplychain247.com/article/warehouse-automation-safety-ai-cameras",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "Omron 推出新一代 LD-150、LD-300 AMR",
+     "source": "Robotics & Automation News",
+     "summary": "载重最高 300kg，最窄通道 1 米，速度 2.1 米/秒，载重为上代最高 2.5 倍。",
+     "url": "https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/",
+     "vendorClaim": true
+    },
+    {
+     "title": "AMC Robotics CTO：云、本地与机器人之间如何分配算力",
+     "source": "Robotics & Automation News",
+     "summary": "访谈提到欧姆龙拟以 6.75 亿美元收购工控机公司 OnLogic。",
+     "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-amc-robotics-cto-getting-a-robot-to-work-out-of-the-box/108043/"
+    },
+    {
+     "title": "Boston Dynamics 访谈：用机器人承担高伤害风险工作",
+     "source": "Robotics & Automation News",
+     "summary": "波士顿动力访谈，标题聚焦最繁重、最易致伤的工作。",
+     "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-boston-dynamics-using-robots-to-tackle-the-hardest-most-injury-prone-work/108079/"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "抓取失败：Epoch AI、Import AI（HTTP 403）、Symbotic IR（403）、Interact Analysis、Locus Robotics（410）、国家统计局（超时）；36氪快讯 0 条。",
+  "MiniMax M4 未找到官方原文链接，仅有 AIHOT 摘要，放入速览。",
+  "精读为基于 excerpt 前约 2500 字的摘要，访谈类长文未读全；Ash 与 Omron 为厂商说法。未使用 WebSearch 复核。"
+ ]
+}
