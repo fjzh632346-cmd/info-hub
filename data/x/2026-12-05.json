@@ -1,0 +1,152 @@
+{
+  "type": "x",
+  "date": "2026-12-05",
+  "items": [
+    {
+      "kind": "opinion",
+      "category": "写作",
+      "score": 85,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2129078824780378514",
+      "posted": "2026-12-05",
+      "metrics": "3.4 万查看 · 392 喜欢 · 606 收藏",
+      "textZh": "宝玉翻译整理了 Anthropic 工程师 Felix Rieseberg（Claude 桌面版工程负责人，本科学德国文学）的文章《垃圾内容制造机也可以是绝佳的文字编辑》。核心观点：AI 写的文章容易“四平八稳、有 AI 味”，因为写作好坏没法让机器自动判分，只能靠人打分训练，而人更容易给熟悉、顺耳的句子高分。所以别把 AI 当作者，要当“思考陪练 + 编辑”。他的五步流程：① 先把零散想法口述给 AI，让它复述、找盲区、像挑剔读者一样反驳你，并逼你想清楚“写给谁、读完要他做什么”，此时不许它写正文；② 让 AI 按倒金字塔、讲故事、问题-解法等不同路数各出一个大纲，你挑一个；③ 初稿必须自己写，哪怕很烂；④ 新开一个对话窗口把初稿交给 AI，让它当第一次读的陌生读者，指出哪里看不懂、想跳过、比喻俗套，并标出“非常”“可能”这类虚词，拗口的句子只让它给几个改写备选；⑤ 多试几种写法。帖子末尾附了三段可直接用的中文提示词模板（理清思路、出结构方案、读者视角审稿）。对写论文、简历、考研复试材料都直接用得上。"
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 82,
+      "author": "硅基废话",
+      "handle": "@DDJCXX",
+      "url": "https://x.com/DDJCXX/status/2129002814806413569",
+      "posted": "2026-12-05",
+      "metrics": "1.9 万查看 · 267 喜欢 · 203 收藏",
+      "textZh": "抖音上很火的“宠物捧花照”：猫狗戴红围巾、抱着野花朝镜头蹦过来，像胶片抓拍。用法：上传一张自家宠物照片，贴上下面的提示词即可；作者提到有人在评论区找人代做，可以当成小副业。提示词写得很具体（低机位、傍晚侧光、胶片颗粒、动作定格瞬间），也是学习“写实摄影类”提示词怎么写的好例子。",
+      "prompt": "根据上传的一张宠物原照，生成一张 1:1 写实胶片照。保留它的脸型、眼睛、耳形、毛色、花纹和体型。让它抱着一束野花朝镜头蹦来。定格全身腾空的一瞬，两只前爪把花束抱在胸前偏画面右侧，后腿一伸一屈。白瓣黄芯的小雏菊里夹少量蓝色小花和绿枝，花束别遮脸。脖子围一条粗针织砖红围巾，两端朝画面右上角飘起。低机位迎面抓拍，背景是灰蓝天空和略微倾斜的深绿草坡。傍晚暖侧光照亮脸和毛发，眼睛清晰，围巾末端、花尖和草地带一点方向性拖影。加细胶片颗粒，保留真实毛发和自然的动物表情。保持宠物四肢结构，避免人手和多余的爪子。",
+      "promptZh": "原文即中文。需要先上传一张宠物照片。",
+      "images": [
+        "https://pbs.twimg.com/media/HYrdYAIbAAAGlhd?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYrdYpVbAAAwvyX?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 80,
+      "author": "南鸢 nuyoah",
+      "handle": "@nanyuan0412",
+      "url": "https://x.com/nanyuan0412/status/2128977391511077336",
+      "posted": "2026-12-05",
+      "metrics": "1.8 万查看 · 222 喜欢 · 372 收藏",
+      "textZh": "一篇长文：怎么用 Seedream 5.5（字节的生图模型）生成“普通但不撞脸”的真实人物。作者发现这个模型很听提示词，导致你写“清纯、精致、氛围感美女”这类套话时，出来的人都长一个样、磨皮很重。他的办法是按“年龄 + 职业 + 面部特征（要写不对称、皱纹、晒斑这类瑕疵）+ 发型 + 服装 + 2–4 个有意义的配饰 + 职业场景”写成一段自然中文，不加字段标签，也不堆“电影感、超清”这类画风词。文中给了 10 组实测提示词（公交司机、婚礼摄影师、戏曲演员、体育老师、高铁乘务员等），下面摘第一组。作者还建议把这套结构固化进 Agent，丢一个剧本就能批量生成角色，再做三视图拿去生成视频。",
+      "prompt": "34岁成年女性，中国城市公交车驾驶员，略宽的方圆脸，颧骨微高，眼角有细小的鱼尾纹，鼻梁不算挺拔，嘴唇偏薄，肤色有轻微日晒形成的深浅差异，黑色短卷发，发尾蓬松，额前夹杂几根自然的碎发，深蓝色公交制服衬衫，肩部带有简洁制服肩章，外搭深灰色针织开衫，黑色直筒长裤，黑色平底皮鞋，佩戴金属工牌、黑色电子腕表、红色保温杯挂绳，背景为中国城市公交车驾驶室，方向盘、线路提示牌和车窗外的城市街道清晰可见。",
+      "promptZh": "原文即中文。这是 10 组中的第 1 组，其余 9 组见原帖；可按同样结构把职业、脸部瑕疵、服装和场景换掉。",
+      "images": [
+        "https://pbs.twimg.com/media/HYuDUCcaIAADDlM?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYuBk46a8AAw4tX?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "视频",
+      "score": 74,
+      "author": "bobolv",
+      "handle": "@bobolv235824",
+      "url": "https://x.com/bobolv235824/status/2128840758128169195",
+      "posted": "2026-12-04",
+      "metrics": "1.6 万查看 · 134 喜欢 · 119 收藏",
+      "textZh": "作者用 Muse 生成了一段 10 秒竖屏“手机自拍”风格短视频，说效果几乎和真人拍的抖音视频分不出来（开头第 1 秒的硬切是故意的）。提示词放在作者的第一条回复里（https://x.com/bobolv235824/status/2128840873123393745），写得极细：先定画面规格和帧率，再分【机位与夜景】【人物外形与衣料】【按秒生成动作】【成片运动与节奏】四段，动作精确到每零点几秒做什么。值得学的是这种“按秒写分镜”的结构，可以照着改成自己的场景。提示词全文约四千字，这里只摘开头，完整版请点进回复复制。",
+      "prompt": "生成一段时长十秒、竖屏 9:16 的写实手机自拍视频，画面规格 720×1280，按每秒 28 帧呈现。一个留着蜂蜜金棕长发、穿白色斜领针织衫的成年女性坐在夜晚的露台餐桌边，望着镜头做一连串轻快的小动作。全片用镜像自拍的观看方向，下文左右均指观众看到的画面左右。开场是托腮的贴脸特写，约第 1.18 秒干脆切到棚下同一人物，随后在一段连续镜头里完成指镜头、抱臂、双食指摆动、双拳托脸四组动作。节奏从轻笑到活泼，再回到亲近的闭眼笑。\n\n【机位与夜景】\n开场的镜头与脸距离很近，头发顶端几乎挨着上边缘，下边缘截在胸口和前臂，画面左下方由斜上伸出的白色袖子填满，右侧由金棕色长发填满。……（全文很长，含【机位与夜景】【人物外形与衣料】【按秒生成动作】（0.00–10.00 秒逐段动作）【成片运动与节奏】四大段，完整原文见帖子下作者的第一条回复）",
+      "promptZh": "原文即中文（此处为节选，完整原文见作者第一条回复）。",
+      "video": "https://x.com/bobolv235824/status/2128840758128169195"
+    },
+    {
+      "kind": "prompt",
+      "category": "网页设计",
+      "score": 72,
+      "author": "jaimin",
+      "handle": "@jaimintf",
+      "url": "https://x.com/jaimintf/status/2128853457595683170",
+      "posted": "2026-12-04",
+      "metrics": "3.2 万查看 · 755 喜欢 · 884 收藏",
+      "textZh": "作者整理了 20 款设计口碑很好的 App 的 DESIGN.md（把一款产品的配色、字体、间距、组件风格写成一份给 AI 看的设计说明书），配合他们的 MCP 工具（appllama.io）和 GitHub 上的 Skill 仓库（Appllama/appllama-skills），让 Claude Code 等编程 Agent 读取参考 App 的全部界面，再把你自己的 App 按它的风格重做。下面是作者在回复里给的一句话提示词。注意：appllama 是作者自己的产品，可能有收费部分；就算不用他的工具，“先给 AI 一份参考 DESIGN.md 再让它改页面”这个思路也值得学。",
+      "prompt": "using appllama mcp & skills, read all screens of \"APP\" & redesign my existing app to match this reference 1:1.",
+      "promptZh": "用 appllama 的 MCP 和 Skill，读取“某 App”的所有界面，然后把我现有的 App 按这个参考 1:1 重新设计。（把 APP 换成你想参考的 App 名字）",
+      "images": [
+        "https://pbs.twimg.com/media/HYszhMibgAAwYel?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYszhLvasAECtge?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYszhMPasAAtTZE?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "视频",
+      "score": 70,
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2128906869754241122",
+      "posted": "2026-12-05",
+      "metrics": "8.6 万查看 · 1210 喜欢 · 885 收藏",
+      "textZh": "沃顿商学院教授 Mollick 只给 Claude Fable 5.2 一句话，让它“只用代码、不用生图工具”做一部讲人类从起源到宇宙终结的史诗短片，主题是熵，内容都要有学术论文出处。成片由 Fable 写文案、写代码出画面，并调用 ElevenLabs（语音合成服务）配旁白，他说自己只补了几句小指导。作者在回复里列出了 AI 引用的论文清单，也放了 YouTube 版本。可以看到“纯代码做视频”这条路（类似 Remotion/HyperFrames 的做法）已经能出完整作品。",
+      "prompt": "I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with entropy as a theme. Include feats of cosmic engineering, everything should draw from academic papers. Only use code, no image generators.",
+      "promptZh": "我想要一部史诗，带着人类穿越整个深时间：从我们的起源一直到宇宙的终结，以“熵”为主题。要包含宇宙尺度的工程壮举，所有内容都要取材于学术论文。只用代码，不要用图像生成器。",
+      "video": "https://x.com/emollick/status/2128906869754241122"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 70,
+      "author": "歸藏",
+      "handle": "@op7418",
+      "url": "https://x.com/op7418/status/2129073337582354760",
+      "posted": "2026-12-05",
+      "metrics": "1.9 万查看 · 53 喜欢",
+      "textZh": "抖音开放平台 12 月 3 日放出了官方命令行工具 douyin-open-cli（CLI 就是打一行字操作的工具，可以让 Claude Code 替你跑），前一天还有人写了长篇教程（@yangleiocx3 阿磊：让 AI 搜某话题近 7 天高赞视频、拉评论区找选题，实测一次授权要 24 项权限、只管 6 小时）。但歸藏说，12 月 4 日下午抖音就大幅砍了功能：47 个命令只剩 9 个，发布内容、看观看和互动历史、评论互动、AI 分身和自建 Agent 都没了，只保留用户与关注关系、自己作品的读写和解析，不能再分析别人的数据。想拿它做选题分析的，网上之前的教程大多已经不能用了。"
+    },
+    {
+      "kind": "news",
+      "category": "网页设计",
+      "score": 68,
+      "author": "Pietro Schirano",
+      "handle": "@skirano",
+      "url": "https://x.com/skirano/status/2128907172826288167",
+      "posted": "2026-12-05",
+      "metrics": "219 万查看 · 2.5 万喜欢 · 2.9 万收藏",
+      "textZh": "Pietro Schirano 的团队发布 Juice-1，称是第一个“设计品味模型”：专门训练成像设计师一样思考，会根据你的目标和所在行业来定设计方案。他们说在自家测试集上胜过 Opus、Fable、Astra、Gemini 4 等前沿模型（这是厂商自己的测评，没有第三方验证）。可以在 tryjuice.ai 的研究预览版和 API 里用，也能作为插件接进 Claude、ChatGPT 等编程 Agent 里，用来给 AI 做的网页“提审美”。"
+    },
+    {
+      "kind": "news",
+      "category": "研究",
+      "score": 65,
+      "author": "Maksym Andriushchenko",
+      "handle": "@maksym_andr",
+      "url": "https://x.com/maksym_andr/status/2128897445673234587",
+      "posted": "2026-12-05",
+      "metrics": "4 万查看 · 617 喜欢 · 311 收藏",
+      "textZh": "新测评 PreTrainBench：给 AI Agent 16 块 H100 显卡和 24 小时，模型大小、结构、数据全由它自己定，看它能不能从零“预训练”出一个基础模型，用 22 项语言、知识、数学、代码测试打分。结果：Gemini 4 Neon 最好（35.6%），GPT-6.2 Astra 紧随（34.7%）；Claude Fable 5.2 表现意外偏弱，只和 Haiku 5.5 一个水平；另外“困惑度”这类训练指标并不能很好预测最终得分。作者团队还做过 PostTrainBench、InferenceBench，目的是公开追踪“AI 能否自己改进自己”的进度。说明不同模型擅长的事差别很大，选模型要看具体任务。"
+    },
+    {
+      "kind": "news",
+      "category": "网页设计",
+      "score": 66,
+      "author": "Samantha Russo",
+      "handle": "@sammyrusso03",
+      "url": "https://x.com/sammyrusso03/status/2128872605180404081",
+      "posted": "2026-12-04",
+      "metrics": "4.9 万查看 · 701 喜欢 · 966 收藏",
+      "textZh": "一份“让 AI 做的网站不像 AI 做的”的 GitHub 清单（原帖是西班牙语）：Hallmark（去掉 AI 网站千篇一律的风格）、UI/UX Pro Max（配色、字体、视觉风格技能库）、Taste Skill（提升审美）、Scroll World（把落地页做成滚动式 3D 体验）、Jakub's Skills（打磨字体间距阴影和微交互）、Frontend Slides（用 HTML 做演示文稿，适合想做 PPT 的人）、Diagram Design（54 种图表）、Archify（把代码架构和业务流程画成可交互图）、AI Website Cloner（输入网址让 AI 复刻网站）、Google Stitch Skills（谷歌官方设计技能库）。这些大多是 Claude Code 能直接装的 Skill，帖子里有各自链接。"
+    },
+    {
+      "kind": "opinion",
+      "category": "其他",
+      "score": 60,
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2128965103479660630",
+      "posted": "2026-12-05",
+      "metrics": "14.2 万查看 · 1456 喜欢 · 1002 收藏",
+      "textZh": "OpenRouter（一个统一调用各家大模型的平台）CEO Alex Atallah 回应“现在大家都在做同一个东西”的说法：现在人人都在做“Agent 循环 + 通知 + 第三方连接器 + 上下文管理 + 记忆 + 沙箱 + 联网搜索 + 常驻 Agent”，但这些只是 AI 时代的“标配零件”，就像 2005 年每个网站都有数据库、用户表、注册登录页一样，真正的差异化在这些零件之上。对想做 AI 产品经理或 FDE 的人，这是理解“Agent 产品基本组成”的一个简洁框架。"
+    }
+  ]
+}
