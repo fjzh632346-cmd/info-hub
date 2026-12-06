@@ -1,0 +1,154 @@
+{
+  "type": "x",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "kind": "news",
+      "category": "研究",
+      "score": 88,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2129365734069329958",
+      "posted": "2026-12-06",
+      "metrics": "8.5 万查看 · 180 喜欢 · 151 收藏",
+      "textZh": "宝玉把这几天的“AI 找到加密算法弱点”事件按时间理了一遍。12 月 5 日 Anthropic 和 OpenAI 罕见地发了同一份联合声明：两家在测试未发布模型时，各自发现了保护今天互联网的部分加密算法（可以理解成用了几十年的“老锁”）在底层数学上有弱点。声明没说是哪种算法、用的什么方法，理由是防止被人拿去搞破坏；英国《金融时报》称 RSA-2048 没被攻破，有密码学工程师推测问题在“256 位椭圆曲线”（网站加密、SSH、比特币签名都用到它的同类），但官方没证实。前后经过：12 月 2 日 NSA 催各方换成“后量子加密”（为防量子计算机设计的新一代算法，原理不同，正好能避开这次的缺陷）；12 月 3 日比特币单日跌超 10%；12 月 5 日两家公司出面认领。两家把自己换锁的期限提前到 2027 年上半年，Cloudflare 也从 2029 年提前到 2027 年。和 11 月 30 日 Anthropic 那几篇“量子算法攻击新标准”的论文是两回事，那几篇被评估为跑不起来。普通人不用做什么，保持系统和浏览器自动更新即可；做网站和开发的要开始盘点 RSA/椭圆曲线的使用位置。帖子末尾附了两家声明、NSA、NIST 的原文链接。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 84,
+      "author": "TigerTide · AI",
+      "handle": "@TigerTide1024",
+      "url": "https://x.com/TigerTide1024/status/2129497553913934091",
+      "posted": "2026-12-06",
+      "metrics": "3.3 万查看 · 137 喜欢 · 115 收藏",
+      "textZh": "作者拆解了野村证券对深圳、上海 17 家中国机器人企业的实地调研，和仓储物流自动化直接相关。要点：① 工厂只认 1.5 年左右回本：智元工业轮式机器人卖 40 万，在消费电子产线三班倒能做到人工 90%–95% 的速度，1.5–2 年回本；仙工的无人叉车和轮式机械臂回本能压到 1–1.2 年。真正进厂干活的是“轮子底盘 + 夹爪”，不是双足人形。② 五指灵巧手寿命普遍不到半年，暂时进不了工厂；但触觉传感器是刚需，纯视觉抓取成功率约 20%，加触觉到约 90%。③ 零部件公司的“人形含量”很低：步科股份机器人收入 4.24 亿里 76% 是传统 AMR（自主移动机器人，就是仓库里自己跑的搬运车），人形只有约 5000 万。④ 训练数据很费料，先赚钱的是卖采集设备的（奥比中光、禾赛）。⑤ 商务部 63 号公告 12 月 29 日生效，管制的是 80kg 以上、高扭矩的足式/轮足底盘和关节，普通双足机器人不在整机管制范围。作者建议明年只看一个指标：同一家工厂有没有复购几百台。对关注北自、极智嘉、海康机器人这类公司的读者，是理解“工厂到底为什么买机器人”的好材料。"
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 86,
+      "author": "kold Coffee",
+      "handle": "@sipteaandcoffee",
+      "url": "https://x.com/sipteaandcoffee/status/2129245249939611938",
+      "posted": "2026-12-05",
+      "metrics": "6214 查看 · 235 喜欢 · 164 收藏",
+      "textZh": "作者分享的“把普通照片变成收藏级复古海报”提示词，用的是 Higgsfield 上的 GPT Image 2.6。上传一张照片即可：AI 先读懂照片的情绪，挑一个 3–7 个字母的英文单词（如 BLOOM、ECHO）用超大衬线字铺满画面，字母内部像窗户一样透出原照片，主体从字里“长”出来并逐渐变成铜版画线稿；左上角配两行小诗，右下角放原图缩略图并标注“FIG. 01 — ORIGINAL”，整体是象牙白纸 + 网点印刷的复古质感。帖子附 4 张效果图。提示词分 9 个模块（构思、字体、突破边界、配色、印刷质感等），结构清楚，也适合学习怎么写长提示词。",
+      "prompt": "Prompt — The World Within\nUsing the uploaded photograph, create an exceptionally artistic, conceptual vintage editorial poster in a vertical 3:4 aspect ratio. Combine realistic photography, oversized typography, delicate botanical-style illustrations, and sophisticated vintage color printing into one seamless visual composition.\n01 — Conceptual Interpretation\nCarefully analyze the uploaded photograph and identify its most distinctive subject, emotional atmosphere, visual symbolism, and environmental details.\nChoose one meaningful English word containing approximately 3–7 letters that captures the deeper essence of the photograph, rather than simply describing its subject.\nFor example: BLOOM, STILL, ESCAPE, WONDER, ROOTS, DRIFT, or ECHO.\n02 — Typography as a Photographic Portal\nPlace the selected word across the central area of the poster using enormous uppercase high-contrast Didone serif typography, occupying approximately 85–90% of the canvas width.\nInstead of filling the letters with solid colors, transform their interiors into photographic windows revealing the original environment.\nThe photograph must remain spatially continuous across the letters, as though the typography is a series of openings into another world.\nUse the negative spaces between the letters to create an elegant contrast against the warm ivory paper background.\n03 — Breaking the Boundaries\nAllow the photograph’s most recognizable subject to emerge naturally from inside the typography and extend beyond the letter boundaries into the surrounding negative space.\nCreate a gradual visual transformation across three artistic states:\nInside the letters: authentic, realistic photography with rich environmental details.\nCrossing the letter boundaries: realistic photographic textures combined with fine vintage halftone printing.\nBeyond the typography: delicate hand-drawn engraved illustrations, intricate ink contours, and subtle stippling.\nThe transformation must follow the subject’s natural anatomy, contours, structure, and direction. Never stretch, distort, duplicate, or unnaturally reposition the subject.\nFor example, a real flower may gradually transform into an antique botanical engraving, a bird’s feathers may become delicate ink illustrations, or an architectural structure may dissolve into precise architectural line drawings.\n04 — The Invisible World\nIntroduce subtle illustrated details inspired exclusively by the original photograph, revealing its hidden visual language.\nThese may include delicate botanical structures, feather patterns, water ripples, architectural contours, organic growth lines, or environmental textures.\nArrange these illustrations asymmetrically around the typography, allowing some details to disappear naturally into the surrounding paper.\nDo not introduce unrelated objects or decorative elements.\n05 — Poetic Micro-Typography\nIn the upper-left corner, place a short, original two-line English poem inspired by the emotional atmosphere of the photograph.\nUse a small vintage typewriter font with generous line spacing.\nExample:\nSome worlds are never seen,\nuntil we look beyond the surface.\nNear the bottom, add a discreet editorial annotation consisting of three meaningful words separated by small dots, reflecting the photograph’s conceptual qualities.\nExample: MEMORY · NATURE · TIME\nKeep all text minimal, accurate, and visually subordinate to the main composition.\n06 — Original Photograph Archive\nPlace a small thumbnail of the complete original photograph in the lower-right corner, approximately 14–16% of the canvas width.\nPreserve its original aspect ratio, colors, and composition without cropping.\nSurround it with a thin archival border and add a small monospaced label:\n“FIG. 01 — ORIGINAL”\nMake it resemble a carefully catalogued reference from an antique artist’s visual journal.\n07 — Intelligent Color Palette\nExtract three or four dominant colors directly from the original photograph.\nUse these colors for the photographic interiors, engraved illustrations, halftone dots, and editorial typography.\nMaintain a warm ivory paper background, approximately #F5EFE3.\nAvoid arbitrary colors, oversaturation, artificial neon effects, and modern digital gradients.\n08 — Authentic Vintage Printing\nReproduce the tactile appearance of a beautifully preserved vintage art publication.\nIncorporate:\nFine circular CMYK halftone dots.\nDelicate copperplate-style engravings.\nIntricate cross-hatching and stippling.\nSubtle ink misregistration.\nNatural ink absorption into uncoated paper.\nDense printing dots in shadows and sparse dots in highlights.\nPreserve the realistic photographic quality of the original subject while making the illustrated transformation visually convincing.\n09 — Overall Art Direction\nCombine the aesthetics of Swiss editorial design, antique scientific journals, vintage botanical publications, surrealist photographic typography, and contemporary museum exhibition posters.\nThe composition should feel intellectual, poetic, mysterious, minimal, and collectible.\nMaintain approximately 35–40% clean negative space. Establish a strong visual hierarchy and a seamless relationship between photography, typography, and illustration.\nNo rectangular collage boundaries, artificial cutout edges, unnecessary decorations, excessive text, watermarks, mockups, or multiple poster variations.\nOutput only one exceptionally refined, high-resolution finished poster in a vertical 3:4 aspect ratio.",
+      "promptZh": "提示词：「内在的世界」\n用上传的照片，生成一张极具艺术感的概念型复古杂志海报，竖版 3:4。把写实摄影、超大字体、精致的植物图谱式插画和考究的复古彩色印刷融为一体。\n01 构思：仔细分析照片，找出最有辨识度的主体、情绪氛围、视觉象征和环境细节。选一个 3–7 个字母、有意义的英文单词，表达照片更深层的意味，而不只是描述主体（如 BLOOM、STILL、ESCAPE、WONDER、ROOTS、DRIFT、ECHO）。\n02 字体变成照片的窗口：把这个单词放在画面中央，用超大号大写高对比 Didone 衬线体，占画布宽度约 85–90%。字母内部不填纯色，而是变成透出原照片环境的窗口；照片在各个字母间要空间连续，像一排通往另一个世界的开口。字母之间的空白与暖象牙色纸底形成优雅对比。\n03 突破边界：让照片里最有辨识度的主体从字母内部自然地伸出，越过字母边界进入周围空白。形成三段渐变：字母内是真实照片、细节丰富；跨过边界处是照片质感 + 细腻的复古网点印刷；字母外是手绘铜版雕刻插画、精细墨线和点描。渐变要顺着主体本身的结构和方向，绝不能拉伸、变形、复制或乱挪主体。比如真花逐渐变成古董植物版画、鸟羽变成墨线插画、建筑化为精确的建筑线稿。\n04 看不见的世界：加入只从原照片衍生出来的细微插画细节，如植物结构、羽毛纹理、水波、建筑轮廓、生长线条或环境肌理；在字体周围不对称地排布，部分细节自然隐入纸面。不要加入无关物体或装饰。\n05 小字诗句：左上角放一首原创的两行英文短诗，呼应照片情绪，用小号复古打字机字体、行距宽松（例：Some worlds are never seen, / until we look beyond the surface.）。底部放一行低调的编辑注释：三个有意义的词，用小圆点隔开（例：MEMORY · NATURE · TIME）。所有文字少而准，视觉上服从主画面。\n06 原图存档：右下角放原照片完整缩略图，约占画布宽度 14–16%，保持原比例、颜色和构图不裁切；加细边框和小号等宽字标签“FIG. 01 — ORIGINAL”，像古董艺术家视觉笔记里仔细编目的参考图。\n07 智能配色：从原照片直接提取 3–4 个主色，用于字母内照片、雕刻插画、网点和文字。背景保持暖象牙色（约 #F5EFE3）。避免随意配色、过饱和、霓虹效果和现代数码渐变。\n08 真实的复古印刷：还原一本保存完好的老艺术出版物的触感——细圆形 CMYK 网点、铜版雕刻线、精细交叉排线与点描、轻微套色错位、油墨渗入无涂层纸的效果、暗部网点密亮部稀。保持主体的照片真实感，同时让插画化的过渡令人信服。\n09 整体艺术方向：融合瑞士编辑设计、古董科学期刊、复古植物出版物、超现实摄影字体和当代美术馆展览海报的美学。画面要有知性、诗意、神秘、极简、值得收藏的感觉。保留约 35–40% 的干净留白，建立清晰的视觉层级，让照片、字体与插画无缝衔接。不要矩形拼贴边界、生硬抠图边缘、多余装饰、过多文字、水印、样机或多个海报版本。只输出一张极其精致、高分辨率的竖版 3:4 成品海报。",
+      "images": [
+        "https://pbs.twimg.com/media/HYyZBl1WMAAz4e2?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYyZBliWoAA6uyV?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYyZBm0W4AA8lYL?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYyZBlpXUAABU6w?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "图片编辑",
+      "score": 78,
+      "author": "芒果大王",
+      "handle": "@Ppayy23",
+      "url": "https://x.com/Ppayy23/status/2129409845833129997",
+      "posted": "2026-12-06",
+      "metrics": "1 万查看 · 162 喜欢 · 135 收藏",
+      "textZh": "用免费的 Gemini 修复老照片，四步：打开 Gemini 应用 → 点“创建图像”上传老照片 → 粘贴下面这句提示词 → 生成。作者说修完脸还是原来的脸，只是变清晰、颜色和光线像现在拍的。帖子附修复前后对比图。提示词很短，适合给家里的老照片试一试。",
+      "prompt": "以99%相似度还原老照片，将其转换为现代高质量数字肖像。保留原始面孔，升级色彩、肤质和光线，同时保持原始姿态与表情。",
+      "promptZh": "以99%相似度还原老照片，将其转换为现代高质量数字肖像。保留原始面孔，升级色彩、肤质和光线，同时保持原始姿态与表情。",
+      "images": [
+        "https://pbs.twimg.com/media/HY0u9wmbUAAxPIP?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HY0u9wfb0AA2xSZ?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "视频",
+      "score": 80,
+      "author": "Theo",
+      "handle": "@theoardley",
+      "url": "https://x.com/theoardley/status/2129264097585689054",
+      "posted": "2026-12-05",
+      "metrics": "8.6 万查看 · 765 喜欢 · 1630 收藏",
+      "textZh": "作者做了一个免费的 Claude Skill，专门仿制 YouTube 上很火的“火柴人讲奇闻”竖屏短视频（对标频道 10 月以来 33 条 Shorts 播放中位数 970 万）。他从对方 4 条视频里量出了套路并写进 Skill：第一句把一件怪事当事实讲出来；用“You see”引出铺垫、主角先被嘲笑；用“几周后”跳时间，最后 15 秒特写反转；字幕每次 1–3 个白字、放在画面下方 70% 处；单人旁白约每分钟 210 词；最后一句是包袱，方便循环播放。Claude 用代码搭 3D 场景和扁平卡通小人、写脚本、免费配音并渲染整条视频。帖子附自己做的和原频道的对比视频，Skill 地址在帖子里。想用 Claude 做短视频的可以参考这套“把爆款拆成规则”的思路。",
+      "prompt": "what the skill copies, measured from 4 of their Shorts:\n-> line 1 is a strange act said as fact, \"He sawed gaps into a railroad every 39 feet.\"\n-> \"You see,\" then the setup, then everyone laughs at the hero\n-> \"weeks later\" jumps that build to a close-up payoff in the last 15 s\n-> 1-3 word white captions, 70% down the frame\n-> one narrator at about 210 words a minute\n-> the last line is the punch, so it loops\n\nClaude builds the 3D sets and the flat cartoon people in code, writes the script, voices it for free and renders the whole Short\n\nthe skill: http://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/",
+      "promptZh": "这个 Skill 照搬的规则（从对方 4 条 Shorts 里量出来的）：\n→ 第一句把一件怪事当事实说出来，比如“他每隔 39 英尺就在铁轨上锯一道缝。”\n→ 接“You see（你看）”，然后铺垫，所有人都嘲笑主角\n→ 用“几周后”做时间跳跃，最后 15 秒用特写揭晓反转\n→ 字幕每次 1–3 个白色单词，放在画面从上往下 70% 的位置\n→ 单人旁白，语速约每分钟 210 词\n→ 最后一句是包袱，这样视频能循环\n\nClaude 用代码搭 3D 场景和扁平卡通人物、写脚本、免费配音并渲染整条视频。\n\nSkill 地址：http://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/（帖子里的链接被 X 截断，以帖子为准）",
+      "video": "https://x.com/theoardley/status/2129264097585689054"
+    },
+    {
+      "kind": "prompt",
+      "category": "编程",
+      "score": 76,
+      "author": "KC",
+      "handle": "@ScarletKc",
+      "url": "https://x.com/ScarletKc/status/2129416401027027365",
+      "posted": "2026-12-06",
+      "metrics": "5.1 万查看 · 317 喜欢 · 342 收藏",
+      "textZh": "KC 照着 @poteto 的说法“提示词要带点不切实际的妄想”，拿两个自己的项目实测让 AI 优化性能（附测试数据截图）。发现：平时只说“帮忙优化一下性能”，模型多半在原写法上小修小补；把目标定得夸张（比如“快 100 倍”），它反而会去找真正的瓶颈、直接改底层实现。下面是被引用的原始提示词清单，写代码时可以直接借用这种“定离谱目标”的问法。",
+      "prompt": "your prompts should feel a little delusional\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit invariants, formally prove them or find counterexamples",
+      "promptZh": "你的提示词应该带点“妄想”\n\n• 让它快 100 倍\n• 删掉一半代码，但什么都不能坏\n• 把我们修过的每个 bug 都变成一条属性测试（自动生成大量随机输入去检验的测试）\n• 找出所有隐含的不变量（代码默认一直成立的条件），要么形式化证明它们，要么找出反例",
+      "images": [
+        "https://pbs.twimg.com/media/HY00Um9bsAAGsk2?format=png&name=large",
+        "https://pbs.twimg.com/media/HY00XzCbkAAT69N?format=png&name=large"
+      ]
+    },
+    {
+      "kind": "opinion",
+      "category": "网页设计",
+      "score": 79,
+      "author": "Jace",
+      "handle": "@JaceSpidoodle",
+      "url": "https://x.com/JaceSpidoodle/status/2129396769113112592",
+      "posted": "2026-12-06",
+      "metrics": "6 万查看 · 1106 喜欢 · 1598 收藏",
+      "textZh": "一份可以直接塞进提示词的 UI/UX 专业词汇表，思路是：让 AI 做界面时，说出准确的术语比写一堆“要好看、要顺滑”更管用。按类别整理：操作手感（触摸容差、惯性滚动、滚动吸附、橡皮筋效应、悬停意图）；响应与动效（感知延迟、弹簧动画、可中断动画、乐观更新——先显示成功再等服务器确认、渐进式渲染）；状态连续性（滚动位置恢复、状态持久化、焦点管理）；架构可靠性（优雅降级、本地优先、离线优先、幂等性、竞态条件、有限状态机）；人机交互与认知（可供性、执行鸿沟、认知卸载、渐进式披露、信息气味）；视觉与排版（视觉重量、光学对齐、光学居中、等宽数字、字偶间距）；人体工学（菲茨定律——按钮越大越近越好点）；无障碍（动态字号）；AI 交互（可调节自主性、信任校准）。做网站时挑几个相关词写进需求即可，收藏数很高。"
+    },
+    {
+      "kind": "news",
+      "category": "网页设计",
+      "score": 77,
+      "author": "Chasen",
+      "handle": "@chasen_liao",
+      "url": "https://x.com/chasen_liao/status/2129226652282704112",
+      "posted": "2026-12-05",
+      "metrics": "3.2 万查看 · 393 喜欢 · 569 收藏",
+      "textZh": "谷歌公开了一套前端设计 Skill 和 DESIGN.md 规范，作者整理了 4 个入口：① gemini-frontend-design：官方前端设计技能，专门去掉 AI 网页的“塑料味”，谷歌自己的评测里对比常见第三方设计技能有 75% 的情况更受欢迎；② DESIGN.md：把颜色、字体、间距写成一份 Agent 能长期读取的设计说明（格式还在测试阶段）；③ Atmospheric Glass：一份写好的 DESIGN.md 完整示例，可以直接套用；④ modern-web-guidance：视图过渡、滚动驱动动画等现代 CSS 指南。安装命令：npx skills add google-gemini/demolab --skill gemini-frontend-design -a antigravity -g。DESIGN.md 这个思路在 Claude 里也能用：先写一份设计说明放进项目，再让 AI 按它做页面。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 72,
+      "author": "Movez",
+      "handle": "@0xMovez",
+      "url": "https://x.com/0xMovez/status/2129225587289890865",
+      "posted": "2026-12-05",
+      "metrics": "15 万查看 · 1919 喜欢 · 3124 收藏",
+      "textZh": "一篇长文《6 个月成为机器人工程师（完整课程）》，按“机器人怎么搭起来”的顺序排课，每周 10–15 小时：第 1 月电路、焊接、万用表、Python 和 Git；第 2 月单片机、电机、传感器；第 3 月 CAD、3D 打印、读 PCB、做 6 电机机械臂；第 4 月 ROS 2（机器人软件框架）、仿真、SLAM 建图和导航；第 5 月控制、运动学、计算机视觉；第 6 月机器人学习、作品集和找工作。预算可选 0 美元（全用浏览器仿真：Falstad、Wokwi、Gazebo、MuJoCo）、约 339 美元或约 553 美元三档；推荐学习的开源硬件是 122 美元的 SO-101 机械臂和约 4300 美元的伯克利开源人形机器人。文中还列了 11 门免费大学课程、20 个 GitHub 仓库和给 AI 当“实验搭档”的提示词。考研在犹豫机械/机器人方向的话，可以拿它看看这个方向要学什么。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 70,
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2129319154419421247",
+      "posted": "2026-12-05",
+      "metrics": "4.9 万查看 · 501 喜欢 · 348 收藏",
+      "textZh": "a16z 本周图表：今年秋天“AI 代理帮人花钱”明显起量，钱主要花在购物和出行。AI 代理购物车里：51% 是零售（其中近三分之一是家居和电子产品），33% 是机票、出行和住宿，5% 是房租、账单等生活杂事，3% 是演出活动，9% 其他。a16z 当天另一条帖子还提到（引 Stripe 数据），黑五期间用 AI 代理购物的人里有三分之一是第一次用。对关注电商供应链的人来说，这意味着“下单的不一定是人”，商品信息、库存和配送数据要能被 AI 读懂。",
+      "images": [
+        "https://pbs.twimg.com/media/HYzcfGqbEAATuUU?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYy0qSGbwAAkxnj?format=png&name=large"
+      ]
+    },
+    {
+      "kind": "opinion",
+      "category": "研究",
+      "score": 68,
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2129448409635406039",
+      "posted": "2026-12-06",
+      "metrics": "7 万查看 · 1002 喜欢 · 278 收藏",
+      "textZh": "沃顿商学院教授 Mollick 转引一份研究估算：过去六个月 AI 在数学上的发现量，相当于过去约 25 年的进展，或价值 10–30 亿美元的数学家工时，已经超过 Anthropic CEO Dario 当年“5–10 年完成 50–100 年科学进展”的预测速度。他补充：这份估算的方法和经济学名文《好点子越来越难找了吗？》类似；但 AI 做数学的方式和人不一样，把“证明”的产量提上去，长期对数学是好是坏、怎么把 AI 融进原本由人做的科学，目前都还不知道。"
+    }
+  ]
+}
