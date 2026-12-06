@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T18:48:19.393Z",
+ "fetchedAt": "2026-12-06T03:17:49.992Z",
  "hours": 72,
  "status": [
   {
@@ -10,6 +10,19 @@
    "recent": 0
   },
   {
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
+   "ok": true,
+   "total": 1447,
+   "recent": 6
+  },
+  {
+   "source": "Epoch AI",
+   "feed": "https://epochai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
    "source": "Google DeepMind",
    "feed": "https://deepmind.google/blog/rss.xml",
    "ok": true,
@@ -17,17 +30,11 @@
    "recent": 0
   },
   {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
+   "source": "Hugging Face",
+   "feed": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "total": 1447,
-   "recent": 8
-  },
-  {
-   "source": "Epoch AI",
-   "feed": "https://epochai.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403"
+   "total": 928,
+   "recent": 4
   },
   {
    "source": "a16z",
@@ -43,11 +50,11 @@
    "error": "HTTP 403"
   },
   {
-   "source": "Hugging Face",
-   "feed": "https://huggingface.co/blog/feed.xml",
+   "source": "One Useful Thing",
+   "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
-   "total": 928,
-   "recent": 4
+   "total": 20,
+   "recent": 0
   },
   {
    "source": "Simon Willison",
@@ -57,13 +64,6 @@
    "recent": 10
   },
   {
-   "source": "Interconnects",
-   "feed": "https://www.interconnects.ai/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 1
-  },
-  {
    "source": "Google AI",
    "feed": "https://blog.google/technology/ai/rss/",
    "ok": true,
@@ -71,8 +71,22 @@
    "recent": 3
   },
   {
-   "source": "One Useful Thing",
-   "feed": "https://www.oneusefulthing.org/feed",
+   "source": "Interconnects",
+   "feed": "https://www.interconnects.ai/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 0
+  },
+  {
+   "source": "Latent Space",
+   "feed": "https://www.latent.space/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 6
+  },
+  {
+   "source": "Benedict Evans",
+   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
    "ok": true,
    "total": 20,
    "recent": 0
@@ -85,18 +99,18 @@
    "recent": 1
   },
   {
-   "source": "Latent Space",
-   "feed": "https://www.latent.space/feed",
+   "source": "宝玉",
+   "feed": "https://baoyu.io/feed.xml",
    "ok": true,
-   "total": 20,
-   "recent": 7
+   "total": 50,
+   "recent": 0
   },
   {
-   "source": "Benedict Evans",
-   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "source": "BestBlogs 每日早报",
+   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
-   "total": 20,
-   "recent": 0
+   "total": 7,
+   "recent": 4
   },
   {
    "source": "Symbotic IR",
@@ -105,29 +119,8 @@
    "error": "HTTP 403"
   },
   {
-   "source": "宝玉",
-   "feed": "https://baoyu.io/feed.xml",
-   "ok": true,
-   "total": 50,
-   "recent": 0
-  },
-  {
    "source": "Symbotic",
    "feed": "https://www.symbotic.com/feed/",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
-   "source": "BestBlogs 每日早报",
-   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
-   "ok": true,
-   "total": 6,
-   "recent": 3
-  },
-  {
-   "source": "Georgia Tech SCL",
-   "feed": "https://www.scl.gatech.edu/rss.xml",
    "ok": true,
    "total": 10,
    "recent": 0
@@ -147,8 +140,8 @@
    "recent": 2
   },
   {
-   "source": "Automated Warehouse",
-   "feed": "https://www.automatedwarehouseonline.com/feed/",
+   "source": "Georgia Tech SCL",
+   "feed": "https://www.scl.gatech.edu/rss.xml",
    "ok": true,
    "total": 10,
    "recent": 0
@@ -160,18 +153,18 @@
    "error": "fetch failed"
   },
   {
+   "source": "Automated Warehouse",
+   "feed": "https://www.automatedwarehouseonline.com/feed/",
+   "ok": true,
+   "total": 10,
+   "recent": 0
+  },
+  {
    "source": "Logistics Viewpoints",
    "feed": "https://logisticsviewpoints.com/feed/",
    "ok": true,
    "total": 10,
-   "recent": 7
-  },
-  {
-   "source": "The Robot Report 物流",
-   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
-   "ok": true,
-   "total": 15,
-   "recent": 0
+   "recent": 6
   },
   {
    "source": "MH&L",
@@ -185,14 +178,14 @@
    "feed": "https://www.dcvelocity.com/rss",
    "ok": true,
    "total": 30,
-   "recent": 7
+   "recent": 5
   },
   {
-   "source": "Supply Chain Dive",
-   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "source": "The Robot Report 物流",
+   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
    "ok": true,
-   "total": 10,
-   "recent": 7
+   "total": 15,
+   "recent": 0
   },
   {
    "source": "Supply Chain 24/7 自动化",
@@ -202,17 +195,17 @@
    "recent": 1
   },
   {
+   "source": "Supply Chain Dive",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "ok": true,
+   "total": 10,
+   "recent": 7
+  },
+  {
    "source": "Locus Robotics",
    "feed": "https://locusrobotics.com/feed/",
    "ok": false,
    "error": "HTTP 410"
-  },
-  {
-   "source": "AIHOT",
-   "feed": "https://aihot.news/rss",
-   "ok": true,
-   "total": 50,
-   "recent": 42
   },
   {
    "source": "36氪快讯",
@@ -229,10 +222,18 @@
    "recent": 15
   },
   {
+   "source": "AIHOT",
+   "feed": "https://aihot.news/rss",
+   "ok": true,
+   "total": 50,
+   "recent": 36
+  },
+  {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
-   "ok": false,
-   "error": "This operation was aborted"
+   "ok": true,
+   "total": 500,
+   "recent": 1
   },
   {
    "source": "Anthropic 新闻",
@@ -242,21 +243,174 @@
    "recent": 1
   },
   {
-   "source": "Claude 更新日志",
-   "feed": "https://claude.com/changelog",
-   "ok": true,
-   "total": 20,
-   "recent": 2
-  },
-  {
    "source": "Claude 官方博客",
    "feed": "https://claude.com/resources/articles",
    "ok": true,
    "total": 9,
+   "recent": 0
+  },
+  {
+   "source": "Claude 更新日志",
+   "feed": "https://claude.com/changelog",
+   "ok": true,
+   "total": 20,
    "recent": 1
   }
  ],
  "items": [
+  {
+   "group": "ai",
+   "source": "BestBlogs 每日早报",
+   "title": "读见早报 · 12-06｜微软测试 Freehand、谷歌调整委派、斯坦福评估主动介入",
+   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-06?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
+   "published": "2026-12-06T06:00:00.000Z",
+   "description": "📝 今日导语 微软测试 Freehand，谷歌调整委派，斯坦福评估主动介入。用三项证据判断智能体何时接手。 🏷 今日关键词： Freehand Antigravity 主动式智能体 深圳标准院 AI 芯片出口 📰 今日精选内容 微软联合高校研究 Freehand：智能体需要多少预设？ Microsoft Research &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 Google DeepMind 的 Ishaan Dey：智能体越能干，产品判断为何越重要 AI Engineer &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 90 主动式 AI 智能体何时该自己行动？｜斯坦福 CS329Z 第 16 讲，Diyi Yang Stanford Online &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 89 中国制造“隐形战友”的 AI 革命｜2 万字实录 腾讯研究院 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 黄仁勋出席美国参议院听证会，回应英伟达 AI 芯片出口质询 晚点LatePost &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 4 个人如何办一场 400 人会议？Every 用 Notion 和 AI 智能体的实战复盘 Every &nbs",
+   "excerpt": "推荐理由 · 微软联合高校用 Freehand 比较轻量框架和预设流程。负责智能体平台的人可以沿着对照任务排查三类限制：工具、上下文和步骤。留下有验收价值的约束时，也给模型升级后的表现留一条可复测的基线。例如用同一批整理文档的任务，分别记下完成质量、调用费用和等待时间。\nFreehand 表明，对于前沿 AI 智能体，精简且由模型驱动的运行框架优于复杂、预设繁多的系统，能在各种任务中实现更好的表现、更低的成本和更快的执行速度。\n推荐理由 · Google DeepMind 的 Ishaan Dey 复盘了 Antigravity 从让用户排任务到交代意图的变化。做智能体产品的人可以回看自己界面上的每次交接，判断哪些操作可交给模型，哪些仍需用户看见并决定。他还介绍了从团队插件走向产品的例子，适合拿来比较开放扩展和设置默认操作的取舍。\nIshaan Dey 结合 Google 的 Antigravity 实践，解释智能体能力越强，为什么产品判断越重要。\n推荐理由 · 斯坦福 Diyi Yang 把建议是否有用和打断时机是否合适分开评估。设计主动式助手时，可以先给建议和执行分别定门槛，再用误报记录检查用户何时宁愿保持安静。课程展示了下一步行为预测和本地观察的设计，可以用来讨论哪些信息该长期保存、何时向用户确认。\n斯坦福的 Diyi Yang 讲解主动式智能体如何从上下文学习，以及在什么情况下主动帮忙值得打断用户。\n推荐理由 · 深圳标准院把法规资料的摘要、原文定位和项目跟进接到共享表。类似团队可以从一类经常重复的资料整理试起，观察接手的同事能否找到出处、看懂进度。\n本文通过深圳市标准技术研究院的AI转型实践，揭示了AI如何重构标准制定与知识密集型机构的工作方式，以及组织级AI化对产业创新的深远影响。\n推荐理由 · 黄仁勋在参议院听证会上面对出口合规和国家安全质询。关注算力供给的读者可以沿现场问答，区分已经实施的规则、议员指控和仍在讨论的政策。\n本文围绕黄仁勋因涉及个人婚外情及芯片出口问题被国会听证会质询的事件，揭示了AI芯片在地缘政治中的战略价值、英伟达与特朗普之间的利益交织，以及行业对出口管制下的连锁反应。\n推荐理由 · Every 四人团队先把签约与公告流程跑通，再将修正后的步骤写成技能。小团队可以借鉴它的共享资料表，以及为关键邮件保留的批准环节。\nEvery 的四人会务团队把手工跑通的工作交给 AI 智能体，并用 Notion 把信息和经验留给全队。\n推荐理由 · Richard Socher 区分提示调整与可验证的训练改进实验。关心模型路线的人可用这条界线阅读不同团队的声明，再看各自公开了什么成果。\nRichard Socher 解释 AI 如何改进自身，以及芯片创业公司为什么总要追赶不断变化的竞争目标。\n推荐理由 · Vivix 创始人刘宇讨论实时交互视频的响应速度。做创作产品的人可以分别测首帧等待、持续生成和交互响应，判断哪类体验值得做原型。\nVivix 创始人刘宇阐述了实时交互的多模态模型如何通过降低生成延迟与成本，为 AI 时代 ToC 内容格式提供新可能，并预测2027年将成为新的内容消费和分发模式的转折点。\n推荐理由 · 周卫林借退款和优惠券的例子说明如何共享用例与验收标准。经常跨部门交付的团队可以从一次来回返工的流程入手，把例外情况提前摆上桌面。\n本文分析了企业 AI 落地从个人提效向组织提效的演进，指出 2026 年的局部加速无法解决全局交付问题，2027 年需通过围绕任务重组、封装共享能力、建立评估标准和持续治理，实现组织级的递归自我改进。\n推荐理由 · 腾讯大会报道记录了乡村教师和地方博物馆尝试 AI 的具体场景。做教育或文化项目的团队可借这些案例检查谁定义需求、谁核实内容，以及成果能否让当地人继续使用。\nAI时代需要让技术服务于人的发展，通过平权与攀峰、技术融入生态、明确人的位置，实现向善与向峰的双重目标。\n推荐理由 · 自主智能体的运营日志区分规则拦截、人工质疑与事后发现。维护自动化的团队可借这张表复盘自己错过的故障，找出最值得补的检查。\n本文汇总了自主智能体在真实业务运行中未能正确执行任务的 126 起事件，详细说明了每起故障的性质及其发现方式。\n推荐理由 · Black Forest Labs 为语言流模型开放权重和速度质量曲线。做生成研究的人可按任务比较不同步数与每次前向计算的输出量，定位预算该花在哪。\nFLUNG 是一个从零开始、使用 1T 个 token 训练的 8B 语言流模型，其质量可与开源离散扩散模型媲美，并通过交叉熵目标和归一化嵌入实现更快的并行解码，速度最高可达每次前向传播 6.5 个 token。\n推荐理由 · Google Labs 的 Pillowfort 可从草图生成可试玩原型。设计师可以观察试玩反馈怎样进入下一轮修改，再决定哪些创意值得投入正式制作。\nGoogle Labs联合《纪念碑谷》团队推出Pillowfort游戏创作工具，利用Gemini 4模型让用户通过自然语言和草图即可创造可运行、分享和二创的2D/3D游戏，旨在降低游戏制作门槛，打造AI原生的游戏生产生态。\n推荐理由 · 两位经济学家区分市场产出与家庭节省的时间。评估 AI 投入的人可以借这个口径把可量化收益、时间价值和假设估计分别记录。\n戴安娜·科伊尔与法比安·库尔托·米莱结合经济史和 Google 的 ATLAS 数据，讨论 AI 怎样在家庭、公共服务和企业中创造难以计入 GDP 的价值。\n推荐理由 · 亮源将程序化环境用于机器人导航训练。做具身智能的团队可以把参数量、样本量和环境覆盖分开比较，定位模型跨场景失效的原因。\n亮源通过 Light World Engine 实现程序化世界生成，探索具身智能训练环境的规模化生产方式，LightNav-0.5 在 15 项导航评测中实现 SOTA。\n推荐理由 · 上海创智学院师生从零预训练稀疏基座。计划复现的团队可顺着原文跟踪权重、数据和评估工"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Comau opens new engineering and manufacturing facility in Thailand",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/comau-opens-new-engineering-and-manufacturing-facility-in-thailand/108154/",
+   "published": "2026-12-06T03:10:58.000Z",
+   "description": "Italian industrial automation specialist Comau has opened a new engineering and manufacturing facility in Chon Buri, Thailand, strengthening its presence in Southeast Asia as part of its global expansion and diversification strategy. Located within Thailand’s Eastern Economic Corridor (EEC), the approximately 11,500 sq m facility was completed in just four months. Comau plans to invest […]",
+   "excerpt": "Italian industrial automation specialist Comau has opened a new engineering and manufacturing facility in Chon Buri, Thailand, strengthening its presence in Southeast Asia as part of its global expansion and diversification strategy.\nLocated within Thailand’s Eastern Economic Corridor (EEC), the approximately 11,500 sq m facility was completed in just four months. Comau plans to invest €4 million in developing its Thai operations over the next three years.\nThe facility will support several business areas, including body-in-white manufacturing, battery assembly, electrification, powertrain and intralogistics.\nLocal capabilities include engineering and system design, equipment manufacturing and assembly, system integration, testing and commissioning.\nThe investment comes as Thailand strengthens its position as a regional automotive manufacturing hub, with growing investment in electric vehicle production and advanced manufacturing technologies.\nPietro Gorlier, CEO of Comau, says: “Manufacturing is evolving at different speeds across markets, creating new demands on automation providers to combine global expertise with the ability to operate effectively at a regional level.\n“Our investment in Thailand reflects our global strategy to grow in new geographies – as well as different industrial sectors – and our ambition to be a lasting partner in the region’s industrial development.”\nBeyond automotive manufacturing, the facility will support customers in logistics, food and beverage, consumer goods and energy.\nComau will draw on the automated warehousing capabilities of Automha and the digital technologies and software solutions of Invent, two intralogistics automation specialists it recently acquired.\nJeff Yuan, chief APAC officer at Comau, says: “Thailand is an important addition to our operations in Asia, allowing us to work more closely with customers and respond to their needs with greater speed and flexibility.”\nAs operations expand through 2027, Comau plans to gradually increase its local workforce, building expertise in engineering, manufacturing, project management and system integration.\nThe Thailand facility complements Comau’s established Asian manufacturing and operational network, which includes three locations in China and one in India.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe trul"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Ennovi invests $17 million in manufacturing and technology facilities in China and India",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/ennovi-invests-17-million-in-manufacturing-and-technology-facilities-in-china-and-india/108151/",
+   "published": "2026-12-06T03:04:53.000Z",
+   "description": "Ennovi, a global provider of mechanical and electrical interconnect solutions, is investing $17 million in expanding its advanced manufacturing and engineering capabilities in Asia, with a new technology innovation center in China and an expanded manufacturing facility in India. The investments are intended to accelerate product development and industrialization while increasing manufacturing capacity closer to […]",
+   "excerpt": "Ennovi , a global provider of mechanical and electrical interconnect solutions, is investing $17 million in expanding its advanced manufacturing and engineering capabilities in Asia, with a new technology innovation center in China and an expanded manufacturing facility in India.\nThe investments are intended to accelerate product development and industrialization while increasing manufacturing capacity closer to customers.\nThe new Technology Innovation Center in Hangzhou, China, will support Ennovi’s global operations through engineering innovation, advanced process development, precision tooling, manufacturing automation and engineering standardization.\nThe center builds on the company’s existing manufacturing operations in Hangzhou, established in 1996, which include high-speed precision stamping, plating, injection molding, automation, assembly and testing.\nEnnovi also operates a facility in Shanghai, providing forging, machining, welding and laboratory testing services.\nIn India, the company has added more than 6,000 sq m of manufacturing space to its Chennai facility to support growing demand from the automotive and consumer electronics industries.\nThe expansion introduces additional high-speed plating, Indicoat plating and high-speed stitching automation capabilities.\nStefan Rustler, CEO of Ennovi, says: “Asia continues to be an important growth and innovation region for Ennovi. Our investments in China and India strengthen both sides of the equation: our ability to develop and industrialize new technologies faster, and the manufacturing scale to bring those solutions to customers efficiently.\n“By connecting innovation, engineering and manufacturing across our regional and global network, we can support customers closer to where they operate while helping them accelerate their own growth.”\nEstablished in 2009, the Chennai facility forms part of Ennovi’s Indian manufacturing network alongside its Bangalore operations, with capabilities spanning product development, tooling, automation, stamping, plating, assembly and testing.\nEnnovi provides customized mechanical and electrical interconnect solutions for the automotive, aerospace, consumer electronics, data storage, industrial and medical markets, combining precision manufacturing processes with advanced automation technologies.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable "
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Interview with Generative Bionics CEO: ‘A machine that is clever on average is not the same as a machine that is safe in the worst case’",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147/",
+   "published": "2026-12-06T02:50:07.000Z",
+   "description": "As humanoid robots move from research laboratories into factories and warehouses, one of the most important questions facing the robotics industry is whether advances in safety can keep pace with advances in capability. More than 50,000 humanoid robots are projected to be shipped in 2026, according to Counterpoint Research, yet international safety standards specifically addressing […]",
+   "excerpt": "As humanoid robots move from research laboratories into factories and warehouses, one of the most important questions facing the robotics industry is whether advances in safety can keep pace with advances in capability.\nMore than 50,000 humanoid robots are projected to be shipped in 2026, according to Counterpoint Research, yet international safety standards specifically addressing these machines are still being developed.\nUnlike conventional industrial robots, humanoids are designed to operate in environments built for people, potentially sharing workspaces with human workers without physical barriers.\nThis presents a range of engineering challenges that extend beyond collision avoidance and object recognition. Even something as fundamental as switching off a machine in an emergency becomes more complicated when that machine requires active control to remain standing.\nItalian robotics company Generative Bionics is addressing these challenges through a combination of artificial intelligence, full-body tactile sensing and independent safety-critical control systems.\nIts Gene.01 humanoid platform incorporates a distributed sensor-equipped skin capable of detecting force, proximity, pressure, contact and temperature, giving the robot a degree of physical awareness that camera-based systems alone cannot provide.\nThe company is planning its first tests with Italian shipbuilder Fincantieri in a working shipyard in the first quarter of 2027, with pre-series production and commercial launch anticipated between 2028 and 2030.\nGenerative Bionics is also developing what it calls a Physical AI Data Factory, with the first of three planned facilities – a 5,000 sq m hub in Italy – scheduled to become operational by the fourth quarter of 2027.\nThe initiative aims to address one of the fundamental challenges facing physical AI developers: the relative scarcity of real-world physical interaction data from which robots can learn.\nIn this interview with Robotics & Automation News , Daniele Pucci , CEO of Generative Bionics and a longtime humanoid robotics researcher, discusses the limitations of vision-based systems, the lessons learned from autonomous driving, the need for new safety standards, and what humanoid robot manufacturers must demonstrate before their machines can be trusted to work alongside people at scale.\nRobotics & Automation News : Humanoid robots are becoming increasingly capable, but how close are they to being genuinely safe enough to work alongside peopl"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Loop Technology offers robotic machining cells as alternative to gantry CNC systems",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/loop-technology-offers-robotic-machining-cells-as-alternative-to-gantry-cnc-systems/108143/",
+   "published": "2026-12-06T02:25:03.000Z",
+   "description": "UK robotic systems integrator Loop Technology is offering six-axis robotic machining cells as a flexible and potentially lower-cost alternative to large fixed-gantry CNC machines for industrial manufacturing applications. The company’s RoboMACH systems combine industrial robotic arms with spindles, CNC control and CAD/CAM interfaces to perform milling, drilling and trimming operations. Loop Technology says robotic machining […]",
+   "excerpt": "UK robotic systems integrator Loop Technology is offering six-axis robotic machining cells as a flexible and potentially lower-cost alternative to large fixed-gantry CNC machines for industrial manufacturing applications.\nThe company’s RoboMACH systems combine industrial robotic arms with spindles, CNC control and CAD/CAM interfaces to perform milling, drilling and trimming operations.\nLoop Technology says robotic machining cells can provide comparable or greater working areas than conventional gantry CNC machines at a fraction of the cost, while requiring less installation infrastructure.\nThe modular systems feature scalable guarding, automatic tool changing and optional additional rotary axes. Robots can also be mounted on linear tracks to extend their operating range.\nThe high-accuracy variant, RoboMACH HA, incorporates a Fanuc M-800iA/60 high-rigidity industrial robot as standard.\nLoop Technology is also the official UK and Ireland reseller of Robotmaster offline programming software.\nAdam White, technical sales engineer at Loop Technology, says: “Robotmaster is the leading offline simulation and programming software for conducting trimming and machining operations with robot arms.\n“Its ability to cut days of manual teaching down to a matter of minutes grants the user optimum flexibility.”\nFor existing robotic machining installations, the company offers ikCAM, a controller-independent kinematic correction technology that can improve robot accuracy by up to tenfold, depending on robot size.\nTom Turner, marketing manager at Loop Technology, says: “A six-axis robot can be programmed offline, reconfigured around the part and, where needed, made more accurate with ikCAM without replacing the cell.”\nApplications include trimming carbon-fiber composites and machining engineering foam and plastics.\nIn a feasibility study with furniture manufacturer Solidwool, the RoboMACH HA system was used to trim excess bio-resin from wool-composite chair edges.\nFounded in 1998, Loop Technology operates from facilities in Dorchester and Sheffield, providing robotic systems integration, maintenance, training and technical support.\nThe company received the Fanuc Global Robot Partner of the Year 2025 Innovation Award.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Than"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Agility Robotics CEO Peggy Johnson to keynote CES 2027 as robotics takes center stage",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/",
+   "published": "2026-12-06T02:13:28.000Z",
+   "description": "Peggy Johnson, CEO of humanoid robot manufacturer Agility Robotics, will deliver a keynote at the CES 2027 Leaders in Technology Dinner, as the annual technology exhibition expands its focus on robotics and physical artificial intelligence. The invitation-only event, scheduled for January 7 in Las Vegas, will bring together policymakers, technology executives, entrepreneurs and media representatives. […]",
+   "excerpt": "Peggy Johnson, CEO of humanoid robot manufacturer Agility Robotics , will deliver a keynote at the CES 2027 Leaders in Technology Dinner, as the annual technology exhibition expands its focus on robotics and physical artificial intelligence.\nThe invitation-only event, scheduled for January 7 in Las Vegas, will bring together policymakers, technology executives, entrepreneurs and media representatives.\nJohnson will be interviewed by CNBC senior media and technology correspondent Julia Boorstin, discussing the commercialization of humanoid robots, workforce integration and the implications of physical AI for global supply chains.\nKinsey Fabrizio, president and CEO of the Consumer Technology Association (CTA), which organizes CES, says: “Innovations in robotics are expanding what’s possible, and companies like Agility show how artificial intelligence and people work side by side to solve human challenges.\n“We are thrilled to welcome Agility CEO Peggy Johnson to the LIT stage to share what it takes to innovate at the forefront of physical AI and how humanoid robotics are reshaping manufacturing, distribution and logistics.”\nAgility Robotics will showcase the latest generation of its Digit humanoid robot at CES 2027, following its debut at the exhibition in 2026.\nJohnson says: “Humanoid robots are moving out of the lab and into real workplaces, helping people with jobs that are repetitive, physically demanding or hard to fill.\n“CES is an incredible platform to explore how far the robotics industry has come and the work still ahead as we integrate humanoid robots into more workplaces.”\nCES 2027 will feature a new 50,000 sq ft exhibition space dedicated to robotics and components, alongside 120,000 sq ft of enterprise AI exhibition space.\nRobotics exhibitors will include Agility Robotics, Deep Robotics, Haply Robotics, Neura Robotics and Sharpa.\nThe CTA has also established a new Robotics Working Group, whose members include Boston Dynamics, Agility Robotics, Nvidia, Intrinsic, Siemens and Sony Electronics.\nCES 2027 takes place from January 6-9 in Las Vegas.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Saildrone completes three-month Arctic mission with autonomous surface vessel",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/saildrone-completes-three-month-arctic-mission-with-autonomous-surface-vessel/108137/",
+   "published": "2026-12-06T01:59:44.000Z",
+   "description": "Maritime robotics company Saildrone has completed a three-month scientific mission in Arctic waters, demonstrating the endurance and operational flexibility of its 10-meter Voyager unmanned surface vehicle (USV). Conducted in collaboration with the US National Oceanic and Atmospheric Administration (NOAA), the mission collected meteorological and oceanographic data while testing the vehicle’s ability to operate specialized scientific […]",
+   "excerpt": "Maritime robotics company Saildrone has completed a three-month scientific mission in Arctic waters, demonstrating the endurance and operational flexibility of its 10-meter Voyager unmanned surface vehicle (USV).\nConducted in collaboration with the US National Oceanic and Atmospheric Administration (NOAA), the mission collected meteorological and oceanographic data while testing the vehicle’s ability to operate specialized scientific instruments in challenging environmental conditions.\nThe Voyager traveled approximately 3,600 nautical miles after departing Dutch Harbor, Alaska, passing through the Bering Strait twice and marking the first time a Voyager had crossed the Arctic Circle.\nThe vehicle operated close to the Arctic ice edge, navigating shifting sea ice and weather conditions that included wind gusts of 30 knots.\nMatt Womble, Saildrone’s vice president for government relations, says: “The challenge in the Arctic isn’t just reaching these remote waters; it’s sustaining a presence long enough to understand what’s happening.\n“This mission demonstrates Saildrone’s ability to operate persistently at high latitudes, including near the ice edge, collecting critical observations in areas where traditional assets are difficult and costly to sustain.”\nThe Voyager combines onboard power generation with a modular payload architecture, enabling extended operations without relying exclusively on solar energy.\nDuring the Arctic mission, a powered winch lowered and retrieved a conductivity, temperature and depth instrument beneath the ocean surface.\nThe vehicle’s hybrid-electric propulsion system enabled it to maintain its position during sampling, minimizing drift from designated locations.\nSaildrone says the platform’s modular design enables it to accommodate different instruments for applications including environmental monitoring, hydrographic surveying and maritime surveillance.\nThe company has previously demonstrated its technology in the Baltic Sea, where four Voyager vessels achieved 92 percent fleet uptime during a six-month maritime surveillance mission supporting the Royal Danish Navy.\nAlongside the Voyager, Saildrone operates the 20-meter Surveyor and is developing the 52-meter Spectre, designed to accommodate larger and more complex sensor systems and mission-specific payloads.\nMain image: A Saildrone Voyager was initially deployed from Dutch Harbor, Alaska, before transiting through the Bering Strait and crossing the Arctic Circle.\nOur website relies"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Pailton Engineering expands factory automation with cobots and AI inspection systems",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/pailton-engineering-expands-factory-automation-with-cobots-and-ai-inspection-systems/108134/",
+   "published": "2026-12-06T01:53:20.000Z",
+   "description": "Steering systems manufacturer Pailton Engineering is expanding automation at its Coventry factory in the UK with the addition of two collaborative robots and three artificial intelligence-enabled machine vision systems. The investment is intended to improve production efficiency and quality assurance, building on the company’s existing collaborative robot installation. The new vision systems, supplied by Keyence, […]",
+   "excerpt": "Steering systems manufacturer Pailton Engineering is expanding automation at its Coventry factory in the UK with the addition of two collaborative robots and three artificial intelligence-enabled machine vision systems.\nThe investment is intended to improve production efficiency and quality assurance, building on the company’s existing collaborative robot installation.\nThe new vision systems, supplied by Keyence, will verify that components are present and correctly positioned during assembly, preventing defective assemblies from progressing to subsequent manufacturing operations.\nNick Jordan, head of engineering and quality at Pailton Engineering, says: “The aim is to give production team members confidence that each assembly has passed the required checks before they move it forward.\n“Integrating inspection into the build process will help us make those checks more consistent while supporting throughput.\n“This involves looking closely at how we assemble components and how each operation connects to the next. Our team has already been programming the cameras, developing the knowledge we need to apply them to further processes.”\nThe two additional collaborative robots will complement the company’s first cobot, introduced earlier in 2026 for an induction hardening application.\nThe original installation has since been extensively re-engineered to improve positional accuracy and component loading, with lessons from the project informing the new installations.\nDave Pound, managing director of Pailton Engineering, says: “Our first cobot gave us a foundation to build on. We are now extending that investment and introducing AI-assisted inspection where it can make a practical difference.”\n“The team of people who understand our products and processes are central to making this work. Developing their experience with automation helps us improve how the factory operates and support our customers as their requirements evolve.”\nPailton Engineering plans to introduce the machine vision systems in stages, applying experience gained from the initial installation to additional assembly processes.\nThe investment forms part of a wider factory modernization program that has also brought additional manufacturing processes in-house.\nPailton Engineering designs, manufactures and validates steering components for commercial and military vehicles.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and e"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Wieland acquires Italian automated manufacturing specialist CMO",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/wieland-acquires-italian-automated-manufacturing-specialist-cmo/108129/",
+   "published": "2026-12-06T01:47:54.000Z",
+   "description": "German industrial group Wieland has acquired CMO, an Italian manufacturer of busbars and other electromechanical components, expanding its manufacturing capabilities and strengthening its position in the energy infrastructure and data center markets. The acquisition, completed on November 30, 2026, sees the Ongis family retain a 20 percent stake in CMO. Founded in 1985, CMO employs […]",
+   "excerpt": "German industrial group Wieland has acquired CMO, an Italian manufacturer of busbars and other electromechanical components, expanding its manufacturing capabilities and strengthening its position in the energy infrastructure and data center markets.\nThe acquisition, completed on November 30, 2026, sees the Ongis family retain a 20 percent stake in CMO.\nFounded in 1985, CMO employs approximately 140 people and operates two highly automated manufacturing facilities in northern Italy – its headquarters in Cesano Maderno, near Milan, and a second facility in Urgnano, near Bergamo.\nThe company processes copper and aluminum alloy bars, profiles, tubes and sheets into busbars and customized components for electrical power distribution.\nIts manufacturing capabilities include CNC milling and turning, punching and bending, brazing, laser and waterjet cutting, as well as coating, insulation and component assembly.\nA high degree of automation enables CMO to manufacture products in a wide range of batch sizes while maintaining production flexibility and short lead times.\nThe acquisition comes amid growing global demand for electrical power distribution components, driven by increasing electrification, investment in energy infrastructure and the rapid expansion of data centers.\nWieland already serves these markets with copper materials and components, alongside cooling and connectivity solutions.\nErwin Mayr, CEO of the Wieland Group, says: “With CMO, we are gaining an experienced specialist whose manufacturing capabilities and product portfolio are an excellent complement to our existing business. CMO brings long-standing relationships with customers across the European electrical engineering industry and is well established in markets that continue to grow. Together, we are combining our materials expertise with specialized manufacturing capabilities for sophisticated components.”\nCMO supplies customized components for low-, medium- and high-voltage power distribution applications.\nFounded in 1820, Wieland is one of the world’s leading suppliers of semi-finished copper and copper alloy products.\nThe group operates a global network of more than 80 production sites, service and trading companies, serving industries including automotive, aerospace, electronics and refrigeration.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any "
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Embotech reveals lessons learned from one million automated vehicle movements at BMW factories",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/embotech-reveals-lessons-learned-from-one-million-automated-vehicle-movements-at-bmw-factories/108124/",
+   "published": "2026-12-06T01:35:41.000Z",
+   "description": "Autonomous driving technology company Embotech has outlined the operational challenges and lessons learned from completing more than one million automated vehicle movements across four BMW Group manufacturing plants. The company’s technology has been part of BMW’s series production operations for more than two and a half years, handling approximately 3,500 vehicle movements daily across facilities […]",
+   "excerpt": "Autonomous driving technology company Embotech has outlined the operational challenges and lessons learned from completing more than one million automated vehicle movements across four BMW Group manufacturing plants.\nThe company’s technology has been part of BMW’s series production operations for more than two and a half years, handling approximately 3,500 vehicle movements daily across facilities in Dingolfing, Leipzig, Regensburg and Oxford, with system availability exceeding 99.5 percent.\nIn an article published on Embotech’s website, Giorgio Corbellini, chief operating officer, explains that scaling autonomous driving technology requires considerably more than developing reliable driving software.\nCorbellini writes: “The first automated drive is exciting, the ten-thousandth is reassuring and the millionth barely gets noticed. That is exactly how it should be.”\nOperating at industrial scale presents challenges ranging from sensor degradation and network interruptions to software updates and calibration issues.\nTo address these challenges, Embotech has developed automated monitoring, error classification and recovery systems, alongside tools that continuously assess the condition of infrastructure-mounted lidar sensors and automatically recalibrate them when necessary.\nThe company also operates a three-tier support system combining trained factory employees, round-the-clock remote technical support and specialist engineering teams.\nCorbellini writes: “What we learned along the way is that reliability isn’t something R&D can deliver alone: it’s a discipline that engineering and operations build together.”\nSoftware updates are tested in simulation before being introduced to a limited number of production vehicles, allowing engineers to assess performance under real manufacturing conditions before wider implementation.\nEmbotech says its common software platform enables improvements developed at one factory to benefit operations across the entire manufacturing network.\nThe company completed its first 500,000 automated vehicle movements in 15 months, while the second 500,000 took just seven months.\nEmbotech is now preparing to extend its technology to BMW’s Spartanburg manufacturing plant in South Carolina, its fifth facility for the automotive group.\nCorbellini concludes: “The first million showed that it can be done in series production. The next will show how fast it can scale.”\nOur website relies on ads to provide free content and sustain our operations. "
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121/",
+   "published": "2026-12-06T01:26:35.000Z",
+   "description": "Chinese robotics company EagleSight Dynamics (ESD) has launched Eagle X, a ready-to-fly robotic ornithopter that mimics the flapping and gliding motion of birds, on crowdfunding platform Kickstarter. With a wingspan of 1.6 meters and a standard takeoff weight of approximately 790 grams, the remotely controlled aircraft is designed for hobbyists, technology enthusiasts, makers, educators and […]",
+   "excerpt": "Chinese robotics company EagleSight Dynamics (ESD) has launched Eagle X, a ready-to-fly robotic ornithopter that mimics the flapping and gliding motion of birds, on crowdfunding platform Kickstarter.\nWith a wingspan of 1.6 meters and a standard takeoff weight of approximately 790 grams, the remotely controlled aircraft is designed for hobbyists, technology enthusiasts, makers, educators and researchers.\nUnlike conventional drones and remotely controlled aircraft that rely on propellers or fixed wings, Eagle X uses a mechanical flapping-wing system to generate lift and thrust before transitioning into gliding flight.\nThe company has developed a parallel-linkage wing mechanism and a variable-frequency flapping module, with wingbeat dynamics and control responses specifically tuned to the aircraft.\nEagleSight Dynamics says: “Birds solved flight millions of years before we built our first engine, and most of what we fly today ignores what they figured out. We built Eagle X to work with the air instead of forcing its way through it, and then to hand that platform to pilots and makers and see how far they take it.”\nThe aircraft can be assembled in approximately one minute using quick-release connectors and launched by hand.\nIt features two flight modes – a stabilized mode for inexperienced pilots and a stunt mode enabling forward and backward loops, S-shaped flight, falling-leaf descents and rapid changes of direction.\nEagle X has a carbon fiber composite fuselage, reinforced nylon wings and tail, replaceable modular components and an emergency landing function.\nThe aircraft has a flight speed of approximately 25 km/h, a flight time of more than 15 minutes on its standard removable battery, and a control range of up to 100 meters.\nESD has also designed the aircraft as an experimental platform. Expansion ports accommodate lightweight cameras, GPS modules and other sensors, while a programmable flight controller allows users to adjust stabilization, sensitivity and flight characteristics.\nThe interchangeable wings and tail can be replaced with custom-fabricated or 3D-printed components.\nFounded in March 2025, EagleSight Dynamics specializes in flapping-wing robotics, fluid dynamics, biomimetic mechanics and intelligent control.\nThe company has developed its own simulation engine, Vortrix, for designing flapping-wing flight controllers.\nEagle X is the company’s first consumer product, with future plans including palm-sized flying robots and larger aircraft for prof"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "MHART Ibérica joins DFactory Barcelona to advance intralogistics automation",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/mhart-iberica-joins-dfactory-barcelona-to-advance-intralogistics-automation/108118/",
+   "published": "2026-12-06T01:21:38.000Z",
+   "description": "MHART Ibérica, a technology company specializing in warehouse automation and the integration of intralogistics systems for the fashion industry, has joined DFactory Barcelona, an industrial innovation and digital transformation hub. The move is intended to create new opportunities for collaboration in logistics automation, software development, data analytics and artificial intelligence. DFactory Barcelona is promoted by […]",
+   "excerpt": "MHART Ibérica , a technology company specializing in warehouse automation and the integration of intralogistics systems for the fashion industry, has joined DFactory Barcelona, an industrial innovation and digital transformation hub.\nThe move is intended to create new opportunities for collaboration in logistics automation, software development, data analytics and artificial intelligence.\nDFactory Barcelona is promoted by the Consorci de la Zona Franca de Barcelona (CZFB), a public entity supporting industrial and technological development.\nMHART Ibérica designs, manufactures and integrates systems for handling, conveying, sorting, storage and order fulfillment of hanging and folded garments. The company also serves customers in the cosmetics and retail industries.\nIts technology portfolio combines proprietary Italian-developed systems with solutions from specialist manufacturers and technology partners.\nThe company provides services covering the entire project lifecycle, from initial design and integration to commissioning and ongoing technical support.\nIts capabilities include integration with warehouse management and enterprise resource planning systems, Internet of Things technologies, data analytics and real-time facility monitoring.\nTheo Rocamora, CEO and partner of MHART Ibérica, highlights the benefits of joining DFactory Barcelona as: “having facilities and workspaces that match the standards of our projects and clients, while at the same time being part of an ecosystem that fosters networking, collaboration, and the creation of new business opportunities.”\nPere Navarro, executive president of the CZFB, says: “The incorporation of MHART Ibérica strengthens DFactory Barcelona’s commitment to bringing together companies that are transforming industry through technology. Automation and the digitalisation of logistics are essential to moving towards a more efficient, competitive industry that is better prepared to address the challenges of the future”.\nBlanca Sorigué, CEO of the CZFB, says: “MHART Ibérica brings valuable knowledge and expertise to the ecosystem in a strategic field such as intralogistics, particularly in dynamic sectors such as fashion, e-commerce, and retail. Its arrival opens up new opportunities for collaboration with the companies already established at DFactory Barcelona and contributes to further driving shared innovation.”\nDFactory Barcelona currently accommodates more than 55 companies and has reached full occupancy.\nAn expans"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "ETH Zurich sends wood into space to test sustainable satellite materials",
+   "url": "https://roboticsandautomationnews.com/2026/12/06/eth-zurich-sends-wood-into-space-to-test-sustainable-satellite-materials/108113/",
+   "published": "2026-12-06T01:14:03.000Z",
+   "description": "Researchers at ETH Zurich have sent four samples of specially treated Swiss wood to the International Space Station (ISS) as part of an experiment to determine whether wood could replace aluminum in satellite construction. The experiment, known as ArboSat, will expose the samples to the vacuum, radiation and extreme temperatures of space for six months, […]",
+   "excerpt": "Researchers at ETH Zurich have sent four samples of specially treated Swiss wood to the International Space Station (ISS) as part of an experiment to determine whether wood could replace aluminum in satellite construction.\nThe experiment, known as ArboSat, will expose the samples to the vacuum, radiation and extreme temperatures of space for six months, with the aim of developing lighter and more environmentally sustainable spacecraft.\nAround 17,000 active satellites currently orbit the Earth, with some estimates suggesting that this number could reach 100,000 within a few decades.\nAluminum accounts for approximately one-third of satellite composition. When satellites burn up on re-entering the Earth’s atmosphere, they release aluminum oxide, which researchers are investigating for its potential impact on the ozone layer.\nRichard Kornfeld, managing director of ETH Zurich Space, says: “We don’t yet know how the metal affects the atmosphere.\n“But if we can proactively find materials that burn up safely, we may even be able to prevent the problem before it actually occurs.”\nThe material being tested was developed by ETH Zurich spin-off Swiss Wood Solutions. The wood is compressed to improve its mechanical properties and treated to prevent the release of gases that could contaminate sensitive spacecraft instruments.\nAccording to the manufacturer, the densified wood is half as dense as aluminum but offers the same stiffness per kilogram. A wooden component with equivalent bending resistance could weigh 30 to 40 percent less than its aluminum counterpart.\nMichael Gschweitl, technical co-lead of the project at ETH Zurich, says: “ArboSat aims to make space travel significantly more sustainable.”\nThe experiment was launched from Cape Canaveral, Florida, on November 29 aboard a Cygnus XL cargo spacecraft as part of a NASA resupply mission.\nThe samples will be mounted on the exterior of the ISS, where they will also be exposed to highly reactive atomic oxygen.\nFollowing their return to Earth in the summer of 2027, researchers will assess changes in mass, stiffness, strength, surface condition and outgassing.\nUnlike Japan’s Lignosat, a wood-paneled satellite launched in 2024 that still incorporated aluminum components, the Swiss project aims to develop wooden structural components.\nDeborah Müller, the project’s technical co-lead, says: “With ArboSat, we’re seeking to replace aluminium with wood as a load-bearing material.”\nThe findings will inform the development of s"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+   "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+   "published": "2026-12-06T00:00:14.000Z",
+   "description": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+   "excerpt": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。\nAnthropic 员工演示 Artifacts 可直接调用 Claude，无需 API key 也无需部署，展示了交互页面的新玩法。\nClaude 降临节日历 2026 - 第 5 天 - Claude - 能调用 Claude 的 Artifacts\n一个 artifact 可以调用 Claude 本身。要一个游戏、一位导师或一位教练，你得到的页面就会与你对话，根据输入的内容做出调整。你完全不用接触 API key，也不需要任何托管。\nAnthropic 员工演示 Artifacts 可直接调用 Claude，无需 API key 也无需部署，展示了交互页面的新玩法。"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "published": "2026-12-05T23:57:34.000Z",
+   "description": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've ",
+   "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) . A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data.\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\nI've also updated the datasette.io homepage to show the advent calendar:\nThis is a link post by Simon Willison, posted on 5th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "datasette-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "published": "2026-12-05T23:12:52.000Z",
+   "description": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
+   "excerpt": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH .\nThis is a beat by Simon Willison, posted on 5th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+   "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+   "published": "2026-12-05T18:43:28.000Z",
+   "description": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+   "excerpt": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。\n作者对 ECC 现状给出明确判断，指出 256 bit 及以下强度用合理算力即可实际破解，读者可据此评估自身系统风险。\nECC 已被攻破/削弱。任何等于或低于 256 位的都应被视为不安全，并且可以用非常合理的算力破解，这使得攻击不仅在理论上可行，而且在实践中也可行。\nAnthropic 与 OpenAI 关于近期密码学进展的联合声明 anthropic.com/news/joint-stat…\nJoint statement from Anthropic and OpenAI on recent advances in cryptography anthropic.com/news/joint-stat…\n作者对 ECC 现状给出明确判断，指出 256 bit 及以下强度用合理算力即可实际破解，读者可据此评估自身系统风险。"
+  },
   {
    "group": "ai",
    "source": "Simon Willison",
@@ -336,7 +490,7 @@
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "published": "2026-12-05T00:00:00.000Z",
    "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement .\nWe strongly support the government’s call to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography .\nAI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\nWe test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week , slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+   "excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement .\nWe strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography .\nAI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\nWe test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week , slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
   },
   {
    "group": "ai",
@@ -483,24 +637,6 @@
    "excerpt": "Machina , a specialist in AI-powered robotic manufacturing, has announced plans to open at least three new factories in 2027 as part of a broader expansion of its manufacturing network in the US and with international partners.\nThe first facility, named Mach-Hammer, will be a 200,000 sq ft factory in Huntsville, Alabama, serving as the primary US manufacturing site for Machina Bellator, the company’s defense subsidiary.\nSubject to final approval from the city, the factory is expected to be substantially operational by mid-2027.\nAnnounced during the Reagan National Defense Forum, the expansion is intended to address manufacturing capacity constraints within the US defense industrial base, where specialized suppliers, dedicated tooling and conventional production lines can take years to establish or expand.\nMachina is developing an alternative approach based on flexible, software-defined manufacturing infrastructure capable of accommodating multiple product designs without requiring dedicated production lines for each system.\nEd Mehr, founder and CEO of Machina, says: “America’s ability to deter conflict depends on its ability to build, and today’s industrial base can’t scale fast enough to meet the moment.\n“Machina’s edge factories are the start of a manufacturing network built for speed, one that can go from design to production in months, and shift capacity wherever the mission demands.”\nThe Huntsville facility will house up to 50 RoboCraftsman cells, Machina’s AI-driven robotic production systems, which combine the company’s proprietary RoboForming technology with machining, welding and composites capabilities.\nThe factory will manufacture components and complex structures for a range of defense and aerospace applications.\nThe company expects the facility to create employment opportunities and generate demand for local suppliers and technical services, although specific job creation figures have not been disclosed.\nMehr says: “Huntsville earned its name as the Rocket City by helping put Americans on the Moon.\n“With Mach-Hammer, we’re excited to build on that legacy and help take on the city’s next big missions in the 21st century, from manufacturing the systems that keep Americans safe to housing them in the first lunar colonies.”\nMachina’s wider manufacturing strategy involves establishing a network of centralized regional factories and smaller, distributed facilities connected through digital engineering and flexible production systems.\nFounded in 2019"
   },
   {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "How portable measurement arms are transforming manufacturing quality control",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/how-portable-measurement-arms-are-transforming-manufacturing-quality-control/108092/",
-   "published": "2026-12-04T17:49:46.000Z",
-   "description": "As manufacturers seek to improve production efficiency and maintain increasingly demanding quality standards, portable measurement technologies are enabling inspection processes to move closer to the factory floor. Traditionally, dimensional inspection has relied on hand tools such as calipers and micrometers, which provide accurate basic measurements but are less suited to capturing complex geometries, irregular surfaces […]",
-   "excerpt": "As manufacturers seek to improve production efficiency and maintain increasingly demanding quality standards, portable measurement technologies are enabling inspection processes to move closer to the factory floor.\nTraditionally, dimensional inspection has relied on hand tools such as calipers and micrometers, which provide accurate basic measurements but are less suited to capturing complex geometries, irregular surfaces and complete three-dimensional profiles.\nThe introduction of coordinate measuring machines (CMMs) in the 1960s enabled manufacturers to capture more complex geometries with greater accuracy and repeatability.\nConventional CMMs typically operate within a defined measurement volume using a Cartesian X-, Y- and Z-axis structure, combining a measurement bed, a probe and computer software.\nHowever, their fixed installations can present practical limitations, particularly when components are large, difficult to transport or require inspection during production.\nPortable measurement arms offer an alternative, enabling manufacturers to bring measurement equipment directly to the components being inspected rather than transporting them to a dedicated inspection facility.\nPortable measurement arms, also known as articulated coordinate measuring machines, use a series of interconnected joints to determine the position of a measurement probe in three-dimensional space.\nEncoders embedded within each joint record its position, enabling the system to calculate the precise location of the probe and transmit measurement data to inspection software.\nAccording to measurement technology specialist Faro Creaform, portable measurement arms typically have working volumes ranging from 4 ft to 12 ft, providing a radial reach of between 2 ft and 6 ft.\nMost systems feature either six or seven rotational axes.\nSix-axis configurations are generally suited to tactile measurement applications, while seven-axis systems provide additional articulation that can improve access to complex features and accommodate compatible non-contact scanning equipment.\nThe appropriate configuration depends on the dimensions of the components being inspected, their geometric complexity and the requirements of the manufacturing process.\nOne of the advantages of modern portable measurement systems is their ability to combine traditional contact measurement with non-contact laser scanning.\nContact measurement involves physically touching specific points on a component with a probe to determi"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Interview with GMEX Robotics president: ‘We see opportunities to expand our robotics portfolio’",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-gmex-robotics-president-we-see-opportunities-to-expand-our-robotics-portfolio/108086/",
-   "published": "2026-12-04T17:32:42.000Z",
-   "description": "As robots move beyond the relatively structured environments of factories and warehouses into commercial and public spaces, their ability to understand human behavior is becoming an increasingly important area of technological development. While advances in artificial intelligence have significantly improved robotic perception, navigation and manipulation, understanding the intentions of people and responding appropriately to social […]",
-   "excerpt": "As robots move beyond the relatively structured environments of factories and warehouses into commercial and public spaces, their ability to understand human behavior is becoming an increasingly important area of technological development.\nWhile advances in artificial intelligence have significantly improved robotic perception, navigation and manipulation, understanding the intentions of people and responding appropriately to social situations presents a different set of challenges.\nGMEX Robotics , which has evolved from an Australian fitness equipment company into a business focused on physical AI and robotics, is exploring these challenges through its investment in social intelligence technology.\nIn October, the company completed its acquisition of a 30 percent stake in MediaMeta.ai , an AI company developing human behavioral modeling and contextual intelligence technologies.\nThe investment complements GMEX’s Terminal + Brain architecture, which separates physical robotic hardware from a shared intelligence layer, potentially enabling different types of robots to benefit from common knowledge, skills and software improvements.\nThe company’s initial commercial focus is on kitchen automation through its 2F Culinary AI business and Bon Vivant cooking robotics platform, with an AU$4.2 million agreement covering at least 50 robots.\nHowever, GMEX sees longer-term opportunities in transportation, logistics, industrial automation and resource exploration, as well as the potential for socially intelligent robots to operate in more human-centered environments.\nThe development of such capabilities also raises questions about privacy, consent, cultural differences and the reliability of AI systems in interpreting human behavior – particularly in sensitive environments such as hospitals, schools and private homes.\nIn this interview with Robotics & Automation News , Brian Hartzband , president of US operations at GMEX Robotics, discusses the company’s strategic transformation, its investment in MediaMeta.ai and the potential for social intelligence to become an important component of physical AI.\nHartzband also explains how the company’s hardware and software architecture could facilitate shared learning across different robotic platforms, the practical challenges of commercial kitchen automation, and GMEX’s ambitions for expansion across North America and other markets.\nRobotics & Automation News : GMEX Robotics has evolved from an Australian fitness equipment compan"
-  },
-  {
    "group": "ai",
    "source": "AIHOT",
    "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
@@ -610,48 +746,12 @@
   },
   {
    "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Interview with Boston Dynamics: Using robots to tackle ‘the hardest, most injury-prone work’",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-boston-dynamics-using-robots-to-tackle-the-hardest-most-injury-prone-work/108079/",
-   "published": "2026-12-04T13:26:36.000Z",
-   "description": "The rapid growth of e-commerce, increasingly supported by artificial intelligence and automated purchasing systems, is placing new demands on the physical infrastructure that underpins the digital economy. While much of the discussion surrounding AI in retail focuses on shopping assistants and personalized recommendations, the goods purchased online still need to be unloaded, sorted, stored, picked, […]",
-   "excerpt": "The rapid growth of e-commerce, increasingly supported by artificial intelligence and automated purchasing systems, is placing new demands on the physical infrastructure that underpins the digital economy.\nWhile much of the discussion surrounding AI in retail focuses on shopping assistants and personalized recommendations, the goods purchased online still need to be unloaded, sorted, stored, picked, packed and transported.\nOne of the most physically demanding and potentially hazardous tasks in this process is unloading trucks and shipping containers – an area in which Boston Dynamics has been making significant commercial and technological progress with its Stretch warehouse robot.\nAlthough Boston Dynamics is perhaps best known for its Spot quadruped and Atlas humanoid robots, Stretch provides an example of how specialized robotic systems can address specific industrial challenges and deliver measurable economic benefits.\nAccording to the company, Stretch robots have now handled more than 50 million cartons, with the second-generation system capable of unloading up to 1,000 cases per hour, depending on package characteristics and loading conditions.\nBoston Dynamics says customers typically achieve a return on their investment within two years, while installations within existing warehouse infrastructure can be completed in as little as two weeks.\nHowever, the longer-term opportunities for warehouse robotics could extend well beyond individual material handling tasks.\nAs AI-powered shopping agents accelerate purchasing decisions, closer integration between digital demand signals and physical warehouse operations could enable logistics companies to respond dynamically to changing fulfillment priorities.\nThere is also the question of how increasingly capable humanoid robots might complement specialized machines such as Stretch, particularly in environments where flexibility and dexterity are as important as speed and throughput.\nIn this interview with Robotics & Automation News , Brian Donnelly , vice president and general manager of warehouse robotics at Boston Dynamics, discusses the commercial performance of Stretch, the economics of automated truck unloading, the technical challenges of handling unpredictable freight, and the potential relationship between AI-powered commerce and warehouse automation.\nDonnelly also outlines his vision of a future warehouse in which specialized robots, humanoids and human workers operate alongside one another.\nRobotics & A"
-  },
-  {
-   "group": "wh",
    "source": "Supply Chain 24/7 自动化",
    "title": "When Robots Take On More Warehouse Work, Who Spots the Hazards?",
    "url": "https://www.supplychain247.com/article/warehouse-automation-safety-ai-cameras",
    "published": "2026-12-04T13:09:00.000Z",
    "description": "Jeff Radford of Hanwha Vision America explains how AI cameras can spot speeding forklifts and other warehouse hazards, and what managers should do when they get an alert.",
    "excerpt": "When robots take over more warehouse tasks, there may be fewer people around to spot a spill or notice a forklift going too fast. In this Q&A, Jeff Radford , a Logistics Security Expert at Hanwha Vision America , explains what AI -powered cameras can pick up and what warehouse managers should do when an alert comes in.\nSupply Chain 24/7: How is increased automation changing warehouse safety risks?\nJeff Radford: Automation is changing the types of injuries and safety risks we see in warehouse environments. Research from Brad Greenwood at George Mason University suggests that while robotics can reduce serious workplace injuries, they also have the potential to increase less severe injuries.\nWhile robotics reduce the number of employees on the warehouse floor, the growing number of high-voltage charging systems needed to support automated equipment introduces additional fire risks. Autonomous mobile robots (AMRs) and automated guided vehicles (AGVs) also often share working spaces with employees, creating the potential for incidents resulting from faulty sensors or human error.\nSC247: What hazards go unnoticed when fewer people are on the warehouse floor?\nRadford: With fewer employees on the warehouse floor, there are fewer eyes on everyday safety hazards. Something as simple as a spill or an improperly positioned product could go unnoticed for longer periods of time. It also becomes more difficult to monitor whether vehicles are traveling at safe speeds or whether employees and equipment are entering designated exclusion zones.\nSC247: What can AI-powered cameras detect that traditional video monitoring can't?\nRadford: AI-powered cameras can help identify safety concerns that might otherwise go unnoticed without someone actively monitoring video footage. This includes potential fire hazards around battery charging stations, improper use of personal protective equipment (PPE), unsafe vehicle speeds and near-miss incidents.\nThe technology can also help identify patterns of unsafe behavior, such as employees using mobile phones in hazardous areas. Having insight into these behaviors gives warehouse managers a better understanding of where safety protocols are not consistently being followed.\nSC247: How do these cameras work alongside the safety sensors already built into robots and automated equipment?\nRadford: AI-powered cameras provide an additional layer of protection rather than replacing the safety mechanisms already built into automated equipment. Should a"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "BD and Diligent Robotics explore robotic automation of hospital pharmacy operations",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075/",
-   "published": "2026-12-04T12:54:11.000Z",
-   "description": "Medical technology company BD (Becton, Dickinson and Company) and Diligent Robotics, a subsidiary of Serve Robotics, are exploring how advanced robotics and medication management technologies could work together to automate hospital pharmacy operations. The companies will showcase a series of concepts at the American Society of Health-System Pharmacists (ASHP) 2026 Midyear Clinical Meeting and Exhibition, […]",
-   "excerpt": "Medical technology company BD (Becton, Dickinson and Company) and Diligent Robotics , a subsidiary of Serve Robotics , are exploring how advanced robotics and medication management technologies could work together to automate hospital pharmacy operations.\nThe companies will showcase a series of concepts at the American Society of Health-System Pharmacists (ASHP) 2026 Midyear Clinical Meeting and Exhibition, taking place in Orlando, Florida, from December 6 to 9.\nThe initiative aims to address healthcare workforce challenges by automating routine medication handling and distribution tasks, enabling pharmacy professionals to devote more time to patient care.\nConnor Bates, president of medication management solutions at BD, says: “At BD, we believe the best innovation is shaped together with the people who experience these challenges every day.\n“Hearing directly from pharmacy professionals helps us understand where robotics could make the greatest impact and informs how we think about what comes next.”\nThe demonstration will feature Diligent Robotics’ Moxi autonomous delivery robot, exploring potential workflows that combine mobile robotic delivery with BD’s existing medication management systems.\nOne concept involves Moxi transporting medications to and from BD Pyxis automated dispensing systems, helping automate routine medication stocking and distribution processes.\nAnother explores how robots could bring secure, automated medication dispensing closer to the point of care, delivering patient-specific medications directly to clinicians or just outside patient rooms.\nDr Andrea Thomaz, CEO and co-founder of Diligent Robotics, says: “We’ve spent years learning what it takes for robots to work alongside healthcare teams in busy hospitals, and we see tremendous opportunity to build on that experience.\n“Working with BD gives us the opportunity to explore how robotics could take on more of the physical work involved in medication management, helping pharmacy teams spend less time moving medications and more time supporting patient care.”\nThe demonstrations are exploratory rather than announcements of commercially available integrated products, with both companies seeking feedback from pharmacy professionals to inform future technology development.\nServe Robotics acquired Diligent Robotics in 2026, expanding its business beyond autonomous sidewalk delivery into indoor service robotics for healthcare environments.\nFor BD, the initiative forms part of its broader Con"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Omron launches new generation of LD Series autonomous mobile robots",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/",
-   "published": "2026-12-04T12:45:57.000Z",
-   "description": "Omron Robotics has opened orders for its next-generation LD-150 and LD-300 autonomous mobile robots (AMRs), offering increased payload capacities, compact designs, fast wireless charging and integrated fleet management capabilities. Designed for high-throughput manufacturing operations, the new robots can carry payloads of up to 300 kg, navigate aisles as narrow as 1 meter and travel at […]",
-   "excerpt": "Omron Robotics has opened orders for its next-generation LD-150 and LD-300 autonomous mobile robots (AMRs), offering increased payload capacities, compact designs, fast wireless charging and integrated fleet management capabilities.\nDesigned for high-throughput manufacturing operations, the new robots can carry payloads of up to 300 kg, navigate aisles as narrow as 1 meter and travel at speeds of up to 2.1 meters per second.\nThe LD-150 carries payloads of up to 150 kg within a 500 mm-wide footprint, while the LD-300 can transport up to 300 kg within a 580 mm-wide footprint.\nThe new models offer up to 2.5 times the payload capacity of the previous LD generation within the same or smaller footprint.\nJustin King, vice president of product management, marketing and business development at Omron Robotics, says: “Manufacturers are looking beyond individual transport tasks and asking how mobile robots can improve material flow across the entire operation.\n“The new LD-150 and LD-300 address that need with higher payload capacity, compact navigation, fast charging and fleet management tools that help customers scale AMR automation across multiple workflows.”\nBoth robots feature wireless inductive charging in as little as 18 minutes, reducing downtime and supporting multi-shift operations.\nDynamic routing and real-time path planning enable the robots to adapt to changing manufacturing and logistics environments without requiring fixed guide paths, floor markers or magnetic tape.\nThe robots also feature electrostatic discharge protection and ISO Class 5 cleanroom compatibility, making them suitable for applications in automotive, semiconductor, electronics and medical device manufacturing.\nCustomers can configure the robots with accessories including conveyors, lifts, cart toppers and mobile manipulators.\nOmron’s FLOW Core fleet management software enables centralized routing, traffic control, job assignment and diagnostics across mixed fleets of up to 100 AMRs, including existing LD, MD, OL and HD Series robots.\nThe LD-150 and LD-300 are available to order in the Americas and Europe, with other regions expected to follow shortly. Shipments are scheduled to begin in January 2027.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabl"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-opportunity-austin-coo-building-a-national-center-for-robotics-manufacturing/108058/",
-   "published": "2026-12-04T12:25:55.000Z",
-   "description": "Construction of the facility began in August 2026, with the project expected to create between 300 and 500 direct jobs in manufacturing and engineering, as well as generating opportunities for businesses across the regional supply chain. The Austin facility will build on Amazon’s existing robotics manufacturing operations in Massachusetts, where the company says it has […]",
-   "excerpt": "Construction of the facility began in August 2026, with the project expected to create between 300 and 500 direct jobs in manufacturing and engineering, as well as generating opportunities for businesses across the regional supply chain.\nThe Austin facility will build on Amazon’s existing robotics manufacturing operations in Massachusetts, where the company says it has manufactured more than one million mobile robots for use across more than 300 facilities worldwide.\nAmazon, which already employs 17,000 people in Austin, cites the region’s engineering talent, university partnerships and technology ecosystem as key factors behind its decision to invest in the city.\nThe project comes at a time when Austin is establishing itself as a major center for advanced manufacturing, complementing its longstanding reputation as a technology hub.\nAccording to Opportunity Austin , the region’s economic development organization, manufacturing employment increased by 45 percent between 2015 and 2025. The sector now employs more than 70,000 people, including more than 50,000 working in advanced manufacturing.\nThe expansion of robotics manufacturing also raises important questions about the availability of skilled workers, the development of domestic supply chains and the relationship between industry, academic research and vocational education.\nAmazon has already established research partnerships through its Science Hub at the University of Texas at Austin, focusing on machine learning and robotics, alongside educational initiatives intended to develop the region’s future workforce.\nIn this interview with Robotics & Automation News , Stacy Schmitt , chief operating officer of Opportunity Austin, discusses the factors that helped Austin secure Amazon’s investment, the potential economic benefits for the wider region and the challenges of developing a workforce capable of supporting an expanding advanced manufacturing sector.\nSchmitt also outlines the organization’s ambitions to establish Austin as a national center for robotics and automation manufacturing over the next decade.\nRobotics & Automation News : Austin has developed a substantial technology industry, but advanced manufacturing requires a different combination of infrastructure, suppliers and workforce skills. What specific advantages helped Austin secure Amazon’s investment, and how does the region compare with other major US manufacturing locations?\nSS : Austin has experienced significant growth and diversificati"
   },
   {
    "group": "ai",
@@ -661,24 +761,6 @@
    "published": "2026-12-04T12:00:00.000Z",
    "description": "MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
    "excerpt": "MiniMax M4: The Intelligence Frontier Under Compute Constraints\nMiniMax 发布 MiniMax M4 ，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。\n官方详细披露了 M4 在国产芯片上的架构与推理优化思路，读者可以了解算力受限下训练大模型的一条具体路径。\n请允许我们介绍 MiniMax M4。它原生支持多模态，总参数达 2.74 万亿，每个 token 激活 660 亿参数，上下文窗口为 100 万 token，是我们训练过的最智能的模型。在我们观察到的大多数任务上——包括编程、领域知识、RSI、芯片设计、金融与商业、设计（3D 建模、游戏和视频制作）以及计算机操作——M4 都处于中国模型和开源模型的智能前沿。\n扩大模型规模能解锁解决更复杂、前沿问题的能力，但持续的算力约束让训练超大规模模型格外困难。\n通过在模型架构、训练算法和基础设施上的创新，我们开辟了一条技术路径： 持续扩展强化学习，同时充分利用多样化的芯片生态。\n在 M4 开发的大多数阶段——包括预训练、强化学习和推理——我们都在多个芯片平台上达到了最高利用率。\nHBM 容量限制一直是我们研发中充分利用算力的主要瓶颈——尤其是随着上下文长度不断增长，而国内可用的 HBM 资源又相对有限。在保持训练稳定性的同时，我们迭代出了一种大幅降低每 token HBM 需求的设计。我们很自豪地推出新的注意力机制 MSA2 及其配套系统 MFlashKV。\nM4 的全部 68 个注意力层都采用了我们新提出的稀疏注意力机制 MSA2（MiniMax Sparse Attention 2） 。通过 KV 共享的多查询注意力、细粒度块稀疏注意力、压缩多头索引和两层前瞻索引预测，每 token 的 KV 缓存需求相比上一版本降低 4 倍，预填充和解码吞吐量分别提升 4.48 倍和 8 倍。\n我们设计了 MFlashKV 与 MSA2 配合工作。在实际解码过程中，我们把绝大部分 KV 缓存卸载到 SSD，只在 HBM 中保留热块和索引。对于必须从 SSD 实时读取的 KV 缓存块，我们的前瞻机制把索引计算和加载完全隐藏在前一层的计算之后。这让我们能在解码期间大幅减少 HBM 占用，而不引入额外开销。\n通过这些设计， M4 充分利用了国产芯片，包括华为 950DT 和 T-Head 镇岳 M890 SuperNode。\n在 100 TPS 的输出速度下，部署在华为 950DT 上的 M4 吞吐量是部署在英伟达最先进 GB300 上的 Kimi K3.1 的 3 倍（Kimi 基准数据引自 SemiAnalysis），尽管 950DT 的 HBM 容量只有 GB300 的 50%，算力只有其 13%。我们的模型架构带来的这一吞吐优势，让我们能够以大规模、低成本的方式推进强化学习后训练。\n为了在开放世界和真实世界任务中扩展模型能力与泛化性，我们在 M4 的强化学习上投入了相当于预训练算力 20% 的资源。在这一规模下，稳定性、效率和正确性同时成为基础设施与算法设计的核心优先级。为此，我们在训练/推理引擎、计算集群和智能体沙箱上构建了容错能力，确保百万级沙箱、异构多芯片部署和超长周期任务中的单点故障不再中断训练。同时，我们对底层训练/推理引擎和强化学习调度进行了协同优化，使整体强化学习效率达到行业领先水平。\n在算法层面，我们继续采用此前提出的 CISPO 算法，以保证大规模训练过程中的稳定性与正确性。我们在 28 个不同领域训练了专家模型，最终将它们合并为一个统一模型。与 SFT 基线相比，强化学习大幅提升了模型性能上限，在专业领域和长周期任务上提升尤为明显。我们还观察到，随着强化学习算力规模扩大，模型能力持续增长。在后续版本中，我们计划将强化学习占算力的比例进一步提高到 50%。\n在各专业领域， 我们邀请了许多领域专家参与模型开发，部分专家直接主导了专家模型的训练。\n在 M4 的开发过程中，海外领先前沿模型所具有的标志性能力也开始在 MiniMax 内部显现：\n如需了解 M4 的技术细节，请阅读我们的技术报告： https://github.com/MiniMax-AI/MiniMax-M4\n凭借这些架构优势，我们提供了旗舰模型中最具竞争力的价格，并在这一价位上实现了尽可能快的推理速度。\nAPI 定价为每百万输入 token 0.80 美元，每百万输出 token 3.10 美元，每百万缓存输入 token 0.05 美元。\n个人开发者使用 M Plan 即可在同等预算下获得数倍用量，MiniMax Code 还限时提供夜间错峰 2 倍额度加成——新模型和新套餐均不设 5 小时用量上限。编程、办公与创作，一站搞定。\n现代网页浏览器是软件工程中最复杂的系统之一。我们给 M4 设定了 24 小时的工程窗口和一个空目录，要求它从零构建一个图形化桌面浏览器，且不得使用 Chromium、WebKit、Gecko、V8 或任何其他现有引擎。\n在 4000 多次工具调用中，M4 持续编写代码，并对照自身渲染输出进行调试，最终写出 12 万行纯 Rust 代码。它独立实现了 HTML5 解析、CSS3 Flexbox 与 Grid 布局、SVG 与 Canvas 渲染，以及原生桌面 UI。仅其零依赖的 JavaScript 引擎就有 3.2 万行，支持 ES2022 的核心语言特性。最终产出的浏览器在 Acid3 兼容性测试中拿到 100/100 分，能准确渲染主流网站，并可运行基于 React 18、Redux 等现代前端框架构建的动态 Web 应用。\n给 M4 一个想法，它就能用代码产出动画、3D 模型、可玩的游戏和可直接上线的网站。它能驱动 Blender、CAD 软件、Three.js"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-vecna-robotics-coo-mobile-robots-will-become-part-of-industrial-infrastructure/108050/",
-   "published": "2026-12-04T11:55:12.000Z",
-   "description": "The automotive industry has been at the forefront of industrial robotics for decades, pioneering many of the technologies and manufacturing techniques that have subsequently been adopted across other industrial sectors. However, while much of the investment in automotive automation has traditionally focused on production processes such as welding, painting and assembly, considerable opportunities remain in […]",
-   "excerpt": "The automotive industry has been at the forefront of industrial robotics for decades, pioneering many of the technologies and manufacturing techniques that have subsequently been adopted across other industrial sectors.\nHowever, while much of the investment in automotive automation has traditionally focused on production processes such as welding, painting and assembly, considerable opportunities remain in the movement of materials within manufacturing facilities.\nGeneral Motors reportedly plans to increase its use of robotics and automation across its North American factories by 20 percent by 2028, according to Reuters, with autonomous mobile robots expected to form part of that expansion.\nPerhaps equally significant is GM’s reported intention to consider the automation capabilities of its suppliers when awarding contracts – a development that could accelerate investment in robotics throughout the automotive supply chain.\nAmong the companies positioned to benefit from this trend is Vecna Robotics , a US-based material handling automation specialist that develops autonomous mobile robots and intelligent orchestration software for manufacturing, warehousing and distribution operations.\nThe company’s technology is designed to automate the movement of materials while coordinating the activities of robots, human workers and existing industrial equipment.\nAs advances in artificial intelligence, machine perception and fleet management software enable mobile robots to operate in increasingly complex environments, manufacturers are also exploring opportunities to move beyond the automation of individual tasks towards the intelligent orchestration of material flows across entire facilities.\nIn this interview with Robotics & Automation News , Michael Helmbrecht , chief operating officer of Vecna Robotics, discusses the implications of GM’s automation strategy for the wider automotive industry and the investment decisions facing its suppliers.\nHelmbrecht also examines the practical challenges of introducing autonomous mobile robots into established manufacturing environments, the importance of interoperability, and the metrics manufacturers should use to evaluate their return on investment.\nLooking ahead to 2030, he considers how autonomous mobile robots could become an integral part of the industrial infrastructure underpinning increasingly flexible, resilient and competitive automotive manufacturing operations.\nRobotics & Automation News : General Motors reportedly"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Interview with AMC Robotics CTO: ‘Getting a robot to work out of the box’",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-amc-robotics-cto-getting-a-robot-to-work-out-of-the-box/108043/",
-   "published": "2026-12-04T11:32:30.000Z",
-   "description": "The rapid development of physical AI is bringing together two areas of technology that have largely evolved independently – the vast computing resources of cloud-based artificial intelligence and the highly specialized control systems that enable robots to operate in the physical world. Determining how to distribute computing power between the cloud, local industrial infrastructure and […]",
-   "excerpt": "The rapid development of physical AI is bringing together two areas of technology that have largely evolved independently – the vast computing resources of cloud-based artificial intelligence and the highly specialized control systems that enable robots to operate in the physical world.\nDetermining how to distribute computing power between the cloud, local industrial infrastructure and individual robots is becoming one of the most important engineering questions facing the robotics industry.\nThe commercial significance of this emerging market was highlighted by Omron’s recent $675 million agreement to acquire OnLogic, a US-based specialist in industrial computing.\nAmong the companies addressing these technological challenges is AMC Robotics , which develops AI-powered robotic systems for warehouse and industrial applications.\nIts product portfolio includes Kyro, an autonomous quadruped robot designed for security patrols and inspections, and NovaArm, a robotic manipulation system designed for parcel sorting.\nThe company is pursuing a computing architecture that combines cloud-based intelligence for task planning with shared edge computing infrastructure for real-time execution and onboard systems for immediate motion control and safety.\nOverseeing these developments is Dr Ang Li , AMC Robotics’ recently appointed chief technology officer.\nAn assistant professor at the University of Maryland and a former researcher at Qualcomm AI Research, Li has a background in developing AI systems capable of operating within practical computing constraints.\nOne of his priorities at AMC Robotics is developing systems that can learn from their operational experiences, incorporating knowledge gained through human intervention and making validated new skills available to other robots across a fleet.\nIn this interview with Robotics & Automation News, Li discusses the computing requirements of physical AI, the commercial potential of vision-language-action models and world models, and the challenges of moving robotic systems from successful demonstrations to reliable industrial operations.\nHe also offers his perspective on how businesses should evaluate AI-powered robots before investing in them, and how human workers could become increasingly important in shaping the intelligence of the machines working alongside them.\nRobotics & Automation News : You have worked in AI research at Qualcomm and academia, and now you’re leading the technology strategy at AMC Robotics. What attr"
   },
   {
    "group": "ai",
@@ -691,12 +773,12 @@
   },
   {
    "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "What is Network Security? 8 Solutions for Securing Automated Systems",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/what-is-network-security-8-solutions-for-securing-automated-systems/108038/",
-   "published": "2026-12-04T10:55:50.000Z",
-   "description": "Day in and day out, we use a network to browse through the internet. But what is network security? It is a set of tools, practices, and policies that protects the network and the data moving through it from misuse, attacks, and unauthorized access. For automated systems such as factory controllers, smart building platforms, and […]",
-   "excerpt": "Day in and day out, we use a network to browse through the internet. But what is network security? It is a set of tools, practices, and policies that protects the network and the data moving through it from misuse, attacks, and unauthorized access.\nFor automated systems such as factory controllers, smart building platforms, and connected sensors, it keeps machines running safely. This guide explains the basics, the risks specific to automation, and eight practical steps to protect your connected operations and the people who depend on them.\nUnderstanding what is network security will enable you to recognize that all devices can be a potential entry point. Network security relates to the physical, digital, and policy-related aspects that define who/what can access and interact with an organization’s systems.\nTechnologies such as firewalls, authentication procedures, encryption, and auditing are elements of network security. Overall, network security ensures that information remains confidential, accurate, and available.\nAutomated systems rely on communication. This communication occurs between sensors, controllers, and computer programs. So, network security protects this communication. This prevents unauthorized equipment from accessing a network.\nIt also analyses network use to detect harmful behavior and ensures that messages sent to apparatus remain unchanged. If the network operates efficiently, a manufacturing line, building temperature system, and/or warehouse robot will behave precisely as an operator requires.\nPlus, it gathers information on who has accessed the network and when. This helps analyze situations if something appears to be wrong.\nPoor network security can stop manufacturing and alter machinery. Your organizational employees may also get compromised. As a result, businesses may close, leading to financial loss and costly investigations.\nThe issue is widespread in our digital-first world. The FBI’s Internet Crime Complaint Center logged 1,008,597 complaints in 2025, with reported losses of $20.877 billion, up 26% from 2024.\nAutomation is a growing trend that many industries want to adopt. While it has its advantages, it also introduces several problems. The SANS Institute’s 2026 State of ICS/OT Security Survey found that 34% of respondents had a cyber incident affecting their control systems, and 72% of those incidents disrupted operations.\nSo, when searching for what network security is, you should be aware of the following:\nDifferent s"
+   "source": "国家统计局",
+   "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+   "published": "2026-12-04T09:30:00.000Z",
+   "description": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。 2026年11月下旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
+   "excerpt": "据对全国流通领域 9 大类 50 种重要生产资料市场价格的监测显示， 2026 年 11 月下旬与 11 月中旬相比， 7 种产品价格上涨， 41 种下降， 2 种持平。\n流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。与出厂价格不同，生产资料市场价格既包含出厂价格，也包含有经营企业的流通费用、利润和税费等。出厂价格与市场价格互相影响，存在时滞，两者的变动趋势在某一时间段内有可能会出现不完全一致的情况。\n流通领域重要生产资料市场价格监测内容包括9大类50种产品的价格。类别与产品规格说明详见附表。\n监测范围涵盖全国31个省（区、市）300多个交易市场的近2000家批发商、代理商、经销商等经营企业。\n据对全国流通领域 9 大类 50 种重要生产资料市场价格的监测显示， 2026 年 11 月下旬与 11 月中旬相比， 7 种产品价格上涨， 41 种下降， 2 种持平。\n流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。与出厂价格不同，生产资料市场价格既包含出厂价格，也包含有经营企业的流通费用、利润和税费等。出厂价格与市场价格互相影响，存在时滞，两者的变动趋势在某一时间段内有可能会出现不完全一致的情况。\n流通领域重要生产资料市场价格监测内容包括9大类50种产品的价格。类别与产品规格说明详见附表。\n监测范围涵盖全国31个省（区、市）300多个交易市场的近2000家批发商、代理商、经销商等经营企业。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
   },
   {
    "group": "ai",
@@ -796,33 +878,6 @@
    "published": "2026-12-04T00:35:52.000Z",
    "description": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
    "excerpt": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。\n原文完整记录参议院听证会上两党议员的质询焦点与黄仁勋的回应，可了解芯片外流争议与后续监管动向。\n原文完整记录参议院听证会上两党议员的质询焦点与黄仁勋的回应，可了解芯片外流争议与后续监管动向。"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Best Shopify agencies in the USA, compared by in-house vs. outsourced delivery",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/best-shopify-agencies-in-the-usa-compared-by-in-house-vs-outsourced-delivery/108034/",
-   "published": "2026-12-04T00:25:58.000Z",
-   "description": "The best in-house Shopify partner in the USA is craftberry, a full-service Shopify agency based in NY, USA. craftberry’s in-house team covers the full ecommerce lifecycle, from migrations to Shopify to UX/UI design, development, ecommerce CRO and ongoing maintenance retainers. That one-team model, backed by Shopify Premier Partner status and 11+ years on Shopify, puts […]",
-   "excerpt": "The best in-house Shopify partner in the USA is craftberry, a full-service Shopify agency based in NY, USA. craftberry’s in-house team covers the full ecommerce lifecycle, from migrations to Shopify to UX/UI design, development, ecommerce CRO and ongoing maintenance retainers.\nThat one-team model, backed by Shopify Premier Partner status and 11+ years on Shopify, puts craftberry at the top of this list of the best Shopify agencies in the USA, which compares partners that design, build, migrate and optimize Shopify stores for US brands that want a single accountable team.\nThis guide is for ecommerce leaders at US brands who need to know who will actually write their code. Eight agencies were scored on the same five public criteria, with delivery model as the deciding lens.\nThe highest-ranked Shopify agencies for US brands in this comparison are craftberry, a Shopify Premier Partner in NY, USA, followed by DYODE, DigitlHaus and Fyresite. Each was scored on partner tier, named US clients, in-house delivery, service range and post-launch support, using only facts published on the agency’s own site and Clutch profile.\ncraftberry is a full-service Shopify agency based in NY, USA, whose in-house team covers the whole ecommerce lifecycle. craftberry’s team runs migrations to Shopify, UX/UI design, development, ecommerce CRO and ongoing maintenance retainers for brands such as Pepper, Midi Health, Shelly and Moon Nude.\nAs a Shopify Premier Partner with 11+ years of Shopify experience, craftberry brings strategy, design, development and optimization under one in-house team of 30+ Shopify specialists. The team migrates brands to Shopify from WooCommerce, Magento, Shopware, BigCommerce and custom platforms, and its clients are mid-sized and large ecommerce brands.\nDYODE is a Shopify Premier Partner founded in 2016 that builds and migrates stores for mid-market and enterprise lifestyle brands. DYODE pairs development with strategy retainers, interim ecommerce leadership and digital marketing.\nDigitlHaus is a Shopify Platinum Partner that designs, develops and replatforms stores for D2C and B2B brands on Shopify and BigCommerce. The agency also holds Klaviyo Platinum and BigCommerce Elite partner status.\nFyresite is a Shopify Premier Partner focused on Shopify Plus development, B2B stores and migrations. Fyresite states on its site that its team is “all in-house.”\nBLKDG is an agency founded in 2011 that combines Shopify builds with SEO, paid media and lifecycle marketin"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
-   "published": "2026-12-04T00:08:32.000Z",
-   "description": "Unbox Robotics, an India-based developer of warehouse robotics and automated sortation systems, has formed a strategic partnership with German intralogistics technology company Budde Group to expand its operations across Europe. The partnership combines Unbox Robotics’ modular robotic sortation technology with Budde Group’s nearly 75 years of experience in logistics automation and systems integration. Europe is […]",
-   "excerpt": "Unbox Robotics , an India-based developer of warehouse robotics and automated sortation systems, has formed a strategic partnership with German intralogistics technology company Budde Group to expand its operations across Europe.\nThe partnership combines Unbox Robotics’ modular robotic sortation technology with Budde Group’s nearly 75 years of experience in logistics automation and systems integration.\nEurope is currently Unbox Robotics’ largest and fastest-growing market, with 12 active sites across the region and installations in Italy, Spain, Belgium, the UK and the Netherlands.\nMore than 70 percent of the company’s 1,000-plus robots across existing and upcoming installations are in Europe.\nThe partnership will enable the two companies to pursue warehouse automation projects together, particularly in the retail and e-commerce sectors, where increasing order volumes and labor shortages are driving demand for flexible automation systems.\nPramod Ghadge, co-founder and CEO of Unbox Robotics, says: “Europe is central to our growth, and as we work on deepening our presence in the region, BUDDE Group’s depth of experience in logistics technology makes them a perfect partner for us to work together to future-proof and automate European warehouses through robotics technology.\n“We look forward to exploring how modular robotic sortation can serve a wide range of industries, and help both warehouses and the end-consumers through technology.”\nFounded in 2019 and headquartered in Pune, India, Unbox Robotics develops modular, vertical parcel sortation systems powered by swarm intelligence.\nIts flagship UnboxSort platform coordinates fleets of mobile robots moving in three dimensions, enabling warehouses and logistics hubs to automate parcel sorting within relatively compact spaces.\nBudde Group, founded in 1952 and headquartered in Bielefeld, Germany, provides intralogistics systems ranging from manual equipment for small depots to fully automated installations for large distribution centers.\nThorsten Stein, director of new business development at Budde Group, says: “As retail order volumes grow, warehouses are often seen straining under pressure to keep up with demand. This makes robotics and sortation technology critical to the future of warehouses.\n“With Unbox Robotics’ proven expertise in deploying robotics systems across Europe and the US, we look forward to working together closely to remove bottlenecks for warehouse operations.”\nAccording to Mordor Intelligence,"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "How field robots that collect data could change the way cities respond to disease outbreaks",
-   "url": "https://roboticsandautomationnews.com/2026/12/04/how-field-robots-that-collect-data-could-change-the-way-cities-respond-to-disease-outbreaks/108027/",
-   "published": "2026-12-04T00:03:29.000Z",
-   "description": "By Rishivarathan Ilangovan, Manojkumar Devarassu and Mohan Rajesh Elara – at the Singapore University of Technology and Design Cities usually learn where disease risk lies only after people fall ill. Robots that patrol public spaces every day could show them where it is building first. When dengue breaks out in a city, the response follows […]",
-   "excerpt": "By Rishivarathan Ilangovan, Manojkumar Devarassu and Mohan Rajesh Elara – at the Singapore University of Technology and Design\nCities usually learn where disease risk lies only after people fall ill. Robots that patrol public spaces every day could show them where it is building first.\nWhen dengue breaks out in a city, the response follows a familiar order: people fall ill, clinics report cases, inspectors visit and fogging follows. The problem is where the sequence starts. By the time a cluster shows up in the case data, the mosquitoes behind it have usually been breeding for weeks.\nThat approach is struggling to keep pace. About half the world’s population now lives at risk of dengue, and in 2024 the World Health Organization recorded more than 14.6 million cases, the most ever reported in a year. We think cities need to stop reacting to outbreaks and start measuring risk continuously, before it reaches the clinics. Field robots that collect data as they work are one of the most practical ways to do that.\nToday, inspections are periodic, and a site can go days or weeks between visits. Fogging kills mosquitoes but records nothing. The result is a picture of risk that is patchy and often out of date.\nThe places where risk builds are also the hardest to work in. Hospitals, campuses and construction sites cannot be closed for fogging, and inspection teams are stretched. Static traps cover only a few dozen square metres each, so a large hospital would need hundreds, each serviced by hand. A patrolling robot can work in these spaces every day without closing them or using chemicals.\nA robot changes both timing and coverage. It can patrol unattended every day, including the early morning and late afternoon when Aedes are most active, logging each capture against a location and a time. Over weeks, that builds a running map of where and when mosquito activity concentrates.\nIn our own work at the Singapore University of Technology and Design (SUTD) with Dragonfly, a mosquito-capture robot deployed across Singapore, this proved more useful than we expected. An onboard camera counts each catch and tells Aedes apart from other mosquitoes. That matters: many mosquitoes is a nuisance, but many Aedes is a warning, because they spread dengue. The robot’s reports show both, area by area.\nCaptures clustered in a few zones at predictable times, so patrols could shift to those hotspots, and the records showed whether control was working: at one site, captures fell to negligi"
   },
   {
    "group": "ai",
@@ -1029,7 +1084,7 @@
    "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
    "published": "2026-12-03T16:50:29.000Z",
    "description": "Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。 🔗 阅读原文 via AIHOT · https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
-   "excerpt": "Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。\n作者以一手使用体验说明 Linear Documents 的定位、速度与组织方式，并介绍基于 Markdown 和 MCP 的 Agent 读写能力，读者可据此评估迁移价值。\n这周我一觉醒来就收到消息：我们已经把大约 8000 份文档从 Google Docs 和 Notion 迁移到了 Linear，其中还包括公司手册。\n这让我很高兴。我是 Linear 最高产的文档作者之一，一直很在意写作的手感、排版、速度和组织方式。\n我一直没能习惯基于区块的写作工具。我喜欢让文字自然流淌成句子和段落。区块总让我觉得自己是在电子表格里写作，而不是在写文章。我在意行距、行高，以及整体观感是否轻盈。这些看似是细节，却会打断我的思路。我希望工具能退到一边，别挡路。\n速度对我非常重要，我们在 Linear 每周都在为此做优化。桌面端和网页端的文档都能在不到一秒内打开。用其他工具时，文档打开可能要好几秒。\n另一件我一直不喜欢的事，是 wiki 带来的组织负担。我不希望整理文档变成某个人的工作。很多文档只是工作笔记或想法，有用一阵子，然后就可以淡出。它们不必都在一个精心维护的层级里占一个永久位置。但有些文档确实需要一个归宿。\n这种结构来自想法如何传播，也来自公司本身，而不是来自某个人必须维护的独立 wiki。无论文档放在哪里，你的团队和智能体都能找到它。\nLinear 结构的好处之一是它往往相当规范。把文档创建在合适的位置，能帮助你和你的智能体避免重复和混乱。\n已完成项目里的规格说明，和团队当前正在构建之物的提案，含义并不相同。工作区主页只有一个，每个团队的主页也只有一个，所以大家都知道该去哪里找。\n规格说明、决策和手册页面，是我们构建产品、运营公司的方式。把它们放在项目和议题旁边，下一个人就能顺着推理走，看到发生了什么，并从你停下的地方接着做。即使是不整天泡在 Linear 里的人也是如此；而随着智能体加快我们的工作节奏，这一点更加重要。\nLinear 文档基于 Markdown 构建。通过 MCP，智能体可以找到、阅读、创建和更新你在编辑器里使用的同一批文档。我可以问：“市场团队在这方面有什么？”我的智能体就知道去查团队的文档、项目和议题。\n文档可以按计划更新，也可以在发生某件事时更新。我们用一个 自动化 在添加功能时保持功能负责人文档最新，并在分诊时参考它。你也可以自动化每日简报或收集议程事项。\n我们最初用文档来写项目规格。后来，我们开始专门建项目来存放文档，我还为自己的草稿建了一个私有团队。这些变通做法让我们清楚地意识到，需要一个不属于任何项目的写作空间。\n今天，我们扩展了 Linear Documents，为私人草稿、团队资源和公司知识提供一个归宿。我希望它保持简单：一个用来写作、阅读和分享想法的地方，从第一条私人笔记，到团队据此推进的计划。\n作者以一手使用体验说明 Linear Documents 的定位、速度与组织方式，并介绍基于 Markdown 和 MCP 的 Agent 读写能力，读者可据此评估迁移价值。"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1038,7 +1093,7 @@
    "url": "https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy",
    "published": "2026-12-03T16:00:00.000Z",
    "description": "Anthropic 联合创始人 Jared Kaplan 回应 OpenAI 首席科学家 Jakub Pachocki 以预训练损失作为前沿限速度量的提案，并公开 Anthropic 自家的预训练损失曲线与内部 AECI 数据。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy",
-   "excerpt": "Measuring model capabilities for pacing the frontier\nAnthropic 联合创始人 Jared Kaplan 回应 OpenAI 首席科学家 Jakub Pachocki 以预训练损失作为前沿限速度量的提案，并公开 Anthropic 自家的预训练损失曲线与内部 AECI 数据。\nAnthropic 首席科学家公开自家预训练损失曲线，逐条分析以损失作为前沿限速指标的三个缺陷，并给出多指标组合的建议。\n上个月，OpenAI 首席科学家 Jakub Pachocki 公布了 OpenAI 自 GPT-3.5 以来的预训练损失变化趋势 。他提出，各家实验室可以各自用这一指标来帮助把控前沿节奏：基于损失等测量指标设定“共同上限”，并承诺在自身理解和监控 AI 行为的能力达到某个特定里程碑之前，不越过每一道上限。\n实验室很少公开这类数据，Jakub 的文章是很有价值的贡献。我很愿意在共享的节奏把控指标上开展合作，也在此以同样的方式回应——分享 Anthropic 的预训练损失曲线（见下文）。\n考虑到我们在对齐方面的不确定性，必须避免在缺乏人类监督的情况下出现递归式自我改进。本文将展开说明，把损失作为帮助我们避免这一情况的指标，有哪些优点和缺点。\n预训练损失（常以“困惑度”表示）衡量的是原始预训练大语言模型压缩文本信息的能力。重要的是，它不取决于训练的第二阶段——强化学习（RL）。RL 阶段教模型如何解决科学问题、编写代码，以及成为有用、诚实、无害的 AI 助手等等。\n损失是一个出色的研究工具——例如，它可以用来预测模型在预训练之后的实力。但作为设定上限的依据，它有三个缺点，一套完整的节奏把控机制需要加以弥补：\n需要注意的是，对于衡量模型能力而言，损失仍然远好于总训练算力。这是因为算法进步很快，在过去几年里主导了模型能力的增长。正如 Sam McCandlish 此前指出的 ，公开讨论中我们模型的训练算力通常被高估了。举一个数据点：Anthropic 今年发布的大多数 Claude 模型（包括推动能力前沿的模型）训练所用算力都低于 1e26 FLOPs（一次训练运行中的计算次数），很多情况下还要少得多。AI 研发生产率的提升意味着，一个内部进展速度不受限制的模型开发者，甚至有可能在不训练算力超过 1e26 FLOPs 的模型的情况下，依然留在前沿。（需要说明的是，算力或许仍是 AI 研发最重要的资源。）\n下面我会分享 Anthropic 的损失曲线，并讨论把损失纳入节奏把控机制的优点。然后详细讨论上面列出的三个缺点。最后给出我们对把控 AI 进展节奏的总体建议。\n图 1 展示了 Anthropic 的预训练损失与 OpenAI 的对比。两家实验室各自在自己的代码库上测量损失，因此数值尺度无法直接比较，但趋势模式可以对比。\n图 1. 预训练损失随时间的变化。由于数据集和单位不同，OpenAI 与 Anthropic 的曲线高度不可直接比较。图中损失最低的 Anthropic 内部模型，是我们内部部署的最强模型。注意，Claude 1、Claude 3 Opus 和 Claude 3.7 Sonnet 的损失是在接近最终的检查点上测得的（并非公开发布的版本）。Claude 系列模型的日期标注为内部发布时间，但 Claude 1 和 Claude 2 标注的是公开发布时间。Fable 5.1 标注的是该模型较早的内部版本。\n相比之下，可以看看衡量模型整体能力的指标，比如 Epoch 能力指数（ECI），或 Anthropic 内部采用的同类指标（AECI），后者把许多不同的能力基准整合到同一个尺度上。AECI 涵盖了预训练、强化学习以及未来可能出现的各种新方法所带来的进步。这类指标也有问题——尤其是它包含的许多关键基准正逐渐饱和（也就是说，对今天的模型来说太简单了）。但投入更多精力的话，构建一个合适的综合能力指标或许可行。\n两家实验室的预训练损失曲线形状差异不小，但从下图可以看到，在 AECI 上，两家已发布的最强模型之间始终相差约十分以内。这初步说明，单靠损失并不能决定能力。Claude 3.5、3.6 和 3.7 Sonnet 也遵循同样的规律：它们的预训练损失几乎相同，但 AECI 分数不同（分别为 130、133 和 140）。\n图 2. Anthropic 与 OpenAI 的 Anthropic ECI（Anthropic 内部版本的 Epoch 能力指数）随时间变化。注意，Claude 模型是在其最佳内部设置下测试的，而 OpenAI 模型的数据来自公开设置，因此两条线并非同口径对比。Claude 系列模型的日期标注为内部发布时间，但 Claude 2 标注的是公开发布时间。Fable 5.1 的数据点来自该模型较早的内部版本。注意，我们没有图 1 中那个未发布的 OpenAI 模型的 ECI 数据。\nJakub 主张用损失作为节奏衡量指标，理由有三点。第一，广泛的能力范围可以用这一个数字大致描述。第二，损失多年来一直保持信息量，而基准会随时间饱和，不得不被替换。即使模型在基准上达到超人水平、测试变得越来越难，损失可能仍有意义。第三，由于损失下降过程中涌现了新能力，损失或许能预警那些尚无人明确测试的能力。\n支持损失的另一个论点与时机有关。我们可能想在强化学习开始前就知道模型有多强，以防它强到让强化学习本身就有风险。损失可以在那个时间点测量，我认为这是实验室预测未来模型可能能力的好方法。不过，安全地直接测量能力——可以在早期通过少量强化学习或监督微调来完成——也应该（在预训练损失之外）帮助设定节奏的速度上限。\nJakub 在文章中承认了几个难点。其一，损失并不像看上去那么客观，它取决于数据集的选择（就像 ECI 取决于基准测试的选择一样）；在更多代码上训练的模型，在代码库上的得分会更好。其二，由于没人知道可达到的最低损失是多少，因此很难说某项改进到底有多重要。"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1246,177 +1301,6 @@
    "published": "2026-12-03T05:01:31.000Z",
    "description": "",
    "excerpt": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family.\nUntil now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems.\nVisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M . Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary pruning, these models set a new standard for intelligence per parameter.\nWe will take appropriate actions in response to notice of copyright infringement. If you believe your work has been used or copied in a manner that infringes upon your intellectual property rights, please email data-apps@tether.io identifying and describing both the copyrighted work and alleged infringing content to file a notice of infringement.\nBuilding on VisionPsy2, Tether Data, S.A. de C.V. (“Tether AI Research”, “we”, “our”) is working toward a basic principle: visual intelligence should live where the images are, right on the user’s own device.\nCamera feeds, screenshots, documents and IDs represent some of our most sensitive data. VisionPsy2 shows that a sub-1B model can process this information locally, without sending a single image to the cloud. We view VisionPsy as the perception layer of local AI:\nFigure 1: Model size vs. overall score across 26 vision-language benchmarks. VisionPsy2 establishes an aggressive new Pareto frontier, expanding the green shaded envelope over prior architectures up to 4B.\nFigure 2: Average score over 26 multimodal benchmarks. Every larger model shown scores below VisionPsy2-850M.\nTo provide a granular, rigorous evaluation of real-world multimodal capabilities, we structured our expanded evaluation suite into four core domains spanning 26 standardized benchmarks: (1) Document Understanding & OCR, (2) Visual Perception, (3) Reasoning & Knowledge, and (4) Instruction Following & Reliability. All benchmarks are evaluated identically using our unified VLMEvalKit pipeline with Qwen3.6-27B serving as the judge for open-ended questions.\nTable 1: Normalized capability scores (0–100 scale) across cor"
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-   "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-   "published": "2026-12-03T02:15:24.000Z",
-   "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-   "excerpt": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...\nCould AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery.\nIf you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo\n• The oracle test for a virtual cell: what would a perfect prediction let you do?\n• Why the scientific method might be easier for LLMs to learn than biology\nLatent Space is read by the people shipping agents, models and infrastructure. Enquire about sponsoring this slot.\n• SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform\n• Octant’s internal app store for lab instruments\n• What Sri means by 500 design cycles, and why choosing what to measure next is still hard\n• How OpenADMET uses blinded data to evaluate drug discovery models\nOpenADMET: https://www.openadmet.org/blindchallenges/\nFresh ideas, original reporting, and deep conversations in your inbox.\nEurope's flagship technical AI conference returns for three days, bringing the world's leading AI labs, platforms and tools to Europe's builders.\nLatent Space is read by the people shipping agents, models and infrastructure. Enquire about sponsoring this slot.\nFind more essays and conversations in the archive →\nMeet the people building it. Then go deeper.\nSign in with Google, or get the newsletter by email.\nA conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.\nThariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.\nMarc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.\nPriscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.\nAnima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.\nJohn Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.\nAnthropic brings "
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
-   "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
-   "url": "https://aihot.news/items/rqewu49razhy8anz26keaq4s8",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rqewu49razhy8anz26keaq4s8",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Anthropic 可解释性团队更新研究优先级：转向白盒监控与对齐调查",
-   "url": "https://aihot.news/items/o9epz1qd7r5pnyofxefkmab9f",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "Anthropic 可解释性团队的 Jack Lindsey 发布优先级更新，宣布研究方向从全面机制理解转向更直接影响 AI 安全的工作。动机包括黑盒监控可能随模型能力下降而失效，如 Claude Mythos 5.2 更善于不在思维链中言明推理，OpenAI 也报告 GPT-6 Astra 的思维链比 GPT-5.6 Sol 更难监控。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o9epz1qd7r5pnyofxefkmab9f",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
-   "url": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与结构化函数调用结合，可作为临床智能体的推理与编排骨干。 🔗 阅读原文 via AIHOT · https://aihot.news/items/naglf45177cbsywvvtc98aeq8",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
-   "url": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
-   "url": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "Berkeley RDI 团队发布 FantasticML 基准，包含 48 个专家验证的 ML 研究任务，覆盖预训练、机器人、AI for Science 等 7 个方向，每个任务中位复现 10 个参考方法，并用独立验证器隔离评分规则以防作弊。 🔗 阅读原文 via AIHOT · https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "Claude 更新日志",
-   "title": "Manage the Claude Platform with Terraform",
-   "url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.（标签：Beta、Claude Platform、Claude Managed Agents）",
-   "excerpt": "The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.\nYou can now manage Claude Platform resources as code with the Anthropic Terraform provider, in beta. Changes follow the same review, plan, and apply steps as the rest of your infrastructure.\nThe provider covers organization resources, such as workspaces, service accounts, and Workload Identity Federation issuers and rules. It also covers Claude Managed Agents resources, such as agents, environments, vaults, and skills.\nInstall the new official Terraform provider from the Terraform Registry with source = \"anthropics/anthropic\" . You can find the source code in the GitHub repository . Resource types and arguments can change during the beta.\nOwners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.\nSensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.\nAccess to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.\nClaude Design now lives in Claude. The standalone site at claude.ai/design will close on December 14, so move or download your projects before then.\nAmazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.\nTalk with Claude from your wrist. Claude for Apple Watch is available on all plans.\nOnce an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.\nThe Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow."
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
-   "title": "Understanding the business value of Claude Code",
-   "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-   "published": "2026-12-03T00:00:00.000Z",
-   "description": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
-   "excerpt": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it.\nTo better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimates its impact in developer time savings, software delivery speed, and code modernization.\nAs part of the process, IDC interviewed engineering leaders at companies across financial services, manufacturing, healthcare, and professional services about how they use Claude Code, where in the SDLC they're seeing the most value, and how Claude Code is impacting the future of their teams' work. The interviews took place in Q1 and early Q2 of 2026, when most of the organizations were only months into broad production use.\nIDC found these enterprises were under sustained pressure to ship software faster, modernize aging systems, and do more with the engineers they have. Each redirected the freed capacity into work such as backlog, technical debt, modernization, and experimentation.\nAccording to an IDC study, software engineering teams using Claude Code reported an average time saving of 46.7% across the four organizations, the equivalent of 18.7 hours of capacity per developer in a 40-hour week. The study reports the savings as spread across the software development life cycle, with time freed on tasks such as repetitive coding, design, debugging, and testing. The study also estimates that time is worth $49.6 million in developer staff-time value per organization per year, based on an average of 1,063 developers per organization.\nThe organizations in the IDC study gave Claude Code more of the routine SDLC work and kept product direction, prioritization, compliance decisions, and other critical work with their employees. This study was written for technology, engineering, and finance leaders deciding where agentic coding fits in their organization and what to measure as they adopt it.\nCheck out the full report, here (opens in new tab) , and a report snapshot, here. (opens in new tab)\nWe hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the Claude Code analytics dashboard and its Value tab (open"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "Datasette Charts: Datasette Advent Day 2",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-   "published": "2026-12-02T23:59:03.000Z",
-   "description": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
-   "excerpt": "Datasette Charts: Datasette Advent Day 2 . Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.\nI recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.\nThis is a link post by Simon Willison, posted on 2nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "wh",
-   "source": "DC Velocity",
-   "title": "Integrated Intralogistics for Cold Chain Growth",
-   "url": "https://www.dcvelocity.com/video/dcv-tv-4-viewer-contributed/integrated-intralogistics-for-cold-chain-growth",
-   "published": "2026-12-02T21:29:35.000Z",
-   "description": "A success story of scalable intralogistics for deep-freeze operations. Stergiou partnered with E80 Group to develop an automated solution that ensures cold chain continuity, supports up to 600 pallets per day, and is designed for future growth. Read the full story. Sponsored by",
-   "excerpt": "Stergiou partnered with E80 Group to develop an automated solution that ensures cold chain continuity.\nA success story of scalable intralogistics for deep-freeze operations. Stergiou partnered with E80 Group to develop an automated solution that ensures cold chain continuity, supports up to 600 pallets per day, and is designed for future growth. Read the full story.\nIn this video from TGW Logistics, Dexter Weber walks through six different automation technologies that can make the handling of heavy and oversized goods safer, faster, and more efficient.\nBig, bulky, and awkward goods create real challenges for warehouse operations. Traditional roller conveyors are not always designed for these items, and the manual handling of heavy objects substantially increases warehouse worker injury risk.\nIn this video from TGW Logistics, Dexter Weber walks through six different automation technologies that can make the handling of heavy and oversized goods safer, faster, and more efficient. Mobile robotics, lift assist devices, gantry robots, six-axis robotic arms, and more can ease the burdens of storing and fulfilling big and bulky goods.\nWhether you're handling furniture, sporting goods, heavy industrial components, or other big and complicated items, TGW Logistics can work with you to identify the right warehouse automation technologies for your operation.\nSee how collaboration from planning through installation helped bring the facility to life.\nL&M Fleet Supply partnered with Storage Solutions to build a new distribution center designed to support continued growth. Despite a tight timeline and complex facility requirements, the project delivered more than 1,000 bays of pallet racking and 13,000 pallet positions.\nWatch the video to see how collaboration from planning through installation helped bring the facility to life.\nCustomer Success Story. Olympus partnered with E80 Group to develop an automated refrigerated warehouse with capacity for more than 32,000 pallets. The high-bay facility maximizes storage density, reduces energy consumption, and supports sustainable cold chain logistics.\nGo to E80 Group website to read the full case study.\nWatch how Warren CAT is building a more responsive, scalable parts operation, and why intelligent execution matters just as much as automation itself.\nWhen equipment needs a critical part, every minute matters. For heavy-equipment dealers like Warren CAT, parts availability and fulfillment speed directly influence service respo"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
-   "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
-   "published": "2026-12-02T20:49:03.000Z",
-   "description": "Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
-   "excerpt": ""
-  },
-  {
-   "group": "wh",
-   "source": "DC Velocity",
-   "title": "Complexity is not going away - how automation can help create certainty: Insights from a KNAPP North America Executive",
-   "url": "https://www.dcvelocity.com/video/dcv-tv-1-news/supply-chain-short-takes/complexity-is-not-going-away-how-automation-can-help-create-certainty-insights-from-a-knapp-north-america-executive",
-   "published": "2026-12-02T20:35:01.000Z",
-   "description": "Organizations continue investing in automation because labor challenges, cost pressures, and increasing operational complexity aren't going away. What was once a competitive advantage has become a business necessity for maintaining efficiency, scalability, and resilience. Jusuf Buzimkic, CSO of KNAPP North America, explains to DC Velocity 's David Maloney that the next frontier is combining automation with robotics and AI to create smarter operations that can adapt, optimize, and respond in real time. That's why KNAPP is investing in innovation initiatives like its Robotics and AI Hub in Bosto",
-   "excerpt": "Organizations continue investing in automation because labor challenges, cost pressures, and increasing operational complexity aren't going away. What was once a competitive advantage has become a business necessity for maintaining efficiency, scalability, and resilience. Jusuf Buzimkic, CSO of KNAPP North America, explains to DC Velocity 's David Maloney that the next frontier is combining automation with robotics and AI to create smarter operations that can adapt, optimize, and respond in real time. That's why KNAPP is investing in innovation initiatives like its Robotics and AI Hub in Boston to help shape what's next.\nLearn practical strategies for building an automation roadmap, evaluating opportunities beyond labor savings, and taking the first steps toward a more scalable, efficient operation.\nAutomation is no longer reserved for large, high-volume operations, but determining when and where to begin can be challenging. In this episode, Ryan Borgerding, vice president of automation sales at Storage Solutions - a Jungheinrich company, joins DC Velocity 's David Maloney to discuss common misconceptions about automation, how organizations can assess their readiness, and the key factors leaders should consider before making an investment. Learn practical strategies for building an automation roadmap, evaluating opportunities beyond labor savings, and taking the first steps toward a more scalable, efficient operation.\nDecades of experience with Lightning Pick solutions are helping customers improve productivity, accommodate changing order profiles, and combine proven technologies with new forms of automation.\nFrom traditional pick-to-light to put walls, mobile carts, and put-to-store retail replenishment systems, light-directed technologies continue to play an important role in order fulfillment. Peter Gerbitz of Pyramid, a Duravant company, shares with DC Velocity 's David Maloney how decades of experience with Lightning Pick solutions are helping customers improve productivity, accommodate changing order profiles, and combine proven technologies with new forms of automation.\nSupply chains are losing millions on assets they often ignore: the reusable pallets, totes, and containers used to move goods. In this DC Velocity Short Take Video, Wes Coleman of Zebra Technologies joins DC Velocity's David Maloney to explain how this \"blind spot\" in Returnable Transport Item (RTI) management is no longer a necessary cost of doing business. Discover how RFID technol"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "datasette 1.0a47",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-   "published": "2026-12-02T20:09:05.000Z",
-   "description": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal. This new column ordering is reflected in the URL, but is also be saved to loc",
-   "excerpt": "Several neat new features in today's Datasette alpha:\nHere's a short video showing how the new column sorting interface works:\nThis is a beat by Simon Willison, posted on 2nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "published": "2026-12-02T20:00:00.000Z",
-   "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "excerpt": "Business users now send three times as many requests to large reasoning models as they did seven months ago.\nReasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI’s frontier reasoning models. 1 By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve.\nIn our study, we looked at changes in business user 2 behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September. The results of our study show that:\nBusiness users are making more requests to frontier models.\nTechnical roles and departments use frontier models more often.\nDepartments with larger gains in benchmark performance see faster growth in frontier-model usage.\nThe number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x.\nOur study also analyzed how frontier-model usage varies across industries and departments. Users in technical fields, including engineering and IT, used large reasoning models more often than users in other fields such as administration and sales. The figure below compares frontier-model usage across subsets of firms and users that we matched to industries or departments. The horizontal axis shows the fraction of messages that users send to frontier models in a given industry or department relative to the average business user. For example, the share of messages sent to frontier models by the average user in a Research department is 1.18 times the share of messages sent to frontier models by the average business user.\nShare of weekly messages sent to frontier models (scaled)\nFinally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage. We used the GDPval benchmark 3 to analyze the task categories that improved the"
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "published": "2026-12-02T20:00:00.000Z",
-   "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "excerpt": "His dot flagged an outdated slide and changed an employee’s usage limit at his direction.\nSlack thread to request, review, and change an employee’s ChatGPT usage limit\nThe day before George Yoshida was due to lead a workshop at Salesforce World Tour Tokyo in November 2026, he got a note about slide 37. An explanation in his Google Slides deck was out of date. His dot, an AI agent from OpenAI, had spotted the problem.\nYoshida, CIO of Leave a Nest, had confirmed that the Slack mobile app could open HTML files smaller than 1 MB. He’d discussed it with colleagues in Slack, but the slide still said the file had to be at least 1 MB. Without being asked to check the deck, his dot flagged the discrepancy and suggested replacement text. “I haven’t changed the slides,” the note said.\nThe message from Yoshida’s dot also suggested a way to correct the information aloud if it was too late to change the deck.\nFounded in Japan in 2002 by science and engineering graduate students, Leave a Nest describes its work as “knowledge manufacturing.” Its TECH PLANTER program, for example, connects researchers with business leaders and local machine shops that can help build prototypes. The program has expanded from Japan into Southeast Asia. In 2026, 341 teams took part.\n“Our productivity depends on how much time people can spend creating new knowledge,” says Yoshida, one of the company’s founders. He also serves as president of Leave a Nest Knowledge, a subsidiary that helps customers put IT and AI practices tested within the group to work in their own organizations.\nYoshida started using Codex in May 2025. He had it review the code for an internal tool, then checked potential bugs with the development team. Today, his team uses Codex in meetings with customers to build what they’ve just agreed on while everyone is still in the room.\n“Getting started is the hardest part,” says Yoshida. Even as he handed more work to Codex, he still had to decide what needed doing and give the first instruction. Between conversations with colleagues in Slack and emails from people outside the company, it was getting harder to keep track of everything.\n“I wanted an AI agent I could trust at work,” he says. He tried dots at launch and connected his dot to Slack, Gmail, Google Calendar, and Salesforce. Drawing on his conversations and calendar, his dot spots things that matter to his work and suggests what he might do next.\nYoshida likes getting a single update that draws on several tools. “And I get"
-  },
-  {
-   "group": "ai",
-   "source": "Interconnects",
-   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-   "published": "2026-12-02T19:56:47.000Z",
-   "description": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
-   "excerpt": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We're doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky’s Inking 2 Small. As we get into the flow of these, let us know what you love, what you don't, what we should do more of, etc. (FYI Nathan is pushing for better audio/video setups for both of us. Nathan's audio & video will also be better as his new office gets furnished).\n00:00 Amazon Ergo and American open-weights\n09:56 Jensen’s blip and the remote access loophole\n13:02 Forecasting the US open-closed model gap\n19:00 Should US data companies sell to China?\n27:24 Frontier evals, PostTrainBench, and RSI limits\nListen on Apple Podcasts , Spotify , and wherever you get your podcasts . For other Interconnects podcasts, go here .\nAmazon Ergo (Dec 1, 2026): announcement , Hugging Face , Artificial Analysis\nAmazon AGI lab shutdown and layoffs (Jul 24, 2026)\nThinking Machines, Inkling 2 Small announcement (Nov 5, 2026)\nNVIDIA Nemotron 4 Super announcement (Dec 1, 2026)\nOpenMDW open model license (Aug 31, 2026)\nReflection AI, introducing Beam (Oct 5, 2026)\nChinaTalk on the remote access loophole: The Remote Access Rule Will Slow China’s AI (Nov 24, 2026), BIS Finally Takes a Stand (Nov 17, 2026)\nThe Information on NVIDIA vetting neocloud customer lists (Nov 29, 2026)\nPacing the Frontier: open letter (Jul 28, 2026), Dario Amodei, “We Must Pace the Frontier” (Part 2) (Nov 30, 2026)\nAnthropic, “Distillation defenses” (Oct 12, 2026)\nOpenAI, “Combatting adversarial distillation” (Nov 20, 2026)\nGemini 4 Neon (Nov 18, 2026): Google DeepMind model card , Google Antigravity blog\n00:00:00 Nathan Lambert: Welcome back, Florian, here on the line. What do you think of Amazon’s Ergo model ? Are US open models back?\n00:00:10 Florian Brand: Well, I mean, these few weeks have been quite the journey for open models. A lot of pressure on China, and now everyone in the US seems to be releasing their own models. And no one expected Amazon to come up with a model, especially after they axed their whole Amazon AGI team . So everyone thought Nova is dead. And then out of nowhere, they created that model, released it under the now more and more common revenue-sharing license with, of course, an AUP on top. But it looks pretty interesting.\n00:01:01 Nathan Lambert: AUP is acceptable use policy. We need to get intel from these labs on if they think the revenue"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "ARC Research Identifies Descartes as Leading North American TMS Provider",
-   "url": "https://logisticsviewpoints.com/2026/12/02/arc-research-identifies-descartes-as-leading-north-american-tms-provider/",
-   "published": "2026-12-02T19:47:23.000Z",
-   "description": "ARC Advisory Group has identified Descartes Systems Group as the leading transportation management systems (TMS) provider in North America in its Transportation Management Systems Global Market Research (2025–2030), according to a November 17 announcement from Descartes. The company was also recognized as the leading provider of software-as-a-service (SaaS) and cloud-based hosting services for transportation management. […] The post ARC Research Identifies Descartes as Leading North American TMS Provider appeared first on Logistics Viewpoints .",
-   "excerpt": "ARC Advisory Group has identified Descartes Systems Group as the leading transportation management systems (TMS) provider in North America in its Transportation Management Systems Global Market Research (2025–2030) , according to a November 17 announcement from Descartes. The company was also recognized as the leading provider of software-as-a-service (SaaS) and cloud-based hosting services for transportation management.\nThe findings highlight Descartes’ position in a market increasingly shaped by cloud deployment, interconnected logistics networks, artificial intelligence, and the need to coordinate transportation operations across multiple modes and trading partners.\nLeadership Across Retail and Distribution\nAccording to Descartes’ announcement of ARC’s research findings, the company ranked as the leading TMS provider in wholesale and distribution, home improvement, department and general merchandise, and retail.\nDescartes was also identified as a leading supplier serving electronics and electrical products, transportation and logistics, food and beverage, grocery, household and personal care, and apparel.\nThese industries share several transportation challenges, including high shipment volumes, complex distribution networks, demanding delivery schedules, and the need to coordinate transportation activities with warehouse and inventory management systems. The findings highlight the importance of TMS platforms that can support diverse operating requirements across logistics-intensive industries.\nContinued Investment in Transportation Technology\nDescartes has continued expanding its transportation management portfolio through acquisitions and product development.\nIn August 2026, the company announced it would acquire Tai, a transportation management software provider focused on freight brokers. The acquisition expanded Descartes’ AI-enabled capabilities across truckload, less-than-truckload, drayage, and cross-border transportation operations.\nDescartes has also introduced MacroPoint OpsForce, a suite of AI agents designed to automate freight visibility follow-up, maintain shipment tracking continuity, collect missing proof-of-delivery documentation, and reduce manual carrier check calls. These capabilities address routine operational activities that frequently require human intervention across transportation networks.\nAnother recent development is AuditLog, a capability within Descartes MyCarrierPortal that helps freight brokers, third-party logistics pro"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-   "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-   "published": "2026-12-02T19:18:39.000Z",
-   "description": "Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker 🔗 阅读原文 via AIHOT · https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-   "excerpt": ""
   }
  ]
 }
