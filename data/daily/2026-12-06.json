@@ -1,0 +1,247 @@
+{
+ "type": "daily",
+ "date": "2026-12-06",
+ "headline": "OpenAI 与 Anthropic 联合披露密码学弱点，成为今日最大新闻；仓储方面值得看 DHL 与 GXO 的“自适应仓库”路线对比。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "OpenAI 与 Anthropic 联合声明：测试未发布模型时发现部分密码学存在弱点",
+     "source": "OpenAI / Anthropic",
+     "published": "2026-12-05",
+     "readMinutes": 4,
+     "summary": "两家公司称，近几个月在测试未发布模型时各自独立发现了保护互联网的部分密码学存在弱点，根源在底层数学、一直存在；不影响 NIST 后量子标准，对公众无即时威胁。已报告美国政府，并把自家系统迁移到后量子密码的时间提前到 2027 上半年，关键系统更早。原文英文。",
+     "takeaways": [
+      "弱点属于底层数学问题，并非新漏洞；NIST 后量子标准使用不同数学原理，不受影响",
+      "两家公司自己的系统迁移到后量子密码（能抵御量子计算机的新加密算法）提前至 2027 上半年",
+      "发布前测试模型的密码学能力是行业惯例，目的是让防御方提前行动"
+     ],
+     "why": "这是今天圈内热度最高的事件，也说明模型的安全相关能力已强到需要与政府协调披露；做网站、Agent 的人也该知道加密迁移会成为趋势。短文，几分钟读完。",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "[AINews] Anthropic 公布预训练曲线；Qwen4-35B-A3B 开源",
+     "source": "Latent Space",
+     "published": "2026-12-05",
+     "readMinutes": 10,
+     "summary": "Anthropic 的 Jared Kaplan 公布了 Claude 1 到三个未发布内部模型的预训练 loss 曲线，并指出 Sonnet 3.5/3.6/3.7 预训练 loss 几乎相同，能力指数却从 130 升到 140，说明提升主要来自后训练。另外，阿里开源 Qwen4-35B-A3B（总 35B、激活 3B，Apache 2.0，1M 上下文），Artificial Analysis 智能指数 25。原文英文。",
+     "takeaways": [
+      "预训练 loss 不等于能力，后训练同样决定模型强弱",
+      "Anthropic 称 2026 年多数 Claude 模型训练算力低于 1e26 FLOPs，质疑以算力划线的监管",
+      "Qwen4-35B-A3B 阿里云输入 $0.06/百万 token，输出约 $0.36–0.48，本地 llama.cpp 4bit 约 32.5GB 内存，Unsloth 量化版约 18GB",
+      "同期还有 MiniMax M4、GLM-5.4、Amazon Ergo 等模型动态，可当作行情速查"
+     ],
+     "why": "一篇文章同时覆盖本周模型动态和监管争论，信息密度高；想本地跑开源模型、做 Agent 的人可直接看 Qwen4 的部署数据。多数评测为第三方转述，暂无更多独立测评。",
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+     "tags": [
+      "新模型",
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "OpenAI：我们如何衡量对齐",
+     "source": "OpenAI",
+     "published": "2026-12-03",
+     "readMinutes": 12,
+     "summary": "OpenAI 介绍三类衡量模型“对齐”（模型行为是否符合预期）的方法：静态评测、生产环境行为观察、用 AI 智能体对抗式诱发不当行为，并列出各自局限。文中引用 GPT-6.2 系统卡里的评测，如是否绕过明确禁止的限制。原文英文。",
+     "takeaways": [
+      "静态评测针对已知风险，跨模型代际追踪回归",
+      "生产环境观察用来发现测试覆盖不到的情况",
+      "对抗式智能体用来主动发现未知问题",
+      "每种方法都有盲区，需要组合使用"
+     ],
+     "why": "想做 Agent 或 AI 交付的人，需要知道厂商如何证明“模型可信”，这些思路也能用于自己项目的验收评测。属厂商视角。",
+     "url": "https://openai.com/index/how-we-measure-alignment",
+     "tags": [
+      "报告"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "source": "Anthropic 新闻",
+     "title": "Anthropic 与 OpenAI 同步发布密码学联合声明",
+     "summary": "Anthropic 官方版本，内容与 OpenAI 一致，称弱点与其晶格密码学论文无关。",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "pick": false,
+     "source": "Replit",
+     "title": "Replit CTO：已为所有发布应用启用后量子加密",
+     "summary": "上周末起平台应用切换为后量子混合密钥交换，用户无需操作。",
+     "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+    },
+    {
+     "pick": false,
+     "source": "AIHOT 整理",
+     "title": "英伟达延迟提交 10-Q，披露内控重大缺陷",
+     "summary": "正调查高管关系与出口合规，预计 12 月 9 日前提交。",
+     "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+    },
+    {
+     "pick": false,
+     "source": "AIHOT 整理",
+     "title": "OpenAI 总裁内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+     "summary": "来自 AIHOT 摘要，未核对原文。",
+     "url": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a"
+    },
+    {
+     "pick": false,
+     "source": "AIHOT 整理",
+     "title": "Claude Code 用 BM25 工具检索把多 MCP 服务器定义开销削减 85% 以上",
+     "summary": "来自 AIHOT 摘要，对用 MCP 的开发者有参考价值。",
+     "url": "https://aihot.news/daily/2026-12-06"
+    },
+    {
+     "pick": false,
+     "source": "Claude 更新日志",
+     "title": "Claude 企业版 Inference hooks 可检查上传文件（测试版）",
+     "summary": "默认关闭；同期 Claude Design 并入 Claude，独立站 12 月 14 日关闭。",
+     "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+    },
+    {
+     "pick": false,
+     "source": "AIHOT 整理",
+     "title": "Google Antigravity 周活 500 万，Pichai 宣布重置 Gemini 配额",
+     "summary": "来自 AIHOT 热点榜，未核对原文。",
+     "url": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez"
+    },
+    {
+     "pick": false,
+     "source": "AIHOT 整理",
+     "title": "Amazon 发布 Chronos-3，可用自然语言引导时间序列预测",
+     "summary": "对需求预测类场景可能有用，仅 AIHOT 摘要。",
+     "url": "https://aihot.news/daily/2026-12-06"
+    },
+    {
+     "pick": false,
+     "source": "Simon Willison",
+     "title": "Datasette Agent：分析 SQLite 数据的 AI 助手",
+     "summary": "Simon Willison 介绍 Datasette 新的数据分析 Agent 插件。",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "DHL Supply Chain 与 GXO：通向“自适应仓库”的两条路",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-04",
+     "readMinutes": 8,
+     "summary": "两大合同物流公司 11 月先后发布仓库未来规划，都用“adaptive”，但押注不同。DHL 已部署超 9000 台机器人、累计 15 亿次机器人拣选、Stretch 卸货超 1000 万箱，下一步是 AI 编排（把数据、人员、设备联成统一控制中心）；GXO 路线见原文。原文英文。",
+     "takeaways": [
+      "DHL 押注软件编排：先有大量存量设备，再用 AI 调度",
+      "DHL 数据：9000+ 机器人、15 亿次拣选、95% 以上仓库已数字化",
+      "核心问题：下一笔钱投设备，还是投指挥设备和人的软件"
+     ],
+     "why": "直接对应你关注的仓储自动化路线之争，WMS/WCS/调度软件正是物流工程毕业生和北自、今天国际这类公司的核心方向，可用来想考研方向与实习选择。",
+     "url": "https://logisticsviewpoints.com/2026/12/04/dhl-supply-chain-and-gxo-two-paths-to-the-adaptive-warehouse/",
+     "tags": [
+      "观点",
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "Embotech：BMW 工厂 100 万次自动车辆移动的运维经验",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-06",
+     "readMinutes": 5,
+     "summary": "Embotech 在宝马四家工厂的自动驾驶运营已超 2.5 年，每天约 3500 次车辆移动，系统可用率超 99.5%。COO 总结：规模化要靠自动监测、错误分类与恢复、激光雷达自动重新标定、三层支持体系，以及先仿真再小范围上线的更新流程。文章为厂商自述，转述为英文。",
+     "takeaways": [
+      "99.5% 可用率背后是监测、恢复、标定和三级支持，不只是算法",
+      "更新流程：仿真→少量生产车辆→推广",
+      "可靠性是研发与运营共同建立的能力"
+     ],
+     "why": "场内无人运输与 AGV/AMR 的运维思路相通，能看到自动化项目落地后真正的工作量，对想做实施交付的人有参考。厂商说法。",
+     "url": "https://roboticsandautomationnews.com/2026/12/06/embotech-reveals-lessons-learned-from-one-million-automated-vehicle-movements-at-bmw-factories/108124/",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "访谈 Generative Bionics CEO：人形机器人的安全不能只看平均聪明",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-06",
+     "readMinutes": 6,
+     "summary": "Counterpoint 预计 2026 年人形机器人出货超 5 万台，但专门的国际安全标准仍在制定。Generative Bionics 用全身触觉皮肤和独立的安全关键控制系统应对，计划 2027 Q1 在造船厂试点，2028–2030 年商用。原文英文。",
+     "takeaways": [
+      "人形机器人难以像传统机器人那样直接断电，因需主动控制站立",
+      "触觉皮肤可感知力、接近、压力、接触和温度，补充视觉",
+      "人形标准尚未成熟，商用时间在 2028 年之后"
+     ],
+     "why": "人形机器人进入仓库的现实门槛是安全与标准，适合评估机器人方向考研的长期前景，不必被短期宣传带节奏。",
+     "url": "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": false,
+     "source": "Logistics Viewpoints",
+     "title": "AWS re:Invent：Agent 基础设施将冲击供应链软件",
+     "summary": "ARC 分析：AWS 发布 Ergo 开源模型等，企业软件底层正围绕 Agent 重建。",
+     "url": "https://logisticsviewpoints.com/2026/12/05/aws-is-rebuilding-enterprise-computing-for-ai-agents-supply-chain-software-is-next/"
+    },
+    {
+     "pick": false,
+     "source": "Supply Chain 24/7",
+     "title": "机器人接手更多仓库工作后，谁来发现隐患？",
+     "summary": "Hanwha Vision 讲 AI 摄像头如何发现泄漏、叉车超速和充电火灾风险。",
+     "url": "https://www.supplychain247.com/article/warehouse-automation-safety-ai-cameras"
+    },
+    {
+     "pick": false,
+     "source": "Robotics & Automation News",
+     "title": "MHART Ibérica 加入巴塞罗那 DFactory",
+     "summary": "服装行业吊挂/折叠件仓储自动化集成商入驻产业创新中心。",
+     "url": "https://roboticsandautomationnews.com/2026/12/06/mhart-iberica-joins-dfactory-barcelona-to-advance-intralogistics-automation/108118/"
+    },
+    {
+     "pick": false,
+     "source": "DC Velocity",
+     "title": "TGW：六种大件笨重货物搬运自动化技术",
+     "summary": "视频介绍移动机器人、助力设备、龙门机器人、六轴机械臂等方案。",
+     "url": "https://www.dcvelocity.com/video/dcv-tv-4-viewer-contributed/how-to-fix-big-and-bulky-handling-in-warehouses-six-automation-technologies"
+    },
+    {
+     "pick": false,
+     "source": "Daifuku",
+     "title": "大福连续三年入选 CDP 气候变化 A 榜",
+     "summary": "大福披露入选 CDP 气候变化领域 A List。",
+     "url": "https://www.daifuku.com/sustainability/news/2026/1204/"
+    },
+    {
+     "pick": false,
+     "source": "Robotics & Automation News",
+     "title": "Agility Robotics CEO 将在 CES 2027 做主题演讲",
+     "summary": "Peggy Johnson 将出席，人形机器人商用热度延续。",
+     "url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "周日且过去 24 小时内新条目较少，仓储精读放宽到 12-04；部分速览仅有 AIHOT 摘要，未读原文。",
+  "抓取失败的信源：Epoch AI、Import AI、Symbotic IR（HTTP 403），Interact Analysis（fetch failed），Locus Robotics（HTTP 410）。AIHOT 接口正常。",
+  "国内可用性：Qwen4-35B-A3B 为开源模型，阿里云有 API；暂无独立测评之外的更多信息。"
+ ]
+}
