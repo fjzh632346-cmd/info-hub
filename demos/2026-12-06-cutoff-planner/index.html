@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>截单时间推演台 · 次日达能不能接住</title>
+<style>
+  :root {
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+    --bg: #f4f3ef;
+    --panel: #ffffff;
+    --ink: #1d2327;
+    --muted: #5f6b73;
+    --line: #dcdcd4;
+    --steel: #2c4a5e;
+    --steel-soft: #dfe8ee;
+    --amber: #d98a12;
+    --amber-soft: #fbefd9;
+    --red: #b83a2e;
+    --red-soft: #f6e0dc;
+    --green: #2f7a4f;
+    --green-soft: #ddefe3;
+    --radius: 10px;
+    --font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .num { font-variant-numeric: tabular-nums; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 20px 48px; }
+
+  header.top {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding-bottom: 16px; border-bottom: 1px solid var(--line); margin-bottom: 20px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .brand svg { flex: none; }
+  .brand h1 { font-size: 18px; margin: 0; font-weight: 650; letter-spacing: 0.01em; }
+  .brand p { margin: 0; color: var(--muted); font-size: 13px; }
+  .clock { color: var(--muted); font-size: 13px; text-align: right; white-space: nowrap; }
+
+  .layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 20px; align-items: start; }
+  .layout > main { min-width: 0; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  .panel h2 { font-size: 15px; margin: 0 0 12px; font-weight: 650; }
+
+  /* 分段切换：复制一层“选中态”，用 clip-path 只露出当前项（Skill 里的 Tabs 写法） */
+  .seg { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); background: #eceae3; border-radius: 8px; padding: 3px; margin-bottom: 18px; }
+  .seg .row { display: contents; }
+  .seg button {
+    font: inherit; font-size: 14px; border: 0; background: transparent; color: var(--muted);
+    padding: 7px 0; border-radius: 6px; cursor: pointer; position: relative; z-index: 1;
+    transition: transform 160ms var(--ease-out);
+  }
+  .seg button:active { transform: scale(0.97); }
+  .seg .active-layer {
+    position: absolute; inset: 3px; display: grid; grid-template-columns: repeat(3, 1fr);
+    pointer-events: none; z-index: 2; border-radius: 6px;
+    clip-path: inset(0 66.666% 0 0 round 6px);
+    transition: clip-path 220ms var(--ease-in-out);
+  }
+  .seg .active-layer span {
+    display: grid; place-items: center; background: var(--steel); color: #fff; font-size: 14px;
+  }
+  .seg .active-layer span:first-child { border-radius: 6px 0 0 6px; }
+  .seg .active-layer span:last-child { border-radius: 0 6px 6px 0; }
+
+  .field { margin-bottom: 16px; }
+  .field label { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; margin-bottom: 6px; }
+  .field label b { font-weight: 650; }
+  .field .hint { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  input[type=range] { width: 100%; accent-color: var(--steel); margin: 0; height: 24px; }
+
+  .actions { display: flex; gap: 10px; margin-top: 6px; flex-wrap: wrap; }
+  .btn {
+    position: relative; overflow: hidden; font: inherit; font-size: 14px; border-radius: 8px;
+    padding: 8px 14px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer;
+    transition: transform 160ms var(--ease-out), background-color 160ms ease;
+    user-select: none; -webkit-user-select: none; touch-action: manipulation;
+  }
+  .btn:active { transform: scale(0.97); }
+  @media (hover: hover) and (pointer: fine) { .btn:hover { background: #f7f6f2; } }
+  .btn.primary { background: var(--steel); border-color: var(--steel); color: #fff; }
+  @media (hover: hover) and (pointer: fine) { .btn.primary:hover { background: #24404f; } }
+  /* 长按 1.2 秒恢复默认：按下慢、松开快 */
+  .btn .hold { position: absolute; inset: 0; background: var(--amber-soft); clip-path: inset(0 100% 0 0); transition: clip-path 200ms var(--ease-out); }
+  .btn.holding .hold { clip-path: inset(0 0 0 0); transition: clip-path 1.2s linear; }
+  .btn .lbl { position: relative; }
+
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; min-width: 0; }
+  .kpi .k { font-size: 13px; color: var(--muted); }
+  .kpi .v { font-size: 26px; font-weight: 650; line-height: 1.25; margin-top: 2px; }
+  .kpi .s { font-size: 12px; color: var(--muted); }
+  .kpi .v .unit { font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 2px; }
+
+  .verdict { display: flex; gap: 12px; align-items: flex-start; border-radius: var(--radius); padding: 14px 16px; margin-bottom: 20px; border: 1px solid; transition: background-color 200ms ease, border-color 200ms ease; }
+  .verdict.ok { background: var(--green-soft); border-color: #b9dcc6; }
+  .verdict.tight { background: var(--amber-soft); border-color: #efd29f; }
+  .verdict.fail { background: var(--red-soft); border-color: #e9bcb4; }
+  .verdict .dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 7px; flex: none; transition: background-color 200ms ease; }
+  .verdict.ok .dot { background: var(--green); }
+  .verdict.tight .dot { background: var(--amber); }
+  .verdict.fail .dot { background: var(--red); }
+  .verdict strong { display: block; font-size: 15px; }
+  .verdict span { font-size: 14px; color: #3a454c; }
+  .verdict .body { transition: filter 200ms ease, opacity 200ms ease; }
+  .verdict .body.swap { filter: blur(2px); opacity: 0.6; }
+
+  .chart-panel { position: relative; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 5px; }
+  .chart-scroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  svg.chart { display: block; width: 100%; height: auto; }
+  .bar { transition: opacity 160ms ease; cursor: default; }
+  .tip {
+    position: absolute; pointer-events: none; background: var(--ink); color: #fff; font-size: 12px; line-height: 1.5;
+    padding: 6px 9px; border-radius: 6px; white-space: nowrap; opacity: 0; transform: scale(0.97);
+    transform-origin: bottom center;
+    transition: opacity 125ms var(--ease-out), transform 125ms var(--ease-out);
+  }
+  .tip.show { opacity: 1; transform: scale(1); }
+  .tip.instant { transition-duration: 0ms; }
+
+  table.sched { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 14px; }
+  table.sched th, table.sched td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  table.sched th:first-child, table.sched td:first-child { text-align: left; }
+  table.sched th { color: var(--muted); font-weight: 500; }
+  .table-wrap { overflow-x: auto; }
+
+  .notes { margin-top: 20px; font-size: 13px; color: var(--muted); }
+  .notes p { margin: 4px 0; }
+
+  /* 提示条：用 transition + @starting-style 进场，可被连续触发打断 */
+  .toasts { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); display: grid; gap: 8px; z-index: 10; width: max-content; max-width: calc(100vw - 32px); }
+  .toast {
+    background: var(--ink); color: #fff; font-size: 13px; padding: 9px 14px; border-radius: 8px;
+    opacity: 1; transform: translateY(0); transition: opacity 400ms ease, transform 400ms ease;
+  }
+  @starting-style { .toast { opacity: 0; transform: translateY(100%); } }
+  .toast.out { opacity: 0; transform: translateY(100%); transition-duration: 200ms; }
+
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 480px) {
+    .wrap { padding: 14px 12px 40px; }
+    header.top { flex-wrap: wrap; }
+    .clock { text-align: left; }
+    .kpi .v { font-size: 22px; }
+    .panel { padding: 14px; }
+    svg.chart { min-width: 620px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .seg .active-layer, .btn, .tip, .verdict .body { transition: opacity 150ms ease; }
+    .btn:active, .seg button:active { transform: none; }
+    .toast { transition: opacity 200ms ease; transform: none; }
+    @starting-style { .toast { opacity: 0; transform: none; } }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" rx="8" fill="#2c4a5e"/>
+        <circle cx="18" cy="18" r="10" fill="none" stroke="#fff" stroke-width="2"/>
+        <path d="M18 11v7l5 3" stroke="#d98a12" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h1>截单时间推演台</h1>
+        <p>把截单时间往后推一小时，仓库还接得住吗？</p>
+      </div>
+    </div>
+    <div class="clock">课程练习 · 示例配送中心<br><span class="num">数据为假设值</span></div>
+  </header>
+
+  <div class="layout">
+    <aside class="panel" aria-label="参数">
+      <h2>场景</h2>
+      <div class="seg" id="seg" role="radiogroup" aria-label="订单场景">
+        <button role="radio" aria-checked="false" data-i="0">平日</button>
+        <button role="radio" aria-checked="true" data-i="1">旺季</button>
+        <button role="radio" aria-checked="false" data-i="2">大促</button>
+        <div class="active-layer" aria-hidden="true"><span>平日</span><span>旺季</span><span>大促</span></div>
+      </div>
+
+      <div class="field">
+        <label for="cutoff">客户截单时间 <b class="num" id="cutoffV">17:00</b></label>
+        <input id="cutoff" type="range" min="15" max="20" step="0.5" value="17">
+        <div class="hint">截单前下的单要赶上当晚发车</div>
+      </div>
+      <div class="field">
+        <label for="cap">拣选产能 <b class="num" id="capV">2,600 行/时</b></label>
+        <input id="cap" type="range" min="1200" max="4800" step="100" value="2600">
+        <div class="hint">人工 + 自动化系统合计每小时能拣多少订单行</div>
+      </div>
+      <div class="field">
+        <label for="depart">干线发车时间 <b class="num" id="departV">20:30</b></label>
+        <input id="depart" type="range" min="19" max="23.5" step="0.5" value="20.5">
+      </div>
+      <div class="field">
+        <label for="load">打包 + 装车需要 <b class="num" id="loadV">60 分钟</b></label>
+        <input id="load" type="range" min="30" max="120" step="10" value="60">
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="share"><span class="lbl">复制当前方案</span></button>
+        <button class="btn" id="reset" aria-label="长按恢复默认参数"><span class="hold"></span><span class="lbl">长按恢复默认</span></button>
+      </div>
+    </aside>
+
+    <main>
+      <div class="kpis">
+        <div class="kpi"><div class="k">当日订单行</div><div class="v num" id="kLines">0</div><div class="s">8:00 到截单累计</div></div>
+        <div class="kpi"><div class="k">拣完最后一行</div><div class="v num" id="kDone">--:--</div><div class="s" id="kDoneS">截单后仍在拣</div></div>
+        <div class="kpi"><div class="k">距离发车余量</div><div class="v num" id="kSlack">0<span class="unit">分钟</span></div><div class="s">已扣除打包装车</div></div>
+        <div class="kpi"><div class="k">峰值积压</div><div class="v num" id="kPeak">0</div><div class="s" id="kPeakS">订单行</div></div>
+      </div>
+
+      <div class="verdict ok" id="verdict" role="status" aria-live="polite">
+        <div class="dot"></div>
+        <div class="body" id="vBody"><strong id="vTitle">接得住</strong><span id="vText"></span></div>
+      </div>
+
+      <section class="panel chart-panel" aria-label="逐小时推演">
+        <h2>逐小时：来单 vs 拣选</h2>
+        <div class="legend">
+          <span><i style="background:#2c4a5e"></i>当小时来单</span>
+          <span><i style="background:#d98a12"></i>积压（还没拣的）</span>
+          <span><i style="background:#b83a2e;height:2px;vertical-align:3px"></i>最晚拣完时刻</span>
+        </div>
+        <div class="chart-scroll"><svg class="chart" id="chart" viewBox="0 0 720 300" role="img" aria-label="来单与积压柱状图"></svg></div>
+        <div class="tip" id="tip"></div>
+        <div class="table-wrap">
+          <table class="sched" id="sched"><thead><tr><th>时段</th><th>来单行</th><th>拣出行</th><th>积压</th></tr></thead><tbody></tbody></table>
+        </div>
+      </section>
+
+      <div class="notes">
+        <p>算法：8:00 开始接单，按场景的小时来单曲线累加到截单时刻；拣选按固定产能连续进行，截单后继续拣到积压清零；最晚拣完时刻 = 发车时间 − 打包装车时长。</p>
+        <p>思路来自本周精读里 First Supply 的案例：截单时间是对客户的承诺，倒推回来才是仓库要具备的产能。曲线和产能都是练习用的假设值，不代表任何真实企业。</p>
+      </div>
+    </main>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script>
+(function () {
+  // 小时来单行（平日基准，单位：订单行），8:00 起
+  var BASE = [900, 1500, 2100, 2300, 1700, 1900, 2400, 2600, 2500, 2200, 1500, 900, 600];
+  var SCN = [
+    { name: '平日', k: 1.0 },
+    { name: '旺季', k: 1.35 },
+    { name: '大促', k: 1.8 }
+  ];
+  var DEF = { scn: 1, cutoff: 17, cap: 2600, depart: 20.5, load: 60 };
+  var st = Object.assign({}, DEF);
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fmtT = function (h) {
+    var m = Math.round(h * 60); var hh = Math.floor(m / 60) % 24; var mm = m % 60;
+    return (hh < 10 ? '0' : '') + hh + ':' + (mm < 10 ? '0' : '') + mm;
+  };
+  var fmtN = function (n) { return Math.round(n).toLocaleString('en-US'); };
+
+  function simulate() {
+    // 按分钟推演：截单前按小时曲线来单，拣选按产能连续进行
+    var k = SCN[st.scn].k, rows = [], backlog = 0, total = 0, peak = 0, done = null;
+    var capM = st.cap / 60;
+    for (var h = 8; h < 24; h++) {
+      var row = { h: h, arrive: 0, picked: 0, backlog: 0 };
+      for (var m = 0; m < 60; m++) {
+        var t = h + m / 60;
+        var a = (t < st.cutoff && h < 21) ? (BASE[h - 8] || 0) * k / 60 : 0;
+        backlog += a; total += a; row.arrive += a;
+        var p = Math.min(backlog, capM);
+        backlog -= p; row.picked += p;
+        if (backlog < 1e-6) backlog = 0;
+        peak = Math.max(peak, backlog);
+        if (done === null && t + 1 / 60 >= st.cutoff - 1e-9 && backlog === 0) done = Math.max(st.cutoff, t + 1 / 60);
+      }
+      row.backlog = backlog;
+      rows.push(row);
+      if (done !== null && h + 1 >= st.cutoff && h + 1 >= st.depart - st.load / 60) break;
+    }
+    if (done === null) done = 24;
+    return { rows: rows, total: total, done: done, peak: peak, latest: st.depart - st.load / 60 };
+  }
+
+  function draw(r) {
+    var svg = $('chart'), W = 720, H = 300, L = 48, B = 32, T = 12, Rp = 18;
+    var n = r.rows.length, max = 0;
+    r.rows.forEach(function (x) { max = Math.max(max, x.arrive, x.backlog); });
+    max = Math.max(max, st.cap) * 1.1 || 1;
+    var cw = (W - L - Rp) / Math.max(n, 1), y = function (v) { return T + (H - T - B) * (1 - v / max); };
+    var g = '';
+    for (var t = 0; t <= 4; t++) {
+      var v = max * t / 4, yy = y(v);
+      g += '<line x1="' + L + '" x2="' + (W - Rp) + '" y1="' + yy + '" y2="' + yy + '" stroke="#e7e6df"/>';
+      g += '<text x="' + (L - 6) + '" y="' + (yy + 4) + '" text-anchor="end" font-size="11" fill="#5f6b73">' + fmtN(v) + '</text>';
+    }
+    var cy = y(st.cap);
+    g += '<line x1="' + L + '" x2="' + (W - Rp) + '" y1="' + cy + '" y2="' + cy + '" stroke="#2c4a5e" stroke-dasharray="4 4" opacity="0.6"/>';
+    g += '<text x="' + (L + 4) + '" y="' + (cy - 5) + '" text-anchor="start" font-size="11" fill="#2c4a5e" stroke="#fff" stroke-width="3" paint-order="stroke">产能 ' + fmtN(st.cap) + ' 行/时</text>';
+    r.rows.forEach(function (x, i) {
+      var x0 = L + i * cw, bw = Math.min(16, cw * 0.32);
+      var a = y(x.arrive), b = y(x.backlog);
+      g += '<rect class="bar" data-i="' + i + '" x="' + (x0 + cw / 2 - bw - 1) + '" y="' + a + '" width="' + bw + '" height="' + (H - B - a) + '" rx="2" fill="#2c4a5e"/>';
+      g += '<rect class="bar" data-i="' + i + '" x="' + (x0 + cw / 2 + 1) + '" y="' + b + '" width="' + bw + '" height="' + (H - B - b) + '" rx="2" fill="#d98a12"/>';
+      g += '<rect data-i="' + i + '" class="hit" x="' + x0 + '" y="' + T + '" width="' + cw + '" height="' + (H - T - B) + '" fill="transparent"/>';
+      g += '<line x1="' + x0 + '" x2="' + x0 + '" y1="' + (H - B) + '" y2="' + (H - B + 4) + '" stroke="#9aa3a8"/>';
+      if (n <= 13 || i % 2 === 0) g += '<text x="' + x0 + '" y="' + (H - B + 17) + '" text-anchor="middle" font-size="11" fill="#5f6b73">' + x.h + ':00</text>';
+    });
+    var lx = L + (r.latest - 8) * cw;
+    if (lx > L && lx < W - Rp) {
+      g += '<line x1="' + lx + '" x2="' + lx + '" y1="' + T + '" y2="' + (H - B) + '" stroke="#b83a2e" stroke-width="2"/>';
+      var anchor = lx > W - 120 ? 'end' : 'start', dx = anchor === 'end' ? -5 : 5;
+      g += '<text x="' + (lx + dx) + '" y="' + (T + 12) + '" text-anchor="' + anchor + '" font-size="11" fill="#b83a2e">最晚 ' + fmtT(r.latest) + '</text>';
+    }
+    g += '<line x1="' + L + '" x2="' + (W - Rp) + '" y1="' + (H - B) + '" y2="' + (H - B) + '" stroke="#9aa3a8"/>';
+    svg.innerHTML = g;
+
+    var tb = $('sched').querySelector('tbody'), html = '';
+    r.rows.forEach(function (x) {
+      html += '<tr><td class="num">' + fmtT(x.h) + '–' + fmtT(x.h + 1) + '</td><td class="num">' + fmtN(x.arrive) + '</td><td class="num">' + fmtN(x.picked) + '</td><td class="num">' + fmtN(x.backlog) + '</td></tr>';
+    });
+    tb.innerHTML = html;
+    lastRows = r.rows;
+  }
+
+  var lastState = null, lastRows = [];
+  function render() {
+    $('cutoffV').textContent = fmtT(st.cutoff);
+    $('capV').textContent = fmtN(st.cap) + ' 行/时';
+    $('departV').textContent = fmtT(st.depart);
+    $('loadV').textContent = st.load + ' 分钟';
+    var r = simulate();
+    $('kLines').textContent = fmtN(r.total);
+    $('kDone').textContent = r.done >= 24 ? '24:00+' : fmtT(r.done);
+    $('kDoneS').textContent = r.done > st.cutoff + 0.01 ? '截单后又拣了 ' + Math.round((r.done - st.cutoff) * 60) + ' 分钟' : '截单时已清空';
+    var slack = Math.round((r.latest - r.done) * 60);
+    $('kSlack').innerHTML = slack + '<span class="unit">分钟</span>';
+    $('kPeak').textContent = fmtN(r.peak);
+    $('kPeakS').textContent = r.peak > 0 ? '订单行，约 ' + (r.peak / st.cap).toFixed(1) + ' 小时产能' : '订单行，始终没有积压';
+
+    var cls, title, text;
+    if (slack >= 45) { cls = 'ok'; title = '接得住'; text = '最后一行在 ' + fmtT(r.done) + ' 拣完，离最晚时刻还有 ' + slack + ' 分钟，可以考虑把截单再往后推。'; }
+    else if (slack >= 0) { cls = 'tight'; title = '能接，但很紧'; text = '只剩 ' + slack + ' 分钟余量，一次设备故障或一辆车晚到就会误发车。'; }
+    else { cls = 'fail'; title = '接不住'; text = '要到 ' + (r.done >= 24 ? '24:00 以后' : fmtT(r.done)) + ' 才能拣完，比最晚时刻晚 ' + (-slack) + ' 分钟。提前截单、加产能或推迟发车，三选一。'; }
+    var v = $('verdict'), key = cls + title;
+    if (lastState !== null && lastState !== key) {
+      var body = $('vBody'); body.classList.add('swap');
+      setTimeout(function () { body.classList.remove('swap'); }, 200);
+    }
+    lastState = key;
+    v.className = 'verdict ' + cls; $('vTitle').textContent = title; $('vText').textContent = text;
+    draw(r);
+  }
+
+  // 分段切换
+  var seg = $('seg'), layer = seg.querySelector('.active-layer');
+  function setSeg(i, silent) {
+    st.scn = i;
+    var right = (2 - i) * 33.333, left = i * 33.333;
+    layer.style.clipPath = 'inset(0 ' + right + '% 0 ' + left + '% round 6px)';
+    seg.querySelectorAll('button').forEach(function (b, j) { b.setAttribute('aria-checked', j === i ? 'true' : 'false'); });
+    render();
+    if (!silent) toast('已切换到「' + SCN[i].name + '」：来单量 × ' + SCN[i].k);
+  }
+  seg.querySelectorAll('button').forEach(function (b) {
+    b.addEventListener('click', function () { setSeg(+b.dataset.i); });
+  });
+
+  // 滑块：拖动时即时更新，不加动画（高频操作）
+  [['cutoff', 'cutoff'], ['cap', 'cap'], ['depart', 'depart'], ['load', 'load']].forEach(function (p) {
+    $(p[0]).addEventListener('input', function (e) { st[p[1]] = +e.target.value; render(); });
+  });
+
+  // 提示条
+  function toast(msg) {
+    var box = $('toasts'), t = document.createElement('div');
+    t.className = 'toast'; t.textContent = msg; box.appendChild(t);
+    while (box.children.length > 2) box.removeChild(box.firstChild);
+    setTimeout(function () { t.classList.add('out'); setTimeout(function () { t.remove(); }, 220); }, 2200);
+  }
+
+  $('share').addEventListener('click', function () {
+    var s = SCN[st.scn].name + '｜截单 ' + fmtT(st.cutoff) + '｜产能 ' + st.cap + ' 行/时｜发车 ' + fmtT(st.depart) + '｜装车 ' + st.load + ' 分钟';
+    if (navigator.clipboard) navigator.clipboard.writeText(s).catch(function () {});
+    toast('已复制：' + s);
+  });
+
+  // 长按恢复默认（1.2 秒）
+  var rb = $('reset'), timer = null;
+  function startHold(e) {
+    if (timer) return;
+    rb.classList.add('holding');
+    timer = setTimeout(function () {
+      timer = null; rb.classList.remove('holding');
+      Object.assign(st, DEF);
+      $('cutoff').value = DEF.cutoff; $('cap').value = DEF.cap; $('depart').value = DEF.depart; $('load').value = DEF.load;
+      setSeg(DEF.scn, true); toast('已恢复默认参数');
+    }, 1200);
+  }
+  function endHold() { if (timer) { clearTimeout(timer); timer = null; } rb.classList.remove('holding'); }
+  rb.addEventListener('pointerdown', startHold);
+  ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (ev) { rb.addEventListener(ev, endHold); });
+  rb.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); startHold(); } });
+  rb.addEventListener('keyup', function (e) { if (e.key === 'Enter' || e.key === ' ') endHold(); });
+
+  // 图表提示：第一次延迟出现，之后相邻柱子立即切换
+  var tip = $('tip'), panel = document.querySelector('.chart-panel'), showT = null, visible = false, hideT = null;
+  $('chart').addEventListener('pointermove', function (e) {
+    var el = e.target.closest('[data-i]'); if (!el) return;
+    var x = lastRows[+el.dataset.i]; if (!x) return;
+    clearTimeout(hideT);
+    var place = function () {
+      tip.innerHTML = '<span class="num">' + fmtT(x.h) + '–' + fmtT(x.h + 1) + '</span><br>来单 <span class="num">' + fmtN(x.arrive) + '</span> 行 · 积压 <span class="num">' + fmtN(x.backlog) + '</span> 行';
+      var pr = panel.getBoundingClientRect(), w = tip.offsetWidth;
+      var left = Math.max(8, Math.min(pr.width - w - 8, e.clientX - pr.left - w / 2));
+      tip.style.left = left + 'px'; tip.style.top = (e.clientY - pr.top - tip.offsetHeight - 12) + 'px';
+    };
+    if (visible) { tip.classList.add('instant'); place(); return; }
+    clearTimeout(showT);
+    showT = setTimeout(function () { place(); tip.classList.remove('instant'); tip.classList.add('show'); visible = true; }, 300);
+  });
+  $('chart').addEventListener('pointerleave', function () {
+    clearTimeout(showT);
+    hideT = setTimeout(function () { tip.classList.remove('show', 'instant'); visible = false; }, 120);
+  });
+
+  setSeg(DEF.scn, true);
+})();
+</script>
+</body>
+</html>

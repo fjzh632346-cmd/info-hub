@@ -1,0 +1,1119 @@
+{
+  "type": "weekly",
+  "date": "2026-12-06",
+  "headline": "本周新模型集中在国产：MiniMax M4 追平 Kimi 成为国产最高分且便宜一半，阿里开源能在个人电脑上跑的 Qwen4 小模型；写代码和智能体仍首选 Claude。最值得读的是 Ode 访谈（讲清楚 FDE 这份工作）和“截单时间倒推仓库能力”的 First Supply 案例。",
+  "reading": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "Ode 内幕：Anthropic 参投 15 亿美元的 AI 服务公司，怎么挑项目、配团队、做“前线交付”",
+          "source": "Latent Space",
+          "published": "2026-12-04",
+          "readMinutes": 50,
+          "summary": "Ode 由 Fractional AI 团队创办，7 月拿到 Anthropic、Blackstone 等共 15 亿美元，专门给大公司做 AI 落地项目。约 100 名工程师、每年扩张约 6 倍，按 2–5 人的小组接项目；项目靠高管引荐进来，没有销售团队。访谈讲了怎么估算项目、为什么“按结果收费”实际很难（结果要做完才能量、半年开发期没有现金流），以及什么人适合做 forward deployed engineer（前线交付工程师，FDE）。英文播客，约 75 分钟，有逐字稿。",
+          "takeaways": [
+            "FDE 在 Ode 不是“配置别人软件的方案顾问”，而是要真写代码的通才工程师；他们明确说大咨询公司出来的人通常不合适",
+            "适合的人：能忍受需求模糊、不喜欢只接工单、能快速和业务专家建立信任",
+            "举例：客户处理文件每份约 1 美元，他们估算能降到约 8 美分——FDE 的价值是用数字说清楚省了多少钱",
+            "AI 让项目工时减半后，按小时收费的外包公司会被挤压，小团队按成效收费成为趋势"
+          ],
+          "why": "你在考虑 AI 交付工程师（FDE）这条路，这是本周最直接讲“这份工作到底干什么、要什么人”的一手访谈；可以对照字节、飞书那类“AI 解决方案实习生”的岗位描述来看。",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+          "tags": [
+            "观点",
+            "案例"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "组织层面的 AI 差距：为什么个人效率翻十倍，公司却没变快",
+          "source": "One Useful Thing（Ethan Mollick）",
+          "published": "2026-11-30",
+          "readMinutes": 15,
+          "summary": "沃顿教授 Mollick 认为 AI 现在还是“单人玩家”工具：一万名员工各有一个私人 AI 账号，并不等于公司有优势；两三人的小团队效率提升 10–100 倍，反而在组织里制造摩擦。他和合作者提出一个 2×2 框架：AI 当队友、Skill 与经验库、“黑灯/半黑灯工厂”（智能体团队包办整个项目）、组织操作系统（AI 接入公司信息流做协调）。",
+          "takeaways": [
+            "Anthropic 访谈 58 家公司发现，多数价值来自“同样的人产出更多”，而不是裁员降本",
+            "Skill（写给 AI 的操作说明）在公司里会遇到治理问题：没人维护的几千个 Skill，或审批太慢的委员会",
+            "“半黑灯工厂”更现实：智能体在需要审批、专业判断时主动把人拉进来",
+            "关系型工作（人脉、内部隐性知识）是 AI 目前最弱的地方"
+          ],
+          "why": "你以后不管做 AI 产品经理还是进供应链部门，碰到的难题多半是“怎么让一个组织用起来”，这篇给了一个能直接拿来分析企业案例的框架，也适合写课程论文时引用。",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+          "tags": [
+            "观点"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "OpenRouter 用真实用量给编程智能体排名：换模型比换工具更影响花多少钱",
+          "source": "OpenRouter",
+          "published": "2026-12-04",
+          "readMinutes": 12,
+          "summary": "统计 10-04 至 11-02 经 OpenRouter 的命令行智能体流量：专用编程智能体里 Claude Code 44.69 万亿 token（占 22.3%，环比 +74%）排第一，Kilo Code、pi、Codex 随后；通用智能体 Hermes Agent 总量最高。用同一个模型比较会话成本中位数，各家智能体差距在 0.9–1.3 倍；而同在 Claude Code 里，10–49 轮的会话用 Claude Opus 5.5 约 1.33 美元，用 GPT-6 Luna 约 0.024 美元，差 55 倍。",
+          "takeaways": [
+            "省钱先换模型：简单任务交给便宜模型，复杂任务再用 Opus 级别",
+            "会话越长越贵，因为每一轮都要重发上下文；50 轮以上 Opus 5.5 约 8.4–9 美元一次",
+            "只统计经 OpenRouter 的流量，用 Claude 订阅的 Claude Code 不在内；不衡量代码质量",
+            "作者推销了自家工具 Ori Harness，读时注意"
+          ],
+          "why": "你天天用 Claude 写代码、做 Agent，这篇用真实账单告诉你钱花在哪；做自己的 Agent 项目时，可以照着它的方法记录“每次会话成本”。",
+          "url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+          "tags": [
+            "数据"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "FrontierCS 2：删掉论文里的核心代码，让智能体 5 小时内重写并全面超过原作者",
+          "source": "BAIR（伯克利 AI 研究）",
+          "published": "2026-12-02",
+          "readMinutes": 12,
+          "summary": "基准来自 48 篇论文的开源代码，横跨机器学习系统、数据库、密码学、机器人等 13 个方向。智能体只能看到开发集分数，最终补丁必须在所有指标、所有隐藏测试上都胜过原作者才算通过。20 个模型里 Claude Opus 5.5（配 Claude Code）通过 28/48，Gemini 4 Carbon、Argon 各 26，Sonnet 5.5 24，GPT-6 Astra 22；约三分之一任务没有任何模型解出。",
+          "takeaways": [
+            "头部模型每次运行花 17–40 美元；GPT-6.1 约 3 美元通过约四成；DeepSeek V4.1 Flash 约 1 角钱通过约八分之一",
+            "预算很小时 DeepSeek 最划算，预算充足时 Opus 5.5 最强——“最好的模型”取决于你愿意花多少",
+            "同一个模型换不同外壳（harness）结果也不同",
+            "“全部指标都要赢”的标准让平均分最高的模型也会因一项没过而失败"
+          ],
+          "why": "这是本周最扎实的独立评测之一，比厂商跑分更能说明“智能体做真实研发”的水平，也能帮你理解下面模型表里为什么写代码仍推荐 Claude。",
+          "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+          "tags": [
+            "数据",
+            "报告"
+          ]
+        },
+        {
+          "title": "Hugging Face 秋季开源 AI 盘点：开源模型落后闭源约 2–5 个月、价格约十分之一",
+          "source": "Hugging Face",
+          "published": "2026-12-01",
+          "summary": "中国实验室占最受欢迎开源模型多数；机器人数据集和评测数据集一年增长 15 倍。",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "tags": [
+            "报告"
+          ]
+        },
+        {
+          "title": "METR：17 名开发者随机用 Fable 5 或 Opus 4.6 优化脚本，测 AI 带来的提升",
+          "source": "METR",
+          "published": "2026-11-30",
+          "summary": "Fable 5 组改善约 2.01 倍，但样本小、多数差异不显著，是方法试点。",
+          "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+          "tags": [
+            "数据"
+          ]
+        },
+        {
+          "title": "英国 AISI：前沿模型的推理越来越难被监控",
+          "source": "英国 AI Security Institute",
+          "published": "2026-12-02",
+          "summary": "GPT-6 Astra 不写可见推理也能解竞赛级题；只看行动的监控器下，部分模型逃过监控的比例升到 45%。",
+          "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+          "tags": [
+            "报告"
+          ]
+        },
+        {
+          "title": "Anthropic 与 OpenAI 联合声明：测试中的模型发现部分互联网密码学存在弱点",
+          "source": "Anthropic",
+          "published": "2026-12-05",
+          "summary": "不影响 NIST 后量子标准，两家把自家系统迁移后量子密码提前到 2027 上半年。",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "title": "Anthropic 首席科学家公开预训练损失曲线，指出用“损失”做前沿限速指标的三个缺陷",
+          "source": "Anthropic",
+          "published": "2026-12-04",
+          "summary": "回应 OpenAI 的前沿限速提案，建议用多项能力指标组合衡量进展。",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "tags": [
+            "观点"
+          ]
+        },
+        {
+          "title": "Artificial Analysis 智能指数 v5 重构：60% 权重来自不公开题目",
+          "source": "Latent Space",
+          "published": "2026-12-04",
+          "summary": "因为各家开始针对公开题训练；编码、科学、知识工作、通用能力各占四分之一。",
+          "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+        },
+        {
+          "title": "OpenRouter 实测 4 种智能体记忆方案：摘要笔记用不到 1% 的 token 追平全量历史",
+          "source": "OpenRouter",
+          "published": "2026-12-04",
+          "summary": "摘要笔记、检索、笔记+检索都答对 47/48 题，全量历史 46 题。",
+          "url": "https://openrouter.ai/blog/tutorials/agent-memory/",
+          "tags": [
+            "教程"
+          ]
+        },
+        {
+          "title": "Amazon 发布 Chronos-3：可以用自然语言引导时间序列预测",
+          "source": "Amazon Science",
+          "published": "2026-12-05",
+          "summary": "官方称在三个预测基准上第一；需求预测、补货类课题可以关注。",
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "vendorClaim": true
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "DHL 与 GXO：同样叫“自适应仓库”，一个押调度软件，一个押快速铺设备",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-04",
+          "readMinutes": 6,
+          "summary": "两家最大的合同物流公司 11 月相隔十天发布仓库规划。DHL 已有 9000 多台机器人、累计 15 亿次机器人拣选、Stretch 卸箱超 1000 万箱，下一步是“数字控制中心”，把 AMR（自主移动机器人）、包装线、人员和 WMS 联成一个系统。GXO 有 1000 多个仓、2 亿多平方英尺，2027 年初起在美国分阶段铺托盘 AMR、卸货打包机械臂、视觉盘点和柔性分拣，强调能搬走、能复用、不改建筑。",
+          "takeaways": [
+            "DHL 的瓶颈是“协调”：设备已经很多，各自高效但合在一起会堵",
+            "GXO 的约束是合同制：仓库按客户合同运营，设备必须能快速部署和撤出",
+            "两家都还没给出现场级的效果数据（吞吐、人工、服务水平）——2027 年的结果才是判断依据",
+            "合同物流公司正在从“买自动化”转向“选运营模式”"
+          ],
+          "why": "你关注的北自、今天国际是集成商，极智嘉、海康是设备商；这篇正好说明下游客户在“买硬件”和“买调度软件”之间怎么选，面试仓储方案岗时很有用。",
+          "url": "https://logisticsviewpoints.com/2026/12/04/dhl-supply-chain-and-gxo-two-paths-to-the-adaptive-warehouse/",
+          "tags": [
+            "观点",
+            "案例"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "仓库管理系统（WMS）正在从“记账”变成“指挥”",
+          "source": "Logistics Viewpoints（ARC 顾问集团）",
+          "published": "2026-12-01",
+          "readMinutes": 7,
+          "summary": "文章拆开讲三层软件：WMS 管库存、订单和库位；WES（仓库执行系统）把订单变成可执行的任务，在人和设备之间实时分配；WCS（仓库控制系统）直接和输送线、穿梭车、机器人通信。自动化越多，按波次的批量计划越不适用，三层边界在模糊，关键是“哪一层能看到所有任务并有权调度”。",
+          "takeaways": [
+            "早上 8 点排好的波次，8:15 可能就过时了（来单突增、机器人掉线、月台堵车）",
+            "多厂商设备之间的集成是自动化项目最大的成本和风险来源之一，VDA 5050 是移动机器人的通用接口标准",
+            "AI 近期最实用的地方是异常管理：提前发现短拣、卡件、破箱、机器人无响应，并按对客户的影响排序",
+            "选型时要问：能实时决策吗？谁来做跨厂商调度？接口开不开放？"
+          ],
+          "why": "WMS/WES/WCS 是物流工程课和仓储方案面试的必考概念，这篇用一千字讲清了它们的分工和变化，适合当复习材料。",
+          "url": "https://logisticsviewpoints.com/2026/12/01/the-changing-role-of-warehouse-management-systems/",
+          "tags": [
+            "教程",
+            "观点"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "亚马逊、DHL 与 Locus：机器人拆零拣选接近拐点，但还没“解决”",
+          "source": "Logistics Viewpoints",
+          "published": "2026-11-30",
+          "readMinutes": 6,
+          "summary": "亚马逊三季报称运营机器人超 100 万台，2026 年机械臂（Sparrow、Cardinal 等）数量翻倍；DHL 在早期试用计划中实盘运行 Locus 带机械臂的移动机器人 Locus Array，Locus 称可减少 90% 人工（厂商数据）。作者认为进步主要来自软件：视觉识别、整个机队共享学习的抓取策略、吸盘加软爪的组合夹具。",
+          "takeaways": [
+            "“货到人”适合大单量但要大量固定设施；“机器人到货”改造少但环境更乱，多数仓会混用",
+            "重、易碎、缠绕、不规则的商品仍难抓，SKU 结构一变拣选速度就掉",
+            "每次抓取失败都要人来处理，算投资回报时必须把异常处理人工算进去",
+            "评估时要问：覆盖多少 SKU、旺季整班的持续速度、准确率和破损率"
+          ],
+          "why": "拆零拣选是仓储自动化最难的一环，也是极智嘉 Gino 1 这类人形机器人想接手的环节；读完你能判断厂商宣传里哪些数字需要追问。",
+          "url": "https://logisticsviewpoints.com/2026/11/30/amazon-dhl-and-locus-robotics-robotic-picking-is-approaching-a-turning-point/",
+          "tags": [
+            "观点"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "Exotec 与 First Supply：把“下午 5 点截单、次日送达”做成竞争优势",
+          "source": "Logistics Viewpoints",
+          "published": "2026-11-30",
+          "readMinutes": 6,
+          "summary": "美国管道暖通批发商 First Supply 在配送中心上了 Exotec Skypod（能爬货架的箱式机器人系统），运行一年多：客户 17:00 前下单可次日上午到货，次日达订单最多占该中心日量 20%；存储容量提高到 4 倍且预留 30% 扩展空间，拣选速度最高为原人工的 10 倍，系统内超 1.4 万个 SKU。",
+          "takeaways": [
+            "先定对客户的服务承诺（截单时间），再倒推仓库需要的能力",
+            "截单越晚，拣选、打包、装车的窗口越短，这正是自动化的价值所在",
+            "去年夏天洪灾时能快速给几百家客户补货——自动化的价值常在高峰和突发时体现",
+            "数字来自厂商和客户，“10 倍”取决于原来的人工基线怎么算"
+          ],
+          "why": "这是一个能直接拿来做课程设计的案例：截单时间、产能、发车时间之间的关系可以建模计算。本期网页设计示例就是照这个思路做的“截单时间推演台”。",
+          "url": "https://logisticsviewpoints.com/2026/11/30/exotec-and-first-supply-how-a-5pm-cutoff-became-a-competitive-weapon/",
+          "tags": [
+            "案例"
+          ]
+        },
+        {
+          "title": "极智嘉人形机器人 Gino 1 进入批量出货",
+          "source": "ITBear 科技资讯",
+          "published": "2026-12-04",
+          "summary": "7 月首发不到 5 个月；计划接手拆零拣选、理货，未披露出货数量。",
+          "url": "https://www.itbear.com.cn/html/2026-12/1611086.html",
+          "vendorClaim": true
+        },
+        {
+          "title": "极兔用 AI 摄像头在分拣中心几乎实时发现卡件",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-02",
+          "summary": "原来人工巡检最长 30 分钟才发现，双十一在郑州、重庆试用，公司称准确率 98%–100%。",
+          "url": "https://roboticsandautomationnews.com/2026/12/02/how-ai-helps-jt-express-keep-millions-of-parcels-moving/107918/",
+          "vendorClaim": true
+        },
+        {
+          "title": "Embotech：在宝马工厂完成 100 万次自动驾驶挪车的运维经验",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-06",
+          "summary": "每天约 3500 次移动、可用率超 99.5%，规模化靠自动监测、错误分类恢复和先仿真后上线。",
+          "url": "https://roboticsandautomationnews.com/2026/12/06/embotech-reveals-lessons-learned-from-one-million-automated-vehicle-movements-at-bmw-factories/108124/"
+        },
+        {
+          "title": "沃尔玛门店内的 Symbotic 履约系统 2027 年 1 月上线",
+          "source": "Supply Chain Dive",
+          "summary": "首个门店系统之后约 20 套快速跟进，之后每年约 100 套。",
+          "url": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/"
+        },
+        {
+          "title": "Boston Dynamics：Stretch 卸箱机器人累计自主卸货 5000 万箱",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-03",
+          "summary": "机队每周约卸 80 万箱，客户含 DHL、Gap、Maersk、DSV（厂商数据）。",
+          "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/",
+          "vendorClaim": true
+        },
+        {
+          "title": "Gartner 调查：AI 在采购降本上的价值低于提效，关键是组织准备度",
+          "source": "MH&L",
+          "published": "2026-12-04",
+          "summary": "仅 23% 首席采购官称 AI 降本价值“很高”，准备度解释了 65% 的差异。",
+          "url": "https://www.mhlnews.com/technology-automation/news/55422795/ai-not-reducing-cost-for-supply-chain",
+          "tags": [
+            "数据"
+          ]
+        },
+        {
+          "title": "美国仓储利用率降到 10 个月低点，价格仍在涨",
+          "source": "DC Velocity",
+          "summary": "10 月 WOW 指数 42.4，仍在收缩区间。",
+          "url": "https://www.dcvelocity.com/logistics/warehousing/warehouse-utilization-drops-to-10-month-low-but-prices-stay-high",
+          "tags": [
+            "数据"
+          ]
+        },
+        {
+          "title": "ARC：AI 让后量子加密迁移提前，自动化仓库的设备也要算进去",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-03",
+          "summary": "今天建的自动化中心，五年后机器人和控制器的加密可能不再可信。",
+          "url": "https://logisticsviewpoints.com/2026/12/03/the-encryption-clock-is-ticking-ai-just-changed-the-economics-of-supply-chain-cybersecurity/"
+        }
+      ]
+    }
+  ],
+  "models": {
+    "news": [
+      {
+        "title": "MiniMax 发布旗舰 M4：Artificial Analysis 47 分，追平 Kimi K3.1 Pro、每任务成本不到一半",
+        "source": "MiniMax 官方博客",
+        "published": "2026-12-03",
+        "summary": "总参数 2.74 万亿、每 token 激活 660 亿、上下文 100 万；官方称在昇腾 950DT 等国产芯片上训练和推理，权重“几周内”开源。独立数据：Artificial Analysis 智能指数 47 分（上一代 M3 为 19），与 Kimi K3.1 Pro 并列国产第一，每任务 1.74 美元（Kimi 3.68 美元）。国内 API 每百万 token 输入 5 元、输出 20 元。",
+        "url": "https://www.minimax.io/blog/m4",
+        "tags": [
+          "新模型"
+        ],
+        "vendorClaim": false,
+        "why": "国内能直接用、价格低的新选择，本期“国内可直接使用”一行把它换了进来；但官方自己也承认和海外最强模型仍有明显差距。"
+      },
+      {
+        "title": "阿里开源 Qwen4-35B-A3B：150B 参数以下最强，18GB 内存可本地跑",
+        "source": "Hugging Face",
+        "published": "2026-12-04",
+        "summary": "Qwen4 家族第一个小尺寸开放权重模型，总 35B、每 token 激活约 3–4B（MoE，只调用部分“专家”），原生支持图片和视频输入、100 万上下文，Apache-2.0 协议。Artificial Analysis 25 分，比同尺寸 Inkling 2 Mini 高 5 分；API 价每百万 token 0.06/0.36 美元；Unsloth 量化后 18GB 内存可运行。",
+        "url": "https://huggingface.co/blog/qwen4",
+        "tags": [
+          "新模型"
+        ],
+        "why": "想在自己电脑上离线跑模型做实验（比如处理课程数据），这是目前最实用的选择之一。"
+      },
+      {
+        "title": "Amazon 发布开放权重模型 Ergo：1.1T 参数，美国开放模型第一",
+        "source": "Latent Space AINews",
+        "published": "2026-12-02",
+        "summary": "总参数 1.1 万亿、激活 550 亿、100 万上下文，re:Invent 发布。独立数据：Artificial Analysis 38 分，低于 Kimi K3.1 Pro；Epoch FrontierMath 第 1–3 级 69.8%（12-02 评测）。每任务输出 token 约为同分模型的十多倍，实际用起来不一定便宜。",
+        "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+        "tags": [
+          "新模型"
+        ],
+        "why": "对你影响不大：国内用不方便，分数也不如国产开源旗舰，知道有这回事即可。"
+      },
+      {
+        "title": "Arena WebDev 榜 12-04 更新：Opus 5.5 与 Fable 5.2 并列第一，GPT-6.2 Astra 升到第 4",
+        "source": "LMArena 排行榜数据",
+        "published": "2026-12-04",
+        "summary": "Claude Opus 5.5（Max）1817.94、Claude Fable 5.2（xHigh）1817.94，分差不到 0.01；Sonnet 5.5 第 3，GPT-6.2 Astra 1771.3 第 4（上期第 7），Gemini 4 Carbon、Neon 降到第 6、7；Qwen4-Max 仍是国产最高（第 9）。Agent 榜同日更新：Fable 5.2 33.4% 第 1，Opus 5.5 24.7% 第 2。",
+        "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+        "tags": [
+          "数据"
+        ],
+        "why": "写网页、做 Agent 仍然首选 Claude；Opus 5.5 和 Fable 5.2 在做网页上已经分不出高下，用额度更宽的 Opus 即可。"
+      },
+      {
+        "title": "智谱 GLM-5.4 有了独立评测：Artificial Analysis 42 分、FrontierMath 67.4%",
+        "source": "Epoch AI / Artificial Analysis",
+        "published": "2026-12-03",
+        "summary": "上期它还没有任何独立数据。现在 Artificial Analysis 42 分（低于 Qwen4-Max 43、Kimi K3.1 Pro 47），每任务 5.08 美元偏贵；Epoch FrontierMath 第 1–3 级 67.4%，略低于上一代 GLM-5.3 的 68.8%。",
+        "url": "https://epoch.ai/benchmarks/frontiermath",
+        "tags": [
+          "数据"
+        ],
+        "why": "“循环 Transformer”新架构暂时没带来明显提升，国产里先不用优先考虑它。"
+      },
+      {
+        "title": "阶跃星辰发布旗舰 Step 5：600B 稀疏 MoE，主打智能体",
+        "source": "StepFun（X）",
+        "published": "2026-12-01",
+        "summary": "官方只给了和自家预览版的对比。独立数据：Artificial Analysis 40 分、每任务 1.48 美元，位于国产第二梯队。",
+        "url": "https://x.com/StepFun_ai/status/2127593712020799889",
+        "tags": [
+          "新模型"
+        ],
+        "vendorClaim": true,
+        "why": "暂不推荐，国产里有更强也更便宜的选择。"
+      },
+      {
+        "title": "Artificial Analysis 智能指数 v5 重做：60% 权重改用不公开题目",
+        "source": "Latent Space",
+        "published": "2026-12-04",
+        "summary": "两位联合创始人解释：各家开始针对公开测试题训练，所以 v5 中 60% 的权重来自私有或不公开答案的评测，编码、科学、知识工作、通用能力各占四分之一。",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "tags": [
+          "数据"
+        ],
+        "why": "下表“性价比”“国内可用”两行都用到这个指数，知道它的构成能帮你判断分数差几分算不算真的差。"
+      },
+      {
+        "title": "微软称 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+        "source": "Satya Nadella（X，经 AIHOT 整理）",
+        "published": "2026-12-05",
+        "summary": "称得分 60、每任务 4.13 美元，token 用量约为 Claude Opus 5.5（max）的一半，靠多模型编排降成本。为微软转述，未打开 Artificial Analysis 原始页面核对。",
+        "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+        "tags": [
+          "数据"
+        ],
+        "vendorClaim": true,
+        "why": "说明“编排多个模型”可以省钱，但这是厂商说法，先观望。"
+      }
+    ],
+    "table": [
+      {
+        "use": "写代码/做网页",
+        "picks": [
+          "Claude Opus 5.5",
+          "Claude Fable 5.2"
+        ],
+        "basis": "Arena WebDev 榜（2026-12-04）：Claude Opus 5.5（Max）1817.94 第 1（5737 票），Claude Fable 5.2（xHigh）1817.94 第 2（2712 票），两者实际并列；Sonnet 5.5 1772.2 第 3，GPT-6.2 Astra 1771.3 第 4，Gemini 4 Carbon 1759.2 第 6，Qwen4-Max 1748.9 第 9（国产最高）。BAIR FrontierCS 2（12-02）补全论文代码任务 Opus 5.5 通过 28/48 居首。Opus 额度更宽，日常写代码先用它。核对：Anthropic 最新旗舰为 Fable 5.2，Opus 系列最新为 5.5，本周没有新版本。",
+        "asOf": "2026-12-04",
+        "released": [
+          "2026-09-22",
+          "2026-11-09"
+        ],
+        "link": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+      },
+      {
+        "use": "长文写作",
+        "picks": [
+          "Gemini 4 Carbon",
+          "Claude Opus 5.5"
+        ],
+        "basis": "Arena 文本榜「创意写作」分榜（2026-11-22，本周数据未更新，仍在 30 天内）：Gemini 4 Carbon 1535.1 第 1、Claude Opus 5.5 1532.5 第 2、Gemini 4 Argon 1531.6 第 3，三者在误差内；「长提问」分榜 Carbon 1548.8 第 1、Opus 5.5 1528.5 第 4。Fable 5.2 创意写作第 6。核对：Google 最新为 Carbon（11-10）与 Neon（11-18），Neon 在该分榜第 4。这是投票榜，不是专门的长报告评测。",
+        "asOf": "2026-11-22",
+        "released": [
+          "2026-11-10",
+          "2026-09-22"
+        ],
+        "link": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+      },
+      {
+        "use": "中文能力",
+        "picks": [
+          "Gemini 4 Carbon",
+          "Qwen4-Max"
+        ],
+        "basis": "Arena 中文分榜（2026-11-22）：Gemini 4 Hydrogen 1630.6 暂列第 1 但只有 345 票，Carbon 1616.3（424 票）第 2，Argon 第 3，Neon 第 4，Claude Opus 5.5 第 6；国产模型未进中文分榜前十。SuperCLUE 11 月第二轮（11-18）Qwen4-Max 61.61 分，与 Kimi K3.1 Pro 61.46、Hy4 61.01 并列国内第一，本周没有新一期。Gemini 国内不能直接访问，国内用 Qwen4-Max。新出的 MiniMax M4 还没有中文专项测评。",
+        "asOf": "2026-11-22",
+        "released": [
+          "2026-11-10",
+          "2026-11-16"
+        ],
+        "link": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+      },
+      {
+        "use": "数学推理",
+        "picks": [
+          "Claude Fable 5.2",
+          "Gemini 4 Neon"
+        ],
+        "basis": "Epoch AI 官方数据包（2026-12-06 下载）FrontierMath：Claude Fable 5.2（max）第 1–3 级 95.1%、第 4 级 100%，均为第一（评测日期 11-06，正好 30 天；同时 Artificial Analysis 12-06 读取仍以 65 分排第 1）；Gemini 4 Neon（xhigh）91.2% / 97.6%（11-19 评测），便宜得多。本周新增 GPT-6.2 Sol（max）92.6% / 95.1%（11-27 评测），每任务约 1 美元，预算紧时可替代。GPT-6.2 Astra 的评测日期是 10-27，超过 30 天，只作参照。",
+        "asOf": "2026-11-27",
+        "released": [
+          "2026-11-09",
+          "2026-11-18"
+        ],
+        "link": "https://epoch.ai/benchmarks/frontiermath"
+      },
+      {
+        "use": "智能体",
+        "picks": [
+          "Claude Fable 5.2",
+          "Claude Opus 5.5"
+        ],
+        "basis": "Arena Agent 榜（2026-12-04）：Claude Fable 5.2（Max）33.4% 第 1（每任务中位成本 21.66 美元），Opus 5.5（Max）24.7% 第 2（8.02 美元），Gemini 4 Neon 21.3% 第 3（2.86 美元），Gemini 4 Carbon 20.4% 第 4（2.84 美元），GPT-6.2 Astra 13.5% 第 11。Fable 成功率最高但贵约 2.7 倍；想省钱用 Neon 或 Carbon。",
+        "asOf": "2026-12-04",
+        "released": [
+          "2026-11-09",
+          "2026-09-22"
+        ],
+        "link": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+      },
+      {
+        "use": "性价比",
+        "picks": [
+          "GPT-6.2 Sol",
+          "GPT-6.2 Astra"
+        ],
+        "basis": "Artificial Analysis 智能指数（2026-12-06 读取，页面不显示数据日期）：GPT-6.2 Sol（max）57 分、每任务 1.01 美元；GPT-6.2 Astra（max）62 分、4.00 美元，与 Gemini 4 Neon（62 分、6.44 美元）并列第 2 但更便宜；对比 Claude Opus 5.5 59 分、10.04 美元，Fable 5.2 65 分、26.54 美元。国产 MiniMax M4 47 分、1.74 美元也划算。批量杂活可用 Claude Haiku 5.5（37 分、0.41 美元）。核对：OpenAI 最新仍是 GPT-6.2 系列（11-17）。注意两者在 Arena 投票榜上落后 Claude 和 Gemini。",
+        "asOf": "2026-12-06",
+        "released": [
+          "2026-11-17",
+          "2026-11-17"
+        ],
+        "link": "https://artificialanalysis.ai/leaderboards/models"
+      },
+      {
+        "use": "国内可直接使用",
+        "picks": [
+          "Kimi K3.1 Pro",
+          "MiniMax M4"
+        ],
+        "basis": "Artificial Analysis（2026-12-06 读取）：MiniMax M4 47 分、每任务 1.74 美元，Kimi K3.1 Pro 47 分、3.68 美元，并列国产第一；Qwen4-Max 43 分、GLM-5.4 42 分、Step 5 40 分。Kimi：网页、App、API 国内可用，SuperCLUE（11-18）61.46 并列国内第一，Epoch FrontierMath 78.2%。MiniMax M4：12-03 发布，国内 API 每百万 token 输入 5 元、输出 20 元，有 MiniMax Code 终端工具；暂无 SuperCLUE 和 Arena 数据。要写网页仍可选 Qwen4-Max（Arena WebDev 国产第一）。DeepSeek 最新仍是 V4.1 Flash 1017（10-17）。",
+        "asOf": "2026-12-06",
+        "released": [
+          "2026-10-23",
+          "2026-12-03"
+        ],
+        "link": "https://artificialanalysis.ai/leaderboards/models"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": "emil-design-eng：Emil Kowalski 的“界面打磨”设计工程 Skill",
+      "category": "网页设计",
+      "score": 86,
+      "scoreWhy": "你常让 Claude 做网页，这个 Skill 专治“能用但手感差”：按压反馈、动效时长、提示框延迟都有具体数值，装上就能用；缺点是偏动效细节，不负责整体视觉风格。",
+      "what": "把 Sonner、Vaul 作者 Emil Kowalski 的界面经验写成规则：先判断该不该动（高频操作不加动画），再选缓动曲线和时长（界面动画控制在 300 毫秒内），按钮按下缩到 0.97，弹层从触发点展开，用 clip-path 做分段切换和长按确认，尊重“减少动态效果”设置。审查代码时强制用“改前 / 改后 / 原因”三列表格输出。",
+      "scene": "做课程展示网站、数据看板、个人作品集时，让 Claude 按它的标准写交互，或让它审一遍已有页面的动效。",
+      "howto": [
+        "npx skills add emilkowalski/skills（或把 skills/emil-design-eng 文件夹放进 .claude/skills）",
+        "对 Claude 说“用 emil-design-eng 审查这个页面的交互，按表格列出改动”",
+        "同仓库还有 animate、break-ui（喂极端数据找排版问题）等 20 个 Skill，可按需加"
+      ],
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng",
+      "author": "Emil Kowalski",
+      "stars": "6.3 万",
+      "demo": "demos/2026-12-06-cutoff-planner/index.html"
+    },
+    {
+      "name": "极简建筑海报：上半实拍、下半水彩小模型（GPT Image 2.6，JSON 提示词）",
+      "category": "照片艺术",
+      "score": 84,
+      "scoreWhy": "你喜欢照片艺术类提示词，这条只要上传一张自己拍的街景或校园照就能出图，JSON 结构清楚、好改字段，7.9 万查看、1100 多次收藏。",
+      "what": "上传一张城市或建筑照片，生成 3:4 竖版海报：上方约 60% 保留原建筑的胶片感实拍，中间大片米白纸张留白，下方缩成一个水彩小模型，底部一行衬线小字。",
+      "scene": "把自己拍的北京街景、北科校园照片做成有设计感的海报或朋友圈封面。",
+      "howto": [
+        "在 ChatGPT（GPT Image）里上传一张建筑或街景照片",
+        "粘贴下面的 JSON 提示词，把 typography.text 改成你想要的一句英文",
+        "不满意时只改对应字段（配色、比例、风格）重跑"
+      ],
+      "url": "https://x.com/Maercihh/status/2127394792141476137",
+      "author": "Maercih",
+      "prompt": "{\n  \"aspect_ratio\": \"3:4\",\n  \"style\": \"minimalist architectural editorial poster, cinematic photography paired with fine-art print design\",\n  \"reference_instructions\": {\n    \"use_uploaded_image\": true,\n    \"preserve_subject\": true,\n    \"preserve_architecture\": true,\n    \"preserve_recognizable_landmarks\": true,\n    \"preserve_original_composition\": false,\n    \"instruction\": \"Use the uploaded photograph as the primary reference. Accurately preserve the recognizable buildings, architecture, skyline, structures, and distinctive visual identity of the location while transforming it into a sophisticated minimalist poster composition.\"\n  },\n  \"composition\": {\n    \"layout\": \"vertical editorial poster\",\n    \"structure\": \"two-part visual composition\",\n    \"top_section\": {\n      \"size\": \"approximately 60 percent of the canvas\",\n      \"content\": \"a realistic photographic view of the uploaded location\",\n      \"treatment\": \"warm late-afternoon sunlight, subtle film grain, natural atmospheric perspective, muted cinematic colors\",\n      \"framing\": \"wide architectural composition with the main landmark clearly visible\",\n      \"photographic_style\": \"35mm film photography, realistic textures, natural imperfections, soft sunlight and gentle shadows\"\n    },\n    \"middle_section\": {\n      \"transition\": \"large uninterrupted area of warm ivory textured paper\",\n      \"spacing\": \"generous negative space\",\n      \"divider\": \"no visible hard border, clean separation between photograph and artwork\"\n    },\n    \"bottom_section\": {\n      \"size\": \"approximately 35 percent of the canvas\",\n      \"content\": \"a miniature artistic reconstruction of the same cityscape or architecture\",\n      \"placement\": \"small, centered horizontally and positioned within the lower half\",\n      \"scale\": \"tiny architectural diorama-like composition surrounded by expansive empty space\",\n      \"style\": \"soft watercolor, gouache, muted architectural illustration, slightly faded vintage print\",\n      \"details\": \"retain the recognizable silhouettes and relative positions of the important structures while simplifying minor details\"\n    }\n  },\n  \"background\": {\n    \"color\": \"warm cream, ivory, pale beige\",\n    \"texture\": \"subtle fine-grain handmade paper texture, delicate fibers, vintage print imperfections\",\n    \"appearance\": \"matte, elegant, tactile, minimal\"\n  },\n  \"color_palette\": {\n    \"primary\": [\n      \"warm ivory\",\n      \"sand beige\",\n      \"muted terracotta\",\n      \"dusty blue\",\n      \"soft gray\",\n      \"faded olive\"\n    ],\n    \"saturation\": \"low to moderate\",\n    \"grading\": \"warm nostalgic film color grading\"\n  },\n  \"typography\": {\n    \"text\": \"CITY IN SOFT LIGHT.\",\n    \"placement\": \"centered beneath the miniature illustration\",\n    \"font_style\": \"elegant serif typography\",\n    \"letter_spacing\": \"wide tracking\",\n    \"font_size\": \"small and understated\",\n    \"color\": \"muted dark brown\",\n    \"alignment\": \"center\",\n    \"additional_text\": \"none\"\n  },\n  \"visual_mood\": [\n    \"quiet\",\n    \"nostalgic\",\n    \"minimalist\",\n    \"architectural\",\n    \"poetic\",\n    \"editorial\",\n    \"museum-quality\"\n  ],\n  \"lighting\": {\n    \"photographic_section\": \"soft golden-hour sunlight\",\n    \"illustration_section\": \"diffused warm light\",\n    \"shadows\": \"gentle and natural\"\n  },\n  \"rendering\": {\n    \"photorealism\": \"high in the upper photograph\",\n    \"illustration\": \"painterly and subtly imperfect in the lower miniature\",\n    \"texture\": \"visible paper grain throughout\",\n    \"quality\": \"premium art print, refined visual storytelling, sophisticated design magazine aesthetic\"\n  },\n  \"constraints\": [\n    \"Do not invent or replace the main architecture\",\n    \"Do not distort recognizable buildings\",\n    \"Keep the upper photograph realistic\",\n    \"The lower illustration must depict the same location as the photograph\",\n    \"The lower illustration should be significantly smaller than the upper photograph\",\n    \"Maintain large amounts of negative space\",\n    \"Avoid clutter\",\n    \"Avoid excessive decorative elements\",\n    \"Avoid modern graphic design clutter\",\n    \"No borders\",\n    \"No watermark\",\n    \"No extra text\",\n    \"No logos\"\n  ]\n}",
+      "promptZh": "（按 JSON 结构意译）比例 3:4；风格：极简建筑杂志海报，电影感摄影 + 艺术版画。参考图要求：以上传的照片为主要参考，准确保留可辨认的建筑、天际线和地标，不必保留原构图，转成高级的极简海报。构图：竖版两段式——上部约 60% 是该地点的写实照片，暖色午后阳光、细微胶片颗粒、柔和电影色调、35mm 胶片质感，宽幅取景让主建筑清晰可见；中部是大块无硬边框的暖象牙色纹理纸留白；下部约 35% 是同一城市/建筑的微缩艺术重建，小而居中，像小型立体模型，四周大片空白，用柔和水彩/水粉、低饱和、略褪色的复古印刷风格，保留重要建筑的轮廓和相对位置、简化细节。背景：暖奶油/象牙/浅米色，细腻手工纸纹理，哑光。配色：暖象牙、沙米、低饱和赤陶、灰蓝、柔灰、褪色橄榄绿，低到中等饱和，暖调怀旧胶片调色。文字：只写“CITY IN SOFT LIGHT.”，放在微缩插画下方居中，优雅衬线体、宽字距、小号、深棕色，不加其他文字。氛围：安静、怀旧、极简、建筑感、诗意、杂志感、博物馆级。光线：照片部分柔和黄金时刻阳光，插画部分漫射暖光，阴影柔和自然。渲染：上方照片高度写实，下方插画带手绘的不完美感，全画面可见纸张颗粒，高级艺术印刷品质。限制：不要虚构或替换主要建筑；不要扭曲可辨认建筑；上方照片保持写实；下方插画必须是同一地点且明显小于上方照片；保留大量留白；避免杂乱和多余装饰；无边框、无水印、无多余文字、无 logo。",
+      "images": [
+        "https://pbs.twimg.com/media/HYYGNGNbQAADM0y?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYYGNGDaoAA21wc?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYYGNGObgAAwh6r?format=jpg&name=large"
+      ]
+    },
+    {
+      "name": "archify：把想法、计划或代码库变成可交互的图解网页",
+      "category": "研究",
+      "score": 82,
+      "scoreWhy": "10 万+ star、本周仍在更新（3.3.4 版），你做课程设计、梳理物流系统流程、读别人代码都能用；输出是单个 HTML，上手只要一句话。",
+      "what": "给智能体一个问题、一份计划或一个代码库，生成可交互的 HTML 图：10 种图型（架构图、流程图、时序图、知识地图等）、四种风格的一页式解答、架构诊断，还能做 Story 讲解视频和 PR 变更图解。支持 Claude Code、Codex、Cursor。",
+      "scene": "画“订单从下单到出库”的系统流程图、整理考研院校对比的知识地图、给课程设计报告配可交互示意图。",
+      "howto": [
+        "npx skills add tt-a1i/archify",
+        "对 Claude 说“用 archify 把仓库出入库流程画成交互式流程图”",
+        "在浏览器里打开生成的 HTML，可继续让它改图型或风格"
+      ],
+      "url": "https://github.com/tt-a1i/archify",
+      "author": "tt-a1i",
+      "stars": "10.4 万"
+    },
+    {
+      "name": "复制任意图片风格：让 AI 把风格抽成 7 层 JSON",
+      "category": "图片编辑",
+      "score": 80,
+      "scoreWhy": "同类方法本周在 X 上很火（EXM7777 的同款帖 2800 多收藏），这条给了完整提示词；以后做海报、封面能稳定复用同一风格，几乎零门槛。",
+      "what": "把喜欢的海报、封面或网页截图发给 Gemini（ChatGPT、Claude 也行），让它只提取风格不管内容，输出 7 层 JSON：整体风格、带色号的配色、光影、构图、材质形状、字体、复现要点。以后开新对话贴上这个 JSON，再说“用这个风格做××”。",
+      "scene": "给课程汇报、社团活动、视频封面统一视觉风格；把一张喜欢的图的风格套到自己的照片上。",
+      "howto": [
+        "上传参考图，粘贴下面的提示词",
+        "把返回的 JSON 存成文件",
+        "新对话里贴 JSON +“用这个风格做 [我的内容]”；跑偏时把原图和 JSON 一起发，并指出哪一层不对"
+      ],
+      "url": "https://x.com/franpradasAI/status/2128281818759835827",
+      "author": "Fran Pradas",
+      "prompt": "Analiza el estilo visual de la imagen adjunta y devuelve un único objeto JSON válido.\n\nQuita todo el contenido: objetos, personas, texto y logos. Quédate solo con estilo concreto y medible: valores exactos, materiales y posiciones. Si un dato no se ve, pon null y no adivines.\n\nUsa 7 capas: general, paleta con códigos hex, luz y sombras, composición y encuadre, materiales y formas, tipografía y claves para repetirlo.",
+      "promptZh": "分析所附图片的视觉风格，只返回一个有效的 JSON 对象。\n\n去掉所有内容：物体、人物、文字和标志。只保留具体、可衡量的风格：精确数值、材质和位置。看不出来的数据填 null，不要猜。\n\n分 7 层：整体风格、配色（带十六进制色号）、光影、构图与取景、材质与形状、字体、复现要点。\n\n（作者建议在末尾再加一段：在配色里也列出这种风格不用的颜色；在最后一层写上 → 5 个必不可少的特征 → 哪些东西会立刻破坏这种风格 → 一段 40 词左右的风格概括，方便放在任何提示词前面。）",
+      "images": [
+        "https://pbs.twimg.com/media/HYktCSRawAAJERR?format=jpg&name=large"
+      ]
+    },
+    {
+      "name": "slide-skill：一页只讲一个点的演示文稿规则（Death by PowerPoint）",
+      "category": "PPT",
+      "score": 79,
+      "scoreWhy": "只有一个 5KB 的 SKILL.md，没有依赖，课程汇报、答辩都用得上；它管的是“怎么讲清楚”而不是模板，和 pptx、guizang-ppt 这类出文件的 Skill 搭配最好。",
+      "what": "把 Kapterev《Death by PowerPoint》的原则写成给 AI 的规则：一页只讲一个点（讲两个就拆成两页）、理由最多 3–4 条、少字多图、细节放脚注、“太复杂”时删内容而不是缩字号；附一份上线前检查清单，以及做 HTML 幻灯片的工程要求（1280×720 舞台、SVG 原生图表、用 Playwright 逐页截图检查）。",
+      "scene": "课程设计答辩、组会汇报、实习面试作品展示，先用它定结构，再让 pptx Skill 或网页幻灯片 Skill 出文件。",
+      "howto": [
+        "把 SKILL.md 放进 .claude/skills/slide-design/",
+        "对 Claude 说“按 slide-design 规则把这份报告做成 10 页幻灯片”",
+        "拿到初稿后让它按清单逐页自查：每页的一句话结论是什么"
+      ],
+      "url": "https://github.com/hunkim/slide-skill",
+      "author": "Sung Kim（hunkim）",
+      "stars": "6"
+    },
+    {
+      "name": "竖版四视图角色卡：AI 视频里保持同一个人物不走样",
+      "category": "视频",
+      "score": 78,
+      "scoreWhy": "做 AI 视频最大的问题是人物每个镜头长得不一样，这张角色卡是国内创作者常用的解法；提示词完整，上传一张照片就能出，3.2 万查看。",
+      "what": "把一张人物照片生成 2×2 竖版参考图：左上正脸、右上 45 度侧脸、左下无头的正面全身（专看衣服）、右下背面全身，统一 18% 灰背景、无阴影平光。之后把它当参考图喂给视频模型。",
+      "scene": "做短视频、课程宣传片、虚拟讲解员时，先做角色卡，再分镜头生成视频。",
+      "howto": [
+        "上传一张人物照片到支持参考图的生图模型",
+        "粘贴下面的模板",
+        "把生成的四视图作为后续视频生成的参考图"
+      ],
+      "url": "https://x.com/johnAGI168/status/2128501534057001360",
+      "author": "John",
+      "prompt": "A vertical four-panel character reference sheet of the exact same subject from the attached reference image, composed as a 2x2 grid with thin clean white separation between panels, preserving 100% identical facial identity, apparent age, build, skin tone, natural age-appropriate skin texture, hair, and outfit across all four panels. Naturally complete any cropped lower-body garments or footwear to match the outfit if not fully visible in the reference, and remove any temporary handheld props or framing borders.\n\nTOP-LEFT PANEL (FACE FRONT) — tight chest-up front portrait from just above the crown to the upper chest, face filling most of the panel. Override any head tilt or exaggerated expression in the reference: upright level head, squared shoulders, eyes looking straight into the camera, lips closed and relaxed in a completely neutral, calm expression.\n\nTOP-RIGHT PANEL (FACE SIDE) — tight chest-up 45-degree side profile in the same upright neutral posture and relaxed expression, clearly showing the profile silhouette, jawline, ear, and hairline.\n\nBOTTOM-LEFT PANEL (BODY FRONT (HEADLESS)) — full-body front view from the shoulders down to the feet, standing straight and squared to the camera with arms relaxed at the sides, hands open, weight even across both feet. Completely headless — no head, no face, and no hair falling across the chest or shoulders. For collared or high-neck outfits, hold the collar's three-dimensional shape with an empty dark hollow ghost-mannequin opening; for open necklines, terminate the neck in a clean, flat, crisp horizontal sculptural cut at the base of the throat. Full headroom preserved — generous empty backdrop above the shoulders/cut so the figure matches the exact scale and height of the rear panel.\n\nBOTTOM-RIGHT PANEL (BACK) — full-body rear view from head to toe, photographed from directly behind in the same upright neutral standing posture, showing the back of the head and hair, rear garment construction, and heels at the exact same scale as the bottom-left panel.\n\nPanel labels in small clean white sans-serif text centered at the bottom of each panel: FACE FRONT / FACE SIDE / BODY FRONT (HEADLESS) / BACK.\n\n18% neutral gray seamless studio backdrop applied uniformly across all four panels — one single flat uniform value corner to corner, no seam line, no gradient, no hotspot, no vignette. Relight from scratch overriding all lighting and shadows in the reference: completely flat shadowless frontal illumination with matched equal fill from all sides, no harsh shadow side, no nose or under-chin shadow, no rim light, zero cast shadow on the background, and no contact shadow beneath the feet. True natural skin tone preserved identically across all four panels, never darkened or cool-shifted; natural matte skin without artificial shine, strand-by-strand hair texture, real fabric weave and drape. Photographed on a 50mm prime, even sharpness across all four panels, soft natural 35mm film grain. Photographed not generated — no CGI, no 3D render look, no plastic skin, no skin smoothing.",
+      "promptZh": "一张竖版四格人物参考图，人物与所附参考图完全相同，以 2×2 网格排列，格与格之间用细而干净的白线分隔；四格中的面部特征、外观年龄、体型、肤色、符合年龄的自然皮肤质感、发型和服装 100% 一致。如果参考图里下半身的衣服或鞋子被裁掉，按服装风格自然补全；去掉手里拿的临时道具和画框边。\n\n左上格（正脸）：从头顶上方到上胸的近景正面肖像，脸占据大部分画面。不管参考图里是否歪头或表情夸张，一律改为：头部端正、双肩摆正、眼睛直视镜头、双唇闭合放松，表情完全中性平静。\n\n右上格（侧脸）：同样端正中性姿态的 45 度侧面胸像，清楚展示侧脸轮廓、下颌线、耳朵和发际线。\n\n左下格（无头正面全身）：从肩膀到脚的正面全身，笔直站立正对镜头，双臂自然垂在身侧、手掌张开，重心平均落在两脚。完全无头——没有头、没有脸，也没有头发搭在胸前或肩上。有领或高领的衣服，用“隐形人台”式的深色空心领口保持领子的立体形状；开领的衣服，在喉咙底部以干净、平整、利落的水平切面收住脖子。上方留足空白背景，让人物与背面那格的比例和高度完全一致。\n\n右下格（背面）：从正后方拍摄的头到脚全身背面，同样端正中性的站姿，展示后脑和头发、衣服背面结构和鞋跟，比例与左下格完全一致。\n\n每格底部正中用白色小号无衬线字标注：FACE FRONT / FACE SIDE / BODY FRONT (HEADLESS) / BACK。\n\n四格统一使用 18% 中性灰无缝影棚背景——从角到角是同一个平整的灰度，没有接缝、渐变、亮斑和暗角。完全重新打光，覆盖参考图里所有光影：四面均匀补光的无阴影正面平光，没有暗面、没有鼻下和下巴阴影、没有轮廓光，背景零投影，脚下也没有接触阴影。四格保持一致的真实肤色，不变暗、不偏冷；皮肤自然哑光不反光，头发根根分明，布料纹理和垂坠真实。用 50mm 定焦镜头拍摄，四格清晰度一致，带柔和自然的 35mm 胶片颗粒。要像实拍而不是生成——不要 CGI、不要 3D 渲染感、不要塑料皮肤、不要磨皮。",
+      "images": [
+        "https://pbs.twimg.com/media/HYn0PyjWwAAKBBp?format=jpg",
+        "https://pbs.twimg.com/media/HYn0P0NWMAARe_l?format=jpg",
+        "https://pbs.twimg.com/media/HYn0PynXoAAa3WE?format=jpg",
+        "https://pbs.twimg.com/media/HYn0Py_WcAAf45y?format=jpg"
+      ]
+    },
+    {
+      "name": "照片 → 概念双联海报：上半“看到什么”，下半“它意味着什么”",
+      "category": "图片编辑",
+      "score": 77,
+      "scoreWhy": "颜色、比例都写死了，出图稳定；适合把自己拍的照片做成带知识点的海报，比纯风格化更有内容。",
+      "what": "上传一张照片，生成 3:4 竖版海报：上半原样保留照片；下半把主体抠出，用钴蓝网点重绘，配黄色方块和细注释，讲照片背后的科学或哲学含义，再配一个英文大标题和一句知识点。",
+      "scene": "把实习、参观仓库、校园生活照做成有设计感的科普海报。",
+      "howto": [
+        "在 GPT Image 里上传照片",
+        "粘贴提示词",
+        "想换主题方向时，参考提示词里列出的 7 个概念方向改标题"
+      ],
+      "url": "https://x.com/sipteaandcoffee/status/2127108231008850187",
+      "author": "kold Coffee",
+      "prompt": "CONCEPTUAL DIPTYCH \n\nTransform the uploaded photograph into a 3:4 vertical, intellectually driven, minimalist editorial diptych poster that explores the relationship between visual reality, symbolic interpretation, and human knowledge. Divide the composition horizontally into two precisely equal sections (50% each), without borders, shadows, or dividing lines.\n\nThe poster should communicate a meaningful educational concept rather than simply presenting a decorative transformation of the photograph.\n\nUpper Half — Reality & Observation\n\nPreserve the original photographic subject, composition, colors, lighting, textures, and emotional atmosphere.\nAllow only minimal cropping to accommodate the layout.\nPresent the photograph as visual evidence of reality, representing what the human eye observes.\nDo not include typography, illustrations, or graphic overlays.\n\nLower Half — Knowledge & Conceptual Interpretation\n\nAnalyze the photograph to identify its underlying scientific, psychological, philosophical, cultural, or environmental significance.\nExtract the primary subject and remove its original background.\nReconstruct the subject using cobalt blue (#1756A9) circular halftone dots, symbolizing the transformation of visual information into structured knowledge.\nPlace the subject against a warm cream-white (#F8F2E7) paper background.\nScale the subject to occupy approximately 35–45% of the section's width and 30–40% of its height.\nIntroduce 4–7 bright yellow (#FFD21F) geometric squares representing meaningful concepts such as perception, memory, evolution, time, energy, human behavior, or interconnected systems.\nArrange these squares through intentional displacement, transparency, and overlapping print effects.\nIncorporate subtle scientific diagrams, microscopic patterns, measurement lines, directional arrows, abstract data points, or anatomical structures only when conceptually relevant.\nUse delicate annotations to explain the relationship between the subject and its deeper meaning.\nEvery graphic element must serve an intellectual purpose rather than merely functioning as decoration.\n\nTypography & Educational Message\n\nGenerate an original, thought-provoking 2–4-word uppercase English title based on the photograph's deeper meaning.\n\nUse an elegant cobalt-blue Didone serif typeface, accompanied by a short educational statement that reveals an interesting fact, philosophical insight, or scientific principle associated with the subject.\n\nPossible conceptual directions:\n\nTHE ARCHITECTURE OF LIFE — Biological structures and the intelligence of nature.\nTHE SCIENCE OF SEEING — How perception transforms light into meaning.\nANATOMY OF MEMORY — How experiences shape human identity.\nTHE GEOMETRY OF NATURE — Mathematical patterns hidden within organic forms.\nBEYOND THE VISIBLE — The invisible systems shaping our observable world.\nTHE LANGUAGE OF SILENCE — Nonverbal communication and emotional perception.\nORDER WITHIN CHAOS — The emergence of structure from complexity.\n\nVisual Direction\n\nSwiss editorial design meets Japanese minimalism, vintage scientific textbooks, Bauhaus visual philosophy, contemporary museum exhibition graphics, and conceptual information design. Use refined typography, restrained colors, subtle risograph printing textures, mathematical precision, and generous negative space.\n\nFinal Creative Principle\n\nThe upper half shows what we see.\n\nThe lower half explains what it means.\n\nThe entire poster should feel like a page from an avant-garde educational journal or a contemporary science and philosophy exhibition—visually sophisticated, intellectually stimulating, symbolically rich, and capable of teaching the viewer something unexpected through a single composition.\n\nAvoid generic motivational quotes, meaningless geometric decoration, fabricated scientific facts, excessive text, gradients, 3D effects, and repetitive templates. Automatically adapt the educational concept, symbolism, typography, and graphic language to each uploaded photograph.",
+      "promptZh": "概念双联画\n\n把上传的照片改成一张 3:4 竖版、有思想性的极简杂志风双联海报，探讨\"看到的现实、符号化的解读、人类知识\"三者的关系。画面上下严格对半分（各 50%），不要边框、阴影或分隔线。\n\n海报要传达一个有教育意义的概念，而不只是把照片做个装饰性变换。\n\n上半部分——现实与观察\n保留原照片的主体、构图、色彩、光线、质感和情绪氛围；只允许为排版做极少裁切；把照片当作\"人眼看到的现实\"的证据；不加任何文字、插画或图形叠加。\n\n下半部分——知识与概念解读\n分析照片背后的科学、心理、哲学、文化或环境意义；抠出主体、去掉原背景；用钴蓝色（#1756A9）圆形网点重构主体，象征视觉信息被转化为有结构的知识；背景为暖奶白纸色（#F8F2E7）；主体约占该区域宽度 35–45%、高度 30–40%；加入 4–7 个亮黄色（#FFD21F）几何方块，代表感知、记忆、进化、时间、能量、人类行为或互联系统等概念，用错位、透明和叠印效果排布；只在概念相关时加入细微的科学图解、显微纹理、测量线、箭头、抽象数据点或解剖结构；用精致的小注释说明主体与深层含义的关系；每个图形元素都要有思想上的作用，不能只是装饰。\n\n字体与教育信息\n根据照片的深层含义生成一个原创、引人思考的 2–4 个英文单词的大写标题；用优雅的钴蓝色 Didone 衬线字体，配一句简短的说明，揭示与主体相关的有趣事实、哲学洞见或科学原理。\n可选方向：生命的建筑、观看的科学、记忆的解剖、自然的几何、不可见之物、沉默的语言、混沌中的秩序。\n\n视觉方向\n瑞士编辑设计 × 日本极简 × 老式科学课本 × 包豪斯 × 当代博物馆展览图形 × 概念信息设计。精致字体、克制配色、轻微的孔版（risograph）印刷质感、数学般的精确、大量留白。\n\n最终原则\n上半部分展示我们看到了什么，下半部分解释它意味着什么。整张海报要像一页先锋教育期刊或当代科学哲学展览——视觉精致、发人深思、符号丰富，能用一张图教给观众意想不到的东西。\n\n避免：空洞励志语录、无意义的几何装饰、编造的科学事实、文字过多、渐变、3D 效果、重复模板。根据每张上传的照片自动调整概念、符号、字体和图形语言。",
+      "images": [
+        "https://pbs.twimg.com/media/HYT-Jvha8AAx6gS?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYT-JvvbYAAkEmZ?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYT-JvgbsAAFXih?format=jpg&name=large"
+      ]
+    },
+    {
+      "name": "Visualize：一句话生成带配音、可交互的分步讲解（3D 剖面或 2D 原理图）",
+      "category": "视频",
+      "score": 76,
+      "scoreWhy": "你在学数学、也要讲清楚设备原理，它能把“堆垛机怎么工作”“最短路算法怎么跑”做成可交互讲解；但要 Node 24 和 Chrome，流程重、跑一次耗时长。",
+      "what": "自动判断主题类型：实物机器用 Three.js 3D 剖面，算法、协议、数学用 2D 原理图；配离线 Kokoro 语音旁白和“你来试试”小练习，用无头 Chrome 检查画面，再派两个独立子智能体分别审核物理事实和视觉设计。输出单个离线 HTML。",
+      "scene": "做课程设计答辩里的原理讲解、给自己复习线性代数或运筹学的可视化。",
+      "howto": [
+        "git clone 仓库并在目录里 npm install（需要 Node.js 24+）",
+        "在 Claude Code 里加载这个 Skill，输入“/visualize 讲解自动化立体库堆垛机的取货过程”",
+        "打开 dist 下生成的 HTML，逐步播放"
+      ],
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "author": "Aaryan1524",
+      "stars": "880",
+      "video": "https://github.com/Aaryan1524/Visualize/releases/download/v3.1.0/turbofan-studio-demo.mp4"
+    },
+    {
+      "name": "宠物捧花胶片照（中文提示词）",
+      "category": "照片艺术",
+      "score": 75,
+      "scoreWhy": "中文、写得极具体，是学写“写实摄影类”提示词的好范本；有宠物照就能玩，作者说还有人找代做。",
+      "what": "上传宠物照片，生成 1:1 写实胶片照：宠物戴砖红针织围巾、抱着雏菊野花朝镜头腾空蹦来，低机位、傍晚侧光、细胶片颗粒。",
+      "scene": "给自家或朋友的宠物做纪念照；拆解它的写法（机位、光线、动作瞬间、避免错误）来写自己的摄影提示词。",
+      "howto": [
+        "上传一张宠物正脸清楚的照片",
+        "粘贴提示词",
+        "四肢出错时补一句“保持四条腿结构，不要多余的爪子”"
+      ],
+      "url": "https://x.com/DDJCXX/status/2129002814806413569",
+      "author": "硅基废话",
+      "prompt": "根据上传的一张宠物原照，生成一张 1:1 写实胶片照。保留它的脸型、眼睛、耳形、毛色、花纹和体型。让它抱着一束野花朝镜头蹦来。定格全身腾空的一瞬，两只前爪把花束抱在胸前偏画面右侧，后腿一伸一屈。白瓣黄芯的小雏菊里夹少量蓝色小花和绿枝，花束别遮脸。脖子围一条粗针织砖红围巾，两端朝画面右上角飘起。低机位迎面抓拍，背景是灰蓝天空和略微倾斜的深绿草坡。傍晚暖侧光照亮脸和毛发，眼睛清晰，围巾末端、花尖和草地带一点方向性拖影。加细胶片颗粒，保留真实毛发和自然的动物表情。保持宠物四肢结构，避免人手和多余的爪子。",
+      "promptZh": "原文即中文。需要先上传一张宠物照片。",
+      "images": [
+        "https://pbs.twimg.com/media/HYrdYAIbAAAGlhd?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYrdYpVbAAAwvyX?format=jpg&name=large"
+      ]
+    },
+    {
+      "name": "Opus 5.5 做“二维码如何存储和修复信息”的交互讲解（Three.js + 音效）",
+      "category": "视频",
+      "score": 74,
+      "scoreWhy": "提示词只有一句话、最容易复用；把主题换成“条码/RFID 怎么被读取”就是物流课的讲解素材。",
+      "what": "让 Opus 5.5 在浏览器里用 Three.js 做一个讲二维码如何编码、如何纠错的交互讲解，带视觉设计和音效。原帖成片约 1 分 46 秒，Skillry 上有 1 分钟的复刻版。",
+      "scene": "做课堂展示用的原理讲解动画；改成条码、RFID、托盘标签等物流主题。",
+      "howto": [
+        "在 Claude Code 里粘贴提示词，把 QR codes 换成你的主题",
+        "让它输出单个 HTML，浏览器打开录屏",
+        "需要视频文件时再让它用 Playwright 逐帧导出"
+      ],
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/main/prompts/eyadnour-172216.md",
+      "author": "@eyadnour",
+      "video": "https://skillry.dev/ai-videos/opus-5-5/eyadnour-172216",
+      "images": [
+        "https://media.skillry.dev/opus-5-5/eyadnour-172216/original.60391589f2.webp"
+      ],
+      "prompt": "Build an interactive explainer on how QR codes hold and repair a message. Render fully in the browser using Three.js. Include treatment for visuals and sound design.",
+      "promptZh": "做一个交互式讲解：二维码如何保存信息、如何修复损坏的信息。完全在浏览器里用 Three.js 渲染，包含视觉设计和音效设计。"
+    },
+    {
+      "name": "按“年龄 + 职业 + 脸部瑕疵”写真实人物：Seedream 5.5 不撞脸写法",
+      "category": "照片艺术",
+      "score": 74,
+      "scoreWhy": "解决了生图“人都长一个样”的通病，结构可以直接套用；中文、有 10 组实测，但要用字节的 Seedream。",
+      "what": "不用“清纯、精致、氛围感”这类套话，而是按年龄、职业、面部特征（写不对称、皱纹、晒斑等瑕疵）、发型、服装、2–4 个有意义的配饰、职业场景写一段自然中文，不加字段标签、不堆画风词。",
+      "scene": "给课程项目、宣传片生成“像真人”的角色，比如仓库分拣员、货车司机、调度员。",
+      "howto": [
+        "照下面的公交司机示例，把职业、瑕疵、服装、配饰、场景换成你的",
+        "在 Seedream 或其他生图模型里生成",
+        "需要做视频时，再配合上面的四视图角色卡"
+      ],
+      "url": "https://x.com/nanyuan0412/status/2128977391511077336",
+      "author": "南鸢 nuyoah",
+      "prompt": "34岁成年女性，中国城市公交车驾驶员，略宽的方圆脸，颧骨微高，眼角有细小的鱼尾纹，鼻梁不算挺拔，嘴唇偏薄，肤色有轻微日晒形成的深浅差异，黑色短卷发，发尾蓬松，额前夹杂几根自然的碎发，深蓝色公交制服衬衫，肩部带有简洁制服肩章，外搭深灰色针织开衫，黑色直筒长裤，黑色平底皮鞋，佩戴金属工牌、黑色电子腕表、红色保温杯挂绳，背景为中国城市公交车驾驶室，方向盘、线路提示牌和车窗外的城市街道清晰可见。",
+      "promptZh": "原文即中文。这是 10 组中的第 1 组，其余 9 组见原帖；可按同样结构把职业、脸部瑕疵、服装和场景换掉。",
+      "images": [
+        "https://pbs.twimg.com/media/HYuDUCcaIAADDlM?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYuBk46a8AAw4tX?format=jpg&name=large"
+      ]
+    },
+    {
+      "name": "逐镜头复刻一部动画短片的完整流程（关键帧清理 + 角色设定图提示词）",
+      "category": "视频",
+      "score": 73,
+      "scoreWhy": "讲清楚了 AI 视频“怎么让镜头连贯”的完整工作流，数字很实（26 个运镜、17 段渲染、一天半）；但用到多个付费模型，适合想深入做视频时再看。",
+      "what": "作者为学镜头运动复刻一部 105 秒短片：用 Nano Banana 把原片关键帧重画干净当“钉子帧”，每个角色做四视图设定图，用 MiniMax H3 的参考图生视频模式在一段里放 3–5 张关键帧并标明秒数，最后用代码对齐节奏、让 Agent 逐帧对照检查。",
+      "scene": "想做 1–2 分钟的连贯 AI 短片（比如物流科普动画）时参考整套流程。",
+      "howto": [
+        "读原帖长文了解完整流程",
+        "先用下面两段提示词做关键帧清理和角色设定图",
+        "再在视频模型里按“关键帧 + 时间点”生成每个连续镜头"
+      ],
+      "url": "https://x.com/samarthg1911/status/2127772383033647569",
+      "author": "Sammy",
+      "prompt": "Edit image 1: redraw this exact frame, clean and sharp. Only remove the yellow caption text and draw what it covered.\n\nMake a character reference sheet of this one person: four full-body views side by side, left to right front, three-quarter, side profile and back, standing in a neutral pose, evenly spaced, on a plain flat white background. Same face, hair, build, clothing and colours as in the images. No text, no labels, no captions, no other people, no scenery.",
+      "promptZh": "【关键帧清理】编辑图 1：把这一帧原样重画，干净清晰。只去掉黄色字幕，并把字幕挡住的部分补画出来。\n\n【角色设定图】为这个人物做一张角色参考图：四个全身视角并排，从左到右依次是正面、四分之三侧、正侧面、背面，中性站姿，间距均匀，纯白平底背景。脸、发型、体型、服装和配色与参考图一致。不要文字、标注、字幕，不要其他人和场景。（作者建议再补一句描述人物外貌的话；如果原图里有不该一直存在的东西，比如血迹，要明确写“没有血、没有伤”。）",
+      "images": [
+        "https://pbs.twimg.com/media/HYdabXYawAEuyTI?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYdavpRbsAEDSa1?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HYda5yPbUAAnox8?format=jpg&name=large"
+      ],
+      "video": "https://x.com/samarthg1911/status/2127772383033647569"
+    },
+    {
+      "name": "“最后一束光”电影感照片模板",
+      "category": "照片艺术",
+      "score": 72,
+      "scoreWhy": "一句话模板，换掉 [SUBJECT] 就能用，适合练“用光讲故事”；效果偏氛围，变化不多。",
+      "what": "昏暗空间里只照进一道窄阳光打在主体上，光里飘着灰尘，暖色高光对冷色暗部，带胶片质感。作者贴了 6 张不同主体的效果图。",
+      "scene": "人物、静物、空仓库、旧机器等主题的氛围照。",
+      "howto": [
+        "把 [SUBJECT] 换成你想拍的人或物",
+        "在任意生图模型里生成",
+        "想要更强对比可以加一句镜头焦段或画幅比例"
+      ],
+      "url": "https://x.com/AllaAisling/status/2128602173063709088",
+      "author": "Alexandra Aisling",
+      "prompt": "Create a cinematic photograph of [SUBJECT] illuminated by the final narrow beam of sunlight entering an otherwise dark environment, dust particles suspended in the light, deep surrounding shadows, delicate warm highlights against cool darkness, intimate composition, emotional visual storytelling, analog film texture.",
+      "promptZh": "生成一张电影感照片：[主体] 被一道射入昏暗环境的最后一束窄窄的阳光照亮，光束中悬浮着灰尘颗粒，四周是深邃的阴影，冷色暗部中有细腻的暖色高光，构图亲密，用画面讲情绪故事，带模拟胶片质感。",
+      "images": [
+        "https://pbs.twimg.com/media/HYpDxzEWoAAVgg6?format=jpg",
+        "https://pbs.twimg.com/media/HYpDsGeWAAA-FbK?format=jpg",
+        "https://pbs.twimg.com/media/HYpDvKuXsAEeV9W?format=jpg",
+        "https://pbs.twimg.com/media/HYpD1BiWwAEwomX?format=jpg",
+        "https://pbs.twimg.com/media/HYpD4PNXwAAUNnI?format=jpg",
+        "https://pbs.twimg.com/media/HYpD7TdX0AA3NX0?format=jpg"
+      ]
+    },
+    {
+      "name": "卡兹克的“100 倍”极限优化提示词",
+      "category": "编程",
+      "score": 71,
+      "scoreWhy": "两句话、中文、马上能用在你做的网站或小工具上；作者实测启动快了 93 倍，但这种夸张目标也可能让 AI 乱改，改完要自己测。",
+      "what": "故意给 AI 一个不可能的目标（提速 100 倍、内存和安装包缩小 100 倍），逼它跳出常规找优化点；再追问一句“举一反三”让它把整个项目过一遍。",
+      "scene": "让 Claude Code 优化自己做的网页、Agent 或桌面小工具的加载速度和体积。",
+      "howto": [
+        "先提交一次 git，方便回退",
+        "粘贴第一句，让它列方案并动手",
+        "跑完再发追问，最后自己跑一遍测试和页面检查"
+      ],
+      "url": "https://x.com/Khazix0918/status/2127636586569588762",
+      "author": "数字生命卡兹克",
+      "prompt": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法\n\n（追问）举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方",
+      "promptZh": "原文即中文。",
+      "images": [
+        "https://pbs.twimg.com/media/HYbAE6DbIAAwRkp?format=jpg&name=large"
+      ]
+    },
+    {
+      "name": "Opus 5.5 做产品界面“从一个点展开”的发布动画",
+      "category": "视频",
+      "score": 70,
+      "scoreWhy": "镜头脚本写得清楚（单点 → 多窗口 → 缩成星点 → 切到手机），把“交易终端”换成“仓储看板”就是你作品集的开场视频；原提示词有错字，需要自己理一下。",
+      "what": "一段 JavaScript 动画：黑屏上一个点，展开成图表、持仓、期权链、自选列表等多个窗口，镜头多次推拉，最后拉远到桌面变成太空中的一个点，再推近成横屏手机界面，结尾打出产品标语。成片约 47 秒。",
+      "scene": "给自己做的物流数据看板、课程项目做 30–60 秒展示视频。",
+      "howto": [
+        "把提示词里的 Sahi Trading Terminal 和窗口名换成你的产品和模块（如库存、订单、AGV 状态）",
+        "让 Claude 输出单个 HTML 动画",
+        "浏览器录屏或让它逐帧导出成 MP4"
+      ],
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/main/prompts/dale-vaz-879074.md",
+      "author": "@dale_vaz",
+      "video": "https://skillry.dev/ai-videos/opus-5-5/dale-vaz-879074",
+      "images": [
+        "https://media.skillry.dev/opus-5-5/dale-vaz-879074/original.155c6e80d4.webp"
+      ],
+      "prompt": "create a self contained aesthetically pleasing, breathtaking animation of the Sahi Trading Terminal. it should start with a single dot on a black screen and then have multiple windows show up on the screen such as Charts, Positons , Option Chain, Watchlist. And zoom into and out at multiple scales. Finally the camera zooms out to make the desktop look like a point in space. And then it zooms back in to reveal a mobile screen in landscape mode with a chart in one half and an option chain in another. The video ends in Sjngle Screen Trading on SAHI\nuse javascript for it. be detailed and accurate. it should be visually stunning\n0:46",
+      "promptZh": "做一段完整独立、好看到惊艳的 Sahi 交易终端动画：从黑屏上的一个点开始，依次出现图表、持仓、期权链、自选列表等多个窗口，在多个尺度上推近拉远；最后镜头拉远，让整个桌面变成太空中的一个点，再推近显示一部横屏手机，一半是图表、一半是期权链。以“Single Screen Trading on SAHI”收尾。用 JavaScript 实现，细致准确，视觉震撼。"
+    },
+    {
+      "name": "让 Claude 找出慢接口：缺索引、N+1 查询、全表扫描",
+      "category": "编程",
+      "score": 68,
+      "scoreWhy": "一句话提示词，你的网站一旦接了数据库就能用；收藏数是点赞的 1.3 倍，说明实用。",
+      "what": "让编程 AI 逐个追踪 API 路由执行的数据库查询，找出缺索引的表、N+1 查询（在循环里一次次查数据库）和全表扫描，然后加上合适的索引。",
+      "scene": "给自己做的带数据库的网站或小程序提速。",
+      "howto": [
+        "在项目里打开 Claude Code",
+        "粘贴提示词",
+        "让它先列出问题清单再动手，改完对比接口耗时"
+      ],
+      "url": "https://x.com/pontusab/status/2127465377127178293",
+      "author": "Pontus Abrahamsson",
+      "prompt": "Go through my API routes and trace every database query they run. Find the tables that are missing indexes, any N+1 queries and anything that does a full table scan, then add the right indexes so the slow endpoints get faster",
+      "promptZh": "逐个检查我的 API 路由，追踪每个路由执行的所有数据库查询。找出缺少索引的表、所有 N+1 查询，以及任何进行全表扫描的地方，然后加上合适的索引，让慢的接口变快。",
+      "images": [
+        "https://pbs.twimg.com/media/HYZGfCFaEAAiR3r?format=png&name=large"
+      ]
+    },
+    {
+      "name": "anthropics/skills · claude-api：用 Claude API 写 Agent 前先让它查对文档",
+      "category": "编程",
+      "score": 66,
+      "scoreWhy": "你在用 Claude 做 Agent，这个官方 Skill 本周两次更新（加入 Fable 5.2、新 API 版本和示例），能避免 AI 凭记忆写错模型名和参数；纯参考型，不会直接帮你出成品。",
+      "what": "Anthropic 官方的 Claude API 参考 Skill：模型名、价格、参数、流式输出、工具调用、MCP、缓存、token 计数、模型迁移，按语言（Python、TypeScript 等）给示例；要求必须用官方 SDK，不许猜函数名。",
+      "scene": "自己写调用 Claude 的 Agent、做带 AI 功能的课程项目时。",
+      "howto": [
+        "npx skills add anthropics/skills（或单独复制 skills/claude-api）",
+        "写代码时它会自动触发；也可以直接说“用 claude-api skill 帮我加工具调用”",
+        "模型和价格以它给出的为准"
+      ],
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "author": "Anthropic"
+    },
+    {
+      "name": "动态排版短片：让每个词变成建筑构件（20 秒、确定性渲染）",
+      "category": "视频",
+      "score": 64,
+      "scoreWhy": "提示词结构（美术指导 / 分镜时间轴 / 编排 / 工程 / 质检）是写长视频提示词的范本，seek(t) 确定性渲染方便导出；但主题偏文艺，要改成你的内容需要花时间。",
+      "what": "一段 20 秒、1080×1080 的动态文字短片：五句话逐句出现，WAIT 是门楣、WAITING 是悬挂的重物、VOICE 是支柱、ROOM 是开口、FLOOR 是平台，最后一句站在前面文字搭起的平台上，结尾无缝循环。",
+      "scene": "做演讲开场、课程汇报片头的动态文字；学习如何写“分镜时间轴 + 工程要求”的视频提示词。",
+      "howto": [
+        "保留提示词的结构，把演讲词和“词语的结构角色”换成你的内容",
+        "要求输出单个 HTML 并实现 window.seek(t)",
+        "用 Playwright 按 1/60 秒逐帧截图，再用 ffmpeg 合成"
+      ],
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/main/prompts/gdgtify-929495.md",
+      "author": "@Gdgtify",
+      "video": "https://skillry.dev/ai-videos/opus-5-5/gdgtify-929495",
+      "images": [
+        "https://media.skillry.dev/opus-5-5/gdgtify-929495/original.bf87884126.webp"
+      ],
+      "prompt": "Create a 20.00-second kinetic spoken-word film titled “BUILD THE FLOOR.”  Treat this as an original miniature speech staged entirely through typography. Every line changes the architecture of the frame. The final declaration must stand on something the earlier words physically constructed.  Deliver one self-contained HTML file, 1080×1080, targeting 60fps, using SVG and/or Canvas. Embed all required assets.  ART DIRECTION Background #102820. Paper # F4E9D5. Structural accent # F2B544. A literary editorial world with the scale and confidence of a public monument. Use a high-contrast serif for the speech, a heavy grotesque for load-bearing words, and a restrained monospace for small timing marks. No distressed protest-poster clichés, megaphones, flags, crowds, microphones, or stock footage.  ORIGINAL SPEECH — EXACT WORDS, EXACT ORDER “We were told to wait.” “So we learned the weight of waiting.” “Then one voice made room.” “Then another.” “Now the floor belongs to us.”  Do not attribute these words to any real person. No extra slogans. The complete speech must be understandable without audio.  CENTRAL VISUAL RULE Words have assigned architectural roles. WAIT is a lintel. WAITING is a suspended load. VOICE is a support. ROOM is an opening. FLOOR is a platform. These roles must emerge from the actual letterforms, not from separate illustrations placed behind text.  STORYBOARD 0.00–3.00 “We were told to wait.” The sentence occupies a narrow horizontal opening beneath a massive WAIT. The opening slowly compresses while the sentence remains readable. The pressure comes from the layout, not camera shake.  3.00–6.50 “So we learned the weight of waiting.” Reveal the sentence in spoken phrase groups. WAITING lowers on two fine vertical rules. Those rules become suspension cables. A baseline bends under the visual load using a controlled vector deformation.  6.50–10.00 “Then one voice made room.” VOICE enters vertically and rotates into a structural support. It lifts one end of the baseline. The counter of the O in ROOM becomes an aperture. The next composition is revealed through that aperture.  10.00–12.50 “Then another.” A second support arrives. The tilted structure levels. This is the first moment of perfect horizontal alignment in the film. Use a brief stillness to make the change feel earned.  12.50–16.00 “Now the floor belongs to us.” Earlier structural words assemble into a platform. The final sentence settles onto it. US receives emphasis through shared alignment and scale, never through a separate flashy effect.  16.00–18.00 Hold the complete declaration. A slight release of tension travels through the supporting rules. No new text. No restless decorative motion.  18.00–20.00 The camera tracks beneath the completed platform. Its underside fills the frame and becomes the opening WAIT lintel. Under full occlusion, return hidden elements to their initial positions. Reveal the exact opening composition.  CHOREOGRAPHY Do not force the speech onto a dance beat. Use a cue sheet based on phrases, pauses, and emphasis. Phrase reveals should follow reading order. Allow at least one 400ms moment of absolute stillness. Use critically damped motion for settling loads. Use controlled elastic deformation for the baseline only. Make the changes in available space carry the emotional progression.  TYPE IMPLEMENTATION Use actual glyph paths for structural words. Preserve counters and legibility during deformation. For transitions between unrelated words, use occlusion or matched structural edges; do not interpolate arbitrary path points. Keep the currently spoken phrase readable before it becomes architecture.  ENGINEERING Implement window. seek(t) as a deterministic scene renderer. No accumulated physics, autonomous CSS transitions, or changing random values. Use time-remapping curves and analytic transforms. Use a 20-second periodic timeline with render(0)=render(20). Provide fixed-step access at n/60 for 1200 export frames. Audio is optional and off by default; no browser speech synthesis or autoplay dependency.  QUALITY GATE Inspect eight representative frames. Check that the speech reads in the correct order. Check that structural transformations never destroy a line before the audience can read it. Check the final platform is visibly assembled from earlier elements. Return the complete HTML implementation.",
+      "promptZh": "做一部 20 秒的动态文字短片《BUILD THE FLOOR》，单个 HTML、1080×1080、60fps。深绿背景、米色文字、金色结构强调色。五句原创演讲词按顺序出现，WAIT 作门楣、WAITING 作悬挂重物、VOICE 作支柱、ROOM 作开口、FLOOR 作平台，这些角色要由字形本身变化而来。按秒写好分镜：0–3 秒窄缝下的句子被压缩，3–6.5 秒重物落下压弯基线，6.5–10 秒 VOICE 旋转成支柱，10–12.5 秒第二根支柱让结构水平，12.5–16 秒词语拼成平台，16–18 秒静止，18–20 秒镜头从平台下方穿过回到开头。工程上实现确定性的 window.seek(t)，render(0)=render(20)，可按 n/60 逐帧导出；最后检查 8 个代表帧。"
+    }
+  ],
+  "future": [
+    {
+      "type": "实习",
+      "title": "字节跳动｜AI 解决方案实习生 - 飞书（面向制造业场景）",
+      "org": "字节跳动（飞书）",
+      "city": "北京",
+      "deadline": "未注明",
+      "summary": "针对制造业“研发、生产、供应、销售、服务”场景给客户设计 AI 方案，用飞书和 AI 编程工具快速搭最小可行 Demo，沉淀案例，支持客户交流答疑。要求理工科或跨学科背景、深度使用 AI 编程工具（Trae/Cursor/Copilot 等）、懂提示词；每周 4 天以上，连续 6 个月以上优先。日常实习，面向全体在校生。",
+      "why": "这几乎就是国内版的 FDE 入门岗，而且场景里有“供应”环节，物流工程背景反而是加分项；你用 Claude 做网页和 Agent 的作品可以直接拿去当 Demo 能力的证明。6 个月要求和考研复习冲突大，适合大三上学期到寒假期间短做，或权衡后决定是否放弃考研。",
+      "url": "https://jobs.bytedance.com/campus/position/7612564565500463365/detail",
+      "tags": [
+        "大三可投",
+        "FDE",
+        "供应链"
+      ]
+    },
+    {
+      "type": "实习",
+      "title": "字节跳动｜库存运营管理实习生 - AI 算力基础设施",
+      "org": "字节跳动",
+      "city": "北京",
+      "deadline": "未注明",
+      "summary": "负责服务器相关的库存流水、按周核对代工厂（ODM）逻辑库存与系统数据、定位库存差异并推动修正、补充异常处理机制。要求供应链管理、工商管理、财务等相关专业，熟练 Excel 透视表和 VLOOKUP，用 AI 工具做过复杂数据分析者优先。日常实习 3 个月以上。",
+      "why": "纯供应链/库存岗，和你本科课程（库存管理、仓储）直接对口，门槛比 AI 产品岗低，适合作为第一份大厂实习；能在简历上写“真实库存对账和差异分析”。内容偏执行，和 AI 的关系不大。",
+      "url": "https://jobs.bytedance.com/campus/position/7643672126575069493/detail",
+      "tags": [
+        "大三可投",
+        "供应链"
+      ]
+    },
+    {
+      "type": "实习",
+      "title": "字节跳动｜AI Agent 产品实习生 - 巨量 AI 工作台",
+      "org": "字节跳动",
+      "city": "北京",
+      "deadline": "未注明",
+      "summary": "为企业经营和营销场景规划 AI Agent 产品：拆解业务工作流、抽象任务规划、工具调用、记忆、人工确认等能力，建立任务完成率、采纳率、成本、时延等评估指标和迭代闭环。本科在读、专业不限，有 AI 产品实习经验优先。地点上海、北京，日常实习。",
+      "why": "“专业不限”且要求懂 Agent 的评估指标，和你做 Agent 的经历对得上，是走 AI 产品经理方向的典型岗位；建议先把自己的 Agent 项目整理成“任务完成率、成本”这类指标再投。投递时确认北京岗位。",
+      "url": "https://jobs.bytedance.com/campus/position/7699129373466970373/detail",
+      "tags": [
+        "大三可投",
+        "AI 产品"
+      ]
+    },
+    {
+      "type": "实习",
+      "title": "字节跳动｜AI Coding 产品实习生 - 豆包（TRAE / 豆包 Coding）",
+      "org": "字节跳动",
+      "city": "北京",
+      "deadline": "未注明",
+      "summary": "做 AI 编程产品的数据分析（SQL 取数、使用场景和留存分析）、参与功能设计和需求文档、参与效果评估。要求能独立用 SQL 做分析，日常使用 Cursor、Claude Code、TRAE 等工具并对模型能力边界有判断；计算机相关专业优先。日常实习。",
+      "why": "你是 Claude Code 的重度用户，这正是岗位要的“对模型能力边界有判断”；短板是 SQL 和数据分析经历，投之前最好补一个用 SQL 分析数据的小项目。",
+      "url": "https://jobs.bytedance.com/campus/position/7714165422938884357/detail",
+      "tags": [
+        "大三可投",
+        "AI 产品"
+      ]
+    }
+  ],
+  "kaoyanTable": [
+    {
+      "school": "北京交通大学",
+      "college": "交通运输学院",
+      "program": "物流工程与管理（125604）",
+      "degree": "专硕",
+      "exam": "199 管理类综合能力 + 204 英语二（不考数学；政治在复试考）",
+      "quota": "全日制拟招 42 人，无推免（2027 年招生目录）",
+      "line": "2026 年复试线 239 分（单科 39/78）",
+      "fit": "应届报不了：教育部 2027 年招生规定把整个工程管理专业学位（含 125604）列入“须本科毕业后 3 年以上工作经验”，北交简章同样写明。考试本身最友好（不考数学、英语二），只能作为“先工作 3 年再考”的备选。",
+      "url": "https://yzb.bjtu.edu.cn/sszs/abfc77ee4c1b44d9bc8c18dc38cbb16b.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京交通大学",
+      "college": "经济管理学院",
+      "program": "工程管理（125601）· 04 智慧物流工程管理（2027 目录已不再列 125604）",
+      "degree": "专硕",
+      "exam": "199 管理类综合能力 + 204 英语二（政治在复试考）",
+      "quota": "全日制拟招 85 人（4 个方向合计，无推免）",
+      "line": "2026 年复试线 166 分（单科 39/78，经管学院 125601，全日制）",
+      "fit": "复试线只有 166 分，但这是“先工作再考”的分数：125601 同样要求 3 年以上工作经验，应届生报不了。只作为工作后的备选记下。",
+      "url": "https://yzb.bjtu.edu.cn/sszs/537f8eb85d004e9d81bb09eaf3f9e03f.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京交通大学",
+      "college": "经济管理学院",
+      "program": "管理科学与工程（120100）",
+      "degree": "学硕",
+      "exam": "101 政治 + 201 英语一 + 303 数学三 + 804 管理科学与工程综合",
+      "quota": "全日制拟招 64 人，其中推免 48 人，统考约 16 人（4 个方向）",
+      "line": "2026 年复试线 370 分（单科 41/62）",
+      "fit": "有“物流管理与工程”方向，和你本科衔接最好，北京本地，是“留在物流方向又能应届考”的主要选项。难点：统考只剩约 16 个名额、要英语一和 370 分左右，对英语偏弱、排名靠后的你需要提前一年抓英语。",
+      "url": "https://yzb.bjtu.edu.cn/sszs/abfc77ee4c1b44d9bc8c18dc38cbb16b.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京交通大学",
+      "college": "机械与电子控制工程学院",
+      "program": "机械工程（080200）",
+      "degree": "学硕",
+      "exam": "101 政治 + 201 英语一 + 301 数学一 + 866 机械原理",
+      "quota": "全日制拟招 88 人，其中推免 72 人，统考约 16 人",
+      "line": "2026 年复试线 360 分（单科 35/53）",
+      "fit": "有“机器人与智能制造技术”“工业与系统工程”方向，对口仓储自动化和机器人；但要考数学一和机械原理，物流本科要从头补专业课，统考名额也少。",
+      "url": "https://yzb.bjtu.edu.cn/sszs/abfc77ee4c1b44d9bc8c18dc38cbb16b.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京交通大学",
+      "college": "机械与电子控制工程学院",
+      "program": "机械工程（专业学位，085501）",
+      "degree": "专硕",
+      "exam": "101 政治 + 204 英语二 + 302 数学二 + 866 机械原理",
+      "quota": "全日制拟招 51 人，其中推免 24 人，统考约 27 人",
+      "line": "2026 年复试线 394 分（单科 35/53）",
+      "fit": "考数学二、英语二，科目比学硕轻，但 2026 年线 394 分反而比学硕高 34 分，竞争非常激烈；以你的排名和英语，不建议主报。",
+      "url": "https://yzb.bjtu.edu.cn/sszs/abfc77ee4c1b44d9bc8c18dc38cbb16b.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京理工大学",
+      "college": "管理学院",
+      "program": "物流工程与管理（125604）",
+      "degree": "专硕",
+      "exam": "2027 年目录没有这个专业",
+      "quota": "不招（管理学院专业学位只列工商管理、会计、非全日制工程管理）",
+      "line": "不适用（2026 年学校线中工程管理类为 166 分，单科 78/39，仅供参考）",
+      "fit": "北理工 2027 年不招物流工程与管理专硕，这个组合可以从候选里划掉；想去北理工，只能考管科或机械。",
+      "url": "https://grd.bit.edu.cn/zsgz/ssyjs/bslc_ss/3f58f00b45a24926bc5ba25f9682e0b3.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京理工大学",
+      "college": "管理学院",
+      "program": "管理科学与工程（120100）",
+      "degree": "学硕",
+      "exam": "101 政治 + 201 英语一 + 303 数学三 + 858 运筹学",
+      "quota": "统考 13 人（6 个方向合计，2027 年招生目录）",
+      "line": "2026 年管理学院复试线 384 分（单科 45/68），招生计划 13 人；学校基本线 335 分",
+      "fit": "目标档院校，考数学三加运筹学，和物流本科学过的运筹学有衔接；但 2026 年学院线 384 分、比学校线高近 50 分，复试名单只有 19 人，英语一要过 45。对英语偏弱、排名靠后的你是冲刺档，需要数学和专业课都拿高分。",
+      "url": "https://som.bit.edu.cn/gbjxxm/gbyjsjxzx/zsxxyjs/1018904bd4bd468498320cb33176d1f0.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京理工大学",
+      "college": "机械与车辆学院",
+      "program": "机械工程（专业学位，085501）",
+      "degree": "专硕",
+      "exam": "101 政治 + 204 英语二 + 301 数学一 + 844 机械制造工程基础",
+      "quota": "统考 30 人（含全日制异地科研机构联合培养 20 人）",
+      "line": "2026 年机械与车辆学院 085501 复试线 300 分（与学校线相同；单科 40/40/60/60）；同院工业与系统工程 0802J1 也是 300 分",
+      "fit": "学院没有在学校线上加分，300 分即可进复试，是北理工里分数门槛最低的选择；英语二友好。代价是 30 人里 20 人为异地联合培养，且要考数学一和机械制造工程基础，物流本科需要从头补专业课。",
+      "url": "https://me.bit.edu.cn/tzgg/48736dd488dc4f209c038b18429ca67b.htm",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "北京航空航天大学",
+      "college": "经济管理学院",
+      "program": "管理科学与工程（120100）",
+      "degree": "学硕",
+      "exam": "101 政治 + 201 英语一 + 301 数学一 + 808 管理科学基础",
+      "quota": "2027 年目录查询系统显示拟招 8 人（含专项，上期读取）；2026 年一志愿拟招 16 人",
+      "line": "2026 年学院复试资格线 370 分（单科 50 / 50 / 85，满分 100 和 150 的科目分别要求）",
+      "fit": "有“综合交通与智慧物流管理”方向，北京本地、学校层次高；但考数学一和英语一，2026 年线 370 分；2027 年目录拟招 8 人，比 2026 年一志愿 16 人少一半，竞争会更激烈。只适合数学和英语都很强时冲刺。",
+      "url": "https://sem.buaa.edu.cn/info/1093/10250.htm",
+      "checked": "2026-11-01"
+    },
+    {
+      "school": "北京航空航天大学",
+      "college": "机械工程及自动化学院",
+      "program": "机械工程（专业学位，085501）",
+      "degree": "专硕",
+      "exam": "101 政治 + 204 英语二 + 301 数学一 + 807 机械工程专业综合",
+      "quota": "拟招 46 人（方向 01 含具身智能 29 人、02 智能制造 9 人、03 航空制造 8 人）",
+      "line": "未查到（2026-12-06 再查：学院 2026 年复试录取工作方案写明复试资格线于 3 月 24 日左右另行公布，复试满分 220 分、低于 132 分不予录取；学院“研究生招生”栏目目前只剩 2027 级统考大纲和博士招生方案，没有找到线的公告）",
+      "fit": "有“具身智能及驱传感控一体化”方向，和机器人就业方向最贴；英语二友好，但数学一加机械综合对物流本科是跨考。同学院“机器人工程”（085510）另招 11 人，科目相同。",
+      "url": "https://me.buaa.edu.cn/__local/3/B1/A7/0FF4F6A4CF10BCED3DC0AE617CA_8D4EB13B_350A2.pdf",
+      "checked": "2026-12-06"
+    },
+    {
+      "school": "同济大学",
+      "college": "经济与管理学院",
+      "program": "管理科学与工程（120100）",
+      "degree": "学硕",
+      "exam": "101 政治 + 201 英语一 + 301 数学一 + 879 管理科学与工程理论（研招网 2027 目录）",
+      "quota": "统考 32 人（6 个方向合计；01 供应链管理与决策分析 8 人）",
+      "line": "2026 年复试线 365 分（政治 55、外语 55、业务课 90/90）；中德平台全球供应链管理方向 345 分",
+      "fit": "有供应链方向、名额比北京几所多，但在上海，且考数学一、外语单科线 55 分，对英语偏弱是硬门槛。",
+      "url": "https://yz.tongji.edu.cn/tongjidaxuejingjiyuguanlixueyuan2026nianxueshuxingshuoshiyanjiushengjinrufushidechushichengjijibenyaoqiu.pdf",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "同济大学",
+      "college": "机械工程与机器人学院",
+      "program": "机械（085500）",
+      "degree": "专硕",
+      "exam": "101 政治 + 201 英语一 + 301 数学一 + 812 机械设计（04 工业工程方向考工业工程，05、06 方向考自动控制原理）",
+      "quota": "统考 35 人（6 个方向合计；05 智能装备与机器人 2 人）",
+      "line": "2026 年复试线 345 分（政治 55、外语 55、业务课 85/90）",
+      "fit": "注意同济机械专硕考英语一而不是英语二；分数线比北交机械专硕低，但在上海、外语单科线 55。04 工业工程方向（1 人）和物流本科最接近，名额太少。",
+      "url": "https://yz.tongji.edu.cn/030-tongjidaxuejixiegongchengyujiqirenxueyuan2026nianshuoshifushifenshuxianyaoqiu-2.pdf",
+      "checked": "2026-10-25"
+    },
+    {
+      "school": "天津大学",
+      "college": "管理与经济学部",
+      "program": "管理科学与工程（120100）",
+      "degree": "学硕",
+      "exam": "101 政治 + 201 英语一 + 301 数学一 + 832 运筹学基础（研招网 2027 目录）",
+      "quota": "统考 11 人（另有中外合作的亨利国际学院 35 人）",
+      "line": "2026 年学校基本线（管理学）350 分（50/50/90/90）；学部线未查到（2026-12-06 再查仍只找到学部 MEM 166 分、MPA 172 分、MBA 146 分等专业学位线）",
+      "fit": "在天津；考数学一和运筹学，统考只有 11 人，业务课单科要 90，对你门槛偏高。",
+      "url": "https://yzb.tju.edu.cn/xwzx/zxxx/202603/t20260313_324567.htm",
+      "checked": "2026-12-06"
+    },
+    {
+      "school": "天津大学",
+      "college": "机械工程学院",
+      "program": "机械（085500）",
+      "degree": "专硕",
+      "exam": "101 政治 + 204 英语二 + 301 数学一 + 803 机械原理与机械设计（研招网 2027 目录）",
+      "quota": "全日制统考 108 人（6 个方向共用，含“智能装备与医疗机器人”“具身智能”）",
+      "line": "2026 年学校基本线（工程类专硕）315 分（50/50/80/80）；学院线未查到（2026-12-06 再查：只找到第三方整理的进复试和录取最低分，没有官方出处，未采用）",
+      "fit": "名额在表里最多、考英语二，机器人方向齐全，是机械路线里相对现实的 985 选择；但在天津，且机械原理与机械设计要从头学。",
+      "url": "https://yzb.tju.edu.cn/xwzx/tkss_xw/202601/W020260121351354696357.pdf",
+      "checked": "2026-12-06"
+    },
+    {
+      "school": "华北电力大学（211，参照）",
+      "college": "经济与管理学院",
+      "program": "物流工程与管理（125604）",
+      "degree": "专硕",
+      "exam": "199 管理类综合能力 + 204 英语二（不考数学）",
+      "quota": "全日制 35 人（01 物流与供应链优化），另有非全日制 80 人",
+      "line": "未查到",
+      "fit": "作参照意义已不大：按教育部 2027 年规定，125604 属工程管理专业学位，须 3 年以上工作经验，研招网目录备注没写不代表应届可报。不考数学、英语二、学校非 985，只适合工作后再考。",
+      "url": "https://yz.chsi.com.cn/zsml/",
+      "checked": "2026-10-25"
+    }
+  ],
+  "notes": [
+    "时间范围：北京时间 11-30 至 12-06。素材来自这 7 天的日报（缺 12-02 日报文件）、feeds/latest.json、AIHOT 最近 7 天；AIHOT 本周周报（W49）要周一才发布，接口里只有上周 W48，没有用作本周依据。",
+    "精读：AI 4 篇和仓储 4 篇都打开原文读过。Ode 访谈逐字稿很长，只读了前约四分之三。WebSearch 中英文搜“本周行业报告/深度长文”没有找到 12 月新发布的仓储报告（结果多为年中或 11 月的旧报告），中文仓储侧只找到极智嘉 Gino 1 批量出货一条快讯，没有找到本周的中文深度长文，仓储精读仍全是英文来源。部分速览（Stretch、沃尔玛 Symbotic、WOW 指数、Chronos-3 等）依据日报摘要和 feeds 摘录，没有逐篇打开。",
+    "模型：Arena 用 Hugging Face 上的 lmarena-ai/leaderboard-dataset（WebDev 和 Agent 12-04，文本仍是 11-22、视觉 11-25、生图 11-29）；Epoch 用 12-06 下载的官方数据包；Artificial Analysis 页面不显示数据日期，按读取日 12-06，也没注明是不是 v5 指数。SuperCLUE 本周没有新一期，沿用 11-18 的媒体转载。Fable 5.2 的 FrontierMath 评测日期 11-06，正好 30 天，同时有 Artificial Analysis 当天数据佐证。",
+    "模型核对“是否最新同级”：Anthropic 旗舰 Fable 5.2（11-09），Opus/Sonnet/Haiku 仍为 5.5；Google 最新为 Carbon（11-10）、Neon（11-18）、Hydrogen（11-12）；OpenAI 最新为 GPT-6.2 Astra / Sol（11-17）；阿里 Qwen4-Max（11-16）、本周新开源小模型 Qwen4-35B-A3B；月之暗面仍是 Kimi K3.1 Pro（10-23），没搜到新版本；DeepSeek 仍是 V4.1 Flash 1017；MiniMax M4（12-03）本周新出，替换了上期“国内可直接使用”里的 Qwen4-Max。MiniMax M4 的发布日期按掘金实测文“12 月 3 日晚”填写，官方博客页面没写日期。",
+    "Skill：网页设计示例 demos/2026-12-06-cutoff-planner 按 emilkowalski/skills 的 emil-design-eng 做：按钮按下缩到 0.97、只写明具体属性的过渡、自定义缓动曲线、分段切换用“复制一层选中态 + clip-path 裁切”、长按 1.2 秒恢复默认（按下慢、松开 200 毫秒回弹）、提示条用 transition + @starting-style 进场、图表提示第一次延迟出现之后相邻柱子立即切换、悬停效果只在有鼠标的设备上生效、支持“减少动态效果”；滑块拖动属于高频操作，按 Skill 要求不加动画。Skill 里的 Base UI / Motion 写法本页没有使用（单文件、无外部库），改用原生 CSS 和 JS 实现同样的规则。Playwright 在 1366 和 390 宽度截图：页面无横向溢出、无外部请求、无控制台报错；手机上图表在容器内横向滑动，修了单列布局被图表撑宽、产能标签和柱子重叠两处问题。默认参数是假设值，不代表任何真实企业。",
+    "Skill 来源：awesome-opus5-5-videos 最后提交仍是 10-13（data/videos.json 703 条），挑了 3 条往期没收过的，video 填 Skillry 页面（页面能打开，但不描述画面，成片描述按提示词和时长写，没有逐帧观看）。HyperFrames 本周只有修复类提交，Remotion 只有模板更新，joeseesun/opus-video-prompts 最后更新 9-27，lemo-opuscar 最后更新 11-26，khazix-skills 本周没有提交，均无新收录。awesome-gpt-image、awesome-nanobanana-pro 只更新了时间戳；图片编辑和照片艺术用的是 data/x 本周精选。skills.sh 只抓到总榜，没拿到 24 小时热榜；trendshift 当天榜单里收了 archify 和 Visualize，awesome-design-md 往期思路相近未收。PPT 类本周只找到 hunkim/slide-skill（star 很少，但内容扎实）。写作类本周没有合格的新内容，没有收录。Lauren Tan 的“智能体说明文本审计”提示词只在 AIHOT 读到中文转述，没读到原文，没有收录。",
+    "考研：本周没有找到和候选方向、目标院校相关的新公告（教育部 2027 年招生规定是 9 月发布的，2027 年考试在 12 月 19–20 日，那是上一届的考试），future 里没有考研条目。对比表本周新补上的格子为 0：北航机械学院 085501 复试线（下载了学院 2026 年复试录取工作方案 PDF，只写明资格线另行公布）、天大管经学部 120100 和机械学院 085500 的学院线再查仍未找到，这三行 checked 改为 12-06；其余行沿用上期核对结果和日期。",
+    "实习：四条字节跳动岗位来自 jobs.bytedance.com（用浏览器渲染读取详情页，地点含北京），页面没写发布日期和截止日期，投递前要确认还在招。北科就业网本周宣讲会、双选会没有搜到（结果都是往期转载，官方网站没有被检索到）；京东物流、极智嘉、海康机器人、北自科技、今天国际、大福、菜鸟、美团、顺丰科技、明略科技本周没有查到可确认的北京实习（搜索结果多为第三方聚合站，信息过期）。趋势：没有找到本周发布、数据可靠的招聘趋势，没有写。"
+  ]
+}
