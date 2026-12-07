@@ -1,0 +1,273 @@
+{
+  "type": "daily",
+  "date": "2026-12-07",
+  "headline": "OpenAI 与 Anthropic 联合披露测试模型时发现密码学弱点，NSA 拟限制 AI 密码学研究；MiniMax M4 发布；仓储侧 DHL 与 GXO 的“自适应仓库”路线值得一读。",
+  "sections": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "OpenRouter 实测：DeepSeek V4.1 Flash 对比 Claude 5.5 的编码成本与质量",
+          "source": "OpenRouter",
+          "published": "2026-12-07",
+          "readMinutes": 10,
+          "summary": "OpenRouter 用真实 Claude Code 会话和一道账本编码任务，对比 DeepSeek 与 Claude。10–49 轮会话的中位成本：DeepSeek V4.1 Flash 1017 约 $0.027、Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型都通过了全部 10 个隐藏测试。（原文英文，此处为 AIHOT 收录页，原文链接 openrouter.ai/blog/insights/deepseek-vs-claude/）",
+          "takeaways": [
+            "需求明确的常规编程任务，DeepSeek V4.1 Flash 成本约为 Sonnet 5.5 的二十分之一",
+            "需求含糊、推理难的任务，OpenRouter 建议用 Sonnet 5.5 或 Opus 5.5，依据是 Artificial Analysis 智能指数更高",
+            "OpenRouter 上 DeepSeek V4.1 Flash 的 token 用量排第一，但数据只含 OpenRouter 流量"
+          ],
+          "why": "你平时用 Claude 写代码、做 Agent，这篇给出按任务难度选模型、控制花费的具体数字，可直接用来决定哪些活用便宜模型。",
+          "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+          "tags": [
+            "数据",
+            "教程"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "OpenAI 与 Anthropic 联合声明：测试未发布模型时发现了互联网密码学的数学弱点",
+          "source": "Anthropic 新闻 / OpenAI",
+          "published": "2026-12-05",
+          "readMinutes": 4,
+          "summary": "两家公司称，在测试未发布模型时分别发现了保护互联网的部分密码学存在弱点，属于底层数学问题、一直存在；已报告美国政府，不影响 NIST 后量子标准（后量子密码：设计成量子计算机也难破的新一代加密），对公众并非迫在眉睫的威胁。两家将自身系统迁移到后量子密码的时间提前到 2027 上半年，关键系统更早。原文英文。",
+          "takeaways": [
+            "弱点在算法数学本身，不是实现漏洞；后量子标准不受影响",
+            "两家公司已把自身系统迁移时间从数年后提前到 2027 上半年",
+            "声明与美国政府 12 月 2 日公告配合发布，另有路透社称 NSA 拟限制 AI 密码学研究（见速览）"
+          ],
+          "why": "这是本周 AI 圈最大的事件之一，原文很短、是一手声明，读完能判断后续安全政策走向，也看到模型能力在安全领域的现实影响。",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "tags": [
+            "报告"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "The Case for AI Systems Engineering（AI 系统工程：用“瓶颈”框架看 AI 为何没带来整体效益）",
+          "source": "Latent Space",
+          "published": "2026-12-06",
+          "readMinutes": 20,
+          "summary": "swyx 在 NeurIPS 期间 AI Engineer Sydney 主题演讲的文字版。他承认 AI 提效在模型实验室和部分智能体公司已显现，但企业 CFO 难以证明投入回报；文中引用高盛和美联储估计 AI 在 2026 年仅拉动 GDP 约 0.1%。他主张用阿姆达尔定律（系统整体速度受最慢环节限制）和“受限于什么（bounds）”的思路，逐一找出“今天为什么用不了 AI”的瓶颈。原文英文。",
+          "takeaways": [
+            "与其互相甩锅（品味、理解力、野心是瓶颈），不如用系统工程方法定位具体瓶颈",
+            "经典软件里的 CPU 受限 / I/O 受限思路可迁移到 AI 工程",
+            "可作为判断 AI 项目为何落地难的分析框架"
+          ],
+          "why": "你关注 AI 交付工程师（FDE）和 AI 产品经理，这篇讲的正是“AI 为什么落不了地、怎么拆瓶颈”，对做项目和面试都有参考。",
+          "url": "https://latent.space/p/aisys/",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "Inside Ode：Anthropic 参投 15 亿美元的 AI 服务公司怎么做项目、定价和带团队",
+          "source": "Latent Space（播客）",
+          "published": "2026-12-04",
+          "readMinutes": 45,
+          "summary": "访谈 Ode（Anthropic、黑石、Hellman & Friedman 等共投 15 亿美元的 AI 服务公司）的 CTO 与一位资深工程师：代码变便宜之后如何选项目、保持小团队、给工作定价。Ode 接手过一个 30 多人服务商做的项目，交付源码时对方只给了一份 Word 文档；他们不打算做平台，认为“模型就是平台”；还谈到按成效收费在实践中为何麻烦，以及什么样的工程师适合 forward deployed（FDE，驻场交付）。原文英文播客，页面有摘要。",
+          "takeaways": [
+            "AI 服务公司的做法：小团队、挑项目、不做平台",
+            "按成效定价在实践中很难落地；按小时计费的公司处境困难",
+            "FDE 岗位更看重什么类型的工程师"
+          ],
+          "why": "直接对应你想了解的 FDE 岗位，是少见的一线公司内部视角。",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+          "tags": [
+            "访谈",
+            "案例"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": false,
+          "title": "MiniMax 发布 M4：总参数 2.74 万亿、激活 660 亿、上下文 100 万 token",
+          "source": "AIHOT 整理（MiniMax 官方博客）",
+          "summary": "新模型。多模态、MoE（只激活部分参数的架构），官方称在中国和开源模型中处于智能前沿，并针对华为 950DT 等国产芯片优化；发布时闭源权重，计划安全评估后开放。厂商说法。",
+          "url": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+          "published": "2026-12-04"
+        },
+        {
+          "pick": false,
+          "title": "Artificial Analysis 评测 MiniMax M4：智能指数 47 分，追平 Kimi K3.1 Pro",
+          "source": "AIHOT 整理",
+          "summary": "第三方评测：较 M3 的 19 分提升 28 分，每任务成本不到 Kimi K3.1 Pro 的一半；暂无其他独立测评。",
+          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+          "published": "2026-12-04"
+        },
+        {
+          "pick": false,
+          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI、Anthropic 已暂停",
+          "source": "IT之家（转路透社）",
+          "summary": "拟要求持安全许可、限制商用 AI 找加密漏洞、重大发现先交 NSA；路透社未能确认是否会成为正式规定。",
+          "url": "https://www.ithome.com/1/037/798.htm",
+          "published": "2026-12-07"
+        },
+        {
+          "pick": false,
+          "title": "Clay 数学研究所认可 Anthropic 数学家的黎曼猜想证明，但暂不发奖金",
+          "source": "AIHOT 整理（The Decoder）",
+          "summary": "称其经形式化验证的证明有巨大历史意义，但还需数学家真正理解并广泛接受，才可能获得百万美元奖。",
+          "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+          "published": "2026-12-06"
+        },
+        {
+          "pick": false,
+          "title": "Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+          "source": "AIHOT 整理（纳德拉转述）",
+          "summary": "得分 60，每任务成本 $4.13，称最多比其他智能体低 67%；靠调度多家模型实现，主要为微软自述引用评测。",
+          "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+          "published": "2026-12-04"
+        },
+        {
+          "pick": false,
+          "title": "OpenAI 总裁备忘录：IPO 前以“时间折现收入”取代用户数为核心指标",
+          "source": "IT之家（转彭博社）",
+          "summary": "报道称 OpenAI 年化营收约 500 亿美元，低于内部季度目标约 20%（据 WSJ 报道）。",
+          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+          "published": "2026-12-05"
+        },
+        {
+          "pick": false,
+          "title": "Claude Code 的 /goal 底层是会话级 Stop hook，持续检查直到目标达成",
+          "source": "AIHOT 整理（Ado Kukic）",
+          "summary": "Anthropic 员工演示 /goal 的原理和目标写法，可用于自己的 Claude Code 工作流。",
+          "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+          "published": "2026-12-07"
+        },
+        {
+          "pick": false,
+          "title": "Claude 的 Artifact 可直接调用 Claude，无需 API key 和托管",
+          "source": "AIHOT 整理（Ado Kukic）",
+          "summary": "Advent of Claude 第 5 天：做游戏、导师类页面时，页面能实时回应用户输入。",
+          "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+          "published": "2026-12-06"
+        },
+        {
+          "pick": false,
+          "title": "Hugging Face 发布 Ash：从 π0.5 压缩出的端侧机器人 VLA 模型",
+          "source": "Hugging Face",
+          "summary": "体积比原模型小约 60%，称基准分更高、耗时少 40–50%、显存减半；厂商说法。",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "published": "2026-12-04"
+        },
+        {
+          "pick": false,
+          "title": "Claude Code 用 tool_search 把多 MCP server 的定义开销削减 85% 以上",
+          "source": "AIHOT 整理",
+          "summary": "通过按需检索工具定义，减少上下文占用。",
+          "url": "https://aihot.news/items/",
+          "published": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "DHL Supply Chain 与 GXO：通往“自适应仓库”的两条路",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-04",
+          "readMinutes": 6,
+          "summary": "文章对比两大合同物流公司 11 月的发布。DHL 已部署超 9000 台机器人、完成超 15 亿次机器人拣选，波士顿动力 Stretch 卸货超 1000 万箱，超 95% 仓库已有先进数字化方案；下一步是 AI 编排（把数据、人员、设备联成一个数字控制中心，实时重新分配资源）。核心问题是下一笔钱投给机器，还是投给调度机器和人的软件。原文英文。",
+          "takeaways": [
+            "DHL 押注“编排”：AMR、包装自动化与 WMS 联动，按实时订单需求分配资源",
+            "DHL 称“数字 AI 优化信息流，物理 AI 优化物料流”，两者要在同一数据底座上管理",
+            "GXO 一侧侧重灵活硬件（原文该部分请读原文）"
+          ],
+          "why": "你关注仓储自动化和北自、今天国际这类集成商，这篇讲了头部用户的投资逻辑，对面试聊“客户为什么买、买什么”很有用。",
+          "url": "https://logisticsviewpoints.com/2026/12/04/dhl-supply-chain-and-gxo-two-paths-to-the-adaptive-warehouse/",
+          "tags": [
+            "分析",
+            "案例"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "AWS 正为 AI 智能体重建企业计算，供应链软件是下一个",
+          "source": "Logistics Viewpoints（ARC Advisory）",
+          "published": "2026-12-05",
+          "readMinutes": 6,
+          "summary": "ARC 顾问认为 re:Invent 上更重要的不是 AWS 的 1.1 万亿参数开源权重模型 Ergo，而是围绕它的基础设施：基于 DuckDB 重构分析层、GA 的图结构企业知识服务 AWS Context，以及管理和保护自主智能体的能力。企业计算正围绕软件智能体而非人类用户重新设计，传统供应链软件面临被底层能力吞并的问题。原文英文，偏观点。",
+          "takeaways": [
+            "竞争焦点从模型转向让智能体检索信息、协调决策、执行动作的基础设施",
+            "对 WMS/TMS/计划软件厂商是战略挑战",
+            "这是咨询机构观点，不是实测"
+          ],
+          "why": "你想做 AI+供应链方向的项目或 FDE，这篇帮你理解 Agent 将如何接入 WMS 等企业系统。",
+          "url": "https://logisticsviewpoints.com/2026/12/05/aws-is-rebuilding-enterprise-computing-for-ai-agents-supply-chain-software-is-next/",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "机器人接手更多仓库工作后，谁来发现安全隐患？",
+          "source": "Supply Chain 24/7",
+          "published": "2026-12-04",
+          "readMinutes": 5,
+          "summary": "Hanwha Vision 的物流安全专家谈自动化带来的安全风险变化：引用乔治·梅森大学研究，机器人可减少严重伤害，但可能增加轻伤；为自动设备供电的高压充电系统增加火灾风险；AMR/AGV 与人共用空间时，传感器故障或人为失误都可能出事；人少了，地面溢洒、叉车超速更难被及时发现，AI 摄像头可辅助。原文英文，厂商专家访谈，带有产品立场。",
+          "takeaways": [
+            "自动化改变的是风险类型，不是消灭风险",
+            "充电区火灾、人机混行是重点",
+            "AI 摄像头告警之后的处置流程同样重要"
+          ],
+          "why": "物流工程的安全与布局设计是课程和面试常见内容，这篇给出了自动化仓库的具体安全案例角度。",
+          "url": "https://www.supplychain247.com/article/warehouse-automation-safety-ai-cameras",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": false,
+          "title": "丹麦初创 ARLOG 为 AutoStore 工作站开发 AI 拣选机器人",
+          "source": "Robotics & Automation News",
+          "summary": "面向单班仓库、主打较低价格，已在丹麦仓库日常运行，可对接 AutoStore、Exotec、极智嘉、Knapp、Dematic 等。",
+          "url": "https://roboticsandautomationnews.com/2026/12/06/danish-startup-arlog-develops-ai-picking-robots-for-autostore-warehouses/108176/",
+          "published": "2026-12-06"
+        },
+        {
+          "pick": false,
+          "title": "中国的产能过剩正在把风险输出给全球供应链",
+          "source": "Logistics Viewpoints（ARC）",
+          "summary": "观点：采购短期省钱，但替代供应来源被削弱；问题是买家愿为灵活性付多少成本。",
+          "url": "https://logisticsviewpoints.com/2026/12/06/china-is-exporting-its-economic-imbalance-and-global-supply-chains-are-absorbing-the-risk/",
+          "published": "2026-12-06"
+        },
+        {
+          "pick": false,
+          "title": "AI 算力正成为供应链的战略资源",
+          "source": "Logistics Viewpoints（ARC）",
+          "summary": "提醒应用层看似多元的 WMS/TMS，可能都依赖同一家模型或云，存在集中风险。",
+          "url": "https://logisticsviewpoints.com/2026/12/04/beyond-the-chip-ai-compute-is-becoming-a-strategic-supply-chain-resource/",
+          "published": "2026-12-04"
+        },
+        {
+          "pick": false,
+          "title": "三菱电机将在东南亚推出楼宇—机器人集成服务",
+          "source": "Robotics & Automation News",
+          "summary": "2027 年 4 月起在马来西亚、新加坡、泰国、台湾推出，让多品牌服务机器人跨楼层使用电梯和门禁；与仓储关系较弱。",
+          "url": "https://roboticsandautomationnews.com/2026/12/06/mitsubishi-electric-to-launch-building-robot-integration-service-across-asian-markets/108168/",
+          "published": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "抓取失败的信源：Epoch AI（HTTP 403）、Import AI（HTTP 403）、Symbotic IR（HTTP 403）、Interact Analysis（fetch failed）、Locus Robotics（HTTP 410）、国家统计局（超时）；36氪快讯本次无数据。",
+    "今天为周一，时间范围按 72 小时筛选；仓储方向一手信息少，精读 3 条均为行业媒体/咨询机构文章，未见独立数据报告。",
+    "未单独打开原文：精读 OpenRouter 条目依据 AIHOT 收录页的原文摘录（原文 openrouter.ai/blog/insights/deepseek-vs-claude/）；GXO 部分和 Ode 访谈仅读到摘要，建议读原文。",
+    "MiniMax M4 暂无独立完整测评，仅有 Artificial Analysis 一项评分。"
+  ]
+}
