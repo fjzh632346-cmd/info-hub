@@ -1,0 +1,103 @@
+{
+  "type": "x",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "kind": "prompt",
+      "category": "视频",
+      "score": 84,
+      "author": "歸藏",
+      "handle": "@op7418",
+      "url": "https://x.com/op7418/status/2129777767105618183",
+      "posted": "2026-12-07",
+      "metrics": "2.2 万查看 · 169 喜欢 · 258 收藏",
+      "textZh": "歸藏照着 Rex 设计师 @almonk 的做法，给自己的产品 Codepilot 做了一段“像实拍”的界面演示动画：镜头斜着贴近屏幕，只有一条清楚的对焦带、前后都虚，12 秒无缝循环。他把方法整理成一份完整提示词（在第一条回复里），交给会写代码的 AI 去执行：先用网页把界面一比一重做出来，再逐帧截图、用 WebGL 加景深和胶片颗粒，最后用 ffmpeg 压成视频。适合给自己做的网站、小工具配一段高级感的产品展示视频；需要会用 Claude Code 之类的编程 Agent，门槛中等。",
+      "prompt": "# 任务：为 [产品名] 做一段产品界面特写的循环短片\n\n目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚；\n字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。\n参考帧：[附一张目标质感的成品图，例如 codepilot-film.webp]，做成这种质感。\n\n产品界面截图：[截图路径]\n要讲的故事：[一句话，例如「Agent 请求执行命令 → 用户批准 → 运行 → 完成」]\n\n## 总体流程（不要在网页里实时渲染，全部离线做成视频）\n1. HTML twin：用 HTML/CSS 和真实系统字体，像素级重做产品界面里「故事发生的那一块」（不是整个窗口），\n   约 1280×800pt。所有状态由一个纯函数 renderAt(t) 决定：同一个 t 永远画出同一帧，不用定时器和关键帧。\n2. 逐帧截图：用无头 Chrome（CDP）以 3 倍设备像素比截图，24fps，每帧一张 PNG。\n3. 离线合成：一个 WebGL2 页面把每帧当作纹理，贴在一块悬浮的玻璃屏上拍摄（见下面的质感参数），\n   输出 2880×1800 PNG。\n4. 编码：AV1 10-bit（libsvtav1，crf≈40，开 film-grain）做主版本，H.264 1920×1200 做兼容版本，\n   再导出一帧 WebP/AVIF 静帧。12 秒循环，AV1 目标 2MB 左右。\n\n## 故事和剧情\n- 12 秒一个循环，3～5 拍。界面本身在变（状态标签切换、卡片展开或收起、终端逐行输出、数字滚动、\n  文字逐字打出、列表重排），不要把气泡贴在一张静态截图上。\n- 只有一个强调色，只用在「需要用户注意」的那个元素上，其余全部黑白灰。\n- 可以有一个模拟鼠标指针：滑入、悬停、按下（按钮下沉 1px）、离开。\n\n## 镜头（camera 和焦点都是时间的纯函数 shotAt(t)，并且以 12 秒为周期）\n- 视场角 34°，仰角 50～58°，方位角约 -16～-18°，横滚 -3°。距离要贴近到只框住故事那一块：\n  焦点处的正文在 2880 宽的画面里至少有 20px 高。\n- 用「节拍」表定义每一拍看哪里、对焦在哪，节拍之间用 smoothstep 过渡。焦点跟着动作走，\n  比如先停在按钮上，再到终端输出，再沿着正在打出来的文字移动。\n- 镜头一直极慢地漂移：距离、仰角、方位角各叠一条周期 12 秒的正弦，幅度很小，察觉不到镜头在动。\n- 循环接缝：最后约 0.8 秒和开头约 0.6 秒，曝光压到约 15%、景深放大到约 6 倍，\n  界面状态在最暗的那一帧重置。不要用首尾交叉淡化，那会让两种状态叠在一起。\n\n## 质感参数（合成分三遍，中间结果存成 RGBA16F 并生成 mipmap）\n1. 场景：逐像素光线求交，求出玻璃屏（圆角矩形，位于 z=0）和下方的桌面（z≈-36pt，极深的炭黑，\n   屏幕下方有一圈接触阴影）。屏幕上叠一圈暖色光斑（中心在焦点左上方约 260、200pt，半径约 620pt），\n   边缘加 1.6pt 的极细反光，再加一点菲涅尔光泽 pow(1-N·V,4)。alpha 通道存深度。\n2. 景深：黄金角螺旋采样 192 次，模糊半径按「|深度 - 对焦距离| / 对焦距离」计算，\n   对焦带 ±1.2%，最大模糊为画面宽度的 4.5%。采样时按模糊半径选 mip 层级；一个采样点只有当它自己的\n   模糊圆盘覆盖到当前像素时才计入，这样不会出现清晰的光晕边。\n3. 胶片：曝光 1.75；用 mip 3/5/7 层做泛光，只让高于 0.22 的部分发光；ACES 式的高光压缩曲线；\n   暗角 0.6；每帧换一个随机种子的颗粒，强度 0.05。\n- 黑色要深：桌面和背景的环境光都要极低，不然画面会发灰、发棕。\n- 不要加子像素 RGB 条纹：除非有极近的特写（一个显示像素占 6 个画面像素以上），否则只会产生摩尔纹。\n\n## 已知坑\n- CDP 一次返回十几 MB 的数据会卡死：Page.captureScreenshot 在 2880 宽时不返回。\n  改用 canvas.toBlob 读出 base64，分 4MB 一段取回。\n- 无头 Chrome 默认就能用到真实 GPU（ANGLE Metal）。截图 PNG 要按 SRGB8_ALPHA8 上传成纹理，\n  这样在着色器里采样到的就是线性颜色。\n- ffmpeg 不一定带 AV1 解码器，检查 AV1 成片要在 Chrome 里播放，或者抽 H.264 版本的帧。\n\n## 上网页\n- <video muted loop playsinline>，先放 AV1 源（type 写 'video/mp4; codecs=\"av01.0.12M.10\"'），\n  再放 H.264 源；底下垫静帧图片，视频开始播放后再盖上去。\n- 进入视口才播放，离开就暂停；prefers-reduced-motion 下只显示静帧。\n- 必须有暂停按钮（自动播放超过 5 秒的动画要能暂停，WCAG 2.2.2）。\n\n## 验收\n- 卡片宽 650px 时，焦点处的文字能读出来；任意截一帧，都能一眼看出焦点在哪一行。\n- 循环接缝看不出来；黑色是深的，白字发亮，但不炸白。\n- 先交 4 张关键时刻的测试帧（1440 宽）给我看取景和焦点，确认后再渲染全片。\n- 整条流程用一条命令就能重新出片（例如 npm run film）。",
+      "promptZh": "# 任务：为 [产品名] 做一段产品界面特写的循环短片\n\n目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚；\n字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。\n参考帧：[附一张目标质感的成品图，例如 codepilot-film.webp]，做成这种质感。\n\n产品界面截图：[截图路径]\n要讲的故事：[一句话，例如「Agent 请求执行命令 → 用户批准 → 运行 → 完成」]\n\n## 总体流程（不要在网页里实时渲染，全部离线做成视频）\n1. HTML twin：用 HTML/CSS 和真实系统字体，像素级重做产品界面里「故事发生的那一块」（不是整个窗口），\n   约 1280×800pt。所有状态由一个纯函数 renderAt(t) 决定：同一个 t 永远画出同一帧，不用定时器和关键帧。\n2. 逐帧截图：用无头 Chrome（CDP）以 3 倍设备像素比截图，24fps，每帧一张 PNG。\n3. 离线合成：一个 WebGL2 页面把每帧当作纹理，贴在一块悬浮的玻璃屏上拍摄（见下面的质感参数），\n   输出 2880×1800 PNG。\n4. 编码：AV1 10-bit（libsvtav1，crf≈40，开 film-grain）做主版本，H.264 1920×1200 做兼容版本，\n   再导出一帧 WebP/AVIF 静帧。12 秒循环，AV1 目标 2MB 左右。\n\n## 故事和剧情\n- 12 秒一个循环，3～5 拍。界面本身在变（状态标签切换、卡片展开或收起、终端逐行输出、数字滚动、\n  文字逐字打出、列表重排），不要把气泡贴在一张静态截图上。\n- 只有一个强调色，只用在「需要用户注意」的那个元素上，其余全部黑白灰。\n- 可以有一个模拟鼠标指针：滑入、悬停、按下（按钮下沉 1px）、离开。\n\n## 镜头（camera 和焦点都是时间的纯函数 shotAt(t)，并且以 12 秒为周期）\n- 视场角 34°，仰角 50～58°，方位角约 -16～-18°，横滚 -3°。距离要贴近到只框住故事那一块：\n  焦点处的正文在 2880 宽的画面里至少有 20px 高。\n- 用「节拍」表定义每一拍看哪里、对焦在哪，节拍之间用 smoothstep 过渡。焦点跟着动作走，\n  比如先停在按钮上，再到终端输出，再沿着正在打出来的文字移动。\n- 镜头一直极慢地漂移：距离、仰角、方位角各叠一条周期 12 秒的正弦，幅度很小，察觉不到镜头在动。\n- 循环接缝：最后约 0.8 秒和开头约 0.6 秒，曝光压到约 15%、景深放大到约 6 倍，\n  界面状态在最暗的那一帧重置。不要用首尾交叉淡化，那会让两种状态叠在一起。\n\n## 质感参数（合成分三遍，中间结果存成 RGBA16F 并生成 mipmap）\n1. 场景：逐像素光线求交，求出玻璃屏（圆角矩形，位于 z=0）和下方的桌面（z≈-36pt，极深的炭黑，\n   屏幕下方有一圈接触阴影）。屏幕上叠一圈暖色光斑（中心在焦点左上方约 260、200pt，半径约 620pt），\n   边缘加 1.6pt 的极细反光，再加一点菲涅尔光泽 pow(1-N·V,4)。alpha 通道存深度。\n2. 景深：黄金角螺旋采样 192 次，模糊半径按「|深度 - 对焦距离| / 对焦距离」计算，\n   对焦带 ±1.2%，最大模糊为画面宽度的 4.5%。采样时按模糊半径选 mip 层级；一个采样点只有当它自己的\n   模糊圆盘覆盖到当前像素时才计入，这样不会出现清晰的光晕边。\n3. 胶片：曝光 1.75；用 mip 3/5/7 层做泛光，只让高于 0.22 的部分发光；ACES 式的高光压缩曲线；\n   暗角 0.6；每帧换一个随机种子的颗粒，强度 0.05。\n- 黑色要深：桌面和背景的环境光都要极低，不然画面会发灰、发棕。\n- 不要加子像素 RGB 条纹：除非有极近的特写（一个显示像素占 6 个画面像素以上），否则只会产生摩尔纹。\n\n## 已知坑\n- CDP 一次返回十几 MB 的数据会卡死：Page.captureScreenshot 在 2880 宽时不返回。\n  改用 canvas.toBlob 读出 base64，分 4MB 一段取回。\n- 无头 Chrome 默认就能用到真实 GPU（ANGLE Metal）。截图 PNG 要按 SRGB8_ALPHA8 上传成纹理，\n  这样在着色器里采样到的就是线性颜色。\n- ffmpeg 不一定带 AV1 解码器，检查 AV1 成片要在 Chrome 里播放，或者抽 H.264 版本的帧。\n\n## 上网页\n- <video muted loop playsinline>，先放 AV1 源（type 写 'video/mp4; codecs=\"av01.0.12M.10\"'），\n  再放 H.264 源；底下垫静帧图片，视频开始播放后再盖上去。\n- 进入视口才播放，离开就暂停；prefers-reduced-motion 下只显示静帧。\n- 必须有暂停按钮（自动播放超过 5 秒的动画要能暂停，WCAG 2.2.2）。\n\n## 验收\n- 卡片宽 650px 时，焦点处的文字能读出来；任意截一帧，都能一眼看出焦点在哪一行。\n- 循环接缝看不出来；黑色是深的，白字发亮，但不炸白。\n- 先交 4 张关键时刻的测试帧（1440 宽）给我看取景和焦点，确认后再渲染全片。\n- 整条流程用一条命令就能重新出片（例如 npm run film）。",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2129777447239602176/img/MtDF5ftyRdkYSdw3.jpg"
+      ],
+      "video": "https://x.com/op7418/status/2129777767105618183"
+    },
+    {
+      "kind": "prompt",
+      "category": "视频",
+      "score": 72,
+      "author": "Shara",
+      "handle": "@itsshara_ai",
+      "url": "https://x.com/itsshara_ai/status/2128814137581125744",
+      "posted": "2026-12-04",
+      "metrics": "3.6 万查看 · 608 喜欢",
+      "textZh": "作者用 Opus 5.5 写分镜、Seedance 2.5 出片，做了一段 30 秒的中式奇幻动作短片（画风对标《黑神话：悟空》）：额头贴黄符的僵尸少女在草原上用闪电和八卦阵对抗妖兽群。提示词在第一条回复里，结构值得学：开头一段“角色+风格锁定”两段都要贴，防止人物前后不一致；然后按 0–15 秒、15–30 秒分两段，每段 8 个镜头，精确到每个镜头几秒、机位怎么走，最后单独写音效。想做 AI 短片的话，可以直接套这个“锁定+分镜表+音效”的框架。",
+      "prompt": "CHARACTER + STYLE LOCK (paste at the top of both parts)\nPhotorealistic Chinese fantasy action film, AAA game-cinematic quality (Black Myth: Wukong look), ARRI Alexa anamorphic lens, stormy overcast sky with dark blue-grey clouds, cold teal colour grade with bright electric-blue lightning and warm golden talisman light as accent colours, heavy wind, flying grass, dust and paper, film grain, fast dynamic handheld and drone camera, slow-motion impact moments, hyper-detailed.\n\nCHARACTER: a young female jiangshi (Chinese hopping vampire) warrior: very pale white skin, long straight black hair blowing in the wind, a yellow paper talisman with red ink calligraphy stuck on her forehead covering part of her face, dark lips; wears a Qing-dynasty official's robe in deep navy blue with a square embroidered mandarin badge on the chest, crimson-red inner robe and wide sleeves, a black round Qing official hat with a red tassel top; her hands crackle with electric-blue lightning.\nENEMIES: a massive horde of dark demon beasts — hulking black wolf-ox monsters, horned demons with glowing eyes — charging across a grassland.\nLOCATION: wide windswept green grassland in a valley ringed by dark mountains, and a ruined ancient stone plaza with broken carved stone pillars, a Chinese pavilion in the distance.\nNo text, no subtitles, no watermark, no logo, no cartoon, no anime look.\n\nNegative prompt: cartoon, anime, 2D, plastic skin, modern clothes, missing talisman, blurry face, extra fingers, text, watermark, logo, oversaturated, flat lighting, morphing face\n\nPART 1 (0:00–0:15)\n[CHARACTER + STYLE LOCK]\nShot 1 (0-1.5s): Low ground-level tracking shot from behind: the jiangshi girl sprints through tall green grass toward the demon horde, robe and hair whipping; a black demon beast slams into frame and knocks her rolling across the grass.\nShot 2 (1.5-3.5s): She rises on one knee and fires a blast of electric-blue lightning from her palm; it hits the beasts and an explosion of hundreds of burning yellow paper talismans and orange sparks bursts toward the camera.\nShot 3 (3.5-5s): A giant black beast tackles her; the screen goes dark with dust; cut to the ruined stone plaza where she lies face-down on cracked stone slabs glowing with teal-cyan energy cracks.\nShot 4 (5-7.5s): She stands up slowly, blue lightning around her fists; behind her a wall of thousands of yellow paper talismans lines up in the sky in a perfect grid, glowing gold.\nShot 5 (7.5-10s): A huge white spiral tornado of water and wind erupts behind her and spins toward the beasts; she walks forward through it, face lit blue, talisman fluttering on her forehead.\nShot 6 (10-11.5s): A massive dark-teal shockwave of earth and rock explodes from the ground around her, debris flying.\nShot 7 (11.5-13s): Back on the grassland, she kneels and slams one hand into the ground; blue lightning cracks spread out across the grass.\nShot 8 (13-15s): Extreme wide: a gigantic golden glowing Bagua array (octagonal Taoist diagram with trigrams and runes) appears in the sky over the entire battlefield like a dome; a white tornado and bolts of lightning strike down into the demon army while she stands tiny in the middle.\nAUDIO: running footsteps, wind, monster roars, electric crackle, paper fluttering, explosion booms, deep epic Chinese drums with erhu and choir. Loud, crisp, full-range.\nPART 2 (0:15–0:30)\n[CHARACTER + STYLE LOCK]\nShot 1 (0-2s): Low FPV drone rushing over the grass through the stampeding black demon horde at high speed.\nShot 2 (2-3s): Top-down: a glowing golden Bagua circle forms on the ground around the girl, the beasts closing in.\nShot 3 (3-5s): Wide: a golden glowing Taoist barrier with pillars of light rises around the plaza, trapping hundreds of demons inside; lightning strikes down inside it.\nShot 4 (5-7s): Ultra-wide: dozens of white lightning bolts rain down across the whole battlefield, the screen almost white, the tiny girl in the centre.\nShot 5 (7-9s): Close tracking: she runs through black smoke and fire, blue lightning on both hands, demons exploding around her.\nShot 6 (9-10s): Whip-pan blur as a beast swings at her.\nShot 7 (10-13s): On the ruined stone plaza she kneels on cracked glowing-teal stone, then rises holding a single yellow talisman between two fingers in front of her face; branching blue lightning shoots across the ground around her; broken stone pillars and mountains behind.\nShot 8 (13-15s): She raises one arm to the sky; the clouds spin into a giant storm vortex with lightning; the camera flies up into the eye of the vortex, which turns into a glowing green-teal Bagua tunnel of Chinese rune characters, ending in a pure white flash.\nAUDIO: stampede thunder, lightning cracks, choir rising, talisman whoosh, giant thunderclap, final bright boom fading into wind.",
+      "promptZh": "角色 + 风格锁定（两段开头都要贴上）\n写实风中式奇幻动作片，3A 游戏过场动画质感（《黑神话：悟空》的观感），ARRI Alexa 变形宽银幕镜头，暴风雨前的阴天、深蓝灰色云层，冷青色调色，亮电蓝色闪电和温暖的金色符咒光作为点缀色，狂风，飞舞的草、尘土和纸片，胶片颗粒，快速动感的手持和无人机镜头，撞击瞬间用慢动作，细节极其丰富。\n\n角色：一位年轻的女僵尸（中国跳跳僵尸）战士：皮肤非常苍白，黑色长直发被风吹起，额头贴着一张写有红色朱砂字的黄色符纸，遮住部分脸，深色嘴唇；身穿深海军蓝的清代官服，胸前有方形刺绣补子，内衬深红色长袍和宽袖，头戴黑色圆形清朝官帽、顶上有红缨；双手噼啪闪着电蓝色闪电。\n敌人：一大群黑暗妖兽——体型巨大的黑色狼牛怪、眼睛发光的长角恶魔——正冲过草原。\n场景：群山环绕的山谷里一片被风吹拂的辽阔绿色草原，以及一座古代石砌广场废墟，有断裂的雕花石柱，远处有一座中式亭子。\n不要文字、不要字幕、不要水印、不要 logo、不要卡通、不要动漫感。\n\n负面提示词：卡通、动漫、2D、塑料感皮肤、现代服装、符纸缺失、脸部模糊、多余手指、文字、水印、logo、过饱和、平光、脸部变形\n\n第一段（0:00–0:15）\n[角色 + 风格锁定]\n镜头 1（0–1.5 秒）：贴地低角度从背后跟拍：僵尸少女冲过高高的绿草奔向妖兽群，官袍和头发翻飞；一只黑色妖兽猛地撞入画面，把她撞得在草地上翻滚。\n镜头 2（1.5–3.5 秒）：她单膝撑起，从掌心射出一道电蓝色闪电；击中妖兽，数百张燃烧的黄色符纸和橙色火星朝镜头炸开。\n镜头 3（3.5–5 秒）：一只巨大的黑色妖兽把她扑倒，画面被尘土遮暗；切到石砌广场废墟，她脸朝下趴在开裂的石板上，裂缝里透出青色能量光。\n镜头 4（5–7.5 秒）：她慢慢站起，拳头周围缠着蓝色闪电；她身后的天空中，成千上万张黄色符纸整齐排成一面网格墙，发出金光。\n镜头 5（7.5–10 秒）：她身后爆发出一股巨大的白色水与风的螺旋龙卷，旋向妖兽；她从中向前走，脸被蓝光照亮，额头上的符纸飘动。\n镜头 6（10–11.5 秒）：一圈巨大的深青色土石冲击波从她周围的地面炸开，碎石飞溅。\n镜头 7（11.5–13 秒）：回到草原，她跪下一只手猛拍地面；蓝色闪电裂纹在草地上蔓延开。\n镜头 8（13–15 秒）：超远景：一个巨大的金色发光八卦阵（带卦象和符文的八边形道家图案）像穹顶一样出现在整个战场上空；白色龙卷和闪电劈向妖兽大军，她小小地站在正中央。\n音效：奔跑脚步声、风声、怪兽咆哮、电流噼啪、纸张翻飞、爆炸轰鸣、低沉恢弘的中国大鼓配二胡和合唱。响亮、清晰、全频段。\n第二段（0:15–0:30）\n[角色 + 风格锁定]\n镜头 1（0–2 秒）：低空 FPV 无人机高速掠过草地，穿行在狂奔的黑色妖兽群中。\n镜头 2（2–3 秒）：俯拍：少女周围的地面上形成一个发光的金色八卦圆阵，妖兽正在逼近。\n镜头 3（3–5 秒）：远景：广场四周升起一道带光柱的金色道家结界，把数百只妖兽困在里面；闪电在结界内劈下。\n镜头 4（5–7 秒）：超广角：数十道白色闪电如雨般落在整个战场，画面几乎全白，少女小小地站在中央。\n镜头 5（7–9 秒）：近距离跟拍：她穿过黑烟和火焰奔跑，双手缠着蓝色闪电，妖兽在她身边爆开。\n镜头 6（9–10 秒）：一只妖兽朝她挥爪，快速甩镜头带出动态模糊。\n镜头 7（10–13 秒）：在石砌广场废墟上，她跪在开裂、发着青光的石板上，然后站起，两指夹着一张黄色符纸举在面前；分叉的蓝色闪电在她周围的地面上窜开；背后是断裂的石柱和群山。\n镜头 8（13–15 秒）：她一只手举向天空；云层旋转成一个带闪电的巨大风暴漩涡；镜头飞入漩涡的中心，漩涡变成一条由汉字符文组成的、发着青绿色光的八卦隧道，最后以一道纯白闪光结束。\n音效：兽群奔腾如雷、闪电炸裂、合唱渐强、符纸呼啸、巨大的雷鸣、最后一声明亮的爆响渐渐消散在风声里。",
+      "video": "https://x.com/itsshara_ai/status/2128814137581125744"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 82,
+      "author": "Yeemio",
+      "handle": "@yeemio",
+      "url": "https://x.com/yeemio/status/2129143657664266661",
+      "posted": "2026-12-05",
+      "metrics": "11.2 万查看 · 732 喜欢 · 1138 收藏",
+      "textZh": "开发者 @poteto 12 月 4 日分享了一套给代码仓库里的“规则文档”和“技能（Skill）文件”瘦身的方法，Yeemio 拿自己的真实仓库做了 18 组隔离对照实验：同样把 bug 修到满分，消耗的 token（AI 计费的字数单位）省了约 40%；很多辛苦写的技能 AI 根本没读，读得勤的反而白烧额度；还扫出 60 处重复规则和过时版本号，把 16 条文字规定改成了自动化测试。他提醒：原提示词最后一句建议把“没加分”的文档全删掉，别照做，安全红线和按需查阅的手册要留着。你平时用 Claude 写代码、自己写 Skill，这个结论能直接省钱。"
+    },
+    {
+      "kind": "news",
+      "category": "网页设计",
+      "score": 80,
+      "author": "MAIL",
+      "handle": "@RealMarvelX",
+      "url": "https://x.com/RealMarvelX/status/2129124480827957477",
+      "posted": "2026-12-05",
+      "metrics": "12.6 万查看 · 1290 喜欢 · 2953 收藏",
+      "textZh": "整理了谷歌官方放出的 11 个设计相关资源，Gemini、Antigravity、Claude Code 都能用：① 谷歌官方前端设计 Skill（gemini-frontend-design，谷歌称对比热门第三方设计 Skill 有 75% 的情况更受青睐）；② DESIGN.md 规范：把品牌颜色、字体、间距、组件写成一份文件给 AI 看，以及一个“氛围玻璃”风格的完整示例；③ 从现成网站源码里提取设计系统的 /extract-design-md；④ 把模糊想法扩写成详细设计提示词的 /enhance-prompt；⑤ 现代网页动画写法指南、⑥ 无障碍检查 Skill（查对比度、按钮太小等）；还有 Nano Banana 生图、Veo 3.1 视频的官方提示词指南，以及谷歌的响应式设计免费课程。帖子里每一项都附了 GitHub 或官方链接，做网站时可以挑前两三个装上试。"
+    },
+    {
+      "kind": "opinion",
+      "category": "研究",
+      "score": 74,
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2129636554201022496",
+      "posted": "2026-12-07",
+      "metrics": "4.4 万查看 · 486 喜欢",
+      "textZh": "沃顿商学院教授 Mollick 反对“给每个工作挑一个刚好够用的最便宜模型、围绕它搭一套窄方案”的做法，理由是两条曲线：一是更聪明的模型错误率更低，在长流程任务里小小的准确率提升会层层放大，而且出错本身就很贵；二是模型降价极快，研究机构 Epoch 估计同等性能的成本每季度降约 47%（一年约 13 倍）。他认为企业照传统 IT 思路买一套“够用”的方案，很快会过时，比如花力气用旧模型搭单一编程流程，结果现在 Claude Code 一个工具就能干完整件事。他也承认小模型低成本干活仍有很大空间。对想做 AI 产品经理、AI 交付工程师的你，这是做方案选型时的一个常用论点。"
+    },
+    {
+      "kind": "news",
+      "category": "研究",
+      "score": 70,
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2129610622551638385",
+      "posted": "2026-12-07",
+      "metrics": "84.7 万查看 · 3409 喜欢 · 3792 收藏",
+      "textZh": "a16z 放出 OpenAI CEO 萨姆·奥特曼（Sam Altman）和 Ben Horowitz、Erik Torenberg 的 45 分钟访谈（YouTube 有完整视频）。帖子列出了章节：抢先换用后量子加密、AI 能自己发明东西之后生活会怎样、AI 在数学上的突破之年、“新文艺复兴”、AI 会带来大规模通缩、“没人能看清 2029 年之后”、Agent 集群与算力前沿、机器人迎来 ChatGPT 时刻等。a16z 同时切出的片段里，奥特曼说让他兴奋的目标是“一年做完一千年的科学”。观点类内容，当作了解行业头部人物怎么想即可，不必当成预测。"
+    },
+    {
+      "kind": "news",
+      "category": "研究",
+      "score": 68,
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2129766608050815467",
+      "posted": "2026-12-07",
+      "metrics": "1.9 万查看 · 123 喜欢",
+      "textZh": "卡兹克写了一篇近一万字的长文《AI 与密码学危机始末》，把上周的连串事件从头梳理：12 月 3 日起加密货币市场恐慌、比特币一度跌破 4.2 万美元；Anthropic 发论文、美国国家安全局和白宫发公告、Cloudflare 老板预警、谷歌和 Mozilla 调整浏览器安全策略，最后 Anthropic 和 OpenAI 发联合声明，承认测试未发布模型时发现了部分互联网加密算法的底层数学弱点。文章从“为什么乘法容易、分解质因数难”讲起，用白话解释 RSA 公钥/私钥的原理。如果昨天那条时间线你没看太懂，这篇适合补课，零基础能读。"
+    },
+    {
+      "kind": "news",
+      "category": "视频",
+      "score": 55,
+      "author": "启明破晓",
+      "handle": "@hiwise_aigc",
+      "url": "https://x.com/hiwise_aigc/status/2129133007969853594",
+      "posted": "2026-12-05",
+      "metrics": "2.4 万查看 · 313 喜欢 · 570 收藏",
+      "textZh": "介绍一个开源的“提示词扩写器”Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend（Apache-2.0 协议）：你只写一句大白话，它自动扩成带运镜、节奏和环境音效的上千字视频提示词，专门配合本地部署的 MiniMax H3 视频模型，支持首尾帧和多参考图两种模式，自带两套 ComfyUI 工作流。门槛提醒：显卡显存 16G 起步（40/50 系用 FP8 版，30 系用 Int8 版）。没有这种显卡就当了解思路——“先让小模型把提示词写专业，再交给视频模型”，用 Claude 手动做同样的事也行。"
+    }
+  ]
+}
