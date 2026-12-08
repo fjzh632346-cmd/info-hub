@@ -1,0 +1,113 @@
+{
+  "type": "x",
+  "date": "2026-12-08",
+  "items": [
+    {
+      "kind": "prompt",
+      "category": "编程",
+      "score": 88,
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2130126462825243134",
+      "posted": "2026-12-08",
+      "metrics": "9.6 万查看 · 895 喜欢 · 1147 收藏",
+      "textZh": "卡兹克写长文拆解最近很火的“100 倍”提示词：故意给 AI 定一个离谱的目标（比如速度提升 100 倍、代码砍掉一半），逼它跳出原来的做法重新想问题——就像排行榜每次都重算，目标定成 100 倍时才会想到“每分钟算一次存起来”。他的固定流程是：Gemini 4 Neon 负责大胆提方案，Claude 负责独立核查（一定让它自己看原始代码和数据，别只看报告），Codex 负责落地。文中给了一段可以直接复制的通用模板。提醒：Gemini 的方案常有错，必须验证后再改代码。",
+      "prompt": "我希望在不增加资源、不牺牲任何功能、正确性、稳定性和可维护性的前提下，把这个系统的XX能力提升100倍。\n请从第一性原理出发，重新审视整个系统。允许质疑所有现有的架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。\n基于真实的代码和运行数据，寻找这个系统真正的性能极限。\n先充分探索，给我一份有证据、有收益评估、有验证方法的方案，暂时不要修改代码。",
+      "promptZh": "（原文即中文）把“XX能力”换成你想优化的目标即可，比如响应速度、Token 成本、代码量。"
+    },
+    {
+      "kind": "prompt",
+      "category": "编程",
+      "score": 80,
+      "author": "Layton Gott",
+      "handle": "@Layton_Gott",
+      "url": "https://x.com/Layton_Gott/status/2130120800783266017",
+      "posted": "2026-12-08",
+      "metrics": "5.5 万查看 · 761 喜欢 · 1690 收藏",
+      "textZh": "一段让 AI 给你的代码项目做“体检”的提示词：不是让它写新功能，而是找出哪些地方容易让编程 Agent 犯错——模块边界不清、类型不严、重复实现、测试覆盖缺口、CI 太慢、规则写成文字却能用程序强制等，共 8 个方面，每条建议都要给文件位置、工作量和验证方法，最后排优先级，并且先不改代码。适合你用 Claude Code 做的网站/Agent 项目定期跑一次。评论区有人说换成 Gemini Neon 也可以。",
+      "prompt": "Study this entire codebase and determine how we can make it harder for AI agents to introduce mistakes.\n\n1. Codebase architecture\n\nLook for unclear module boundaries, weak type systems, duplicate implementations and legacy code that agents could mistake for the correct way to implement something.\n\n2. Static analysis\n\nFind opportunities to enforce architectural rules, dependency boundaries and coding conventions through automated checks.\n\n3. Testing\n\nIdentify behaviors that lack coverage, tests that give false confidence and areas that would benefit from integration, property-based, differential or mutation testing.\n\n4. Formal verification\n\nIdentify critical logic that could benefit from model checking, mathematical proofs or explicit contracts. Research tools like TLA+, Lean and Z3 where applicable.\n\n5. Runtime correctness\n\nFind assumptions we could enforce through assertions, invariants, deterministic simulation and runtime verification. Review how we detect failures in production.\n\n6. Feedback loops\n\nAudit CI, build reproducibility, sandboxing and test execution times. Find ways to shorten the time between an agent making a mistake and discovering it.\n\n7. Agent instructions\n\nReview our rules, skills and prompts. Determine which instructions could be enforced programmatically and which genuinely require model judgment. Design evals for the latter.\n\n8. Historical failures\n\nStudy previous bugs, regressions and failed implementations. Determine which of the above techniques could have prevented them.\n\nFor every recommendation:\n\n> Reference the relevant files\n> Explain the problem it solves\n> Recommend specific tools or techniques\n> Estimate implementation effort\n> Define how to verify the improvement\n\nFinish with a prioritized implementation roadmap based on reliability, token efficiency and engineering effort.\n\nDo not change any code until I've reviewed the findings.",
+      "promptZh": "研究整个代码库，找出怎样让 AI Agent 更难引入错误。\n\n1. 代码架构：找出模块边界不清、类型系统薄弱、重复实现，以及可能被 Agent 误当成“正确写法”的遗留代码。\n2. 静态分析：找机会用自动检查来强制执行架构规则、依赖边界和编码规范。\n3. 测试：找出没被测试覆盖的行为、给人虚假信心的测试，以及适合加集成测试、性质测试、差分测试或变异测试的地方。\n4. 形式化验证：找出适合用模型检查、数学证明或显式契约来保证的关键逻辑，适用时调研 TLA+、Lean、Z3 等工具。\n5. 运行时正确性：找出可以用断言、不变量、确定性模拟和运行时验证来强制的假设；检查线上故障是怎么被发现的。\n6. 反馈回路：审查 CI、构建可复现性、沙箱和测试耗时，想办法缩短“Agent 犯错”到“发现错误”之间的时间。\n7. Agent 指令：审查我们的规则、Skill 和提示词，判断哪些可以用程序强制执行、哪些确实需要模型判断，并为后者设计评测。\n8. 历史故障：研究以往的 bug、回归和失败的实现，判断上面哪些手段本可以预防它们。\n\n每条建议都要：标出相关文件；说明解决什么问题；推荐具体工具或方法；估计实现工作量；说明怎样验证改进效果。\n\n最后按可靠性、Token 效率和工程量给出带优先级的实施路线图。\n\n在我看过结论之前，不要改任何代码。"
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 76,
+      "author": "차유나",
+      "handle": "@noahvisualsx",
+      "url": "https://x.com/noahvisualsx/status/2130101553004495071",
+      "posted": "2026-12-08",
+      "metrics": "1 万查看 · 368 喜欢 · 141 收藏",
+      "textZh": "韩国创作者分享的“手机随手拍”风格人像提示词：头发遮住大半张脸、低清晰度、局部过曝、俯拍、画面倾斜、左侧留白，整体是安静带点忧郁的室内氛围。作者在回复里说用的是 SD（Stable Diffusion）。这类“故意拍得不完美”的写法换成其他生图模型也能参考，关键词值得记下来。",
+      "prompt": "보정하지 않은 듯한 스마트폰 후면 카메라의 일상적인 스냅 사진, 낮은 해상도, 부분적으로 과노출된 햇빛, 회색빛이 도는 암부, 근거리 클로즈업. 어둡고 은은한 실내, 강한 명암 대비, 연한 베이지색 단색 벽, 저채도의 따뜻한 색감과 몽환적인 소프트 라이트.\n\n아름다운 동아시아 젊은 성인 여성, 풍성한 갈색 긴 생머리가 흐트러진 채 얼굴 대부분을 가리고 있으며, 희미하게 드러나는 얼굴 윤곽과 한쪽 어깨. 고급스럽고 부드러운 베이지 브라운 컬러의 슬림핏 반팔 상의.\n\n근접 클로즈업, 은은한 소프트 포커스와 블러 질감, 서늘하고 절제된 분위기, 조용하고 우울한 감정선. 얕은 심도로 흐려진 배경, 낮은 해상도와 선명도, 흐릿한 저화질 이미지, 일부가 잘린 듯한 구도.\n\n화면 왼쪽에는 여백을 남기고 인물은 오른쪽에 배치, 기울어진 프레임, 위에서 내려다보는 하이 앵글, 자연스럽게 툭 찍은 듯한 일상 스냅, 부드럽게 번지는 빛, 생활감 있는 실내 그림자.",
+      "promptZh": "像未经修图的智能手机后置摄像头随手拍的日常照片，低分辨率，局部过曝的阳光，略带灰色的暗部，近距离特写。昏暗柔和的室内，强烈的明暗对比，浅米色纯色墙壁，低饱和度的暖色调与梦幻般的柔光。\n\n美丽的东亚年轻成年女性，浓密的棕色长直发凌乱地遮住了大半张脸，隐约露出脸部轮廓和一侧肩膀。高级感、柔软的米色棕色修身短袖上衣。\n\n近距离特写，柔和的虚焦与模糊质感，清冷克制的氛围，安静忧郁的情绪基调。浅景深下模糊的背景，低分辨率与低清晰度，模糊的低画质图像，构图仿佛有部分被裁切。\n\n画面左侧留出空白，人物置于右侧，倾斜的取景框，从上往下俯拍的高角度，自然随意随手拍下的日常快照，柔和散开的光线，富有生活气息的室内阴影。",
+      "images": [
+        "https://pbs.twimg.com/media/HY-WbmebkAAE1c_?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HY-WbmeaQAAzkLl?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HY-WbmcbcAA4r5-?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HY-WbmebcAAmrFo?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HY-WbnFaIAAU1dJ?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "opinion",
+      "category": "网页设计",
+      "score": 74,
+      "author": "木渡川",
+      "handle": "@tanglele0318",
+      "url": "https://x.com/tanglele0318/status/2130183785908232650",
+      "posted": "2026-12-08",
+      "metrics": "6499 查看 · 69 喜欢 · 132 收藏",
+      "textZh": "讲怎么写 DESIGN.md（放在项目里、告诉 AI 网页该长什么样的设计说明文件）。作者指出两种常见无效写法：只堆“高级感、留白”这类形容词，或者把网页抓下来的几百 KB 原始样式全塞进去。他对比了 Google、Vercel 和社区三种公开写法，整理出“1 份整站模板 + 7 份专项模板（3D、版式、组件、图标、动效、交互、色卡）”，每份都写清视觉风格、页面结构、交互动效和验收标准，未确认的参数列成待补清单，避免 AI 瞎编；改样式时先改文档再让 AI 改代码。作者还开源了网站复刻 Skill（GitHub：tanglele110-hash/levision-website-reproduction）。"
+    },
+    {
+      "kind": "news",
+      "category": "研究",
+      "author": "Peter McCrory",
+      "handle": "@PeterMcCrory",
+      "url": "https://x.com/PeterMcCrory/status/2130060531394572326",
+      "posted": "2026-12-08",
+      "metrics": "5.4 万查看 · 311 喜欢",
+      "textZh": "Anthropic 发布一项随机对照实验：今年 3 月给 400 位还没用过编程 Agent 的社会科学研究者免费用两个月 Claude Code，再和对照组、早期主动使用者比较。结果：拿到工具的人开的新项目多了 14%，数据清洗、分析用 AI 更多，但半年后论文数量和 AI 评分都没有提高；早期主动使用者论文更多、评分更高，他们更多把 AI 用在找数据、提假设、设计研究和写论文上。注意：早期使用者不是随机分组的，两者差别不能直接算作工具的效果（评论区也有人指出这一点）。原文在 anthropic.com。"
+    },
+    {
+      "kind": "opinion",
+      "category": "编程",
+      "author": "Google Cloud Tech",
+      "handle": "@GoogleCloudTech",
+      "url": "https://x.com/GoogleCloudTech/status/2129999268446400616",
+      "posted": "2026-12-08",
+      "metrics": "26 万查看 · 1672 喜欢",
+      "textZh": "Google Cloud 的长文：做可靠的 AI Agent，关键不在模型多强，而在“外壳”（harness，把模型、工具和循环包起来的那层程序）。他们分四层：①管理上下文——用 AGENTS.md 这类简短地图、写在磁盘上的计划和任务清单、按需加载的 Skill；②确定性护栏——沙箱、静态检查、测试驱动，测试失败就把报错喂回去让 Agent 自己修；③独立审查——另开一个干净上下文的 Agent 审代码，再用无头浏览器截图检查界面；④给外壳本身打分——改了提示词或换模型后跑基准，防止悄悄退步。对做 Agent、想走 AI 交付工程师方向的人是一份清楚的框架。"
+    },
+    {
+      "kind": "opinion",
+      "category": "其他",
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2130082481416401035",
+      "posted": "2026-12-08",
+      "metrics": "2.6 万查看 · 123 喜欢",
+      "textZh": "a16z 合伙人 Anish Acharya 在 Lenny 的节目里说：模型进步比以往任何时候都快，但普通人的生活和大多数公司变化很慢；我们可能高估了“有多少问题是卡在智能上的”。他拿电力类比：从发明电到工厂围绕电重新设计，用了 40 年。区别在于“用上 AI”和“围绕 AI 重组整个公司”，最有野心的公司在做后者。他另有一篇文章《人类协作是模型的下一项能力》。"
+    },
+    {
+      "kind": "opinion",
+      "category": "编程",
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2130131316016554356",
+      "posted": "2026-12-08",
+      "metrics": "4 万查看 · 110 喜欢",
+      "textZh": "宝玉评论“在不影响功能的情况下清理一半代码”这类提示词：AI 像老板最喜欢的员工，无条件执行、不质疑，就算要求不合理也照做，出了问题也不用它负责。起因是有人让 Gemini 4 Neon 清理一个几乎全由 GPT 写的项目，结论是能删 40%–48%；但同一个人在另一个百万行项目上用同样提示词，Neon 回答只能优化几千行。宝玉补充：AI 能提出反对意见时才相对靠谱。可以和上面卡兹克那条一起看——“100 倍”提示词好用，但结果必须独立验证。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2130107378624504318",
+      "posted": "2026-12-08",
+      "metrics": "2 万查看 · 142 喜欢",
+      "textZh": "沃顿商学院教授 Ethan Mollick 多年来一直用同一道题测 AI：写一个“被淹没的新哥特城市”着色器（用数学公式实时生成画面的小程序）。他把 86 个模型的结果做成了一个画廊网站（the-drowned-city.netlify.app），可以直观看到各代模型的进步。评论区有人提到 Sonnet 和 Opus 5.5 在这道题上把思考预算用完却没交出代码。"
+    }
+  ]
+}
