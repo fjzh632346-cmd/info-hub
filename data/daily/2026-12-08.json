@@ -1,0 +1,278 @@
+{
+  "type": "daily",
+  "date": "2026-12-08",
+  "headline": "Anthropic 公开企业 Agent 落地的 5 阶段 13 步方法，并发布编码智能体对科研影响的随机对照试验；仓储侧大福谈高密度立体库选型，今天仓储精读偏观点，一手数据较少。",
+  "sections": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "Anthropic 工程师怎么把一个想法做成能上线的企业 Agent：5 阶段 13 步",
+          "source": "Claude 官方博客（Notes from the Field）",
+          "published": "2026-12-07",
+          "readMinutes": 15,
+          "summary": "Anthropic 的前向部署工程师（FDE，驻客户现场做落地的工程师）总结了带客户把单个 Agent 从想法推到生产的方法：5 个阶段、13 个步骤。核心观点是原型几天就能做出来，真正耗时的是 Agent 之外的工作：数据权限、验收标准、安全评审。原文英文。",
+          "takeaways": [
+            "几十到几百个候选用例要先收敛到“价值高且已具备条件”的少数几个，再动手",
+            "验收标准、数据接入、安全评审要前置，不能留到上线前一周",
+            "企业需要自己的技术和业务团队都能跑这套流程，而不是依赖外部"
+          ],
+          "why": "你关注 FDE 和 AI 产品经理，这是一手的岗位工作流程说明，可以直接当作面试和项目复盘的框架。",
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "tags": [
+            "案例",
+            "教程"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "Anthropic 随机对照试验：给社科研究者两个月 Claude Code，六个月后发生了什么",
+          "source": "Anthropic（经 AIHOT 收录）",
+          "published": "2026-12-06",
+          "readMinutes": 15,
+          "summary": "研究从 960 名没用过编码智能体的社科研究者中随机给 400 人两个月免费 Claude Max，随访六个月。处理组使用率两个月内升到 80%，10 月仍有 46% 经常使用（对照组约一半），31% 自掏腰包订阅（对照组 14%）。AIHOT 摘要称它提升了使用率和立项数，但没有提高论文产出和质量。",
+          "takeaways": [
+            "随机对照试验加预注册，证据强度高于常见的自我报告",
+            "早期采用者偏经济学家、名校和男性，差距没有随扩散缩小",
+            "工具提高“做得更多”不等于“成果更好”"
+          ],
+          "why": "你读研会接触数据分析和科研写作，这篇能帮你冷静判断用 AI 编程能加速什么、不能加速什么。注意作者是 Anthropic，且样本为北美学者。",
+          "url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+          "tags": [
+            "报告",
+            "数据"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "GitHub Copilot Fusion：按轮次在多个模型间路由，成本约为 Claude Code 的三分之一",
+          "source": "GitHub Blog（经 AIHOT 收录）",
+          "published": "2026-12-07",
+          "readMinutes": 10,
+          "summary": "Fusion 每一轮决定用哪些模型、怎么协作、思考多深，分 Standard/High/Max 三档。厂商称在 Artificial Analysis 编码智能体指数排第一，Terminal-Bench 4.1 解决率 71.2%，成本比 Opus 5.5 低 57%。文中也讲了提示词缓存会因换模型而失效的成本问题。原文英文，数据主要是厂商自己引用。",
+          "takeaways": [
+            "一小时的编程任务有数百次模型调用，只有少数几次决定成败，所以按轮次选模型",
+            "换模型会让缓存命中率从约九成降到约一成，这是多模型系统的隐性成本",
+            "日常编辑用 Standard，大型重构和难任务用 Max"
+          ],
+          "why": "你平时用 Claude 写代码做 Agent，这篇是“多模型编排与成本控制”的具体工程思路，做项目时可借鉴。",
+          "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "RSI 的人的因素：前沿实验室的组织结构可能比明星研究员更重要",
+          "source": "Interconnects",
+          "published": "2026-12-07",
+          "readMinutes": 10,
+          "summary": "Nathan Lambert 认为行业低估了“把一大群人组织成能造前沿模型的团队”有多难。他举 Meta 重组 Llama 团队、xAI 人员流失、Google 在核心人员离开后仍保持竞争力为例，并推测 AI 自动改进模型（RSI）在规模化时可能出现 token 花费剧增而收益递减。原文英文，属个人观点。",
+          "takeaways": [
+            "组织结构可能比个别明星更能决定实验室成败",
+            "中国实验室资源少仍能跟上，可能与组织效率有关（作者假设）",
+            "RSI 的瓶颈可能是自主 Agent 的规模化整合"
+          ],
+          "why": "想做 AI 产品经理或 FDE，要理解行业格局的驱动因素，这篇是少见的从组织角度看实验室的观点文。",
+          "url": "https://www.interconnects.ai/p/rsis-human-factors",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": false,
+          "title": "Claude Code 推出 advisor：在选方案前、反复报错时、说完成前引入另一个模型提供建议",
+          "source": "AIHOT 整理",
+          "summary": "顾问模型能看到完整对话；会话中途开关不会让主模型提示缓存失效。",
+          "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh"
+        },
+        {
+          "pick": false,
+          "title": "Claude Tag 支持只读 GitHub 权限",
+          "source": "Claude 更新日志",
+          "summary": "Team 和 Enterprise 管理员可让 Slack 成员向 Claude 询问仓库，而 Claude 不能改动代码。",
+          "url": "https://claude.com/changelog/claude-tag-read-only-github-access"
+        },
+        {
+          "pick": false,
+          "title": "蚂蚁开源百灵 Ling-3.2-flash：560B 总参数、激活 25B、100 万上下文",
+          "source": "AIHOT 整理",
+          "summary": "原生多模态 MoE，Artificial Analysis 智能指数 33 分，比上一版高 3 分；暂无独立测评。",
+          "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": false,
+          "title": "Addy Osmani：有无智能体都要写出“属于你自己”的好文章",
+          "source": "AIHOT 整理",
+          "summary": "模型能润色句子，但替代不了个人经历、数字和立场。",
+          "url": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1"
+        },
+        {
+          "pick": false,
+          "title": "Preferred Networks 推出翻译专用 PLaMo 3 Translate 8B API",
+          "source": "AIHOT 整理",
+          "summary": "官方称价格低至海外翻译 API 的 1/30 以下。",
+          "url": "https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
+          "vendorClaim": true
+        },
+        {
+          "pick": false,
+          "title": "MiniMax 开源 MFlashKV：用 SSD 存 KV cache",
+          "source": "AIHOT 整理",
+          "summary": "官方称每 GB 成本比 HBM 降低约 99.4%，KV cache 是模型对话时的显存缓存。",
+          "url": "https://aihot.news/items/mrvwt8ycoc0wxatbxq7uzmq1u",
+          "vendorClaim": true
+        },
+        {
+          "pick": false,
+          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+          "source": "AIHOT 整理",
+          "summary": "报道称该协议有助中国实验室追赶，细节以原报道为准。",
+          "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
+        },
+        {
+          "pick": false,
+          "title": "YouTube 不再为纯 AI 生成曲目支付音乐订阅分成",
+          "source": "AIHOT 整理",
+          "summary": "平台收紧对纯 AI 音乐的分成政策。",
+          "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+        },
+        {
+          "pick": false,
+          "title": "Ai2 开源 Vernier，把 NOAA 天气预报降尺度到 100 米分辨率",
+          "source": "AIHOT 整理",
+          "summary": "开源天气预报降尺度模型。",
+          "url": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me"
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "大福印度负责人谈高密度仓储：用 40 米高 ASRS 在同样土地上多存三倍",
+          "source": "Daifuku",
+          "published": "2026-12-08",
+          "readMinutes": 6,
+          "summary": "大福印度公司负责人 Asim Behera 讲印度企业面临地价和吞吐压力时如何用 ASRS（自动化立体库）向上扩容。他按货物单元大小、SKU 数量和出入库速度区分托盘式与料箱式（Mini Load）系统，并举 Connectwell 案例：2 万多个 SKU、4.2 万个货位压缩在 2400 平方米内。原文英文，属厂商宣传。",
+          "takeaways": [
+            "选型三要素：载荷大小、SKU 种类、所需吞吐",
+            "高架库可在同样占地下提供最多约三倍的存储量（厂商说法）",
+            "大福在海得拉巴有本地化 ASRS 工厂，走“本地制造”路线"
+          ],
+          "why": "大福是你关注的企业，这篇能直接练“按需求选 ASRS 类型”的思路，对物流工程专业课和面试有用。",
+          "url": "https://www.daifuku.com/solution/intralogistics/insights/20261208.html",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "2027 年供应链领导者该把多少决策交给 AI？",
+          "source": "Supply Chain 24/7",
+          "published": "2026-12-07",
+          "readMinutes": 4,
+          "summary": "文章整理 MHI Cast 对话：TGW 的 Dan Garcia 主张让 AI 从分析数据走向自主做部分决策，KPI Solutions 的 Cavanaugh 警告授权过多会让人放弃批判思考。建议从小试点开始，把 AI、自动化和员工培训一起规划。原文英文。",
+          "takeaways": [
+            "先试点再放大，尤其是冷链、食品配送等仍多靠人工的场景",
+            "企业内部要有能质疑 AI 结论的人",
+            "关税和地缘紧张推动供应链更区域化"
+          ],
+          "why": "帮你了解行业管理层如何看 AI 自主决策，对物流工程与管理方向和供应链岗位面试有参考价值。",
+          "url": "https://www.supplychain247.com/article/2027-supply-chain-outlook-ai-automation-tariffs",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "在短缺发生前用 AI Agent 行动：McKinsey“Agent 化供应链”框架",
+          "source": "MH&L",
+          "published": "2026-12-07",
+          "readMinutes": 4,
+          "summary": "MH&L 解读 McKinsey 文章：企业应保持核心运营精简，只在单一供应商、站点、线路或系统风险过大处增加冗余。需要三项能力：结构性措施组合、带预警的 Agent 化 S&OP（销售与运营计划）、Agent 化供应链指挥中心，全部建在统一数据底座上。多数企业数据分散在 ERP、采购、仓储和运输系统，且看不到二级供应商风险。原文英文，是二手转述。",
+          "takeaways": [
+            "数据底座分三层，先整合供应商主数据、BOM、采购订单等",
+            "Agent 擅长处理非结构化数据，如合同和邮件",
+            "瓶颈常在数据而不在算法"
+          ],
+          "why": "想走供应链/FDE 方向，这篇能给你一个“AI 落地供应链”的数据先行思路。",
+          "url": "https://www.mhlnews.com/technology-automation/blog/55422445/using-ai-agents-to-act-before-shortages-hit",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": false,
+          "title": "Spirit AI 开源具身基础模型 Spirit v1.8",
+          "source": "Robotics & Automation News",
+          "summary": "官方称 500 小时预训练数据的误差低于旧版 5000 小时，未见独立测评。",
+          "url": "https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208/",
+          "vendorClaim": true
+        },
+        {
+          "pick": false,
+          "title": "Geodis 曼彻斯特新药品仓：2000 托盘位，空运托盘装卸提速",
+          "source": "Robotics & Automation News",
+          "summary": "Joloda Hydraroll 设备可暂存 22 个空运托盘，减少叉车搬运。",
+          "url": "https://roboticsandautomationnews.com/2026/12/07/geodis-accelerates-pharmaceutical-freight-handling-at-new-manchester-facility/108225/"
+        },
+        {
+          "pick": false,
+          "title": "码垛、拆垛与卸车系统新品汇总",
+          "source": "Automated Warehouse",
+          "summary": "盘点协作机器人、机械臂和移动平台在码垛与卸车中的选择。",
+          "url": "https://www.automatedwarehouseonline.com/new-palletizing-depalletizing-and-truck-unloading-systems/"
+        },
+        {
+          "pick": false,
+          "title": "IDTechEx：自主末端配送设备市场 2046 年将达约 415 亿美元",
+          "source": "DC Velocity",
+          "summary": "覆盖自动配送车、人行道机器人和无人机，与仓内关系较弱。",
+          "url": "https://www.dcvelocity.com/transportation/market-for-autonomous-last-mile-delivery-equipment-to-expand-predicts-market-intelligence-firm"
+        },
+        {
+          "pick": false,
+          "title": "Wing 与 DoorDash 将无人机配送扩至美国 10 城 50 个站点",
+          "source": "Robotics & Automation News",
+          "summary": "末端配送扩张，与仓内自动化关系较弱。",
+          "url": "https://roboticsandautomationnews.com/2026/12/07/wing-and-doordash-to-expand-drone-delivery-to-50-sites-across-10-us-cities/108243/"
+        },
+        {
+          "pick": false,
+          "title": "2026 TMS MarketMap：你的供应商短名单可能是错的",
+          "source": "Logistics Viewpoints",
+          "summary": "运输管理系统选型分析，偏软件与干线。",
+          "url": "https://logisticsviewpoints.com/2026/12/07/2026-tms-marketmap-your-vendor-shortlist-may-be-wrong/"
+        },
+        {
+          "pick": false,
+          "title": "更早的春节可能在一季度挤压供应链",
+          "source": "Supply Chain Dive",
+          "summary": "春节提前会影响一季度供应链节奏。",
+          "url": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "抓取失败的信源：Epoch AI（HTTP 403）、Import AI（HTTP 403）、Symbotic IR（HTTP 403）、Interact Analysis（fetch failed）、Locus Robotics（HTTP 410）、国家统计局（超时）。",
+    "AIHOT 条目（RCT、Copilot Fusion）为 AIHOT 页面带全文摘要，链接指向 AIHOT，未单独打开原站。",
+    "WebSearch 未发现 12 月 8 日有新的重大模型发布；今日仓储一手数据偏少，精读仅选行业观点与厂商访谈，已标注厂商说法。"
+  ]
+}
