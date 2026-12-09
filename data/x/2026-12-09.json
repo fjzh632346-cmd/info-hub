@@ -1,0 +1,133 @@
+{
+  "type": "x",
+  "date": "2026-12-09",
+  "items": [
+    {
+      "kind": "prompt",
+      "category": "图片编辑",
+      "score": 88,
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2130472841195995418",
+      "posted": "2026-12-09",
+      "metrics": "7.8 万查看 · 478 收藏",
+      "textZh": "卡兹克通宵实测 Google 新出的生图模型 Nano Banana 3，结论是“偏科”：画面审美和 GPT Image 2.6 比没进步（他查到底层模型还是老的 Gemini 3.6 Flash），但改图类新功能很强——能把一张图拆成几个独立图层（被挡住的部分会自动补全）、直接出带透明背景的 PNG、多轮修改时画面不再乱抖。文中给了一个他照官方指南总结的“拆图层”通用提示词模板，关键两点：明确要求补全被遮挡的部分、锁定每层在原画布里的位置和大小；思考等级开到高。做海报、PPT 素材时，这能省掉大量抠图功夫。",
+      "prompt": "将这张图片拆解成N个独立图层：\n图层1：完整的背景，移除所有前景元素，并自然补全被遮挡的区域。\n图层2：XXX。\n图层3：XXX。\n图层4：XXX。\n每个前景图层单独输出为带透明通道的PNG图片。完整重建被其他元素遮挡的部分，保留原有的材质、色彩、光影和细节。所有图层保持与原图相同的画布尺寸、元素位置和比例，确保叠加后尽可能还原原始画面。",
+      "promptZh": "（原文即中文）把图片拆成 N 个图层：第 1 层是去掉前景、补全后的完整背景；其余每层各放一个元素，单独输出为透明 PNG；被挡住的部分要补全；所有图层保持原图的画布尺寸、位置和比例，叠回去能还原原图。",
+      "images": [
+        "https://pbs.twimg.com/media/HZD0miIbQAAgTcB?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZD0rxrb0AAq9Pm?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "编程",
+      "score": 80,
+      "author": "fofr",
+      "handle": "@fofrAI",
+      "url": "https://x.com/fofrAI/status/2130387363301879969",
+      "posted": "2026-12-09",
+      "metrics": "35.9 万查看 · 4318 喜欢 · 6016 收藏",
+      "textZh": "Google DeepMind 的 fofr 分享了一段“让 AI 帮你做一个网页小工具”的提示词：上传任意一张照片，选视角（横版、斜 45 度、俯视）和动作（比如“跳”），就能用 Nano Banana 3 生成透明背景的多帧游戏角色动画图（精灵图），在画布上试播，并导出 PNG 和描述每帧位置的 JSON 文件。他用的是 Gemini Neon 写代码，换成 Claude 也能照着用。宝玉转发推荐时也说，值得学的是“怎么用一段提示词描述出一个完整工具”。效果见帖子里的视频。",
+      "prompt": "Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action (\"jump\"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas.",
+      "promptZh": "做一个快速、简洁、精致的网页应用，展示 Nano Banana 3（gemini-nano-banana-3）原生的四通道 RGBA 透明输出（response_format.background: 'transparent'，mime_type: 'image/png'）和多帧角色一致性。让用户上传任意照片作为角色原型。把几个新鲜、不落俗套的示例收进一个“示例”抽屉里，不要放在主导航。允许用户选择视角（横版平台、等距斜视、俯视）和动作（比如“跳”），并行生成清晰的透明多帧精灵图，在一个干净的可交互画布上试播（不要游戏画面或场景），并导出透明 PNG 精灵图和 JSON 图集。",
+      "video": "https://x.com/fofrAI/status/2130387363301879969"
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 70,
+      "author": "fofr",
+      "handle": "@fofrAI",
+      "url": "https://x.com/fofrAI/status/2130455749734363175",
+      "posted": "2026-12-09",
+      "metrics": "1.8 万查看 · 345 喜欢 · 169 收藏",
+      "textZh": "一条展示 Nano Banana 3 “会多步思考”的短提示词：先生成一个漂浮的 3D 涂鸦字，再算出它的深度图（表示远近的黑白图），把深度图反转后，当作一大片风景的地形来画。结果是文字的形状变成了山谷地貌。思路可以借鉴：在一句提示词里串起好几个步骤，让模型自己完成中间过程。把 \"fofr\" 换成你的名字就能试。",
+      "prompt": "make a photo of the 3D floating graffiti \"fofr\", make a depth map of it, invert the depth map then use that as the basis of a vast landscape image",
+      "promptZh": "拍一张漂浮的 3D 涂鸦文字“fofr”的照片，生成它的深度图，把深度图反转，然后以它为基础生成一幅辽阔的风景图。",
+      "images": [
+        "https://pbs.twimg.com/media/HZDmEjBXMAEpuOG?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "图片编辑",
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2130369392919900410",
+      "posted": "2026-12-09",
+      "metrics": "3.8 万查看 · 189 喜欢",
+      "textZh": "宝玉整理的 Nano Banana 3 发布要点：主打“改图”——点一下或用文字描述，就能只改画面里的某一个东西，其余不动；能把图拆成 3–6 个图层；能直接出透明背景和可编辑文字的 SVG；颜色可以直接给色号、字体可以点名。Gemini App 里免费用户也能用（额度少），App 内最高 2K 且只给付费用户。API 不免费，价格和上一代一样：1K 图约 0.034 美元、2K 约 0.05 美元，新增 8K 约 0.34 美元（4K、8K 是放大出来的）。他特别提醒：Google 公布的对比分数是自己测的，而且没拿 OpenAI 最新的 GPT-Image-2.6 来比。"
+    },
+    {
+      "kind": "news",
+      "category": "照片艺术",
+      "author": "Zondark",
+      "handle": "@ZondarkAI",
+      "url": "https://x.com/ZondarkAI/status/2130381504899666001",
+      "posted": "2026-12-09",
+      "metrics": "16.2 万查看 · 666 喜欢",
+      "textZh": "作者用同一批提示词、同样把思考等级开到最高，对比 Nano Banana 3 和 GPT Image 2.6，场景包括大场景奇观、高速运动、逆光水面、多人合影和人像特写。结论：Nano Banana 3 胜在“稳和真”，颜色光线克制，海浪、黑洞像实拍，多人场景的人脸和手更不容易出错；GPT Image 2.6 在审美和镜头感上仍然领先，同样的词会自己找机位、补氛围，第一眼更抓人，只是偶尔调色偏重。和卡兹克的测评结论基本一致，帖子里有逐组对比图。"
+    },
+    {
+      "kind": "news",
+      "category": "网页设计",
+      "author": "Ben Pierron",
+      "handle": "@Ben_escrito",
+      "url": "https://x.com/Ben_escrito/status/2130316246251974672",
+      "posted": "2026-12-08",
+      "metrics": "8.6 万查看 · 827 喜欢 · 1226 收藏",
+      "textZh": "一份“让 AI 做的网页不那么难看”的设计类 Skill 清单（Skill 是装给 Claude Code 等工具的现成工作说明），共 10 个，都在 GitHub 上：Hallmark（去掉 AI 味的重复设计）、UI/UX Pro Max（配色、字体搭配等设计库）、Taste Skill（教 AI 构图和细节）、Scroll World（把落地页做成 3D 滚动效果）、Jakub's Skills（打磨间距、阴影、微交互）、Frontend Slides（让 AI 做 HTML 网页版 PPT）、Diagram Design（54 种图表）、Archify（把业务逻辑画成交互图）、AI Website Cloner（输入网址仿做网站）、Google Stitch Skills（Google 官方设计 Skill）。星数是作者给的，装之前建议自己去仓库看一下。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2130516947401953601",
+      "posted": "2026-12-09",
+      "metrics": "1.7 万查看",
+      "textZh": "Anthropic 从 12 月 8 日起改了使用规则：不许用 Claude 研究“破解现实中广泛使用的密码”的新方法，Opus 5.5、Fable 5.2、Mythos 5.2 已上线拦截，估计受影响的对话不到十万分之六。普通开发者基本不受影响：给 App 加密、修密码相关 bug、换掉老旧加密方式都照常能用。做数论、复杂度理论等数学研究的人可能被误拦，可以在 Claude Code 里用 /feedback 反馈。这是上周 Anthropic 和 OpenAI 联合声明的后续，宝玉在帖子里按日期梳理了前因后果。"
+    },
+    {
+      "kind": "news",
+      "category": "研究",
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2130337565706420430",
+      "posted": "2026-12-09",
+      "metrics": "5.9 万查看 · 662 喜欢",
+      "textZh": "沃顿商学院 Mollick 的实验室发了一份“提前过时报告”：他们花了六个月研究怎么给 AI 搭辅助框架、让它能做游戏，结果还没做完，新模型自己就能做好了，这套框架用不上了。他们把工具和经验公开出来，并称这是第一份“被 AI 进步追上的研究”报告。对想做 Agent 的人是个提醒：花大力气给模型补短板，可能几个月后就白做；论文在 SSRN 上可以看。"
+    },
+    {
+      "kind": "opinion",
+      "category": "视频",
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2130458764897828934",
+      "posted": "2026-12-08",
+      "metrics": "1.6 万查看 · 111 喜欢",
+      "textZh": "宝玉的观点：让 AI Agent 像人一样在剪辑软件的时间轴上拖素材剪视频，是走歪了；正路是让 Agent 直接用代码和命令行剪。人检查结果也不需要时间轴编辑器，一个播放器加打标记的工具就够。他在跟帖里补充了自己做 BaoCut 的经验：先让 AI 写脚本给人确认，再看成片。想用 Claude 做视频的话，这个思路可以直接参考。"
+    },
+    {
+      "kind": "opinion",
+      "category": "视频",
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2130380713090572647",
+      "posted": "2026-12-09",
+      "metrics": "6.4 万查看 · 755 喜欢",
+      "textZh": "梦工厂前 CEO 卡森伯格在 a16z 的访谈里说：现在做一部皮克斯级别的动画电影要 1.5–2.5 亿美元，建一个有竞争力的工作室要 5 亿美元，AI 很快会把门槛打下来；以后每年可能不是 5 部动画电影而是 25 部，动画岗位会多出几倍。他拿 1995 年《玩具总动员》举例：十年后手绘动画几乎没了，但动画从业人数是原来的 10 倍。这是投资方和业内大佬的乐观判断，不是数据预测，听听即可。"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2130539386123026490",
+      "posted": "2026-12-09",
+      "metrics": "2.6 万查看",
+      "textZh": "Bun（一个 JavaScript 运行工具，团队已加入 Anthropic）的作者 Jarred Sumner 说，Claude Code 现在用 Bun 提前编译打包了：内存少用 40%、CPU 少用 40%、启动快 20%、安装包小 22%。宝玉转发后，有网友在回复里纠正：严格说不是编成机器码，而是把代码和运行时打成一个可执行文件、提前转成字节码，所以主要快在启动那几百毫秒。对用户来说就是 Claude Code 更省资源、打开更快。"
+    }
+  ]
+}
