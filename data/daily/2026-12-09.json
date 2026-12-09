@@ -1,0 +1,259 @@
+{
+  "type": "daily",
+  "date": "2026-12-09",
+  "headline": "Google 发布分层编辑的 Nano Banana 3；Anthropic 两篇工程复盘讨论 Agent 框架瘦身与 AI 时代的代码审查；仓储侧 THG 旺季一周发 730 万件。",
+  "sections": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "Anthropic：给新模型“让路”——拖累 Claude 的 agent harness 反模式",
+          "source": "Anthropic 开发者博客（经 AIHOT 收录）",
+          "published": "2026-12-08",
+          "readMinutes": 10,
+          "summary": "Anthropic 梳理了几类会拖累新版 Claude 的 harness（包住模型的提示词、流程和工具框架）反模式：验证仪式、逐步评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工、token 预算过小。在客服台基准上，逐次工具调用评审使单工单成本升约 89%，强制委派专家升约 55%，且准确率没有提升。同时在 claude-api skill 里提供 harness-audit 和 prompt-audit 两个审计命令。",
+          "takeaways": [
+            "模型变强后，“请仔细复查”这类老补丁往往只增加成本（单条验证仪式约 +23%）",
+            "评审放在最终完成检查，比每步评审省得多",
+            "可以直接对自己的 Agent 项目跑 harness-audit / prompt-audit"
+          ],
+          "why": "你常用 Claude 做 Agent，这篇告诉你哪些提示词和流程设计该删；做项目写进简历时也能讲清“为什么这样设计”。原文已由 AIHOT 抓取，基准是玩具级客服台，结论需自行验证。",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "tags": [
+            "教程",
+            "数据"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "Anthropic：PR 每 45 天翻倍，代码审查如何跟上",
+          "source": "Anthropic 开发者博客（经 AIHOT 收录）",
+          "published": "2026-12-08",
+          "readMinutes": 10,
+          "summary": "Anthropic 工程师复盘：合并 PR 数 23 周内增长超 12 倍（周合并量从 3,099 升至 38,876）。只加 AI 评审员不够，人仍是瓶颈（引用哈佛对 655 家企业的研究：PR 变多，从提交到批准反而更慢）。他们做了 Claude Approvals（beta，确定性的检查系统，决定每个改动由谁批准）加 Code Review，把人工审批压到很低。",
+          "takeaways": [
+            "AI 写代码提速后，瓶颈转移到审查和批准",
+            "按改动风险分级决定谁批准，比人人都看更可行",
+            "文中给出回退率和可用性数据，可作为评估依据"
+          ],
+          "why": "做 AI 交付工程师（FDE）或 AI 产品经理，理解“AI 提效后流程瓶颈在哪”是常见面试话题。原文英文，经 AIHOT 抓取为中文；主要是 Anthropic 自述。",
+          "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+          "tags": [
+            "案例",
+            "数据"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "Google DeepMind 发布 Nano Banana 3：分层编辑的图像模型",
+          "source": "Google DeepMind",
+          "published": "2026-12-08",
+          "readMinutes": 6,
+          "summary": "Nano Banana 3 号称是 Google 目前最精确的图像模型：可点选单个物体编辑而不动其余画面，把图拆成背景、物体、文字等图层，支持透明背景、多轮编辑保持角色一致，已进入 Gemini 应用、AI Studio、Adobe 和 Figma。Gemini API 更新日志显示付费档已正式可用，支持最高 8K 输出和分层 SVG。原文英文。",
+          "takeaways": [
+            "图层式编辑和透明背景，让生图结果能直接进设计流程",
+            "接入 Gemini、Search、Flow、Adobe、Figma，入口很多",
+            "第三方榜单：在 Higgsfield Arena 与 Seedream 5.5 并列第一（AIHOT 报道）；暂无独立测评"
+          ],
+          "why": "你喜欢照片艺术和图片编辑类提示词，分层和精确编辑正好适合做海报、PPT 素材；国内访问需自行确认，价格见 API 文档。",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "title": "Meta 发布 Muse Ember 1.1，每任务成本约降一半",
+          "source": "Meta（经 AIHOT）",
+          "summary": "Artificial Analysis 指数 40.8、每任务成本 $0.077，适合当子智能体；厂商自述。",
+          "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "title": "MiniMax Code 开源：同质量下 Token 减少 57.1%",
+          "source": "AIHOT 整理",
+          "summary": "230 任务盲测得分 57.59%，与 Claude Code（58.18%）无显著差异；厂商说法。",
+          "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "title": "生数科技开源实时视频模型 Vidu S3",
+          "source": "AIHOT 整理",
+          "summary": "开源权重，消费级 GPU 实时输出 1080p，支持实时编辑换装换景。",
+          "url": "https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "title": "英国 AISI：Kimi K3.1 Pro 网络攻防能力接近 Claude Mythos 5",
+          "source": "AIHOT 整理",
+          "summary": "三个新网络靶场评测，开源权重模型与 6 月发布的闭源模型相当。",
+          "url": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+          "tags": [
+            "报告"
+          ]
+        },
+        {
+          "title": "OpenAI 用 Codex 协调关键漏洞响应",
+          "source": "OpenAI",
+          "summary": "用 Codex 和前沿模型追踪漏洞影响哪些产品、测试防护方案，再协调披露。",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        },
+        {
+          "title": "Claude Tag in Slack 正式可用",
+          "source": "Claude 更新日志",
+          "summary": "12 月 8 日起 Claude Tag 在 Slack 正式发布；7 日另支持只读 GitHub 访问。",
+          "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+        },
+        {
+          "title": "Claude 更新使用政策，加强密码分析的网络安全防护",
+          "source": "Claude 更新日志",
+          "summary": "12 月 8 日更新 Usage Policy 与针对密码分析的网络安全措施。",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "title": "Claude Code 技巧：用 worktree 隔离会话和 subagent",
+          "source": "AIHOT 整理",
+          "summary": "让每个会话、子智能体各用独立文件夹和分支，避免互相覆盖。",
+          "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+          "tags": [
+            "教程"
+          ]
+        },
+        {
+          "title": "微软总裁 Brad Smith 提五步 AI 监管方案",
+          "source": "AIHOT 整理",
+          "summary": "含对最危险能力设法律限制、前沿模型政府评估、云厂商 KYC 等。",
+          "url": "https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf",
+          "tags": [
+            "观点"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "OLO Robotics COO：现在“演示远多于落地”",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-09",
+          "readMinutes": 6,
+          "summary": "OLO Robotics 联合创始人兼 COO 谈物理 AI 从仿真走向真实运营的难点。例子：包裹分拣项目用 Nvidia Isaac Sim 生成虚拟包裹测试真空吸盘，仿真里全吸得起来，产线上有些塑料袋的形变仿真没建模。结论是仿真要配合真实数据采集，组织层面的改变同样关键。原文英文。",
+          "takeaways": [
+            "仿真成功不等于现场可用，真实数据采集不可省",
+            "包裹形态多变是抓取类项目的典型坑",
+            "客户缺机器人工程能力，浏览器式一体化工具是切入点"
+          ],
+          "why": "物流工程毕业想进自动化集成商，面试常被问“方案落地的难点”，这篇给出具体案例，读起来短。",
+          "url": "https://roboticsandautomationnews.com/2026/12/09/interview-with-olo-robotics-coo-were-still-seeing-far-more-demos-than-deployments/108336/",
+          "tags": [
+            "访谈",
+            "案例"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "THG Fulfil 旺季一周发出 730 万件，738 台 AutoStore 机器人",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-08",
+          "readMinutes": 4,
+          "summary": "THG Fulfil 在 11 月 25 日至 12 月 2 日经英美仓网发出超 730 万件，连续五天日均超 100 万件；最忙一小时（周六晚 9 点）发出超 14.2 万件，同比 +7%；最快订单从下单到发出 11 分钟，比去年快 27%。Warrington 的 Omega 仓发货量同比增 34.3%。数据由公司自己发布，原文英文。",
+          "takeaways": [
+            "AutoStore（立体存储格栅，机器人在料箱上方运行取箱）在旺季的吞吐量真实数据",
+            "峰值小时与峰值日同比增幅，可用来估算系统冗余",
+            "订单履行时效 11 分钟的量级"
+          ],
+          "why": "北自、今天国际等做的就是此类系统，拿真实旺季数据做课程设计或面试谈资，比泛泛的概念强。",
+          "url": "https://roboticsandautomationnews.com/2026/12/08/thg-fulfil-ships-7-3-million-units-during-peak-week-with-fleet-of-738-warehouse-robots/108308/",
+          "tags": [
+            "案例",
+            "数据"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "马士基预测 2027 年仓储四大趋势",
+          "source": "Supply Chain 24/7",
+          "published": "2026-12-08",
+          "readMinutes": 5,
+          "summary": "马士基 12 月 7 日展望：仓库将用 AI 决定畅销品存放位置和订单合并下发，管理者仍处理异常；机器人分阶段增加；用数字孪生（模拟仓库运作的计算机模型）测试布局和人手；盘点更频繁，并预留应对到货延迟的缓冲空间。基于对其合同物流副总裁的访谈，原文英文。",
+          "takeaways": [
+            "2027 重点是把已验证的工具并入日常流程，而不是新试点",
+            "数字孪生用来算拣货员步行距离、班次人手",
+            "端口拥堵和关税不确定使库存更靠近工厂和客户"
+          ],
+          "why": "可作为物流工程与管理方向备考时理解行业走向的素材，也适合面试聊“仓储趋势”。属于行业预测，非数据报告。",
+          "url": "https://www.supplychain247.com/article/maersk-2027-warehouse-trends",
+          "tags": [
+            "观点"
+          ]
+        },
+        {
+          "title": "海柔创新 HaiClimber 合同量翻倍，超 2 万台",
+          "source": "Robotics & Automation News",
+          "summary": "截至 11 月底超 2 万台，较 8 月翻倍；6 个项目各超 1000 台；公司自述。",
+          "url": "https://roboticsandautomationnews.com/2026/12/08/hai-robotics-doubles-contracted-haiclimber-robots-to-more-than-20000/108290/",
+          "vendorClaim": true
+        },
+        {
+          "title": "COSYS：人形机器人做内部包裹配送，先要数字化流程",
+          "source": "Robotics & Automation News",
+          "summary": "先扫码登记、分配收件人并全程追踪，才能接入人形机器人。",
+          "url": "https://roboticsandautomationnews.com/2026/12/08/cosys-explores-humanoid-robots-for-internal-parcel-distribution/108325/"
+        },
+        {
+          "title": "Fortna 任命新 CEO",
+          "source": "DC Velocity",
+          "summary": "仓储自动化集成商 Fortna 宣布新任首席执行官。",
+          "url": "https://www.dcvelocity.com/material-handling/fortna-announces-new-ceo"
+        },
+        {
+          "title": "Burro 完成 3000 万美元 C 轮，2027 年进欧洲",
+          "source": "The Robot Report 物流",
+          "summary": "搬运机器人累计超 800 台，自称转向“物理 AI 层”。",
+          "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/"
+        },
+        {
+          "title": "普渡在 GITEX 发布升级版 D9 人形机器人",
+          "source": "Robotics & Automation News",
+          "summary": "展示 D9 与多机器人智慧商场方案，与仓储关系较弱。",
+          "url": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/"
+        },
+        {
+          "title": "英国人形机器人价格比美国高最多 78%",
+          "source": "Robotics & Automation News",
+          "summary": "一项调查显示英国人形机器人定价明显更高。",
+          "url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/"
+        },
+        {
+          "title": "亚马逊物流 2027 年将上调运费和附加费",
+          "source": "Supply Chain Dive",
+          "summary": "Amazon Shipping 宣布 2027 年涨价（仅标题，未读到正文）。",
+          "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "信源抓取状态均无失败记录（latest.json 的 status 无异常字段）；aihot.json 的顶层 ok 字段为空，但 latest24h 接口 ok。",
+    "Anthropic 两篇精读原文 claude.dev 未直接打开，依据 AIHOT 抓取的正文；仓储精读不足以覆盖 Hai Robotics 等，仅放速览。",
+    "Supply Chain Dive 条目 excerpt 为空，仅作速览。",
+    "WebSearch 未发现 12 月 9 日新的重大模型发布。"
+  ]
+}
