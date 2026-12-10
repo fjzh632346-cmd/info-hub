@@ -1,0 +1,223 @@
+{
+  "type": "daily",
+  "date": "2026-12-10",
+  "headline": "OpenAI 公布单次查询水电账；Midjourney V9 发布；仓储侧强调“只自动化瓶颈”和人机协作。",
+  "sections": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "OpenAI 公布：一次 ChatGPT/Codex 查询到底耗多少水电",
+          "source": "OpenAI",
+          "published": "2026-12-09",
+          "readMinutes": 10,
+          "summary": "OpenAI 基于 2026 年 7 月真实请求和数据中心记录，给出单次查询的水、电消耗，并分别报告中位数、平均值和第 90 百分位（最大的那 10% 查询的下限）。中位查询耗电 0.33 瓦时（约电视机开 15 秒），平均 2.9 瓦时；中位耗水约 0.002 毫升，平均约 0.97 毫升。称这是首个同时统计数据中心用水和发电用水的行业研究。原文英文，另附技术报告。",
+          "takeaways": [
+            "此前“一瓶水/微波炉一小时”和“五滴水”两类说法差距巨大，原因是统计口径不同（是否含发电间接耗水、地点、能源结构）",
+            "查询之间差异极大：改代码比问菜谱耗资源多得多，所以要看分位数而不是只看平均",
+            "各项中位数相互独立，不能加总"
+          ],
+          "why": "你常用 Claude/Codex 写代码做 Agent，这篇帮你分清“AI 耗水耗电”争论里各种数字的口径，以后看到类似数据能判断可信度；数据由 OpenAI 自己披露，需留意。",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "tags": [
+            "报告",
+            "数据"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "Mazda 与 OpenAI：用 Astra 做碰撞罐和风阻的自动设计迭代",
+          "source": "OpenAI",
+          "published": "2026-12-09",
+          "readMinutes": 8,
+          "summary": "OpenAI 的前线部署工程师（FDE，驻客户现场把 AI 落进业务的工程师）与 Mazda 空气动力学和碰撞安全团队合作。他们把 Mazda 的设计和仿真规范写成 Codex skills，让 Astra 在 Siemens NX、HyperMesh 和 OpenFOAM 里自动改形状、划网格、跑仿真并迭代。碰撞罐经数十轮迭代，仿真中吸能接近矩形初始件的两倍；风阻面板约 24 小时测试数十种设计。原文英文，厂商案例。",
+          "takeaways": [
+            "FDE 的典型做法：先理解客户现有工具和约束，再把领域规范封装成 skill",
+            "Agent 能闭环操作 CAD、网格、仿真软件，用仿真结果指导下一轮修改",
+            "结果都是仿真数据，实车验证未在文中体现"
+          ],
+          "why": "你关注 AI 交付工程师（FDE）方向，这是一篇少见的把 FDE 工作方式讲清楚的真实案例；工业仿真迭代的思路也可迁移到仓储布局优化。",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "a16z：AI 公司的收入是总额还是净额？token 与 credits 的确认规则",
+          "source": "a16z",
+          "published": "2026-12-09",
+          "readMinutes": 12,
+          "summary": "a16z 指出同样客户、同样现金流的两家 AI 公司，报出的收入可能相差 2–10 倍，关键在卖模型调用、token、credits 时按总额还是净额确认。文章认为这在 AI 原生时代是关乎融资的核心问题，并主张 ARR 应与 GAAP 收入采用同一口径。原文英文。",
+          "takeaways": [
+            "收入确认不只是财务问题，会决定 1000 万还是 1 亿美元的年收入",
+            "ARR/CARR 应和 GAAP 口径一致：净额确认则 ARR 也按净额",
+            "看 AI 公司的收入数字时，先问是总额还是净额"
+          ],
+          "why": "你关注 AI 产品经理方向，读懂 AI 公司的商业模式和收入口径，是判断公司和做产品定价的基本功。",
+          "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": false,
+          "title": "Midjourney 发布 V9：实时预览、4K 放大、编辑模型和思考模式",
+          "source": "AIHOT 整理",
+          "summary": "新增边输入边生成预览、4K 放大、新编辑模型、更好的文字排版，thinking mode 可处理更长提示词。",
+          "url": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"
+        },
+        {
+          "pick": false,
+          "title": "Midjourney 给往期订阅用户 25 张免费图额度体验 V9",
+          "source": "AIHOT 整理",
+          "summary": "往期订阅用户可领 25 张免费图片额度试用 V9 模型。",
+          "url": "https://aihot.news/items/zhuc4lw7kbf9o3ee1zfic1c9b"
+        },
+        {
+          "pick": false,
+          "title": "Claude 推出电子表格编辑 Beta：公式保留、改动可单独撤销",
+          "source": "AIHOT 整理",
+          "summary": "支持 250+ 函数和 Excel/CSV/Google Sheets 导入，不含宏和 VBA，付费档位可用。",
+          "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6"
+        },
+        {
+          "pick": false,
+          "title": "Claude Code 云端定时任务：可按计划、GitHub 事件或 /fire API 触发",
+          "source": "AIHOT 整理",
+          "summary": "保存提示词、仓库和连接器，传入的 text 作为不可信数据处理以防注入；研究预览。",
+          "url": "https://aihot.news/items/rmhex6paz84r343ev166qjuj8"
+        },
+        {
+          "pick": false,
+          "title": "Google AI Ultra 订阅可在第三方编码 Agent 中使用 Gemini 4",
+          "source": "Google AI",
+          "summary": "Ultra 订阅者可在 Amp、OpenCode 等合规编码 Agent 里用自己的额度。",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        },
+        {
+          "pick": false,
+          "title": "Claude 更新日志：Microsoft 365 写入工具默认开启、异步工具",
+          "source": "Claude 更新日志",
+          "summary": "M365 连接器写入工具将默认开启；异步工具让 Claude 在等待时继续工作。",
+          "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+        },
+        {
+          "pick": false,
+          "title": "Latent Space：Meta Muse 月活约 2600 万，D14 留存升至 32%",
+          "source": "Latent Space",
+          "summary": "引 Sensor Tower 数据，Muse 两个月内 D14 留存从 22.5% 升到 32%，高于 ChatGPT 的 26.9%（数据为移动端代理指标）。",
+          "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/"
+        },
+        {
+          "pick": false,
+          "title": "Cloudflare 开源 security-audit-skill：10 个已知漏洞盲测找出 7 个",
+          "source": "AIHOT 整理",
+          "summary": "面向安全审计的 Skill，盲测命中 7/10，可作为 Agent 做代码审计的参考。",
+          "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
+        },
+        {
+          "pick": false,
+          "title": "英伟达补交 10-Q，风险因素从 3 项增至 11 项",
+          "source": "AIHOT 整理",
+          "summary": "披露 SEC、DOJ 等多方调查，承认出口违规存在合理可能。",
+          "url": "https://aihot.news/items/x9hp09nc4byxuytjglttq6in8"
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "PUMA、Maersk 与 Dematic：少自动化一点，仓库效率反而高三倍",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-09",
+          "readMinutes": 7,
+          "summary": "Dematic 12 月 8 日宣布为 Maersk 运营的 PUMA 澳洲墨尔本 Ravenhall 配送中心交付 AutoStore 加 ColbyRACK 方案，称效率约为原手工流程的 3 倍并支持当日达。文章重点是设计取舍：原来两个手工仓库库存分散、重复管理，预测显示存储、入库、出库都将超容量，于是只自动化瓶颈环节而非全部。原文英文，效率数字来自 Dematic。",
+          "takeaways": [
+            "电商一两件的小订单会压垮为箱和托盘设计的网络",
+            "“自动化瓶颈而非全部”是方案设计的核心思路",
+            "合并两个仓库本身也是效率来源，不全是设备功劳"
+          ],
+          "why": "你学物流工程，关注大福、今天国际这类集成商，这篇展示了集成商如何从业务约束出发选 AS/RS（自动存取系统）与货架组合，可做课程设计与面试素材。",
+          "url": "https://logisticsviewpoints.com/2026/12/09/puma-maersk-and-dematic-why-automating-less-made-one-warehouse-three-times-more-productive/",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "机器人来了，仓库照样靠人运转",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-09",
+          "readMinutes": 6,
+          "summary": "文章指出旺季的自动化配送中心里，每台机器人旁边都有人在处理卡堵、异常、上货和决策。自动化减少每单人力，但更依赖少量更难招的技能岗：设备技师、能读系统看板的主管、能与机器协作的操作员。目前最常见的是人机协作而非无人仓。原文英文。",
+          "takeaways": [
+            "自动化改变的是劳动力结构，而不是消灭劳动力",
+            "技师、看板主管等岗位是稀缺技能",
+            "AMR 搬运、货到人等主流模式都是人机协作"
+          ],
+          "why": "帮你判断仓储自动化行业真正缺什么岗位，对规划实习和就业方向（运维、实施、系统）有参考价值。",
+          "url": "https://logisticsviewpoints.com/2026/12/09/the-robots-arrived-the-people-still-run-the-warehouse/",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "供应链计划的隐藏成本：改计划本身",
+          "source": "Logistics Viewpoints（ARC Advisory）",
+          "published": "2026-12-09",
+          "readMinutes": 6,
+          "summary": "ARC 的 Jim Frazer 举例：计划系统建议把订单换到另一家代工厂可省 4 万美元，但物料已分配、运输订舱要取消、新工厂需重新资质认证，最优计划的切换成本反而更高。他认为优化模型多只算目标配置的成本，应把从现状转到新方案的承诺、扰动和组织成本纳入。原文英文。",
+          "takeaways": [
+            "供应链每个计划周期都从既有承诺出发，并非白纸",
+            "采购订单、排产、物料暂存都在计划执行前就产生后果",
+            "评估计划应包含切换成本"
+          ],
+          "why": "物流工程与管理方向常考优化模型，这篇提醒模型之外的落地约束，适合做研究生面试时的“工程视角”谈资。",
+          "url": "https://logisticsviewpoints.com/2026/12/09/supply-chain-planning-has-a-hidden-cost-changing-the-plan/",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": false,
+          "title": "Interact Analysis 上调叉车预测：2026 年 250 万台，同比增 7%",
+          "source": "MH&L",
+          "summary": "较此前预测多近 5 万台，长期轨迹基本不变，2029 年规模约 300 万台。",
+          "url": "https://www.mhlnews.com/warehousing/news/55424076/forklift-market-growth-prediction-increases"
+        },
+        {
+          "pick": false,
+          "title": "ARLOG 把 AutoStore 端口变成 24 小时机器人拣选站",
+          "source": "The Robot Report",
+          "summary": "协作臂加 AI 视觉和自动换工具，远程支持中心可由一名操作员协助多台机器人。",
+          "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/"
+        },
+        {
+          "pick": false,
+          "title": "Logic 获美国国防后勤局约 100 万美元仓储机器人合同",
+          "source": "Robotics & Automation News",
+          "summary": "12 个月 SBIR 二期，涵盖 AMR 托盘机器人、LINK 软件和数字孪生。",
+          "url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353/"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "信源抓取失败：Epoch AI、Import AI（HTTP 403）、Symbotic IR（403）、Interact Analysis、Locus Robotics（410）、国家统计局（超时）；AIHOT 接口均正常。",
+    "今日无明确新模型发布（Midjourney V9 为图像模型，仅有 AIHOT 摘要，暂无独立测评，放入速览）；仓储精读素材偏少，未凑数。",
+    "Nano Banana 3 等昨日已收录内容未重复。"
+  ]
+}
