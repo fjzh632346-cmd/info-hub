@@ -1,0 +1,166 @@
+{
+  "type": "x",
+  "date": "2026-12-10",
+  "items": [
+    {
+      "kind": "prompt",
+      "category": "图片编辑",
+      "score": 78,
+      "author": "fofr",
+      "handle": "@fofrAI",
+      "url": "https://x.com/fofrAI/status/2130742061485711704",
+      "posted": "2026-12-10",
+      "metrics": "33.9 万查看 · 3892 喜欢 · 3693 收藏",
+      "textZh": "fofr 发现：只用一条长提示词，Nano Banana 3（谷歌的生图模型）能一次性画出一张图——上面是 9 帧像素风小鸟唱歌的动画序列帧（精灵图，游戏里做角色动画用的那种拼图），下面是和每一帧时间对齐的鸟叫声“声谱图”（把声音按时间和音高画成热力图）。他把声谱图再转回声音，配上动画，居然能对上口型。提示词本身是让 Gemini 4 Neon 写的，写法很值得学：把画面分区、逐帧写动作和时间百分比、把禁止出现的东西一条条列清楚。",
+      "prompt": "Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:\n\nTOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND):\nA vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves.\nArrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.\n\nFrame-by-frame motion:\n- Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth.\n- Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed.\n- Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly.\n- Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly.\n- Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly.\n- Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling.\n- Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter.\n- Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body.\n- Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.\n\nBOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM):\nThe bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.\n\nExact time-frequency acoustic content aligned to Frames 1 through 9:\n- Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence.\n- Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:\n  1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.\n  2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.\n  3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz.\n- Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.\n\nSTRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:\nNO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.",
+      "promptZh": "（要点翻译）透明背景，做一张 3:4 竖图，分上下两区。上面 75%：一只红色北美红雀站在长苔藓的小树枝上，按 3×3 九宫格排 9 帧动画，16 位像素风、深色描边、镜头和落脚点固定，每格四周留至少 15% 空白，不要网格线、编号、文字和音符。逐帧动作：1 安静站着→2 挺胸抬头准备唱→3 张嘴唱第一个音→4 换气→5 抬头唱更高的音、翅膀抖动→6 停顿收翅→7 唱第三段颤音→8 闭嘴收翅→9 回到静止。下面 25%：一整条纯黑底的声谱图，横轴是时间、与上面 9 帧严格对齐，纵轴是 250Hz–9600Hz 的对数频率，用“地狱火”配色（黑=无声，紫→品红→橙→黄白=越来越响）；开头两帧和结尾两帧是静音，中间第 3、5、7 帧各对应一段口哨般的拱形音调（分别在 1.5–2.8kHz、1.8–3.8kHz、1.2–3.2kHz），上方再画两条更淡的谐波。声谱图里禁止出现坐标轴、刻度、网格、分隔线、文字、色条、波形线和音符。",
+      "images": [
+        "https://pbs.twimg.com/media/HZHpKjdWgAAqHrK?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZHpThjXAAAjwHi?format=jpg&name=large"
+      ],
+      "video": "https://x.com/fofrAI/status/2130742061485711704"
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 72,
+      "author": "Sairah",
+      "handle": "@Sairah_0",
+      "url": "https://x.com/Sairah_0/status/2130904585200103524",
+      "posted": "2026-12-10",
+      "metrics": "1.2 万查看 · 108 喜欢",
+      "textZh": "一条用 Nano Banana 3 生成“小红书/Pinterest 风穿搭拼贴板”的提示词：中间是一张真人全身街拍，周围是上衣、裤子、鞋、包、首饰的白边贴纸式抠图，配手写标签、胶带、箭头和细节特写，底部一行大标题。结构清楚（主体→布局→美学细节→整体风格），换成别的主题（比如旅行装备、桌面好物）也能套用。",
+      "prompt": "Create a stylish, Pinterest-inspired fashion outfit mood board in a vertical 9:16 layout.\n\nMAIN SUBJECT:\nPlace a photorealistic, full-body photograph of a stylish young woman/man wearing a coordinated, fashionable outfit. The person should look natural, confident, and candid, with realistic facial features, natural poses, and professional lifestyle photography.\n\nLAYOUT & DESIGN:\nSurround the main photograph with separate cutout images of individual outfit pieces and accessories, including:\n- Topwear\n- Bottomwear\n- Shoes or sneakers\n- Handbag or accessories\n- Jewelry, watches, or other styling details\n\nArrange each item around the main photograph like a fashion magazine collage. Give every cutout a clean white sticker-style border with subtle shadows.\n\nAESTHETIC DETAILS:\n- Soft pastel background using complementary colors.\n- Mix of mint green, cream, beige, and off-white.\n- Scrapbook-inspired design with grid patterns.\n- Decorative washi tape, hand-drawn arrows, stars, and small doodles.\n- Handwritten-style labels identifying each clothing item.\n- Small close-up photographs highlighting fabric, jewelry, or outfit details.\n- A large elegant title at the bottom describing the outfit aesthetic.\n\nVISUAL STYLE:\nMinimalist Pinterest fashion editorial, aesthetic scrapbook composition, clean typography, premium fashion mood board, soft natural lighting, realistic clothing textures, balanced spacing, and sophisticated color coordination.\n\nMake the composition visually rich but organized. Ensure all outfit elements are clearly visible, properly separated, and aesthetically arranged. Use accurate spelling for all labels and maintain a polished, professional fashion-magazine appearance.",
+      "promptZh": "做一张 Pinterest 风格的穿搭拼贴板，竖版 9:16。主体：一张写实的年轻男/女全身照，穿着搭配好的时髦衣服，姿态自然、自信，像专业生活方式摄影。布局：主图四周放单独抠出来的上衣、下装、鞋、包/配饰、首饰手表等，像时尚杂志拼贴，每个抠图加白色贴纸边和轻微阴影。细节：柔和的马卡龙色背景（薄荷绿、奶油、米色、米白），手帐风格的网格底纹，装饰胶带、手绘箭头、星星和小涂鸦，手写体标签标出每件单品，几张面料或首饰的细节小特写，底部一行优雅的大标题写出这套穿搭的风格。整体：极简杂志风、柔和自然光、衣料质感真实、留白均衡、配色讲究。画面丰富但有条理，每件单品清楚分开，标签拼写准确。",
+      "images": [
+        "https://pbs.twimg.com/media/HZJ-af3boAAWDAp?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZJ-af2aUAMamJ_?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZJ-af3aMAABK9K?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "研究",
+      "score": 70,
+      "author": "Deedy",
+      "handle": "@deedydas",
+      "url": "https://x.com/deedydas/status/2130667648249696572",
+      "posted": "2026-12-09",
+      "metrics": "25.4 万查看 · 4051 喜欢 · 3119 收藏",
+      "textZh": "Deedy 转发了一条据称让 AI 找到一颗新矮行星候选的研究提示词，并总结了它好在哪：写清算力和存储的限制、给出可参考的资料链接、给点“你能做到”的鼓励、点明具体研究方法（用公开档案数据做“叠加”分析）。对写论文、做课题时给 AI 布置长任务有参考价值：目标可以很大，但要同时给出“保底产出”和边界条件。",
+      "prompt": "Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag: absolute magnitude of brighter than 4.5 in the Johnson V band that can be entered into the table in https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates\n\nThis may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops (https://anthropic.com/research/yes-claude-can-do-nine-loops) so take a serious crack at this.\n\nI'm inspired by stacking techniques using archival public data, e.g. see https://arxiv.org/abs/2610.40106",
+      "promptZh": "请去找第九行星。只在你自己的目录里工作，同时占用的存储不要超过 100GB；可以用服务器算力，但要知道还有别人在用。试着在公开数据集里找第九行星。退一步说，至少可以在过程中找到一颗新的矮行星候选体：约翰逊 V 波段绝对星等亮于 4.5（H_V < 4.5），能填进维基百科“可能的矮行星列表”里“最亮的未测量候选体”那张表。这听起来很难，因为确实难。但你能解决非常难的问题（比如“九圈”问题），所以认真试一试。我受到了用公开档案数据做叠加分析的方法启发，比如这篇 arXiv 论文。（注：帖子里原链接被 X 截断显示，以原帖为准。）",
+      "images": [
+        "https://pbs.twimg.com/media/HZGm7JYW8AAAgV6?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "网页设计",
+      "score": 80,
+      "author": "Viktor Oddy",
+      "handle": "@viktoroddy",
+      "url": "https://x.com/viktoroddy/status/2130833720492052824",
+      "posted": "2026-12-10",
+      "metrics": "2.5 万查看 · 470 喜欢 · 601 收藏",
+      "textZh": "作者展示了一批带电影感动效的真实上线网站，说没用 Figma、没用 AE、也没手写动画，全靠给 AI 装了一个讲“审美”的 Skill（技能包，装进 Claude Code 这类编程工具后自动生效的一套说明）。他把这个 Skill 开源在 GitHub 的 Motionsites-AI 组织下（帖子里的链接被截断，名字以 claude-skill 开头），另附一个案例库 motionsites.ai。适合想让自己做的网页摆脱“AI 味”的人参考。",
+      "prompt": "AI builds cinematic websites once you give it taste\n\nthese are live sites. 0 figma, 0 after effects, 0 hand-written animation\n\nim open sourcing the skill behind it\n\nskill - github.com/Motionsites-AI/claude-skill…\nlibrary - https://motionsites.ai",
+      "promptZh": "给 AI 一点审美，它就能做出电影感网站。这些都是真实上线的网站，没用 Figma、没用 After Effects、没手写动画。我把背后用的 Skill 开源了：Skill 在 GitHub 的 Motionsites-AI/claude-skill…（原帖链接被截断）；案例库在 motionsites.ai。",
+      "images": [],
+      "video": "https://x.com/viktoroddy/status/2130833720492052824"
+    },
+    {
+      "kind": "prompt",
+      "category": "视频",
+      "score": 76,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2130896544782061884",
+      "posted": "2026-12-10",
+      "metrics": "1.5 万查看 · 142 喜欢 · 228 收藏",
+      "textZh": "宝玉介绍了 fal.ai 工程师 Shikhar 开源的 papercraft 技能包：装进 Claude Code、Cursor 或 Codex 后，一句话就能做出“儿童立体书”纸雕风格的互动网页、小游戏和 60 帧短视频。特别之处是基本不靠生图/视频模型，纸纹、折痕回弹、翻书音效都用代码实时算出来，所以既能点着玩、画风也稳定；同一份“剧本”在浏览器里是游戏，后台还能逐帧导出视频。验收时先用脚本检查过曝、留白、颗粒度这些可量化指标，过关才让 AI 微调——这个“生成 + 量化验收”的写法值得自己写 Skill 时借鉴。安装命令：npx skills add xikhar/papercraft。",
+      "prompt": "npx skills add xikhar/papercraft\n（装好后直接告诉编程 Agent 你想要的场景、交互方式或横竖屏尺寸即可）\n项目地址：github.com/xikhar/papercraft",
+      "promptZh": "（原文即中文）在命令行运行上面的安装命令，然后用一句话描述想要的立体纸雕场景、交互方式和画面尺寸。",
+      "images": [],
+      "video": "https://x.com/dotey/status/2130896544782061884"
+    },
+    {
+      "kind": "prompt",
+      "category": "编程",
+      "score": 78,
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2130869392066126206",
+      "posted": "2026-12-10",
+      "metrics": "7 万查看 · 499 喜欢",
+      "textZh": "卡兹克开源了一个叫 Agent Cast 的 Skill：不用学 Orca、T3 Code 这类专门的多 Agent 编排软件，就在你平时用的官方客户端（Claude、Codex、Antigravity，也支持 WorkBuddy、MiniMax Code 等国产工具）里，让一个 AI 去调用另一个 AI 干活。思路是“通信交给脚本、何时派活交给 Skill 里写好的经验”，比如 Gemini 适合探索、Claude 适合统筹、GPT 适合执行。MIT 协议，地址 github.com/KKKKhazix/khazix-skills/tree/main/agent-cast。适合同时用几家模型、又嫌来回复制粘贴麻烦的人。",
+      "prompt": "开源地址：https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast\n（把这个 Skill 装进 Claude / Codex / Antigravity 等官方客户端后，在对话里让当前 Agent 按需调用另一个 Agent 协同完成任务）",
+      "promptZh": "（原文即中文）安装 agent-cast 这个 Skill，然后在常用的 AI 客户端里直接让它给别的 AI 派活。",
+      "images": [
+        "https://pbs.twimg.com/media/HZJdrI9aMAAiJvk?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "照片艺术",
+      "author": "歸藏(guizang.ai)",
+      "handle": "@op7418",
+      "url": "https://x.com/op7418/status/2130863372761764304",
+      "posted": "2026-12-10",
+      "metrics": "3.9 万查看 · 262 喜欢",
+      "textZh": "Midjourney 发布 V9 图像模型。官方说新版本带来：边打字边出预览图、4K 放大、新的改图模型、更好的文字排版，以及能处理超长复杂提示词的“思考模式”。歸藏实测后认为细节更丰富、审美更好；他还评论说 Nano Banana 3 功能虽多但审美退步，Midjourney 在“好看”这件事上越来越难被替代。喜欢照片艺术类生图的话值得试。",
+      "images": [
+        "https://pbs.twimg.com/media/HZJYv3Za8AA5QRx?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZJYw5ObEAAHdz-?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZJYxj0agAAXhvf?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZJYyqYbYAAHzFI?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "图片编辑",
+      "author": "Google AI Studio",
+      "handle": "@GoogleAIStudio",
+      "url": "https://x.com/GoogleAIStudio/status/2130704471000834083",
+      "posted": "2026-12-10",
+      "metrics": "11.5 万查看 · 2079 喜欢 · 1325 收藏",
+      "textZh": "谷歌发布 Nano Banana 3 的“视觉感知”使用指南：同一个模型就能做图像分割（把物体抠出来）、深度图（判断远近）和法线图（判断表面朝向），而且用大白话下指令就行，可用于给照片重新打光、做 3D 素材、给 Agent 看图。官方称它在 6 个分割评测上都超过了此前最好的“零样本”（不经专门训练直接用）成绩。这也解释了为什么最近很多人用它做 Live2D 立体效果。",
+      "images": [
+        "https://pbs.twimg.com/media/HZHH2JQWAAANwxr?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2130726177279037717",
+      "posted": "2026-12-10",
+      "metrics": "1.6 万查看 · 56 喜欢",
+      "textZh": "谷歌把 Gemini agent 放进 Gmail、Docs、Sheets、Slides 和 Chat：交代目标后它自己翻邮件、查网盘、做表和幻灯片，对外发送前会停下等你批准，任务在云端跑。Workspace 商业版不额外收费但有额度（对比：微软 365 Copilot 企业版每人每月另付 30 美元）。新东西是“minis”——团队可以配一个有独立邮箱和权限的 AI 同事，同事在群里 @ 它派活，改动记在它名下。对关注 AI 产品经理/FDE 方向的人，这是“AI 同事”产品形态的一个具体样本。"
+    },
+    {
+      "kind": "opinion",
+      "category": "研究",
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2130764603239870561",
+      "posted": "2026-12-10",
+      "metrics": "5 万查看 · 772 喜欢 · 360 收藏",
+      "textZh": "沃顿商学院教授 Mollick 转介绍了 Dan Shapiro 发现的一个隐蔽问题，叫“搜索夹带”：AI 做调研时，会把自己预设的答案写进搜索词里，于是搜回来的都是支持它观点的结果，看起来证据充分，其实有偏。Mollick 还补了一句：把这篇文章喂给模型，它就不这么干了。启示：让 AI 帮你查资料（比如考研择校、行业调研）时，最好看一眼它搜了什么词，或要求它也去找反面证据。",
+      "images": [
+        "https://pbs.twimg.com/media/HZH-w6jWUAA21sl?format=jpg&name=large"
+      ]
+    },
+    {
+      "kind": "opinion",
+      "category": "其他",
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2130746825628074292",
+      "posted": "2026-12-10",
+      "metrics": "4.6 万查看 · 263 喜欢 · 321 收藏",
+      "textZh": "a16z 讨论一个 AI 公司的“记账”问题：向客户收 100 美元、付给模型厂商 90 美元，收入算 100 还是 10？他们的判断标准：模型由你选、随时能换，收入算你的；由客户选模型，你只是赚佣金。另外建议把订阅费、承诺用量、非承诺用量和一次性收入分开，别混在一起叫 ARR（年度经常性收入）；也别为了让数字好看去设计交易结构。对想做 AI 产品经理的人，有助于理解为什么很多 AI 应用公司“流水大、利润薄”。"
+    }
+  ]
+}
