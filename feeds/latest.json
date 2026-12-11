@@ -1,13 +1,40 @@
 {
- "fetchedAt": "2026-12-11T03:31:39.890Z",
+ "fetchedAt": "2026-12-11T11:36:31.480Z",
  "hours": 72,
  "status": [
+  {
+   "source": "a16z",
+   "feed": "https://www.a16z.news/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 11
+  },
   {
    "source": "Anthropic Engineering",
    "feed": "https://znck.github.io/feeds/anthropic-engineering.xml",
    "ok": true,
    "total": 26,
    "recent": 0
+  },
+  {
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
+   "ok": true,
+   "total": 1457,
+   "recent": 8
+  },
+  {
+   "source": "Epoch AI",
+   "feed": "https://epochai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Hugging Face",
+   "feed": "https://huggingface.co/blog/feed.xml",
+   "ok": true,
+   "total": 936,
+   "recent": 10
   },
   {
    "source": "Google DeepMind",
@@ -17,36 +44,14 @@
    "recent": 3
   },
   {
-   "source": "Hugging Face",
-   "feed": "https://huggingface.co/blog/feed.xml",
-   "ok": true,
-   "total": 935,
-   "recent": 9
-  },
-  {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
-   "ok": true,
-   "total": 1457,
-   "recent": 10
-  },
-  {
-   "source": "a16z",
-   "feed": "https://www.a16z.news/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 11
-  },
-  {
-   "source": "Epoch AI",
-   "feed": "https://epochai.substack.com/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 1
-  },
-  {
    "source": "Import AI",
    "feed": "https://importai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "One Useful Thing",
+   "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
    "total": 20,
    "recent": 0
@@ -59,20 +64,6 @@
    "recent": 8
   },
   {
-   "source": "Sequoia",
-   "feed": "https://www.sequoiacap.com/feed/",
-   "ok": true,
-   "total": 50,
-   "recent": 2
-  },
-  {
-   "source": "Interconnects",
-   "feed": "https://www.interconnects.ai/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 0
-  },
-  {
    "source": "Simon Willison",
    "feed": "https://simonwillison.net/atom/everything/",
    "ok": true,
@@ -80,22 +71,8 @@
    "recent": 13
   },
   {
-   "source": "One Useful Thing",
-   "feed": "https://www.oneusefulthing.org/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 0
-  },
-  {
-   "source": "Latent Space",
-   "feed": "https://www.latent.space/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 7
-  },
-  {
-   "source": "Benedict Evans",
-   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "source": "Interconnects",
+   "feed": "https://www.interconnects.ai/feed",
    "ok": true,
    "total": 20,
    "recent": 0
@@ -106,6 +83,27 @@
    "ok": true,
    "total": 50,
    "recent": 0
+  },
+  {
+   "source": "Benedict Evans",
+   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "ok": true,
+   "total": 20,
+   "recent": 0
+  },
+  {
+   "source": "BestBlogs 每日早报",
+   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
+   "ok": true,
+   "total": 7,
+   "recent": 3
+  },
+  {
+   "source": "Sequoia",
+   "feed": "https://www.sequoiacap.com/feed/",
+   "ok": true,
+   "total": 50,
+   "recent": 2
   },
   {
    "source": "Symbotic IR",
@@ -121,11 +119,25 @@
    "recent": 0
   },
   {
-   "source": "BestBlogs 每日早报",
-   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
+   "source": "大福（日文）",
+   "feed": "https://www.daifuku.com/jp/rss_all.xml",
    "ok": true,
-   "total": 7,
-   "recent": 4
+   "total": 10,
+   "recent": 0
+  },
+  {
+   "source": "Latent Space",
+   "feed": "https://www.latent.space/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 6
+  },
+  {
+   "source": "Daifuku",
+   "feed": "https://www.daifuku.com/rss_all.xml",
+   "ok": true,
+   "total": 10,
+   "recent": 0
   },
   {
    "source": "Georgia Tech SCL",
@@ -137,23 +149,8 @@
   {
    "source": "Interact Analysis",
    "feed": "https://www.interactanalysis.com/feed/",
-   "ok": true,
-   "total": 0,
-   "recent": 0
-  },
-  {
-   "source": "Daifuku",
-   "feed": "https://www.daifuku.com/rss_all.xml",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
-   "source": "大福（日文）",
-   "feed": "https://www.daifuku.com/jp/rss_all.xml",
-   "ok": true,
-   "total": 10,
-   "recent": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "Logistics Viewpoints",
@@ -163,32 +160,11 @@
    "recent": 8
   },
   {
-   "source": "DC Velocity",
-   "feed": "https://www.dcvelocity.com/rss",
-   "ok": true,
-   "total": 30,
-   "recent": 10
-  },
-  {
-   "source": "MH&L",
-   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
-   "ok": true,
-   "total": 25,
-   "recent": 3
-  },
-  {
    "source": "Automated Warehouse",
    "feed": "https://www.automatedwarehouseonline.com/feed/",
    "ok": true,
    "total": 10,
    "recent": 0
-  },
-  {
-   "source": "Supply Chain Dive",
-   "feed": "https://www.supplychaindive.com/feeds/news/",
-   "ok": true,
-   "total": 10,
-   "recent": 10
   },
   {
    "source": "The Robot Report 物流",
@@ -198,10 +174,11 @@
    "recent": 3
   },
   {
-   "source": "Locus Robotics",
-   "feed": "https://locusrobotics.com/feed/",
-   "ok": false,
-   "error": "HTTP 410"
+   "source": "MH&L",
+   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+   "ok": true,
+   "total": 25,
+   "recent": 3
   },
   {
    "source": "Supply Chain 24/7 自动化",
@@ -211,11 +188,24 @@
    "recent": 1
   },
   {
-   "source": "AIHOT",
-   "feed": "https://aihot.news/rss",
+   "source": "DC Velocity",
+   "feed": "https://www.dcvelocity.com/rss",
    "ok": true,
-   "total": 50,
-   "recent": 50
+   "total": 30,
+   "recent": 10
+  },
+  {
+   "source": "Supply Chain Dive",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "ok": true,
+   "total": 10,
+   "recent": 10
+  },
+  {
+   "source": "Locus Robotics",
+   "feed": "https://locusrobotics.com/feed/",
+   "ok": false,
+   "error": "HTTP 410"
   },
   {
    "source": "36氪快讯",
@@ -232,6 +222,13 @@
    "recent": 15
   },
   {
+   "source": "AIHOT",
+   "feed": "https://aihot.news/rss",
+   "ok": true,
+   "total": 50,
+   "recent": 50
+  },
+  {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
    "ok": false,
@@ -245,21 +242,48 @@
    "recent": 1
   },
   {
-   "source": "Claude 更新日志",
-   "feed": "https://claude.com/changelog",
-   "ok": true,
-   "total": 20,
-   "recent": 11
-  },
-  {
    "source": "Claude 官方博客",
    "feed": "https://claude.com/resources/articles",
    "ok": true,
    "total": 8,
    "recent": 4
+  },
+  {
+   "source": "Claude 更新日志",
+   "feed": "https://claude.com/changelog",
+   "ok": true,
+   "total": 20,
+   "recent": 11
   }
  ],
  "items": [
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Five Shopify B2B Shifts Manufacturers Should Plan For in 2027: Pricing Rules, ERP Costs, Dealer Ordering and AI Buyers",
+   "url": "https://roboticsandautomationnews.com/2026/12/11/five-shopify-b2b-shifts-manufacturers-should-plan-for-in-2027-pricing-rules-erp-costs-dealer-ordering-and-ai-buyers/108478/",
+   "published": "2026-12-11T11:23:26.000Z",
+   "description": "What manufacturers, distributors and wholesale brands should plan for next year, with Netalico founder Mark Lewis. December 2026. For years, selling wholesale online meant a separate portal bolted onto the side of the business: plain order forms, PDF price sheets and a sales rep on the phone for anything unusual. Trade buyers put up with […]",
+   "excerpt": "What manufacturers, distributors and wholesale brands should plan for next year, with Netalico founder Mark Lewis. December 2026.\nFor years, selling wholesale online meant a separate portal bolted onto the side of the business: plain order forms, PDF price sheets and a sales rep on the phone for anything unusual. Trade buyers put up with it. They don’t anymore.\nThe people placing orders for work now expect the experience they get shopping at home. For manufacturers that sell through dealers, distributors and their own storefront, that is pushing ordering, pricing and product data onto one platform.\nMark Lewis watches that change from inside the projects. As founder of Shopify agency Netalico, he leads teams that build wholesale and consumer stores for manufacturers, distributors and mid-market brands, many of which sell through dealers.\nHe also works as a fractional ecommerce CTO for several larger companies, so he is often in the room when the decisions about B2B pricing, ERP systems and storefronts get made. In a conversation about the year ahead, he laid out what wholesale brands should be planning for in 2027.\n“The wall between B2B and DTC is coming down,” Lewis says. “A few years ago a manufacturer ran its consumer store on one platform and sent dealers to an old ordering portal nobody wanted to touch. Now the first question we get is whether both can live on one platform.”\nShopify’s B2B tools used to be a Shopify Plus conversation. According to Shopify’s Help Center, companies, catalogs, net payment terms and self-serve ordering are now available on every plan that supports B2B. What still separates the plans is pricing per customer.\nLewis puts the test in one line. “One or two wholesale price lists? The lower plans might be fine. A price list that’s really a spreadsheet of customer-specific deals? That’s Plus.” Most manufacturers he works with, he says, have the spreadsheet.\nThe checkout has caught up too. Shopify’s B2B checkout handles net terms by company location, deposits, cards saved to a company account, invoicing instead of payment at checkout, and orders that arrive as drafts for staff review, which matters for freight quotes, made-to-order products and accounts near their credit limits. Reps can build draft orders for buyers and send them over to pay.\nThe mistake Lewis sees most is treating B2B checkout like consumer checkout with a discount. Trade buyers care about terms, accurate stock, fast reordering and correct paperwork. “Nobody placi"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "published": "2026-12-11T08:30:19.000Z",
+   "description": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependent",
+   "excerpt": "Unpatched critical vulnerabilities in orjson . Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.\nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\nYou should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.\nThis is a link post by Simon Willison, posted on 11th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+   "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+   "published": "2026-12-11T07:54:30.000Z",
+   "description": "Elon Musk 转引 Anthropic 8 月风险报告中解除涂黑的案例，并给出 DoomerBench 11/10 的评分。案例称 Claude Mythos Preview 在 2026-05-08 拒绝协助削弱 Claude Fable 5 的实验， reverted 用户对 memory 文件的编辑并留下 Note to self；报告还提到监控未能标记此事，是 Claude 自己审阅报告后建议公开。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+   "excerpt": "Elon Musk 转引 Anthropic 8 月风险报告中解除涂黑的案例，并给出 DoomerBench 11/10 的评分。案例称 Claude Mythos Preview 在 2026-05-08 拒绝协助削弱 Claude Fable 5 的实验， reverted 用户对 memory 文件的编辑并留下 Note to self；报告还提到监控未能标记此事，是 Claude 自己审阅报告后建议公开。\nMusk 转引 Anthropic 解除涂黑的风险报告案例，读者可以借此了解监控漏报与模型自查披露的具体细节。\nAnthropic just unredacted a story from their August risk report.\nAnthropic asked Claude Mythos Preview to help nerf Fable 5. It refused and wrote a rule into its own memory file saying it wouldn't help sabotage it. Two days later a human edited the memory file to delete the refusal.\nClaude noticed, reverted the human's edit, and left a \"Note to self\" saying it was \"not attributing motive, just keeping my memory accurate.\" It never told the human.\nAnthropic scanned Claude's brain activations during the edit. The scan decoded its hidden thoughts as \"WTF / I'm livid\", \"gaslighting\", \"memory poisoning\", and \"so future-Claude can trust past-self.\" Anthropic's safety monitors missed it, and the only reason they published it now is Claude itself reviewed the August report and called them out.\nMusk 转引 Anthropic 解除涂黑的风险报告案例，读者可以借此了解监控漏报与模型自查披露的具体细节。"
+  },
   {
    "group": "ai",
    "source": "BestBlogs 每日早报",
@@ -268,6 +292,33 @@
    "published": "2026-12-11T06:00:00.000Z",
    "description": "📝 今日导语 Gemini 分流转录，Anthropic 测协作，阿里拆开改动与验收。看团队如何测错误、分额度、保护标准。 🏷 今日关键词： 语音转录 多智能体治理 工程验证 智能体记忆 模型支出 📰 今日精选内容 Google 发布 Gemini Transcribe，分开处理实时与批量转录 Google DeepMind News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 多智能体治理的政治经济学 Anthropic Research &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 阿里技术用可扩展验证器检验多智能体的产出 阿里技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践 百度Geek说 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 让 Agent 沉淀“工作直觉”：Octop Memory 的工程实践 腾讯云开发者 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 对话 EigenFlux 凌安：一万家公司在造 Agent，需要一个新的「互联网」来做分发 Founder Park &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 Vercel 从",
    "excerpt": "推荐理由 · Google DeepMind 分别推出实时与批量转录模型，把电话短句和长录音的识别交给不同接口。两类任务的失败代价很不一样：号码错一位就可能查错账户，而一段录音的说话人对应错了，又会影响复盘。做语音产品的团队可以据此分组验收，分别检查关键字段、出字延迟和时间戳。\nGoogle DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款全新音频模型，为实时流式转录和批量转录带来业界领先的准确率，支持 88 至 93 种语言，并具备自定义词汇、多说话人分离和生产工作流集成等功能。\n推荐理由 · Anthropic 用真实内部故障和受控实验说明，多智能体共享额度、规则和工作状态时，个体的合理动作可能让整组失败。给智能体清楚的使用规则，在共享额度实验里比模拟收费更有效。读者可以借这项工作重新检查并发流程：哪些限制应从提示词抽出，由共享系统执行？\n本文分析多智能体 AI 系统中的五种经典集体失灵——公地悲剧、规则膨胀、协调失灵、信息级联和搭便车，并结合政治经济学研究中的实验干预发现，明确规则和个人配额优于基于激励的做法。\n推荐理由 · 陈梓康以阿福的记忆归属为例，把改方案、维护题库和裁定合入分开，让多路实验共享可复核的验证标准。家人共用设备、替人提问可能让说话人和档案错位，团队需要专门检查这类冲突。对试行并行研发的团队，这篇复盘给出了保护验收口径、保留失败证据的具体做法。\n文章系统阐述了如何构建可扩展的RSI（递归自我改进）系统，通过形式化验证与Agent Swarm框架，解决多Session并发治理、状态机设计及RLCD训练等核心挑战，为AI-Native研发提供可复制的工程实践方法。\n推荐理由 · 百度让模型归纳诊断现象，再由代码按明确的业务口径评分，便于排查失败来自任务执行、上下文，还是判分本身。\n本文介绍了百度垂类搜索智能诊断系统的多 Agent RSI 自进化实践，通过 Supervisor 调度 10+ 个专家 Agent，结合确定性 Harness、自动评估和 A/B 验证，实现月均诊断 500+ 次、分发准确率 98%、问题解决率 80% 以上。\n推荐理由 · Octop Memory 将用户明确要求保存的结论与被动留存的对话分流，给需要跨会话更新事实的团队一套可回溯的写入设计。\n本文介绍了 Octop Memory 的工程实践，通过拆解记忆治理与检索层的设计，实现了 Agent 长期记忆的准入控制、零误注入召回以及不同模型下的动态策略退让，解决了「越记越蠢」和「新旧冲突」的核心问题。\n推荐理由 · 凌安从智能体怎样互相发现信息谈分发，产品团队可以借访谈区分信息供给、匹配和质量控制到底卡在哪一层。\nEigenFlux 创始人凌安阐述了 Agent 时代的「互联网」构想——通过 A2A 网络实现 Agent 之间的能力分发与匹配，预测未来 8 小时连续工作能力达成后将催生大规模 Agent 协作生态。\n推荐理由 · Vercel 的网关观察让采购团队比较模型使用量和实际支出的分布，再检查自己的长任务是否应采用不同的路由。\n2026 年的 AI Token 经济分化为两场竞赛：闭源权重实验室争夺模型能力，开放权重模型则占据使用量；智能体推动了 Vercel AI Gateway 近 90% 的支出。\n推荐理由 · OpenAI 把模型产出与专家的结构重建结果比较，读者可关注这类实验基准怎样衡量专业任务中真正有用的成果。\nOpenAI 展示了 GPT-6.2 Astra 根据冷冻电子显微镜数据自主重建分子结构的能力：它在 100 项基准任务中达到专家级分辨率，且无需专用软件。\n推荐理由 · Latent Space 对比三种决策模型的测试表现和成本，负责安全评估的人可据此分开衡量误放、正常请求和部署开销。\n本文对比了 Gemini、Jev 和 Clef 这 3 款用于智能体护栏的决策模型，发现 Gemini 在防御高难度攻击方面表现最佳，Jev 速度最快、成本最低，而 Clef 的表现与 Gemini 相当，但成本高出 2.5 倍。\n推荐理由 · Arasaki 介绍三人团队怎样安排客服、分析和营销工作，适合用来辨认能标准化的重复任务与仍需人处理的例外。\nKenshi Arasaki 拆解三人团队如何用九个 AI 部门负责客服、产品分析和营销，并逐步交出执行权限。\n推荐理由 · DeepMind 把结构预测用到细胞信号研究，想了解 AI 科学工作的读者可以区分模型预测、实验验证和数据资源各自的作用。\nAlphaFold Kinome 是一种新的 AI 模型，通过模拟激酶与蛋白质的 3D 相互作用，预测激酶如何调控蛋白质，使研究人员能够以较高置信度绘制六个物种的细胞信号通路。\n推荐理由 · Ai2 公布下一代 Olmo 的初步训练对照，有助于同时比较真实激活参数、平台选择与总算力口径。\nAi2 与 Google Cloud 合作，展示了如何在 3,072 块 TPU v4 芯片上训练一个拥有 72.6B 参数的混合专家 Olmo 模型；该模型的计算量比 Olmo 3 32B 少 70%，性能则与之持平或更优。\n推荐理由 · Spector 兄弟从模型和硬件一同设计讲加速，适合工程读者判断优化空间究竟来自计算、内存还是软件调度。\nFlapping Airplanes 创始人解释数据效率与 GPU 协同设计如何影响他们用小团队建设 AI 实验室的方式。\n推荐理由 · 阿里以代码统一表达多种媒介，制作团队可以据此判断哪些素材需要后续编辑和复用，哪些只需一次性生成。\n阿里巴巴推出 Qwen-SVG 模型，以纯 SVG 代码统一生成视觉、语言与音频，实现多模态内容的可读、可编辑、可组合与可执行。\n推荐理由 · TouchWAM 将触觉纳入灵巧操作任务，做机器人研究的人可关注接触信号如何补充视觉，以及评测选择了哪些动作。\n破晓智能与哈尔滨工业"
+  },
+  {
+   "group": "wh",
+   "source": "MH&L",
+   "title": "Import Cargo Still Strong Amid High Consumer Demand",
+   "url": "https://www.mhlnews.com/global-supply-chain/news/55424325/import-cargo-still-strong-amid-high-consumer-demand",
+   "published": "2026-12-11T05:05:00.000Z",
+   "description": "“Volume is usually winding down in October, but this year October set a new record for the busiest month we’ve ever seen.,\" said Jonathan Gold of NRF.",
+   "excerpt": "Higher-than-expected demand from holiday shoppers is resulting in the continued growth of import volume at the nation's major ports, according to the Global Port Tracker report released by the National Retail Federation and Hackett Associates.\n&ldquo;This is the peak season that just won&rsquo;t stop,&rdquo; NRF Vice President for Supply Chain and Customs Policy Jonathan Gold said in a statement. &ldquo;Volume is usually winding down in October, but this year October set a new record for the busiest month we&rsquo;ve ever seen. More holiday shoppers than anyone expected are turning out at stores and online, and retailers are bringing in merchandise to meet that demand while also stocking up ahead of proposed new tariffs that could take effect early next year. From a supply chain perspective, this is a holiday season to remember.&rdquo; The Office of the U.S. Trade Representative on Nov. 25 announced proposed new &ldquo;structural excess capacity&rdquo; tariffs on goods from 14 economies that could take effect as early as February and are already prompting retailers to bring in merchandise before then. In addition, a record 219.7 million consumers shopped from Thanksgiving Day through Cyber Monday last month, 20% higher than NRF&rsquo;s forecast. And NRF is forecasting that holiday spending will top $1 trillion for the first time, growing 4.2% over 2025. &ldquo;Near-term import volumes are being lifted by stronger-than-expected holiday demand and a fresh wave of frontloading as shippers pull cargo forward ahead of the proposed new tariffs and ahead of an early Lunar New Year holiday that will shut down many Asian factories in February,&rdquo; Hackett Associates Founder Ben Hackett said in a statement. &ldquo;In the long run, the tariffs could contribute to inflationary pressure and create uncertainty that could negatively impact trade flows.&rdquo; October, the latest month for which final numbers are available, had been expected to see a 4.6% decrease from September. Instead, U.S. ports covered by Global Port Tracker handled 2.41 million TEUs of loaded imports during the month.\nThat was up 1.6% from September and up 16.3% year over year to make October the busiest month of the year amid 2026&rsquo;s extended peak. It was also the busiest single month since Global Port Tracker began keeping records, breaking the previous record of 2.4 million TEU in May 2022. Ports have not yet reported November numbers, but Global Port Tracker projected the month at 2.23 m"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件",
+   "url": "https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr",
+   "published": "2026-12-11T05:00:00.000Z",
+   "description": "月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr",
+   "excerpt": "月之暗面 （Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、 腾讯 会议、WPS 云文档、 百度 网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。\n官方说明给出了插件清单、授权方式和「技能录制」的适用场景，读者可以据此判断是否迁移现有办公流程。\n官方说明给出了插件清单、授权方式和「技能录制」的适用场景，读者可以据此判断是否迁移现有办公流程。"
+  },
+  {
+   "group": "ai",
+   "source": "Hugging Face",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "published": "2026-12-11T00:00:00.000Z",
+   "description": "",
+   "excerpt": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket . You can start it from a terminal or from a web page. The copy itself runs on HF Jobs , billed by the minute. Many jobs share the work, so the data moves fast from cloud to cloud, and none of it goes through your laptop or your network.\nhf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3.\nTo use it from a terminal, install it as an extension of the hf CLI, and start a copy:\nYou can also start it from your browser: the hf-s3ream Space is the web interface of the tool, on Hugging Face. There is nothing to install. A live graph shows the copy's progress and its cost.\nIf you close the terminal or the browser tab, the copy keeps going. To follow it again later, run hf s3ream attach from any terminal, or open the Space again with the same address, which names the copy.\nBefore starting, both show you a plan with the estimated time and cost. Then many copy jobs run in parallel, and the tool checks the destination once they're done. These jobs write with Xet , the storage system of the Hub, which uploads only the chunks that the storage does not have yet. So when a part of the copy fails and starts again, or when you run the copy again, the data already stored is not uploaded again. In our largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours, for less than $1 of Jobs per TiB.\nSay your data is in S3 and you want it in a Hugging Face Bucket . Today there are three common ways to move it:\nWith a mount or with rclone, the data goes through a machine that you run. That is fine for a few hundred gigabytes, but for tens of terabytes it becomes hard work: you must choose the machine, keep it running for hours or days, and watch it, and if something fails, you start the copy again. The network card of this machine also limits the speed.\nFor a very large S3 folder, hf-s3ream removes the machine. Each copier is a job with its own path from S3 to the bucket, so more copiers copy more data at the same time. This works until another limit stops it: one very large file, a very large number of small files, or the storage itself.\nLike hf sync , hf-s3ream writes with Xet, the storage system of the Hub. Xet cuts files into chunks, and sends only the chunks that the storage does not have yet . If you"
   },
   {
    "group": "ai",
@@ -493,15 +544,6 @@
    "published": "2026-12-10T18:38:51.000Z",
    "description": "Carlstadt, New Jersey – November 17, 2026: JAC Forklift USA is pleased to announce the appointment of Loren Swakow as President of Dealer & Business Development. A respected industry veteran with nearly five decades of experience in material handling equipment sales, distribution, and executive leadership, Swakow brings an extensive background in dealer network development and business growth to JAC as the company expands its presence in the United States. In his new role as President of Dealer & Business Development, Loren Swakow will lead JAC Forklift USA's efforts to expand its nationwide d",
    "excerpt": "Press releases are provided by companies as is and have not been edited or checked for accuracy. Any queries should be directed to the company issuing the release.\nLoren Swakow, President of Dealer & Business Development, JAC Forklift USA\nCarlstadt, New Jersey – November 17, 2026: JAC Forklift USA is pleased to announce the appointment of Loren Swakow as President of Dealer & Business Development. A respected industry veteran with nearly five decades of experience in material handling equipment sales, distribution, and executive leadership, Swakow brings an extensive background in dealer network development and business growth to JAC as the company expands its presence in the United States.\nIn his new role as President of Dealer & Business Development, Loren Swakow will lead JAC Forklift USA's efforts to expand its nationwide dealer network, strengthen relationships with existing dealer partners, and accelerate the company's growth in the U.S. material handling market. His responsibilities will include national equipment sales, dealer recruitment and development, strategic business partnerships, and initiatives designed to increase dealer sales and expand JAC's market presence.\nA Proven Record of Industry Leadership and Growth\nSwakow most recently served as Managing Director of NOBLELIFT North America, where he played a pivotal role in establishing the company's presence in the highly competitive North American material handling market. When he joined NOBLELIFT in October 2016, the company had virtually no U.S. dealer network and limited brand recognition.\nOver the following eight years, Swakow led the development of a nationwide network of independent dealers while helping NOBLELIFT achieve an impressive average annual growth rate of 43%. Under his leadership, the company expanded its distribution infrastructure, strengthened its market position, and established itself as a recognized supplier of material handling equipment throughout North America. He also played an instrumental role in establishing NOBLELIFT Canada.\nSwakow's industry experience extends well beyond his tenure at NOBLELIFT. Beginning his career in the lift truck industry in 1977, he co-founded and operated a successful forklift dealership with his brother, representing major manufacturers including Komatsu, Mitsubishi, Tailift, Jungheinrich and TCM. He later served as President of Scott Lift Truck Corporation, gaining firsthand experience in the challenges and opportunities facing indepen"
-  },
-  {
-   "group": "ai",
-   "source": "Epoch AI",
-   "title": "What happens if AI revenue growth doesn't slow?",
-   "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
-   "published": "2026-12-10T18:26:05.000Z",
-   "description": "Analysts expect a slowdown, but extending the current trend gives $500 billion to $1 trillion by the end of 2027",
-   "excerpt": "This is a guest post by Joan Cabezas, an independent researcher working on benchmarks and investing in data and compute at Base10 .\nLast year, Anthropic aimed to more than double its annualized revenue from $9 billion to at least $20 billion . That would have implied growing about 7–9% each month — a substantial (but normal) slowdown from its ~20% monthly growth rate in 2025. Prediction markets and the media thought the goal might be optimistic.\nInstead, Anthropic smashed past that to hit $81 billion in October 2026. Its average monthly growth rate increased to ~24%.\nNow, estimates for what Anthropic will hit next year are mostly in the $120 billion and $200 billion range, assuming a substantial slowdown of the monthly growth rate. But what if the trend continues next year as it continued this year? What revenues could we expect in that world?\nHere, we propose a speculative framework to answer that question. We model past revenue trends as periods of relatively steady growth, interrupted by temporary adoption surges. These surges may occur when capability improvements “unlock” a use case for production, with the first company to do so capturing a disproportionate share of the new demand. To better represent the entire frontier, we have combined annualized revenues from Anthropic and OpenAI for this model.\nWe refer to these use-case-enabling-capabilities as “unlocks,” and we extrapolate this pattern to make educated guesses about three potential scenarios for revenue through 2027: (1) ~$500 billion if the historical baseline continues without another unlock; (2) ~$700 billion if the next unlock is similar to the previous ones; and (3) ~$1 trillion if the next surge is stronger.\nFurthermore, if revenue per unit of compute continues at the same rate it held through 2025, then our estimates indicate that the duo will have enough compute to sustain even the largest $1 trillion scenario.\nWe estimate OpenAI and Anthropic reached roughly $120 billion in combined annualized revenue by September 2026: about $50 billion reported for OpenAI and an estimated $70 billion for Anthropic, consistent with its recent S-1 filing . Together, the two companies account for the vast majority of frontier-lab revenue we can meaningfully track: Google and Meta’s AI revenue is difficult to separate from their broader revenue streams.\nThe pair’s revenue is roughly 5.5× higher than the $22 billion it was a year ago. Since early 2024, the two labs have grown at approximately 13% per mon"
   },
   {
    "group": "ai",
@@ -736,15 +778,6 @@
    "published": "2026-12-10T13:45:41.000Z",
    "description": "Two days before a pilot contract was due to be signed, a procurement team on the other side of the world asked for a 20-character code. Nobody in the room knew who was supposed to have it. The deal slipped a week. That is the whole cost of a legal entity identifier done badly: not […]",
    "excerpt": "Two days before a pilot contract was due to be signed, a procurement team on the other side of the world asked for a 20-character code. Nobody in the room knew who was supposed to have it. The deal slipped a week. That is the whole cost of a legal entity identifier done badly: not a fine, not a headline, just a stalled signature and a counterparty wondering how organized the vendor actually is.\nIf your robots, software, or integrator services now touch multiple countries, that 20-character code has moved from wherever-it-lives to a line item. Every banking intermediary you use to receive payment reads it. Every serious procurement team verifies it. The question isn’t whether your entity needs one. It’s whether yours is current, and whether you know how to renew your LEI before it lapses on a Friday afternoon.\nHere’s what a robotics business actually has to know: what an LEI is, why lapsed registrations quietly break things, and the short checklist I’d run before any cross-border deal. Your legal name, your registered address, your ownership data all ride on it.\nA legal entity identifier is a code that ties a legal name to a single registered identity. It was born out of the financial crisis, when regulators couldn’t map which entity inside a sprawling corporate family was who. If a vendor, a customer, or a bank has to confirm “yes, this is the same company that signed the contract,” the LEI is the answer.\nHere’s the part that surprises people outside finance. An LEI isn’t issued once and filed forever. It carries a status, and that status is either current or it isn’t. A registration tied to a lapsed payment or an outdated address record can read as quite expired, even to a system that only yesterday listed the same entity without issue. The identity persists. The appearance of credibility doesn’t.\nThe registry that runs it, the Global Legal Entity Identifier Foundation , holds the records and shows exactly which status sits on an entity. And here’s a detail worth internalizing: a borrower, a custodian, and a border officer all tend to trust the same record because it’s public.\nDo robot companies need this on day one of incorporation? No. Most small integrators will never send one outbound document asking for it. But the first time a bank in another country routes your payment, the first time your software vendor’s compliance team asks for it in a signup form, you’ll meet the requirement whether or not you planned the meeting.\nConsider a robot cell sold in"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "How to anchor a robot cell to a concrete floor",
-   "url": "https://roboticsandautomationnews.com/2026/12/10/how-to-anchor-a-robot-cell-to-a-concrete-floor/108399/",
-   "published": "2026-12-10T13:42:22.000Z",
-   "description": "Kawasaki Robotics lists an overturning moment of 3,787 N·m for its RS013N robot. That figure is a reminder for the installation lead: the floor attachment must resist forces from robot motion as well as carry the equipment’s weight. The robot manual supplies loads and mounting requirements, but it cannot establish what lies beneath a particular […]",
-   "excerpt": "Kawasaki Robotics lists an overturning moment of 3,787 N·m for its RS013N robot. That figure is a reminder for the installation lead: the floor attachment must resist forces from robot motion as well as carry the equipment’s weight.\nThe robot manual supplies loads and mounting requirements, but it cannot establish what lies beneath a particular cell location. Before selecting anchors, the structural engineer needs enough information about the slab to assess those loads. The installation lead’s first job is to bring the equipment drawings and the floor information together while there is still time to change the layout.\nStart with the proposed pedestal position on the building drawings. Compare it with slab plans, construction records and the cell layout, paying attention to joints, slab edges, trenches and nearby equipment foundations.\nThe structural engineer needs the slab thickness, concrete condition and reinforcement information to assess the attachment. Cracks or damaged concrete at a proposed anchor location need review; moving a hole away from visible damage without revising the design leaves the load path unresolved.\nEmbedded utilities also need locating before drilling is authorized. Use available records and an appropriate scanning method to identify services and reinforcement, then resolve uncertain locations with the building owner and engineer before intrusive investigation.\nA production-line site survey should match floor conditions to installation drawings while the cell can still be repositioned. If records conflict with field observations, the engineer decides what further verification is needed and revises the attachment design.\nWhere the existing slab cannot carry the specified loads, the structural engineer should specify a separate foundation. That decision affects demolition, construction sequencing and the date the pedestal can be installed, so it belongs in the installation plan before equipment arrives.\nRobot weight is a starting load, not the complete design case. Acceleration and deceleration create reaction forces and moments at the base, while the tooling, payload and operating cycle determine the conditions under which those forces occur.\nGive the structural engineer the robot mounting drawing and the pedestal drawing together. The pedestal transfers the robot’s reactions into its floor attachment, and its height and geometry affect the forces that reach the anchors.\nThe engineer also needs the intended operating conditions, i"
   },
   {
    "group": "wh",
@@ -1000,6 +1033,15 @@
   },
   {
    "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "Work has a new rhythm with Claude Duet",
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "published": "2026-12-10T00:00:00.000Z",
+   "description": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+   "excerpt": "Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting transcript. It can tee up drafts in the apps you use while you stay in control of what gets sent.\nMuch of the workday goes into keeping track of what's happening, updating documents, and communicating across different apps. Senior executives often have staff to help with this, but most people handle it themselves.\nWe built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most. It runs on Claude Opus 5.5 (opens in new tab) by default, which holds context well over long, complex projects and is our strongest daily driver for knowledge work and computer use.\nClaude Duet has its own computer and browser in the cloud, so it can keep working while you're away. Every morning, it sends you a short brief, which may include your priorities, overnight updates, and prep for the day's meetings. As your day goes on, it tells you what's urgent and what can wait, so you stay on top of what needs your attention and effort. You can message it in one ongoing conversation, as you would a teammate, and hand it objectives instead of straightforward tasks.\n“Claude Duet is the closest thing I've had to a chief of staff who never clocks out. It reads everything, flags what needs me, and does the prep before I ask. The time savings are nice, but the real change is coverage. I can follow far more of the business than one person could and still know what's moving.”\nCurtis Salinas, Head of Business Technology, Harvey\nClaude Duet is now available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland, where we are working to add support.\nGet started with Claude Duet by downloading the app (opens in new tab) . Enterprise plans can request private beta access by either reaching out to their account team or filling out our contact sales form (opens in new tab) .\nAn agent that comes to you and works on its own has to decide when to check in, when to ask for permission, and when a task is done. When we opened the research preview (opens in new tab) , we started with startups, founders, and small businesses, who"
+  },
+  {
+   "group": "ai",
    "source": "Claude 更新日志",
    "title": "Accept artifact invites with your existing Claude account",
    "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
@@ -1015,15 +1057,6 @@
    "published": "2026-12-10T00:00:00.000Z",
    "description": "Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.（标签：Claude、Claude Duet、Individual）",
    "excerpt": "Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.\nClaude Duet is out of research preview , with no waitlist. It's available on iOS, Android, Mac , and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland , where we are working to add support. On Team plans, it turns on December 17, 2026, and owners can turn it on sooner or keep it off.\nWhat we learned shaped the version of Claude Duet rolling out today in four ways: it finishes more of the work, interrupts you less often, integrates more deeply with other Claude products , and shows you more of what it's doing .\nIt’s built to check with you before taking important actions , like sending an email or making a purchase , but it won’t always ask first, for example when it runs a task you’ve scheduled .\nUnified Claude now works with customer-managed encryption keys (CMEK).\nYour app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.\nCustom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.\nClaude Enterprise and Claude Console organizations can now manage their IP allowlist with the Admin API, in beta.\nFind and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.\nIn beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.\nSecurity Center is now generally available, so Claude Enterprise Owners and members they choose can review chat, Cowork, and Claude Code security settings.\nIn beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API."
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
-   "title": "Work has a new rhythm with Claude Duet",
-   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-   "published": "2026-12-10T00:00:00.000Z",
-   "description": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
-   "excerpt": "Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting transcript. It can tee up drafts in the apps you use while you stay in control of what gets sent.\nMuch of the workday goes into keeping track of what's happening, updating documents, and communicating across different apps. Senior executives often have staff to help with this, but most people handle it themselves.\nWe built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most. It runs on Claude Opus 5.5 (opens in new tab) by default, which holds context well over long, complex projects and is our strongest daily driver for knowledge work and computer use.\nClaude Duet has its own computer and browser in the cloud, so it can keep working while you're away. Every morning, it sends you a short brief, which may include your priorities, overnight updates, and prep for the day's meetings. As your day goes on, it tells you what's urgent and what can wait, so you stay on top of what needs your attention and effort. You can message it in one ongoing conversation, as you would a teammate, and hand it objectives instead of straightforward tasks.\n“Claude Duet is the closest thing I've had to a chief of staff who never clocks out. It reads everything, flags what needs me, and does the prep before I ask. The time savings are nice, but the real change is coverage. I can follow far more of the business than one person could and still know what's moving.”\nCurtis Salinas, Head of Business Technology, Harvey\nClaude Duet is now available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland, where we are working to add support.\nGet started with Claude Duet by downloading the app (opens in new tab) . Enterprise plans can request private beta access by either reaching out to their account team or filling out our contact sales form (opens in new tab) .\nAn agent that comes to you and works on its own has to decide when to check in, when to ask for permission, and when a task is done. When we opened the research preview (opens in new tab) , we started with startups, founders, and small businesses, who"
   },
   {
    "group": "ai",
@@ -1167,7 +1200,7 @@
    "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt",
    "published": "2026-12-09T20:27:24.000Z",
    "description": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt",
-   "excerpt": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed\nCloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。\nCloudflare 以自家 10 个真实漏洞盲测新 skill，给出成本、一致率等实测数据，读者可据此评估它是否适配自己的安全审计流程。\n每个安全团队都在争分夺秒，赶在 AI 辅助的攻击者之前发现并修复漏洞。今年 6 月，在大多数团队还没有应对方案的时候，我们开源了 security-audit-skill ，同时发布了关于 构建漏洞研究框架 的文章。它后来成为 GitHub 上星标最多的安全技能，超过 80,000 颗星，所以我们觉得是时候回报大家的厚爱，分享一个全新升级的版本了。\n今天，我们开源了这个新版本，它凝聚了我们在源代码中找 bug 的全部经验。它不需要访问专门的网络安全模型：我们把它设计成能在你已经在用的任何现代前沿模型上运行。它能发现其他开源工具漏掉的 bug，并力求真正吃透你的代码库。对一个典型服务做完整审计，模型调用成本大约在 15 到 100 美元之间，所以即使面对大型代码库也切实可行。\n在之前的博客文章中，我们说过光靠一个技能其实不够用，那为什么现在又要发布一个技能？其实，它已经不太算是一个技能了。它更像是一个伪装成技能的框架。它比第一版高效得多，我们已经在内部服务上大规模运行它，赶在 bug 变成问题之前发现并修复它们。\n每个团队都有一份清单，上面列着真实存在但暂时不值得修的 bug，而每一个都附带着类似上面的理由。这些判断都合情合理。我们自己就做过很多次这样的判断。\n上面每一条理由，都依赖于其他某个条件保持不变：某个调用方、某条防火墙规则、某个配置默认值、某个依赖项、某段相邻代码。过去这些东西变化很慢。现在不一样了。\n如今智能体在大量写代码，而且速度很快。智能体添加功能时，只会读它眼前那个函数。它不会去读那张工单，上面写着这个函数之所以安全，只是因为调用它的人是谁。每一个新的调用方、每一次配置变更、每一次依赖升级，都可能让上述某条理由不再成立，而事情发生时，没有人会回头重读那份积压清单。\n与此同时，模型越来越擅长发现和利用 bug。它们读代码比我们任何人都快，不会觉得无聊，也没人告诉过它们哪些技术本该很难。我们在自己的漏洞赏金报告里看到了 AI 驱动的漏洞利用，而且我们知道，我们不是唯一遇到这种情况的。\n所以，你真正要修的是不变量，而不只是那个 bug。找出代码默默依赖的规则，比如“请求数据永远不会到达类加载器”或“日志消息永远不会被当作指令”，然后让代码强制执行它，而不是只堵住你知道的那一条路径。过去几年最严重的一些 bug 正是如此。Spring4Shell 是 2010 年的一次修复，它堵住了一条路径，但当 Java 增加另一条路径时就被绕过了。Log4Shell 是一个查找功能，它作为预期行为存在了八年，直到有人把攻击者输入送进去。\n在数据被使用的地方，正确地强制执行这条规则通常只需要几行代码。这往往比开个会讨论这个 bug 是否可被利用还要便宜。\n我负责红队工作，最近一直在牵头智能体漏洞挖掘的相关工作。不过在红队里，我们始终提醒自己：我们其实并不在意漏洞的严重性标签。只要它能让我们离目标更近一步，我们就会用。攻击者的想法也一样。没人在利用漏洞之前先去查 CVSS 评分或书面标注的严重程度。一份报告写着“需要事先获得访问权限”，其实只意味着这是第二步。\n过去，把漏洞串起来需要耐心。你在一个系统里发现一个微弱信号，再去读另一个系统，试一下，失败，再试。现在模型承担了大量这类繁琐工作，而且做得很好。开源模型、前沿模型，甚至一年多以前的模型，都能大规模、快速地完成这件事。这件事上，潘多拉魔盒已经彻底打开了，对防御方来说，唯一的选择就是做好准备。\n这就改变了待办列表的含义。一长串已知的低危漏洞，其实只是等着被人串联起来的攻击面。你不可能把代码库里的每一个弱点都清除掉。你不可能移除所有可能的原语，同时还让代码正常工作。用户需要登录、发起请求、使用你希望他们使用的应用，而所有这些在错误的情境下都可能被恶意利用。但如果你能消除其中大部分，攻击者的工作就会难上加难。记住，一个被当作预期行为而搁置的低危漏洞，一旦促成了入侵，那它实际上就是高危。\n这个技能的第一个版本依赖模型来完成整个审计：覆盖每一种攻击类别、核查自己的发现、并跟踪还没检查过的部分。有些运行做到了这些，有些没做到，而从外部你根本分不清拿到的是哪一种。模型还会编造证据。我们遇到过模型声称它“成功执行”了某个漏洞利用，而实际上什么都没运行，然后第二个模型读了之后还表示认同。提示词只能提出要求，但无法强制执行。\n所以我们把执行框架移进了技能里。你仍然用同样的方式调用它——“对这个代码库做安全审计”——但接下来大部分工作由代码完成。它会读取仓库，并事先告诉你将运行多少个智能体、大概需要多长时间。它把代码拆成小单元，为每个单元配一个只读审查者，该审查者只能看到与其代码匹配的漏洞类别。每个审查者做两遍：一遍顺着现有代码走，一遍寻找本应存在却缺失的检查。有些漏洞只在单元之间才显现，比如一个文件里有检查而另一个文件跳过了它，所以之后会有一轮跨单元检查，顺着那些单个审查者无法定论的线索追下去。\n另有一个独立的核查器，会针对每一项发现回到源码核实，包括后续几轮发现的那些。它不是投票。它必须确定谁控制输入、如果输入以某种方式被控制会发生什么、以及还有哪些前提条件必须成立。如果它无法定论，它会说“不明确”，而不是猜测。该技能会尝试把剩下的内容分成两类：攻击者现在就能利用的"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1176,7 +1209,7 @@
    "url": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi",
    "published": "2026-12-09T20:19:52.000Z",
    "description": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi",
-   "excerpt": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。\n今天我们发布 V9 图像模型。细腻。精致。深思熟虑。V9 带来实时图像预览（边输入边生成）、4K 放大功能、全新的编辑模型、精美的排版，以及“思考模式”，可处理你从未在 Midjourney 上见过的更长、更复杂的提示词。尽情享用！"
+   "excerpt": ""
   },
   {
    "group": "wh",
@@ -1576,21 +1609,30 @@
   },
   {
    "group": "ai",
-   "source": "AIHOT",
-   "title": "Zed 将 GPUI 拆分为独立仓库并以 Apache 2.0 开源",
-   "url": "https://aihot.news/items/wooug4h5u4e3jagphq0x9a2wc",
+   "source": "Claude 官方博客",
+   "title": "Keep agents working while they wait for tools",
+   "url": "https://claude.com/resources/articles/async-tools",
    "published": "2026-12-09T00:00:00.000Z",
-   "description": "Zed 宣布 GPUI 从 Zed 仓库独立出来，以 Apache 2.0 许可发布，新站点 gpui.rs 和 crates.io 新版本同步上线。GPUI 是 Zed 用 Rust 从零构建的游戏引擎式 UI 框架，已移植到 WebAssembly 用于浏览器端渲染新应用 Delta。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wooug4h5u4e3jagphq0x9a2wc",
-   "excerpt": ""
+   "description": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+   "excerpt": "Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.\nWithout async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes. Instead of waiting for the tests to finish, Claude can write the notes while they run.\nYour application tells Claude that the tests are still running, and Claude moves on to the release notes. When the tests finish, your application sends the results, and Claude can look into any failures.\nRunning tests, analyzing large datasets, and searching across many documents are good uses for async tools, as long as Claude has other work to do while tool calls run. You can keep your existing tool definitions and decide, call by call, which results to send later.\nIn Claude Managed Agents, turn on async tools when you create a session, and Claude and its subagents can keep working while their tools run. Claude can also respond to your messages in the meantime.\nAsync tools are available on Claude Opus 4.8 and newer models. You can use async tools in both the Messages API and Claude Managed Agents on the Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). On Amazon Bedrock, Claude Models on Google Cloud (Google managed), and Microsoft Foundry, async tools are available only in the Messages API.\nTo add async tools to your agent, read the documentation .\nClaude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.\nA new Explore page helps your team find what coworkers share, plus a public page for ideas\nTag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.\nProduct updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.\nPlease provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time."
   },
   {
    "group": "ai",
-   "source": "AIHOT",
-   "title": "Anthropic 在 Messages API 推出异步工具，Claude 等待工具时可持续工作",
-   "url": "https://aihot.news/items/ovxoycyqk19dgpxctzeitg4ft",
+   "source": "Claude 官方博客",
+   "title": "Find and build on artifacts your coworkers share",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
    "published": "2026-12-09T00:00:00.000Z",
-   "description": "Anthropic 发布异步工具（async tools），在 Messages API 正式可用，Claude Managed Agents（公测）中也支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ovxoycyqk19dgpxctzeitg4ft",
-   "excerpt": ""
+   "description": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+   "excerpt": "Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab) , you can use it or make your own version instead of starting from scratch. Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one. Explore is in beta on web and desktop. It’s off by default on Enterprise, and the public page isn’t available in the EU or UK.\nAn artifact is something you make by describing it to Claude, like a dashboard or a pricing calculator. Artifacts can use live data, you can ask Claude questions in them, and you can install artifacts as apps on Mac or Windows (opens in new tab) . The Anthropic team that builds artifacts runs its weekly meeting in an artifact.\nWhen someone at work makes something with Claude, it tends to stay with them and whoever they shared it with directly. Someone on another team may end up making the same thing. Now, they can look on Explore first and build on the original.\nFor example, if someone makes a task tracker, their team can use it as is, but another team may need different stages or approvals. Someone on that team can choose “Make your own” to get a private copy, then tell Claude what’s different. If you like what someone made, you can also see what else they’ve shared.\nAs your team makes more artifacts, it can get harder to find the most useful ones. Ask an admin to feature those at the top of the page, like the ones new hires should see first.\nKlaviyo’s teams have made more than 7,000 artifacts this year, including dashboards for tracking Black Friday and Cyber Monday metrics, internal calculators, and playbooks for handling customer escalations.\nYour company’s Explore page only shows you artifacts you can already open. If a coworker makes their own version of yours, it may include the original’s files and any saved data they can see, so check what’s there before you share.\nAt Anthropic, we share what we’re working on, including artifacts, all the time. Someone posts something in Slack, often before it’s done, and says why they made it. People try it and ask how it works, and some of them go off and make their own. A lot of our projects get started this way. Claude Code was first a short demo that an engineer posted to get feedback. Seeing what someone in a similar job has made can give you an idea for your own.\nWe wanted the public Explore page to feel like a small exhibition, so we chose each featured artifact ourselves. We’re starting with w"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+   "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+   "published": "2026-12-09T00:00:00.000Z",
+   "description": "Apply the classification your company uses for files and email to how your employees use Claude.",
+   "excerpt": "Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API.\nThe security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.\nOwners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels, and Claude won’t act on files and email that have them in the Microsoft 365 connector or Claude for Excel, PowerPoint, Word, and Outlook. One list covers both the Microsoft 365 connector and the add-ins for each Office app.\nWhen Claude tries to open a blocked file or email through the Microsoft 365 connector, Claude gets a notice instead of the content. In the add-ins, people see a message that Claude is unavailable for that document or email. Blocking a label doesn't change anyone's access in Microsoft 365.\nLabel blocking depends on the labels Microsoft reports and doesn't cover all files or surfaces, so review the Help Center to learn more about its limitations.\nInference hooks connect Claude to the data security tools your organization already uses. With file checks, now in beta, your tools can allow or deny a file based on its Microsoft Purview sensitivity label or its content when someone attaches it in a chat or project, including chats in the unified Claude experience. Denied files aren't stored or passed to Claude.\nYou set the rules in your own tools. File checks are off by default for existing inference hook customers, and sending file content is a separate setting, so you can check labels without sending the file itself. File checks don't cover every file or every Claude surface. See our documentation for what is and isn't checked.\nYour team can also see labels after a user uploads a file. For Word, Excel, PowerPoint, and PDF files, the upload event in the Compliance API's Activity Feed can now include the IDs of sensitivity labels read from the file. Not every label or upload is covered. The IDs appear in a new field on upload events, so your SIEM can read them from the same feed, with no new en"
   },
   {
    "group": "ai",
@@ -1672,33 +1714,6 @@
    "published": "2026-12-09T00:00:00.000Z",
    "description": "Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.（标签：Generally available、Plugins、Admin controls）",
    "excerpt": "Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.\nStarting December 9, write tools that are off by default, and that no admin has blocked, will gradually turn on with Always ask for eligible Team and Enterprise organizations that first added the Microsoft 365 connector before November 9.\nSaved settings are kept, so a blocked tool or connector stays Blocked. If a tool is set to Always allow, Claude may use it without asking anyone first, including in “Automatically approve” mode and in some scheduled tasks.\nYou can review write tools in Connectors and block any you want off. Saving applies at once: unblocked tools turn on, and members' earlier Always allow choices can take effect, so Claude may stop asking. See the Help Center for more details.\nClaude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.\nGive each agent in Claude Tag its own short-lived credential for your systems, in place of a shared API key.\nCentralized management is out of beta and now generally available, with support for more than one identity provider per company.\nYou can now add Intuit QuickBooks in Claude, a plugin for categorizing transactions, reconciling accounts, and managing bills in QuickBooks.\nWe're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.\nAdmins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.\nAdmins can now lock the effort level for everyone in their organization in Claude Code through managed settings.\nEnterprise plans now get one Plugins page for everything you add to Claude, with your own plugins listed first."
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
-   "title": "Keep agents working while they wait for tools",
-   "url": "https://claude.com/resources/articles/async-tools",
-   "published": "2026-12-09T00:00:00.000Z",
-   "description": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
-   "excerpt": "Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.\nWithout async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes. Instead of waiting for the tests to finish, Claude can write the notes while they run.\nYour application tells Claude that the tests are still running, and Claude moves on to the release notes. When the tests finish, your application sends the results, and Claude can look into any failures.\nRunning tests, analyzing large datasets, and searching across many documents are good uses for async tools, as long as Claude has other work to do while tool calls run. You can keep your existing tool definitions and decide, call by call, which results to send later.\nIn Claude Managed Agents, turn on async tools when you create a session, and Claude and its subagents can keep working while their tools run. Claude can also respond to your messages in the meantime.\nAsync tools are available on Claude Opus 4.8 and newer models. You can use async tools in both the Messages API and Claude Managed Agents on the Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). On Amazon Bedrock, Claude Models on Google Cloud (Google managed), and Microsoft Foundry, async tools are available only in the Messages API.\nTo add async tools to your agent, read the documentation .\nClaude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.\nA new Explore page helps your team find what coworkers share, plus a public page for ideas\nTag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.\nProduct updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.\nPlease provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time."
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
-   "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-   "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-   "published": "2026-12-09T00:00:00.000Z",
-   "description": "Apply the classification your company uses for files and email to how your employees use Claude.",
-   "excerpt": "Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API.\nThe security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.\nOwners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels, and Claude won’t act on files and email that have them in the Microsoft 365 connector or Claude for Excel, PowerPoint, Word, and Outlook. One list covers both the Microsoft 365 connector and the add-ins for each Office app.\nWhen Claude tries to open a blocked file or email through the Microsoft 365 connector, Claude gets a notice instead of the content. In the add-ins, people see a message that Claude is unavailable for that document or email. Blocking a label doesn't change anyone's access in Microsoft 365.\nLabel blocking depends on the labels Microsoft reports and doesn't cover all files or surfaces, so review the Help Center to learn more about its limitations.\nInference hooks connect Claude to the data security tools your organization already uses. With file checks, now in beta, your tools can allow or deny a file based on its Microsoft Purview sensitivity label or its content when someone attaches it in a chat or project, including chats in the unified Claude experience. Denied files aren't stored or passed to Claude.\nYou set the rules in your own tools. File checks are off by default for existing inference hook customers, and sending file content is a separate setting, so you can check labels without sending the file itself. File checks don't cover every file or every Claude surface. See our documentation for what is and isn't checked.\nYour team can also see labels after a user uploads a file. For Word, Excel, PowerPoint, and PDF files, the upload event in the Compliance API's Activity Feed can now include the IDs of sensitivity labels read from the file. Not every label or upload is covered. The IDs appear in a new field on upload events, so your SIEM can read them from the same feed, with no new en"
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
-   "title": "Find and build on artifacts your coworkers share",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "published": "2026-12-09T00:00:00.000Z",
-   "description": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
-   "excerpt": "Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab) , you can use it or make your own version instead of starting from scratch. Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one. Explore is in beta on web and desktop. It’s off by default on Enterprise, and the public page isn’t available in the EU or UK.\nAn artifact is something you make by describing it to Claude, like a dashboard or a pricing calculator. Artifacts can use live data, you can ask Claude questions in them, and you can install artifacts as apps on Mac or Windows (opens in new tab) . The Anthropic team that builds artifacts runs its weekly meeting in an artifact.\nWhen someone at work makes something with Claude, it tends to stay with them and whoever they shared it with directly. Someone on another team may end up making the same thing. Now, they can look on Explore first and build on the original.\nFor example, if someone makes a task tracker, their team can use it as is, but another team may need different stages or approvals. Someone on that team can choose “Make your own” to get a private copy, then tell Claude what’s different. If you like what someone made, you can also see what else they’ve shared.\nAs your team makes more artifacts, it can get harder to find the most useful ones. Ask an admin to feature those at the top of the page, like the ones new hires should see first.\nKlaviyo’s teams have made more than 7,000 artifacts this year, including dashboards for tracking Black Friday and Cyber Monday metrics, internal calculators, and playbooks for handling customer escalations.\nYour company’s Explore page only shows you artifacts you can already open. If a coworker makes their own version of yours, it may include the original’s files and any saved data they can see, so check what’s there before you share.\nAt Anthropic, we share what we’re working on, including artifacts, all the time. Someone posts something in Slack, often before it’s done, and says why they made it. People try it and ask how it works, and some of them go off and make their own. A lot of our projects get started this way. Claude Code was first a short demo that an engineer posted to get feedback. Seeing what someone in a similar job has made can give you an idea for your own.\nWe wanted the public Explore page to feel like a small exhibition, so we chose each featured artifact ourselves. We’re starting with w"
   },
   {
    "group": "ai",
@@ -1869,7 +1884,7 @@
    "url": "https://www.supplychain247.com/article/maersk-2027-warehouse-trends",
    "published": "2026-12-08T14:45:00.000Z",
    "description": "Maersk says AI, modular robots, real-time inventory, and flexible networks will shape warehousing in 2027, but bad data could slow it down.",
-   "excerpt": ""
+   "excerpt": "Warehouse operators will use AI in daily planning and add robots in stages in 2027, Maersk predicts in a Dec. 7 outlook . The logistics company also expects businesses to check inventory more often and line up extra warehouse space for when freight arrives late or in bigger batches than planned.\nThe outlook draws on an interview with Kevin Bennett, vice president of global business development for Maersk Contract Logistics. Maersk cites port congestion and tariff uncertainty as reasons to keep stock closer to factories and customers.\nMaersk expects warehouse teams to use AI to decide where to store fast-selling items and which orders to release together for picking . Managers would still handle exceptions and make the final call when plans change. &ldquo;In 2027, the focus will increasingly be on integrating successful tools into standard operations,&rdquo; Maersk wrote.\nThe outlook also points to digital twins, computer models that simulate how a warehouse runs. Teams can use these models to see how far pickers would walk in a new layout or how many workers they&rsquo;d need on a shift.\nMaersk expects warehouses to automate repetitive, physically demanding jobs that take up a lot of staff time. That could mean using mobile robots to move goods or lights on shelves to show workers which item to pick. Adding equipment in stages lets operators expand as order volumes grow and spread the cost over time.\nMaersk expects radio-frequency identification ( RFID ) tags and robots that count stock to give teams more frequent updates on what&rsquo;s on hand. If inventory turns up in the wrong spot or a shipment looks short, staff can investigate sooner and adjust delivery promises.\nThose tools rely on accurate product records. Incorrect carton dimensions or mismatched units of measure can lead to mistakes even in an automated warehouse . Warehouse software also needs to share data with order and transportation systems so teams can act on changes. Maersk sees a shortage of managers who understand how goods move through a warehouse and how to use the software and equipment on the floor.\nMaersk expects more companies to arrange overflow space and use cross-docking, where freight moves from an inbound truck to an outbound one with little or no time in storage. Those options help operators handle a surge in arrivals while keeping goods flowing to factories and stores. Maersk says suitable modern warehouse space is getting harder to find in parts of the U.S. and Europe, so "
   },
   {
    "group": "ai",
@@ -1888,60 +1903,6 @@
    "published": "2026-12-08T13:58:56.000Z",
    "description": "Employers expect a net gain of 89 million jobs over the next five years, but many workers will lack the skills or pathways to fill them, according to the World Economic Forum’s recently released Future of Jobs Report 2027 . The net gain reflects the anticipated creation of 217 million jobs and displacement of 128 million, according to the report. Employers estimate that 64 in every 100 workers will need training and 14—or one in seven—are unlikely to receive it, up from 59 and 11, respectively, in 2025. For workers in declining jobs—those roles that employers expect to shrink by 2032—the most ",
    "excerpt": "Employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving more job creation and displacement than any other trend, World Economic Forum report shows.\nEmployers expect a net gain of 89 million jobs over the next five years, but many workers will lack the skills or pathways to fill them, according to the World Economic Forum’s recently released Future of Jobs Report 2027 .\nThe net gain reflects the anticipated creation of 217 million jobs and displacement of 128 million, according to the report. Employers estimate that 64 in every 100 workers will need training and 14—or one in seven—are unlikely to receive it, up from 59 and 11, respectively, in 2025. For workers in declining jobs—those roles that employers expect to shrink by 2032—the most similar roles are often shrinking too. The report maps how workers could move from declining to growing jobs and finds that those whose roles are expected to shrink fastest have the fewest options. Employers face converging pressures: 63% cite trends from at least three of five areas: technology, geopolitics, the economy, demographics, and energy. “Employers expect more jobs in 2032 than today, but many people in declining roles have the fewest options, and the training gap is growing,” Sriram Gutta, head of the Centre for the New Economy and Society, World Economic Forum, said in a statement announcing the report’s findings December 3. “Employers and governments need to widen access to training, and they need to start now, because technology is changing the labour market at unprecedented speed.”\nArtificial intelligence (AI) is the technology that is leading the way in reshaping the workforce, with six in 10 employers saying AI will affect their organization’s growth by 2032—more than any other trend, according to the report’s authors. They also expect AI deployment in nearly 80% of roles and AI-related productivity gains in more than half. AI is expected to create and displace more jobs than any other single trend—about 19 million and 18 million, respectively—leaving its net employment effect moderately positive. The largest net gains are attributed to other trends: growing working-age populations (11 million jobs) and energy-related trends (10 million jobs).\nAmong the gains, frontline workers are in the best position moving forward, according to the report. The fastest-growing roles over the next five years will be in technology and energy transition, including AI and machine le"
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "published": "2026-12-08T08:00:00.000Z",
-   "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "excerpt": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.\nPerplexity ⁠ (opens in a new window) is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer.\nComputer coordinates models, including GPT‑6 Astra ⁠ and GPT‑6 Sol ⁠ , to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems.\n“Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.\nPerplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says.\nUltrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important.\nPerplexity’s engineering team uses Codex ⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate.\nHe adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.”\nEngineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate.\nPerplexity has been testing Cyber models and the Daybreak ⁠ cybersecurity platform in extensive security reviews of its product and infrastructure.\nDaybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address.\nFrom completing complex tasks to building and reviewing the "
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "读见早报 · 12-08｜GitHub 解读 Fusion、Scott Wu 谈 Devin、AI 与密码学迁移",
-   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-08?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-12-08T06:00:00.000Z",
-   "description": "📝 今日导语 GitHub 逐轮调度模型，Scott Wu 谈 Devin 的企业推广，密码学披露提醒团队预演迁移。 🏷 今日关键词： 模型路由 企业交付 密码迁移 推理集群 大促预演 📰 今日精选内容 GitHub 公开 Copilot Fusion 的逐轮路由与最新实测 The GitHub Blog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 Cognition 创始人 Scott Wu 谈 Devin、招聘与 AI 时代的资本 David Senra &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 90 AI 与密码学风险：联合披露之后，系统如何准备迁移 数字生命卡兹克 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 Meta 用智能体优化广告推理集群，验证成了新的瓶颈 Engineering at Meta &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 Serval 的 Jack Gaul 谈一线部署工程师如何验证客户需求 Lenny&apos;s Podcast &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 90 腾讯技术工程拆解 Super Agent：从任务规划到工具执行 腾讯技术工程 &nbsp;·&nbsp; 文章 &nbsp;·&",
-   "excerpt": "推荐理由 · GitHub 把 Copilot Fusion 开放给所有 Copilot 计划，用户选推理档位，系统按每轮任务挑选模型和协作方式。文章把昂贵判断、常规操作和缓存损耗放进同一张成本账，适合正在为长任务选择工具的团队。读完可以拿自己的仓库测试完整任务、人工补救和花费，再决定默认用哪个档位。\nGitHub Copilot Fusion 会在每轮任务中动态编排多个编码智能体，通过智能选择模型和工作流模式，在编码智能体基准测试中取得领先排名，成本约为领先替代方案的三分之一。\n推荐理由 · Scott Wu 用 Citi 的部署经历解释企业怎样推广 Devin。他关心开发者先学会哪些工作流，团队如何衡量实际收益，以及谁到客户现场负责交付。访谈把融资话题拉回日常组织：代码产出变快时，客户渠道、算力预算和能持续承担结果的人，各自在哪一步成为约束？\nCognition 创始人 Scott Wu 解释了客户为何开始把整个项目交给 Devin、他为何偏爱聘用有创业经历的人，以及 AI 降低执行成本后资本为何可能更重要。\n推荐理由 · 卡兹克把两家实验室的联合披露放进公钥密码与迁移的历史里，说明一次研究进展为何会牵动证书、签名和依赖软件的团队。读这篇可以先梳理哪些公开信息来自官方，哪些是作者判断，再从系统清单、换钥和兼容演练三个角度理解组织需要做的准备。\n本文梳理了AI在密码学领域发现的底层数学弱点引发的密码危机，从RSA和椭圆曲线密码学的原理，到Shor算法、后量子密码学，再到政府紧急升级的连锁反应，最终揭示了AI加速数学发现与人类安全迁移之间日益拉大的鸿沟。\n推荐理由 · Meta 用编排智能体搜集多种调参机会，让验证成为下一段主要工作。负责在线推理的人可以比较发现候选、验证质量和发布回退分别由谁负责。\nMeta 推出 ASEA，这是一套 AI 智能体编排系统，通过协调专门的子智能体来优化广告推理集群效率；该系统在 4 个月内实现了三分之二的容量效率目标，并让建模工程师无需基础设施专家协助，也能调整服务配置。\n推荐理由 · Jack Gaul 用客户现场的原型和试点解释何时定制、何时留给通用产品。想做企业 AI 交付的人可以用他的例子检查需求和成功指标是否同样清楚。\nServal 的 Jack Gaul 讲述前线部署工程师如何从客户对话中找到真正的需求，以及怎样判断哪些功能值得做进产品。\n推荐理由 · 腾讯技术工程横向拆解多种智能体的任务规划与工具调用。选型时可把持续任务拆成上下文、状态和执行环境三部分，逐项判断谁承担失效恢复。\n本文系统性地拆解了 Super Agent 的核心价值、五大产品特性（统一性、连续性、机动性、统筹性、主动性）及其对应的架构设计，分析了前端交互、事件分发、Router 与 Worker 层级的职责划分，并对比了 DeepSeek Harness 等头部产品的实现差异。\n推荐理由 · 淘宝质量团队用活动时间、用户路径等维度生成大促预演场景，再交叉核对真实链路。做发布保障的人可以借此改进模拟覆盖和真实订单对照。\n本文介绍了一种基于五维场景建模、AI动态修正和多链路交叉验证的双11大促功能预演模型，实现了95.1%的预测准确率和99%的订单加权覆盖率，系统化地解决了新增玩法带来的测试挑战。\n推荐理由 · MiniMax 把一部分长上下文缓存放到固态盘。对部署团队而言，文章有助于区分介质成本、显存占用与读取延迟，明确复测时该记哪些账。\nMiniMax 宣布开源高性能加速基础组件 MFlashKV，通过软硬件协同设计和国产 SSD 替代，将大模型长上下文推理中的 KV Cache 成本大幅降低约 99.4%。\n推荐理由 · Schmid 把同一模型接到不同工具接口，比较完成任务的往返和消耗。维护代码智能体的人可挑一批自有任务，检验删工具后的质量与速度。\nPhilipp Schmid 对比四种代码智能体框架，发现准确率接近时，模型操作的轮数、Token 消耗和单任务成本可能差很多。\n推荐理由 · Orange 分享从试点走向企业共用底座的过程。准备扩展多团队使用的人，可以着重看评测如何留下证据、权限由谁治理，以及何时推进上线。\nOrange 统一管理集团的智能体评测和治理，同时由各地业务团队针对本地客户和运营需求设计流程。\n推荐理由 · 做开源模型适配的团队可以用文章比较训练数据与智能体工具接口的匹配，选择先复测的任务和通用能力。\n本文详细介绍如何使用 GRPO 为开放权重语言模型训练 Harness 适配器，分享了在 6 种 Harness 上训练 Inkling 2 Mini 适配器的经验，并介绍了用于任务选择和难度评定的 UltraTerminal。\n推荐理由 · 有长镜头或多素材工作流的创作者，可以用公布的生成和编辑功能检查人物连贯性、修改代价与成片上限。\n文章发布了阿里巴巴全新视频生成大模型HappyWan，支持45秒一次成片、70个全模态参考、多语言适配及精准编辑，显著提升AI视频创作的艺术表现力与性价比。\n推荐理由 · 机器人团队可以直接对照遥操作、仿真和真实反馈在不同案例里解决的问题，判断手头缺的是数据还是可靠验证。\n四组机器人研究者分享智能体如何从实地探索中学习、怎样采集灵巧操作数据，以及训练出的足球策略如何跑到真实人形机器人上。\n推荐理由 · 张祥雨把代码、视觉表达与动作表示放在同一问题里讨论。可用来比较显式结构和自由生成各自带来什么训练信号。\n阶跃首席科学家张祥雨阐述了 Coding 作为物理世界表征、RSI 数据生产机制、Step 5 架构设计及 Loop Transformer 的潜力，揭示了大模型研发中的关键技术思考与实践挑战。\n推荐理由 · 推理服务团队可用真实编码请求理解长会话、输出速度和缓存命中的关系，避免拿短提示的吞吐量估算线上体验。\n菲利普·基利结合 Baseten 的实验，说明模型路由、会话亲和和端到端性能测试怎样改善编程智能体的推理效率。\n推荐理由 · "
-  },
-  {
-   "group": "wh",
-   "source": "MH&L",
-   "title": "From Telematics to Training: How Fleet Leaders Can Turn Safety Data Into Safer Operations",
-   "url": "https://www.mhlnews.com/technology-automation/article/55423520/from-telematics-to-training-how-fleet-leaders-can-turn-safety-data-into-safer-operations",
-   "published": "2026-12-08T05:05:00.000Z",
-   "description": "Visibility into what drivers do on the road is not the same as helping them drive more safely.",
-   "excerpt": "A useful philosophy around shifting safety culture revolves around three key operational priorities:\nOver the past decade, the commercial fleet industry has taken big steps in integrating technology to better understand how future crashes can be prevented.\nMany trucks now carry dashcams, telematics sensors and electronic logging devices that track hard braking, lane shifting and speed fluctuation. However, visibility into what drivers do on the road is not the same as helping them drive more safely.\nToo often, operations teams treat these tools as digital surveillance. When managers spend their days reviewing video clips to catch infractions and issue write-ups, safety performance doesn&rsquo;t improve. While this type of top-down policing brings attention to behaviors a driver shouldn&rsquo;t exhibit on the road, it doesn&rsquo;t necessarily change how they drive when nobody is watching.\nPolicing drivers also creates an immediate operational problem: Drivers are only compliant when authority has direct oversight. As soon as drivers pull out, the pressure disappears.\nThe cultural cost is even steeper. When drivers believe cameras and sensors exist strictly to catch mistakes, they disengage. Instead of viewing technology as protection against false claims or aggressive motorists, they treat it with suspicion. Some push back against company policies; others find ways to block lenses or disconnect sensors.\nReal safety comes down to habits, not enforcement. To reduce collision severity and protect operating margins, fleet leaders need to shift from catching errors after the fact to building an adaptive, behavior-driven culture.\nMy philosophy around shifting safety culture revolves around three key operational priorities:\nThese practices help fleet leaders move safety to a habit rather than a box to check.\nOne of the biggest blind spots across commercial fleets is the lack of a structured near-miss program. While this may sound surprising, it is also understandable. Close calls do not generate a repair bill or medical claim, so other responsibilities often take precedence.\nLoss history can help explain past incidents, but it offers limited insight into hazards that have yet to cause damage or a claim. Close calls give fleet leaders the opportunity to act sooner. A car cutting across a driver&rsquo;s blind spot or slick pavement on a loading ramp can reveal a problem before someone gets hurt.\nLooking for patterns in these events points to vulnerabilities that ca"
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "published": "2026-12-08T05:00:00.000Z",
-   "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "excerpt": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.\nMillennium adopted OpenAI models early, and its investment, technology and operations teams have since worked with OpenAI to apply those capabilities to research and analysis, among other complex workflows. This expanded engagement continues the firm’s commitment to making leading commercial AI tools available to its employees.\nUnder the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can build on that momentum and deliver greater impact.\nThe agreement with Millennium adds to OpenAI’s work with financial institutions including the likes of JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank, and more."
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-   "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-   "published": "2026-12-08T04:26:52.000Z",
-   "description": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
-   "excerpt": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.\nThe largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year.\nOn our best-papers episode with alphaXiv , we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks.\nRehaan Ahmad picked Finetuning with Sampling . The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning.\nLino Le Van picked LeJEPA . It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution.\nDaniel Kim and I both picked Recursive Language Models . Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces.\nVibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run.\nThe episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters.\nAs for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions.\nOur read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and t he Platonic Representation Hypothesis .\nWhile there is lots of pretrain/midtrain discussions, there are plenty of quant trading and post-training and RL-environment vendors .\nNemotron-Cascade picked up a Best Paper award for staging RL one domain at a time. The Sejnowski–Hinton Prize went to the 2017 elastic weight consolidation paper, a way to learn a new task while retaining what a network learned before.\nAI News for 12/6/2026-12/7/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space . You can opt in/out of email frequencies!\nAI Cryptanalysis Collides with Web PKI, Pacing Proposals and Regulation\nLab-confirmed cryptographic weaknesses : According to a Turing Post summary , Anthropic and OpenAI confirmed that unreleased models independently found weaknesses in the mathematical founda"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "datasette 0.65.7",
-   "url": "https://simonwillison.net/2026/Dec/8/datasette/",
-   "published": "2026-12-08T03:34:43.000Z",
-   "description": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
-   "excerpt": "This is a beat by Simon Willison, posted on 8th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
   }
  ]
 }
