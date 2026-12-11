@@ -1,0 +1,296 @@
+{
+ "type": "daily",
+ "date": "2026-12-11",
+ "headline": "Claude Duet 结束预览、Google 发新转录模型；仓储侧海柔签约机器人三个月翻倍到 2 万台。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "Epoch AI 客座分析：若 AI 收入增速不放缓，OpenAI 与 Anthropic 2027 年收入会到多少",
+     "source": "Epoch AI（经 AIHOT 收录）",
+     "published": "2026-12-10",
+     "readMinutes": 10,
+     "summary": "独立研究员 Joan Cabezas 用“基线增长＋能力解锁带来的激增”框架外推：两家 2026 年 9 月合并年化收入约 1200 亿美元，基线月增约 10%，已出现两次与编码、智能体相关的激增。文中给出 2027 年三档情景（约 5000 亿／7000 亿／1 万亿美元）。原文英文，这里是 AIHOT 转载的节选。",
+     "takeaways": [
+      "两家合并年化收入约 1200 亿美元，约为一年前 220 亿的 5.5 倍",
+      "增长由“稳定基线（约 10%/月）＋能力解锁式激增”构成，编码和智能体是两次解锁",
+      "按作者估算，现有算力足以支撑最激进的 1 万亿美元情景",
+      "这是推测性框架，不是预测，适合用来校准对市场预期的判断"
+     ],
+     "why": "想做 AI 产品经理或 FDE，需要知道需求侧到底在哪些能力上被“解锁”；这篇用数据说明编码和智能体是真正的收入引擎。",
+     "url": "https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau",
+     "tags": [
+      "报告",
+      "数据"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "深入 Lovable：一个 130 亿美元估值的 vibe coding 产品是怎么做工程的",
+     "source": "Latent Space × Syntax.fm",
+     "published": "2026-12-10",
+     "readMinutes": 40,
+     "summary": "Lovable（用自然语言生成应用的 vibe coding 产品）联创兼 CTO Fabian Hedin 的访谈。内容包括：用 100 个编码代理做同一题并筛选结果、第一版多智能体系统反而让产品变差、让代理连同整台“电脑”一起分叉、Drafts 功能并行尝试多个方向、按消息一个积分的定价曾让公司亏钱。原文英文，另有 YouTube 带图版。",
+     "takeaways": [
+      "多个代理同跑一题时，用编译通过、内存占用等可自动判定的指标筛选",
+      "多智能体并不天然更好，Lovable 第一版就让产品变差",
+      "按消息计费的积分模型与真实成本不匹配会亏钱",
+      "注：我只读到节目目录和开头，细节需听完整期"
+     ],
+     "why": "你平时用 Claude 做网站和 Agent，这是一线团队讲“代理产品怎么落地、怎么定价”的复盘，对 AI 产品经理方向很有参考。",
+     "url": "https://latent.space/p/lovable/",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "Nemotron 背后的开放数据：英伟达公开了哪些训练数据、怎么构建",
+     "source": "Hugging Face（NVIDIA）",
+     "published": "2026-12-10",
+     "readMinutes": 12,
+     "summary": "英伟达梳理 Nemotron 3 与 3.5 系列已公开的训练数据集、构建方式和获取位置。文中引用 Artificial Analysis 开放度指数（多个型号 83/100）和 Mozilla 2026 年 9 月报告：16 个主要开放模型中，只有 Nemotron 提供了训练数据。原文英文，且是厂商自述。",
+     "takeaways": [
+      "“开放权重”不等于“开放数据”，Nemotron 是少数连数据都发的",
+      "数据按预训练、后训练、图像等生命周期分类整理",
+      "可直接在 Hugging Face 找到数据集，用于微调或研究"
+     ],
+     "why": "想自己微调模型或做 Agent 评测，需要知道有哪些可用的开放数据；也能学到数据集是如何分层构建的。",
+     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+     "tags": [
+      "报告"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Claude Duet 结束研究预览",
+     "source": "Claude 更新日志",
+     "summary": "主动检查邮箱、日历并接手任务的 Claude 智能体，向 Pro/Max/Ultra/Team 用户开放，欧盟、英国、瑞士暂不可用。",
+     "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+     "tags": [
+      "产品更新"
+     ],
+     "vendorClaim": true,
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "Claude API 支持异步工具",
+     "source": "Claude 更新日志",
+     "summary": "工具还在运行时可先返回 running 状态，稍后再发结果，Claude 可继续干别的；Messages API 已正式可用。",
+     "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+     "tags": [
+      "产品更新"
+     ],
+     "vendorClaim": true,
+     "published": "2026-12-09"
+    },
+    {
+     "pick": false,
+     "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1",
+     "source": "Google DeepMind",
+     "summary": "两款语音转文字模型，分别用于实时流式和最长 8 小时的长录音，支持 1000 个自定义词，暂无独立测评。",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true,
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "微软 MAI Code 2.1：编码榜第 6，成本约为同分模型 1/10",
+     "source": "AIHOT 整理",
+     "summary": "Artificial Analysis 编码代理指数得 53 分，比上代高 14 分；数据来自官方转引，暂无独立复测。",
+     "url": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true,
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "Anthropic 研究多智能体的“集体失灵”",
+     "source": "读见早报（BestBlogs）",
+     "summary": "公地悲剧、协调失灵等五类问题；实验显示明确规则和个人配额比激励机制更有效。",
+     "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-11",
+     "tags": [
+      "研究"
+     ],
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "Kimi Work 上线 30+ 办公插件与技能录制",
+     "source": "AIHOT 整理",
+     "summary": "可连接飞书、钉钉、Notion 等办公软件，国内可直接用。",
+     "url": "https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr",
+     "tags": [
+      "产品更新"
+     ],
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "英国上诉法院：Getty 诉 Stability AI 败诉",
+     "source": "AIHOT 整理",
+     "summary": "法院认为模型权重本身不构成侵权副本。",
+     "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+     "tags": [
+      "观点"
+     ],
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "Google 联合多品牌的 Gemini 智能眼镜今日开售",
+     "source": "AIHOT 整理",
+     "summary": "重 41g、续航最长 9 小时，支持 70 多种语言实时翻译。",
+     "url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "AlphaFold Kinome：预测细胞激酶信号网络",
+     "source": "Google DeepMind",
+     "summary": "用结构预测绘制六个物种的激酶信号通路，属于 AI 辅助科学研究。",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "tags": [
+      "研究"
+     ],
+     "vendorClaim": true,
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "海柔机器人三个月内签约机器人翻倍：HaiPick Climb 突破 2 万台",
+     "source": "The Robot Report",
+     "published": "2026-12-10",
+     "readMinutes": 6,
+     "summary": "海柔（Hai Robotics）称截至 2026 年 11 月底，HaiClimber 料箱机器人累计签约超 2 万台，8 月时是 1 万台。该系统是“简化版 ASRS”（自动存取系统）：高个子机器人在窄巷道里取放最高 12 米的料箱，最高 4000 箱/小时。原文英文，数据主要来自公司自述。",
+     "takeaways": [
+      "有 6 个项目签约机器人超 1000 台，大型复杂项目占比上升",
+      "欧洲某时尚零售商项目含 1500+ 台，称是全球最大的货架爬升机器人部署",
+      "安踏仓库先上 125 台，一期上线几个月后追加 166 台，客户倾向先试点再扩容",
+      "NAPA 汽配也选了其 ASRS，说明北美售后件分销在采用"
+     ],
+     "why": "海柔是你关注的料箱机器人路线的代表之一，这篇有具体项目规模和“先小后大”的扩容逻辑，适合做求职面试时的行业素材。",
+     "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+     "tags": [
+      "数据",
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "亚马逊机器人工程师访谈：机器人首先是个物理系统",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-10",
+     "readMinutes": 8,
+     "summary": "亚马逊机器人硬件工程师 Santosh Yadav 认为，物理 AI（让机器人具备通用能力的 AI）卡在执行器而非模型：惯量、刚度、摩擦、齿隙、线缆磨损、电气噪声都会让“更好的模型”没用。他主张软硬件和控制系统一起设计。原文英文，是访谈观点，不是实测数据。",
+     "takeaways": [
+      "很多看似控制/软件的问题，本质是折算惯量和柔性问题",
+      "可靠性要看一班次内成千上万次重复，而不是演示效果",
+      "硬件、控制、电气要联合设计",
+      "这篇只读了前半部分，后文谈通用机器人需要的技术进步"
+     ],
+     "why": "你在机械·机器人和物流工程之间选方向，这篇说明机械与控制基础在物理 AI 时代仍是瓶颈，可作为择校时的参考。",
+     "url": "https://roboticsandautomationnews.com/2026/12/10/interview-with-amazon-robotics-engineer-a-robot-is-a-physical-system-first/108453/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "Gebrüder Weiss 为 Hilti 建自动化物流中心：单位面积吞吐称提升 5 倍",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-10",
+     "readMinutes": 3,
+     "summary": "奥地利 Wolfurt 的新物流中心整合了 Hilti 原本分散的仓储、拣选、库存、运输协调和国际配送，有 5.4 万个托盘位，日均约 1000 托盘入库、1100 单出库。自称同等人员下单位面积吞吐是传统设施的 5 倍。高位自动化库里还有专门防火的锂电池存储区。原文英文，数据是企业自述。",
+     "takeaways": [
+      "整合多个分散仓库是效率提升的重要来源，不只是设备本身",
+      "锂电池存储需要单独的防火分区设计",
+      "“5 倍”缺少对比基准，读时注意口径"
+     ],
+     "why": "这是一个完整的第三方物流（3PL）+自动化高位库案例，规模、品类、安全设计都可以拿来做课程设计或面试素材。",
+     "url": "https://roboticsandautomationnews.com/2026/12/10/gebruder-weiss-increases-warehouse-throughput-fivefold-with-automation/108454/",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": false,
+     "title": "2027 IFOY 决赛名单公布，极智嘉入围",
+     "source": "DC Velocity",
+     "summary": "国际内部物流与叉车年度奖决赛入围名单含 Geekplus、Jungheinrich、STILL 等；2027 年 1 月德国多特蒙德测试，4 月 22 日颁奖。",
+     "url": "https://www.dcvelocity.com/technology/finalists-are-set-for-2027-ifoy-automation-and-forklift-competition",
+     "tags": [
+      "行业"
+     ],
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "Noble Machines 开放 Moby 工业人形机器人预订",
+     "source": "Robotics & Automation News",
+     "summary": "面向工业场景的人形机器人开始接受预订。",
+     "url": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/",
+     "vendorClaim": true,
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "亚马逊在德州测试辅助配送司机的机器人",
+     "source": "Supply Chain Dive",
+     "summary": "仅见标题，未读正文；属末端配送方向。",
+     "url": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "进口集装箱量持续攀升",
+     "source": "DC Velocity",
+     "summary": "进口货量保持强劲，仓储与港口压力上升。",
+     "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/import-volumes-continue-to-climb",
+     "tags": [
+      "数据"
+     ],
+     "published": "2026-12-10"
+    },
+    {
+     "pick": false,
+     "title": "ARC：AI 供应链正变得系统性脆弱",
+     "source": "Logistics Viewpoints",
+     "summary": "ARC 分析师指出算力、芯片、云厂商高度集中，企业应把算力当作供应链资源做韧性评估。",
+     "url": "https://logisticsviewpoints.com/2026/12/10/the-ai-supply-chain-is-becoming-systemically-fragile/",
+     "tags": [
+      "观点"
+     ],
+     "published": "2026-12-10"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Epoch AI、Import AI 抓取失败（HTTP 403）；Epoch 文章通过 AIHOT 转载读取。",
+  "Lovable 访谈只读到节目目录，Amazon 访谈只读前半，Supply Chain Dive 无正文。",
+  
+  "仓储精读仅 3 条，其余为新闻性内容。"
+ ]
+}
