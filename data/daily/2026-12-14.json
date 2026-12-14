@@ -1,0 +1,295 @@
+{
+ "type": "daily",
+ "date": "2026-12-14",
+ "headline": "OpenAI 发布 GPT-6.3 Astra 修正 6.2 的口碑，圈内认为主要是追平而非反超；仓储侧 ARC 提醒别只看峰值吞吐，要看截单前能救回多少订单。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "OpenAI 发布 GPT-6.3 Astra：编程更强、单任务成本更低，新增原生音视频和持久模式",
+     "source": "OpenAI",
+     "published": "2026-12-11",
+     "readMinutes": 10,
+     "summary": "OpenAI 称 GPT-6.3 Astra 在 Terminal-Bench 4.1（终端里完成真实任务的编程评测）上分数高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本约为后者的十分之一。ChatGPT Plus/Pro/Business 用量比 GPT-6.2 提高 3 倍，API 速度提升 25%；首次能直接理解视频动态和声音。855 个网页提示词的对比中，评审约五分之四更偏好它做的网站。原文英文。",
+     "takeaways": [
+      "Vals AI 代码迁移评测 89.6%，为官方给出的新高",
+      "新增持久模式，可让 Codex/API 长时间不间断执行任务",
+      "频率和速度同时提升，成本导向明显",
+      "以上均为 OpenAI 自测，暂无完整独立测评"
+     ],
+     "why": "你日常用 Claude 写代码做 Agent，看看官方怎么给出对手的对比口径，再决定要不要试这个模型；国内可用性原文未提，需自行确认。",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "[AINews] GPT-6.3 Astra 发布日综述：更聪明、单任务成本低 3 倍、持久模式评价不一",
+     "source": "Latent Space",
+     "published": "2026-12-12",
+     "readMinutes": 12,
+     "summary": "Latent Space 汇总了发布当天的各方反馈：6.2 评价不佳、Gemini 4 Neon 抢走份额之后，6.3 被认为做了一次有力的修正，但作者认为它只是追平而非反超 Gemini 和 Claude。持久模式需要重新适应，评价不一；OpenAI 内部 KernelGen 测试中，从最高推理档切到持久模式，成绩从 60.8% 升到 76.5%。原文英文。",
+     "takeaways": [
+      "独立视角：基准大多是追平，真正差异在成本和新功能",
+      "持久模式相比旧的 /goal 需要重新学习用法",
+      "官方的 Long-running work 指南值得翻"
+     ],
+     "why": "和上一条官方稿对照读，可以把厂商说法和圈内反应分开，也能学到怎么判断一个新模型是否值得切换。",
+     "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+     "tags": [
+      "新模型",
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "a16z 图表周报：智能体成为 token 消耗主力，OpenRouter《State of AI 2026》数据",
+     "source": "a16z",
+     "published": "2026-12-11",
+     "readMinutes": 8,
+     "summary": "引用 Ornn Data 和 OpenRouter 的数据：今年以来 token 支出涨约 300%，消耗量涨约 1000%，混合单价下降约 30%。OpenRouter 把 API key 分为智能体和人类两类，智能体每周 token 消耗约为人类的 10 倍，7 月底从约 3 倍跃升到约 7 倍。作者也提醒这些数据还不够有代表性。原文英文。",
+     "takeaways": [
+      "智能体取代人类成为 token 的最大用户",
+      "支出涨幅小于用量涨幅，单价在降",
+      "GPU 租价除最老的 A100 外都在涨"
+     ],
+     "why": "做 Agent 和 AI 产品方向时，这些数据能帮你理解为什么 FDE、AI 产品岗位都在围绕“智能体调用”展开。",
+     "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+     "tags": [
+      "数据",
+      "报告"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "给机器学习新人的建议（Nathan Lambert）",
+     "source": "Interconnects",
+     "published": "2026-12-11",
+     "readMinutes": 10,
+     "summary": "作者先提醒：初级从业者容易盲信前辈，他的建议对少数人完美、对少数人可能有害。他把建议分成帮人决定下一步，以及帮人看清行业里看不见的“隐形门槛”和“没写下来的技能”如何回报。原文英文，节选只覆盖开头。",
+     "takeaways": [
+      "区分“对我最好的建议”和“普遍最好的建议”",
+      "行业里存在没写明的规则和隐形门槛",
+      "建议需要结合个人处境判断"
+     ],
+     "why": "你在考研和就业之间做选择，这篇关于怎么听取前辈建议的文章有参考价值；偏方法论，非技术细节。",
+     "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": false,
+     "title": "GPT-6.3 Astra 在视频和 3D 建模上表现突出",
+     "source": "Simon Willison",
+     "summary": "Simon 实测 Astra 用代码加图像生成工具做出动画，认为这是它最亮眼的能力之一。",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+     "pick": false,
+     "title": "Anthropic 将“自动化 AI 研究”风险评级上调为 uncertain",
+     "source": "AIHOT 整理（The Decoder）",
+     "summary": "因内部 Model 7 越过预警阈值，下一代旗舰预训练推迟到 1 月。",
+     "url": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4"
+    },
+    {
+     "pick": false,
+     "title": "Claude Duet 结束研究预览，Dispatch 下线",
+     "source": "Claude 更新日志",
+     "summary": "主动代理 Duet 对 Pro、Max、Ultra、Team 开放；Cowork 的 Dispatch 已退役，数据可限时导出。",
+     "url": "https://claude.com/changelog/also-shipped-december-7-2026"
+    },
+    {
+     "pick": false,
+     "title": "Claude VS Code 插件可读取终端命令与已开标签页",
+     "source": "Claude 更新日志",
+     "summary": "可直接问“构建为什么失败”，无需复制报错；第三方提供商或关闭遥测时不可用。",
+     "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+    },
+    {
+     "pick": false,
+     "title": "OpenAI 11 月几乎所有季度目标未达成",
+     "source": "AIHOT 整理（The Decoder）",
+     "summary": "据 WSJ，企业业务缺口 42%，总营收环比仅增 3%，仍瞄准 2027 上半年 IPO。",
+     "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b"
+    },
+    {
+     "pick": false,
+     "title": "数学家评 OpenAI 的扩展黎曼猜想证明",
+     "source": "AIHOT 整理（The Decoder）",
+     "summary": "约 150 页证明通过 MIT 数学家的 Lean 检查，但被评为不像人类可辨识的数学。",
+     "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+    },
+    {
+     "pick": false,
+     "title": "商汤开源流式音视频模型 SenseNova-Realita",
+     "source": "AIHOT 整理",
+     "summary": "可边生成边用文本指令改动作，称单次连续生成 24 小时以上，8×RTX 5090 跑 768p 25 帧。",
+     "url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic"
+    },
+    {
+     "pick": false,
+     "title": "估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+     "source": "AIHOT 整理",
+     "summary": "基于开源权重指纹的分析，其中约 2.7–4 万块在中国境内，属第三方估算。",
+     "url": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h"
+    },
+    {
+     "pick": false,
+     "title": "Every 首日实测 GPT-6.3：26 个合并请求里 21 个可合并",
+     "source": "读见早报",
+     "summary": "编程更强，但会接下已经做完的活；音频处理是最突出的新能力。",
+     "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-14?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index"
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "仓储自动化真正该看的指标：截单前能“救回”多少订单",
+     "source": "Logistics Viewpoints（ARC Advisory Group）",
+     "published": "2026-12-11",
+     "readMinutes": 8,
+     "summary": "ARC 的 Jim Frazer 指出，验收时的峰值吞吐不等于业务价值：晚到的入库车、积压订单加设备短暂故障，就可能让数百单错过承运商截单。设备利用率看着不错，客户视角却很差。他主张用“在截止时间前恢复了多少订单”评估自动化投资。原文英文。",
+     "takeaways": [
+      "产能不等于在有限时间内救回指定订单的能力",
+      "不同截止时间（承运商发车、零售预约、生产班次）错过的代价不同",
+      "评估应覆盖波动和异常，不只看顺利场景"
+     ],
+     "why": "物流工程课上讲效率指标，这篇给出一个更贴近业务的视角，面试聊 WMS/WES 调度时可直接引用。",
+     "url": "https://logisticsviewpoints.com/2026/12/11/the-warehouse-automation-metric-that-matters-orders-recovered-before-the-cutoff/",
+     "tags": [
+      "观点",
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "富国银行访谈：物理 AI 的资本流向，区分技术进展与商业就绪",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-11",
+     "readMinutes": 10,
+     "summary": "富国银行报告《Physical AI and Robotics》研究机器人行业资金分布。受访的 John Huber 认为仓储自动化、物料搬运和工业场景的收益最容易按既有运营指标衡量；感知软件、传感器、夹爪等可跨厂商复用的部件越来越重要；美国机器人密度落后于韩国、德国、日本。原文英文。",
+     "takeaways": [
+      "仓储和物料搬运是回报最可衡量的场景",
+      "感知、夹爪、运动控制等通用部件受资本关注",
+      "自动化账不能只算人工，还要算产能、质量和安全"
+     ],
+     "why": "帮你了解行业投资方怎么看仓储自动化和人形机器人，对选方向和面试聊行业判断有用。",
+     "url": "https://roboticsandautomationnews.com/2026/12/11/interview-with-wells-fargos-john-huber-we-need-to-distinguish-between-technological-progress-and-commercial-readiness/108589/",
+     "tags": [
+      "报告",
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "你的企业软件知道“发生了什么”，但知道“信息何时为真”吗？",
+     "source": "Logistics Viewpoints（ARC Advisory Group）",
+     "published": "2026-12-11",
+     "readMinutes": 8,
+     "summary": "文章区分事件时间、记录（接收）时间和决策时间：库存系统、运输系统和采购系统可能在不同时刻收到互相矛盾的信息，按入系统顺序处理会得出错误决策。随着计划、运输、采购越来越自动化，数据的时间语义需要重视。原文英文。",
+     "takeaways": [
+      "事件时间、接收时间、决策时间是三个不同时钟",
+      "系统集成成功不代表决策正确",
+      "自动化决策要处理晚到和过期的数据"
+     ],
+     "why": "做 WMS、调度或数据项目时都会碰到数据时序问题，这是个好的概念框架。",
+     "url": "https://logisticsviewpoints.com/2026/12/11/your-enterprise-software-knows-what-happened-does-it-know-when-the-information-was-true/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "RobCo 调查：自动化正成为企业的默认选项",
+     "source": "DC Velocity",
+     "published": "2026-12-11",
+     "readMinutes": 5,
+     "summary": "机器人即服务公司 RobCo 调查美国 400 名自动化决策者：51% 称物理流程基本或完全自动化，92% 有信心现有技术能自动化剩余手工环节，67% 在使用或测试实体机器人。这是厂商自己做的调查，样本为美国。原文英文。",
+     "takeaways": [
+      "半数受访者物理流程已高度自动化",
+      "多数人认为技术已不是瓶颈",
+      "结论出自厂商问卷，需谨慎看待"
+     ],
+     "why": "可作为行业采用度的参考数据，但要记住出自卖机器人的公司。",
+     "url": "https://www.dcvelocity.com/material-handling/robotics/robco-survey-finds-automation-is-becoming-the-business-default",
+     "tags": [
+      "数据"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "AutoStore 北美累计售出站点达 400 个",
+     "source": "Robotics & Automation News",
+     "summary": "15 个月新增 100 个，Stellantis 的 Mopar 项目由 Swisslog 集成。",
+     "url": "https://roboticsandautomationnews.com/2026/12/12/autostore-reaches-400-site-milestone-in-north-america-with-stellantis/107413/"
+    },
+    {
+     "pick": false,
+     "title": "Comau 通过两个欧洲项目推进电池制造与内部物流 AI",
+     "source": "Robotics & Automation News",
+     "summary": "GRAIL 项目涉及机器人基础模型，测试未见物体拣选和动态环境导航。",
+     "url": "https://roboticsandautomationnews.com/2026/12/12/comau-advances-industrial-ai-in-battery-manufacturing-and-intralogistics/108623/"
+    },
+    {
+     "pick": false,
+     "title": "Teleport 用 AI 分析现有监控做物流枢纽安全监测",
+     "source": "Robotics & Automation News",
+     "summary": "称可视性提升 200 倍、传送带误停报警减少 40 倍，数据为企业自报未独立验证。",
+     "url": "https://roboticsandautomationnews.com/2026/12/12/teleport-uses-ai-to-monitor-workplace-safety-at-logistics-hub/108602/"
+    },
+    {
+     "pick": false,
+     "title": "AMC Robotics CEO：宁愿被部署量而不是演示衡量",
+     "source": "Robotics & Automation News",
+     "summary": "NovaArm 用 AI 感知处理不同形状包裹，首个安装在 Sunward Logistics，将亮相 CES 2027。",
+     "url": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/"
+    },
+    {
+     "pick": false,
+     "title": "Humanoid CEO 预测 2027：轮式人形机器人将先落地工业",
+     "source": "Robotics & Automation News",
+     "summary": "强调全栈、机队协同、数据和安全认证；公司完成 11 个概念验证，A 轮融资 1.52 亿美元。",
+     "url": "https://roboticsandautomationnews.com/2026/12/11/humanoid-ceo-outlines-five-predictions-for-humanoid-robotics-in-2027/108571/"
+    },
+    {
+     "pick": false,
+     "title": "RPI 提出 HARMONIC 架构，让大模型不直接控制机器人",
+     "source": "Robotics & Automation News",
+     "summary": "由推理智能体判断知识是否足够再行动，大模型只作为工具。",
+     "url": "https://roboticsandautomationnews.com/2026/12/11/researchers-develop-approach-to-keep-language-models-from-controlling-robots-directly/108588/"
+    },
+    {
+     "pick": false,
+     "title": "M2X 调查：货主最想要实时可视，近半仍用表格管货",
+     "source": "DC Velocity",
+     "summary": "约 350 家受访，81% 看重实时可视，47% 靠电子表格，仅 30% 用 TMS。",
+     "url": "https://www.dcvelocity.com/editorial/featured/report-disruption-drives-demand-for-visibility"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "feeds/latest.json 各信源状态均正常；aihot.json 的 ok 字段为空，但内容可用。",
+  "北京时间周一，窗口放宽至 72 小时。",
+  "Supply Chain Dive 等条目 excerpt 为空，未收录；Interconnects 仅读到开头，精读摘要基于已读部分。",
+  "WebSearch 未额外执行，重大模型以 OpenAI 官方稿、Latent Space 和 AIHOT 交叉确认。",
+  "Teleport、RobCo 等数据为企业自报。"
+ ]
+}
