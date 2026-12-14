@@ -1,0 +1,133 @@
+{
+  "type": "x",
+  "date": "2026-12-14",
+  "items": [
+    {
+      "kind": "prompt",
+      "category": "网页设计",
+      "score": 84,
+      "author": "小洛~(努力赚钱)",
+      "handle": "@lwssfxhj",
+      "url": "https://x.com/lwssfxhj/status/2131432489029915013",
+      "posted": "2026-12-12",
+      "metrics": "17.3 万查看 · 1140 喜欢 · 2369 收藏",
+      "textZh": "作者整理了谷歌官方免费公开的 11 项设计资源，可以喂给 AI 编程助手（帖子里用的是 Muse，换成 Claude Code 也一样）提升做网页的审美：① gemini-frontend-design 前端设计 Skill；② DESIGN.md 品牌设计规范（把配色、字体、布局、留白写成一个文件让 AI 遵守）；③ Atmospheric Glass 磨砂玻璃风模板；④ extract-design-md 从你喜欢的网页提取风格生成 DESIGN.md；⑤ enhance-prompt 把模糊需求改写成详细 UI 设计指令；⑥ modern-web-guidance 现代 CSS 动效；⑦ a11y-debugging 检查可读性、对比度等（a11y 指无障碍）；⑧ Nano Banana 官方生图指南；⑨ Veo 3.1 官方视频生成指南；⑩ 谷歌 AI 视觉设计指南；⑪ web.dev 响应式设计课程。链接都在原帖里。适合你做网站时直接挑 ②④⑤ 装进 Claude Code。",
+      "prompt": "深度学习以上11项谷歌设计资源，检查安全性与兼容性，按需安装 Skills，将设计指南整理进知识库，搭建一套专属设计工作流，以后制作网页、图片和视频时优先调用。",
+      "promptZh": "深度学习以上11项谷歌设计资源，检查安全性与兼容性，按需安装 Skills，将设计指南整理进知识库，搭建一套专属设计工作流，以后制作网页、图片和视频时优先调用。（原文即中文。用法：把整篇帖子连同这段话一起发给你的 AI 助手。部分生图/视频功能需要谷歌账号或 API Key。）"
+    },
+    {
+      "kind": "prompt",
+      "category": "图片编辑",
+      "score": 72,
+      "author": "Cayden 凯登",
+      "handle": "@Cayden970207",
+      "url": "https://x.com/Cayden970207/status/2131992017899303320",
+      "posted": "2026-12-13",
+      "metrics": "19 万查看 · 1230 喜欢 · 2033 收藏",
+      "textZh": "作者开源了一个用 Nano Banana 3（谷歌的生图模型）批量做 2D 像素游戏角色的 Agent Skill：nb3-pixel-character-craft（github.com/cayden970207/nb3-pixel-character-craft），支持 Claude Code / Codex / Cursor / Antigravity。思路不是靠长提示词硬抽卡，而是“风格母版 + 白模”：先从自带的 12 套像素母版里挑一个，用一句话改发型衣服；再把它和对应方向的姿势白模（类似木偶骨架）一起喂给模型，锁住步态，最后用脚本自动对齐像素网格、去杂色、镜像拼成游戏引擎能用的精灵表（Sprite Sheet，把一个角色各帧拼在一张图上）。作者坦白说极端造型仍可能需要重抽。素材 CC0 可商用、代码 MIT。对你来说是学习“怎么把生图做成稳定流水线”的好例子，比单条提示词更有参考价值。",
+      "prompt": "用 nb3-pixel-character-craft，拿 studio_64 的东方仙侠母版改成一个白发红衣女剑客，先试跑 1 个方向的走路动画给我看看。",
+      "promptZh": "用 nb3-pixel-character-craft，拿 studio_64 的东方仙侠母版改成一个白发红衣女剑客，先试跑 1 个方向的走路动画给我看看。（原文即中文。这是装好 Skill 后发给 Agent 的试水指令，约 3 次生图；安装：git clone 仓库到 ./.agents/skills/nb3-pixel-character-craft）",
+      "images": [
+        "https://pbs.twimg.com/media/HZZHUjAa4AAIozC?format=png&name=small",
+        "https://pbs.twimg.com/media/HZZHg6LboAABUZF?format=png&name=small",
+        "https://pbs.twimg.com/media/HZZHiJgbQAAMZE6?format=jpg&name=small"
+      ]
+    },
+    {
+      "kind": "prompt",
+      "category": "照片艺术",
+      "score": 70,
+      "author": "启明破晓",
+      "handle": "@hiwise_aigc",
+      "url": "https://x.com/hiwise_aigc/status/2131684508634132837",
+      "posted": "2026-12-12",
+      "metrics": "3.1 万查看 · 306 喜欢 · 419 收藏",
+      "textZh": "作者用一张 8G 显存的 RTX 5060 显卡在本地（ComfyUI）横评三款开源生图模型：MiniMax H3 Image、Qwen-Image 2.1、MOSS-Image SFT，用同一套“复古 CCD 卡片机低保真”提示词跑了 5 个夜景人像场景。结论：MOSS 最会表现老相机的晕光和慢门糊感（但最慢，约 32–38 秒/张）；MiniMax H3 原生 2K 最锐、材质最真（但全套 27GB，吃内存）；Qwen 身材比例和手部最稳（但会轻微磨皮）。文末附 5 条完整英文提示词，这里收第 1 条“深夜卧室自拍”。这套提示词的窍门是用具体的光学参数（过曝 +0.6 EV、颗粒、慢门拖影、眼睑盖住 1/5 虹膜）代替“好看、真实”这类空词，值得学。",
+      "prompt": "A 9:16 vertical unposed front-facing camera selfie in the Zhan Jialin vintage CCD lo-fi aesthetic. Captured at close range from a slightly low upward angle (+8 degrees) with casual tilted off-center framing inside a quiet dim bedroom at night. The 22-year-old adult East Asian woman with a slim toned waist, defined collarbones, and curvy hourglass silhouette leans loosely back against rumpled dark bedding mid-exhale with her left shoulder dropped lower, completely free of staged stiffness. Delicate petite features with gentle puppy-eye lower-eyelid shading, upper eyelids resting softly over the top fifth of her irises, level relaxed brows, faint diffused peach-rose flush across her cheeks, unfocused detached gaze drifting slightly past the lens, and soft lips barely parted 2mm. Waist-length deep chestnut-brown forest-style wavy hair half-tied with a slender cream satin ribbon, messy wispy strands falling across her cheek and jawline. Upper-thigh-to-head framing wearing a tight cropped vintage cream ribbed cotton baby tee with a low scoop neckline and tiny subtle chest embroidery tracing her sculpted curves, paired with low-rise charcoal lounge shorts showing her toned midriff and waist curve. Soft dim bedside lamp glow creates localized +0.6 EV slight overexposure bloom on her forehead, cheekbones, and collarbones while close front-camera perspective softly recedes the dark olive-tinted bedroom background. Intentional dreamy low-resolution haze, pronounced high-ISO vintage CCD grain and chroma noise, authentic handheld slow-shutter motion drag blur (blur radius 0.5), visible tiny skin pores and natural subsurface scattering, zero plastic airbrushing, zero studio lighting, no extra text.",
+      "promptZh": "9:16 竖版、非摆拍的前置摄像头自拍，詹佳琳式复古 CCD 低保真风格。夜里安静昏暗的卧室，近距离、略微仰拍（+8 度），随手歪斜的偏心构图。22 岁成年东亚女性，腰身纤细、锁骨清晰、曲线明显，正呼气时随意向后靠在凌乱的深色床褥上，左肩略低，完全没有摆拍的僵硬感。五官小巧，下眼睑带一点\"狗狗眼\"阴影，上眼睑轻垂盖住虹膜上方约 1/5，眉毛平放松，两颊淡淡的桃粉红晕，眼神失焦游离、略微越过镜头，双唇微张约 2 毫米。及腰深栗色森系卷发，用一条细细的奶白缎带半扎，几缕碎发散落在脸颊和下颌。取景从大腿上部到头顶：短款复古奶白罗纹棉质紧身 T 恤，低圆领，胸口有很小的刺绣；搭配低腰炭灰居家短裤，露出腰线。昏暗的床头灯在额头、颧骨和锁骨上形成局部 +0.6 EV 的轻微过曝晕光，前置镜头的近距离透视让暗橄榄色调的卧室背景柔和后退。刻意保留梦幻的低分辨率朦胧感、明显的高感 CCD 颗粒和彩色噪点、真实的手持慢门拖影（模糊半径 0.5），能看到细小毛孔和自然的皮肤透光感，完全不要塑料磨皮，不要影棚布光，画面不要任何文字。",
+      "images": [
+        "https://pbs.twimg.com/media/HZUFW88bAAAiEcG?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZSE6fQaAAAY0xY?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZSE8KmaMAAoHlf?format=jpg&name=small"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "视频",
+      "score": 78,
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2132275712455540912",
+      "posted": "2026-12-14",
+      "metrics": "119 万查看 · 9788 喜欢 · 2941 收藏",
+      "textZh": "卡兹克用 GPT-6.3 Astra 花了 24 小时、约 30 亿 Token，参考 300 多份历史资料（清代建筑图纸、宫廷绘画、考古报告、学术复原），复原被毁前的圆明园，做成 92.5 秒、原生 4K 的短片：从今天的废墟开始“时间倒流”，大水法喷水、海晏堂十二生肖报时、皇帝书房、飞越福海。所有画面都是模型写代码搭出来的三维场景，不是直接生成的视频。这是这几天“用 AI 做 3D 历史复原”热潮里传播最广的一条；宝玉也转评说是目前质量最好的版本。注意成本：30 亿 Token 不是普通人日常能用的量。",
+      "video": "https://x.com/Khazix0918/status/2132275712455540912"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 80,
+      "author": "Chubby",
+      "handle": "@kimmonismus",
+      "url": "https://x.com/kimmonismus/status/2132443416457793806",
+      "posted": "2026-12-14",
+      "metrics": "6.8 万查看 · 1180 喜欢",
+      "textZh": "DeepSeek 今天（12 月 14 日）更新了 V4.1 Flash，智能体（能自己操作终端、电脑完成任务的 AI）能力大涨。10 月版对比 12 月版：Terminal-Bench 4.1（命令行任务测试）38.5→61.1，Terminal-Bench Science 12.9→46.5，SWE-sweep 1.67→13.1，OSWorld V2.1（操作电脑测试）69.3→83.3。价格不变。值得注意的是官方说这次用英伟达和华为昇腾 950DT 两种芯片联合训练。歸藏（@op7418）也发帖说主要强化了 computer use（让 AI 直接操作电脑）能力，Terminal-Bench 分数已接近 GPT-6.2 Sol。以上分数是厂商公布的，等第三方复测。"
+    },
+    {
+      "kind": "news",
+      "category": "视频",
+      "score": 68,
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2132310765893759469",
+      "posted": "2026-12-14",
+      "metrics": "3.4 万查看 · 426 喜欢",
+      "textZh": "沃顿商学院教授 Mollick 把一段工地无人机航拍视频交给 GPT-6.3 Astra，让它找出需要改进的安全规范并在视频上做标注。他说模型的画面理解能力“高得惊人”，还会自己加局部放大小窗来指出隐患。他在后续回复里提醒：通用模型能看懂现实世界并用画面解释，应用会很多，但也要考虑被滥用的一面。对你的方向有启发：仓库、工地这类现场的视频巡检，正在变成通用大模型就能做的事。"
+    },
+    {
+      "kind": "news",
+      "category": "视频",
+      "score": 62,
+      "author": "Motion",
+      "handle": "@motion_so",
+      "url": "https://x.com/motion_so/status/2131491238235025830",
+      "posted": "2026-12-12",
+      "metrics": "15 万查看 · 1532 喜欢",
+      "textZh": "视频剪辑工具 Motion 用同一段素材、同一条提示词、同一套工具，对比 GPT-6.3 Astra、GPT-6.2、Opus 5.5 三个模型剪视频的效果：Astra 能直接“看懂”视频内容；GPT-6.2 风格最朴素；Opus 5.5 最爱尝试、讲解元素最多。帖子附了三个成片对比。评论区也有人认为整体还是 Opus 5.5 更好——这是厂商自己的测试，看成片自己判断比看结论更靠谱。"
+    },
+    {
+      "kind": "opinion",
+      "category": "编程",
+      "score": 76,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2132331712168210781",
+      "posted": "2026-12-14",
+      "metrics": "2.7 万查看 · 130 喜欢 · 122 收藏",
+      "textZh": "宝玉分享自己写代码用 AI 的方式：不用各种第三方“智能体开发环境”，就用官方的 Claude App、Codex App，偶尔配 Cursor 和 Copilot。简单任务直接用 Opus 5.5 或 Gemini；复杂任务让 Fable 5.2 和 GPT-6.3 Astra 各出一个方案，通常 Fable 更好，再把另一个方案给它查漏补缺。实施时他会对 Fable 说“你负责编排设计和验收，具体执行让 opus 子 agent 去做”来省钱。跨会话接手时，让 Agent 写一份交接文档（Handoff）。这套“贵模型做规划和验收、便宜模型干活”的分工，你做网站和 Agent 时可以直接照搬。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 55,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2132318592372818343",
+      "posted": "2026-12-14",
+      "metrics": "2.4 万查看 · 99 喜欢",
+      "textZh": "宝玉转引研究机构 SemiAnalysis 的实测：OpenAI 说 GPT-6.3 Astra 的使用额度是早期 Astra 的 3 倍，实测确实是 3 倍。按 API 价格折算，ChatGPT Pro（200 美元/月）的额度相当于每月约 10474 美元的 GPT-6.3 Astra 用量，约是订阅价的 52 倍；6.2 Astra 时期约 3538 美元。宝玉补充：体感上不如 Opus 5.5 耐用，是因为 Astra 单价更高。想判断订阅值不值，这类实测数据比体感靠谱。"
+    },
+    {
+      "kind": "opinion",
+      "category": "其他",
+      "score": 58,
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2131441198820917256",
+      "posted": "2026-12-12",
+      "metrics": "13.1 万查看 · 533 喜欢 · 402 收藏",
+      "textZh": "a16z 摘录分析师 Benedict Evans 的观点：如果自动化等于少干活，有了 Excel 投行新人早就周五中午下班了，但事实不是这样。原因一是工作变便宜后，人们会做更多工作；二是岗位内容本身变了，今天的年轻分析师做的不是 1975 年的活。高盛前 CEO 告诉他，80 年代上电脑后解锁了大量以前做不了的新业务，如今高盛三分之一员工是程序员。新东西真正落地，大多靠某个创业者想到“这个东西应该存在”并说服别人用。对你思考 AI 会不会抢供应链岗位有参考：更可能是岗位内容变，而不是简单消失。"
+    }
+  ]
+}
