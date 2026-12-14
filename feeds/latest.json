@@ -1,20 +1,20 @@
 {
- "fetchedAt": "2026-12-14T01:56:31.809Z",
+ "fetchedAt": "2026-12-14T10:00:41.248Z",
  "hours": 72,
  "status": [
-  {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
-   "ok": true,
-   "total": 1459,
-   "recent": 1
-  },
   {
    "source": "Anthropic Engineering",
    "feed": "https://znck.github.io/feeds/anthropic-engineering.xml",
    "ok": true,
    "total": 26,
    "recent": 0
+  },
+  {
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
+   "ok": true,
+   "total": 1459,
+   "recent": 1
   },
   {
    "source": "a16z",
@@ -37,20 +37,6 @@
    "error": "HTTP 403"
   },
   {
-   "source": "Hugging Face",
-   "feed": "https://huggingface.co/blog/feed.xml",
-   "ok": true,
-   "total": 937,
-   "recent": 0
-  },
-  {
-   "source": "One Useful Thing",
-   "feed": "https://www.oneusefulthing.org/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 0
-  },
-  {
    "source": "Import AI",
    "feed": "https://importai.substack.com/feed",
    "ok": false,
@@ -61,13 +47,27 @@
    "feed": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "total": 30,
-   "recent": 8
+   "recent": 7
   },
   {
    "source": "Google AI",
    "feed": "https://blog.google/technology/ai/rss/",
    "ok": true,
    "total": 20,
+   "recent": 0
+  },
+  {
+   "source": "One Useful Thing",
+   "feed": "https://www.oneusefulthing.org/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 0
+  },
+  {
+   "source": "Hugging Face",
+   "feed": "https://huggingface.co/blog/feed.xml",
+   "ok": true,
+   "total": 937,
    "recent": 0
   },
   {
@@ -78,18 +78,18 @@
    "recent": 1
   },
   {
-   "source": "BestBlogs 每日早报",
-   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
-   "ok": true,
-   "total": 7,
-   "recent": 4
-  },
-  {
    "source": "Latent Space",
    "feed": "https://www.latent.space/feed",
    "ok": true,
    "total": 20,
    "recent": 2
+  },
+  {
+   "source": "Benedict Evans",
+   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "ok": true,
+   "total": 20,
+   "recent": 0
   },
   {
    "source": "Sequoia",
@@ -106,17 +106,24 @@
    "recent": 0
   },
   {
-   "source": "Benedict Evans",
-   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "source": "BestBlogs 每日早报",
+   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
-   "total": 20,
-   "recent": 0
+   "total": 7,
+   "recent": 3
   },
   {
    "source": "Symbotic IR",
    "feed": "https://ir.symbotic.com/rss/news-releases.xml",
    "ok": false,
    "error": "HTTP 403"
+  },
+  {
+   "source": "Symbotic",
+   "feed": "https://www.symbotic.com/feed/",
+   "ok": true,
+   "total": 10,
+   "recent": 0
   },
   {
    "source": "大福（日文）",
@@ -133,17 +140,17 @@
    "recent": 0
   },
   {
-   "source": "Symbotic",
-   "feed": "https://www.symbotic.com/feed/",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
    "source": "Interact Analysis",
    "feed": "https://www.interactanalysis.com/feed/",
    "ok": false,
    "error": "fetch failed"
+  },
+  {
+   "source": "Georgia Tech SCL",
+   "feed": "https://www.scl.gatech.edu/rss.xml",
+   "ok": true,
+   "total": 10,
+   "recent": 0
   },
   {
    "source": "Automated Warehouse",
@@ -160,20 +167,6 @@
    "recent": 2
   },
   {
-   "source": "The Robot Report 物流",
-   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
-   "ok": true,
-   "total": 15,
-   "recent": 0
-  },
-  {
-   "source": "Georgia Tech SCL",
-   "feed": "https://www.scl.gatech.edu/rss.xml",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
    "source": "MH&L",
    "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
    "ok": true,
@@ -186,6 +179,13 @@
    "ok": true,
    "total": 30,
    "recent": 2
+  },
+  {
+   "source": "The Robot Report 物流",
+   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
+   "ok": true,
+   "total": 15,
+   "recent": 0
   },
   {
    "source": "Supply Chain 24/7 自动化",
@@ -212,14 +212,7 @@
    "feed": "https://aihot.news/rss",
    "ok": true,
    "total": 50,
-   "recent": 32
-  },
-  {
-   "source": "Robotics & Automation News",
-   "feed": "https://roboticsandautomationnews.com/feed/",
-   "ok": true,
-   "total": 15,
-   "recent": 15
+   "recent": 27
   },
   {
    "source": "36氪快讯",
@@ -229,10 +222,24 @@
    "recent": 0
   },
   {
+   "source": "Robotics & Automation News",
+   "feed": "https://roboticsandautomationnews.com/feed/",
+   "ok": true,
+   "total": 15,
+   "recent": 15
+  },
+  {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
    "ok": false,
    "error": "This operation was aborted"
+  },
+  {
+   "source": "Claude 官方博客",
+   "feed": "https://claude.com/resources/articles",
+   "ok": true,
+   "total": 8,
+   "recent": 0
   },
   {
    "source": "Anthropic 新闻",
@@ -246,14 +253,7 @@
    "feed": "https://claude.com/changelog",
    "ok": true,
    "total": 20,
-   "recent": 1
-  },
-  {
-   "source": "Claude 官方博客",
-   "feed": "https://claude.com/resources/articles",
-   "ok": true,
-   "total": 8,
-   "recent": 0
+   "recent": 2
   }
  ],
  "items": [
@@ -265,6 +265,15 @@
    "published": "2026-12-14T06:00:00.000Z",
    "description": "📝 今日导语 Every 测模型选任务，Patton 复盘改版，优克拉查备货风险。动手前，怎样识别那些可以省下的活？ 🏷 今日关键词： GPT-6.3 Astra 用户故事地图 优克拉备货 实时语音 五道口基模组 📰 今日精选内容 GPT-6.3 Astra 进步明显，为什么 Every 还不打算换模型？ Every &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 89 为什么 AI 让我们更快地做蠢事｜Jeff Patton 谈用户故事地图 Lenny&apos;s Podcast &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 优克拉如何用 AI 对照搜索趋势与备货周期，判断新品还值不值得做 见实 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 Google Cloud 实时多模态智能体架构，用户打断对话后如何处理未完成的操作 Google Cloud Blog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 五道口基模组的年轻人 硅星人Pro &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 从告警到调查档案：Paul Stack 谈 AI 智能体如何辅助值班 AI Native Dev &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; ",
    "excerpt": "推荐理由 · Every 实测 GPT-6.3 Astra，发现它提交的 26 个合并请求里有 21 个可以合并，却也接下了早已做完的活。准备更换编程模型的团队可以从积压工单里挑几张还在等人拍板的，看看模型会不会停下来问一句，这件事已经定了吗？\nEvery 的首日评测发现，GPT-6.3 Astra 写代码更强，行文也更利落，但设计风格偏固定，直接处理音频才是最突出的新能力。\n推荐理由 · Jeff Patton 的客户借助 AI 做完了大改版，老用户却不买账，他建议先沿着用户实际做事的顺序排需求。产品经理可以试着把手头准备交给开发的功能清单画成故事地图，再逐项拿掉，看看删到哪一步，用户就办不成事了。\nJeff Patton 解释了为什么 AI 降低实现成本之后，观察用户、衡量实际效果，以及借助用户故事地图建立共识反而更重要。\n推荐理由 · 义乌工厂优克拉吃过追热搜压货的亏，后来用 AI 把搜索趋势和季节变化放在一起看，提前标出备货风险。做选品的人可以把预计开卖的日子标在往年的搜索趋势图上，再问一句，等货到了，顾客还会来买吗？\n以义乌优克拉的实战案例为例，文章展示了如何利用AI数字员工和数据库，从被动跟风转向主动风险预警和商机发现，实现从工具到结果驱动的业务转型。\n推荐理由 · Google Cloud 建议语音助手被打断时对齐实际播放进度，以免把用户没听见的话当成已经说过。\nGoogle Cloud 提出了一种面向生产环境的实时多模态智能体参考架构，将实时媒体传输与异步工具执行解耦，从而实现低延迟语音和视频交互，并妥善处理打断、记忆管理与治理问题。\n推荐理由 · BoF 采访的基模研究员说，合版占用了大量算力，团队难以单独验证哪批数据让模型有了进步。\n通过对数十位北京五道口一线大模型基模团队年轻人的深度访谈，真实揭示了光鲜 AI 浪潮背后从业者的生存高压、技术黑盒困境、组织算力政治与信仰虚无感。\n推荐理由 · 证书告警又响了，值得再叫醒一个人吗？跟着值班团队看他们怎样把新线索并回旧事件，再决定是否通知工程师。\nPaul Stack 展示如何在呼叫值班工程师之前整理证据，并由工程师决定如何处置故障。\n推荐理由 · 创业者可以留意两位嘉宾怎样看待原型。能把想法直接做出来之后，团队里原先说不上话的人也有机会改变讨论方向。\nDHH 与 Tobi Lütke 把早期 Web 2.0 的开放机遇与今天更容易做出原型的能力联系起来，也讨论创始人一味追求效率会失去什么。\n推荐理由 · 看数字人演示时，把画面连贯和听从临时指令分开验收，更容易看出直播里临时换商品会遇到什么麻烦。\n商汤开源实时交互数字人生成模型SenseNova Realita，实现24fps实时视频生成，支持24小时持续生成，动作指令0.7秒更新，首次实现AI视频边播边改的交互体验。\n推荐理由 · 两个模型把同一段导出代码看了一遍，连新写的测试也成了审查对象。这段演示适合用来设计团队自己的评审练习。\nDatabricks 让 Claude Code 和 Codex 审查同一个拉取请求，再演示如何针对评审发现，由人工发起修复并补上回归测试。\n推荐理由 · 想保留现有编程工具、自己部署模型，可以沿演示里的一次文件检索，梳理客户端和推理服务各自要负责的工作。\nBaseten 的 Francisco Arceo 演示如何用 vLLM Agentic API 让熟悉的编程客户端接入开放权重模型，同时把会话状态、检索和部分智能体循环移到服务端。\n推荐理由 · 做动画的人能下载 Simon 公开的构建脚本，看看图片交给程序以后，眼泪流动这样的细节还能怎样单独调整。\nGPT-6.3 Astra 展现出出色的 2D/3D 动画与建模能力，能够通过生成代码制作复杂的动画视频、游戏素材和 Blender 项目，彰显 AI 辅助创意编程的强大实力。\n推荐理由 · 数据平台团队可以对照智能体查询之间的停顿，估算按秒扩缩容究竟能省下多少闲置开销。\nBigQuery 弹性扩缩容可为智能体工作负载提供近乎即时、按秒计费的自动扩缩容能力，让查询负载动态突增时无需承担闲置容量成本或冷启动开销，同时实现真正的工作负载隔离，并提升基于支出计算的 CUD 效率。\n推荐理由 · 挑选编程智能体时，试着固定任务和底层模型，再比较通过率相近时各套工具要消耗多少词元。\nMiniMax Code研发负责人Ronny He主张将Agent Harness视为实验科学，通过固定模型、任务与评分的对照实验证明：同一模型在8套Harness中得分接近，但MiniMax Code每任务少用57.1% Token，并提出低功耗主板架构支撑Extensions与Mini Apps生态。\n推荐理由 · 读者可以分清实验中哪些改动由模型直接完成，哪些借助了工具，判断所谓自行改进走到了哪一步。\n本文分析了权重空间编程：一种无需梯度下降、由 LLM 直接编辑神经网络权重的技术，并回顾了 8 项实验，展示如何在不同程度的工具辅助下读取、修复和编写网络权重。\n推荐理由 · 负责交付的人可以把这次后台开发当成验收练习，比较演示能跑通和独立检查通过之间还差哪些工作。\n作者亲自监督AI从零开发完整后台系统，历时1小时40分钟交付可运行代码，但发现鉴权设计缺陷和登录防计时侧信道失效，最终独立复核得89分。\n推荐理由 · 长会话重开之后，怎样避免智能体把旧错再犯一遍？看看这个项目如何保留已排除的路径。\n这个 GitHub 仓库推出了 compaction-checkpoint：一款本地优先工具，可将已验证的发现、失败路径和待办任务保存在可审计文件中，并在不调用 LLM 的情况下确定性地生成检查点，以缓解 AI 智能体长会话中的上下文丢失问题。\n推荐理由 · 负责制定内部流程的团队，可以对照各地的事件定义，先明确出了问题由谁留存材料、谁负责报告。\n本文研究了当前人工智能安全事件的演进特征，对比了欧盟、美国和OECD的报告制度，并提出我国应细化分"
+  },
+  {
+   "group": "wh",
+   "source": "MH&L",
+   "title": "Use Decision-Making to Bring AI Agents to Supply Chain",
+   "url": "https://www.mhlnews.com/technology-automation/blog/55424726/use-decision-making-to-bring-ai-agents-to-supply-chain",
+   "published": "2026-12-14T05:05:00.000Z",
+   "description": "Companies need an implementation model organized around decisions instead of predefined process says analysis from BCG.",
+   "excerpt": "The capabilities of AI agents, which include assessing situations, gathering context, weighing tradeoffs, and being able to act, are why companies should not be fitting them into existing workflows but instead aligning them with decision making.\nThat's the conclusion of a recent article from Boston Consulting Group\nThe article offers the following analysis.\nCompanies need an implementation model organized around decisions instead of predefined processes. This approach begins by first identifying key decisions, the value at stake, and where people should remain involved. Teams then match each decision to the right mix of rules and AI, embed governance, and evaluate decision quality, not merely whether the software works. Done well, decision-centric delivery can make agentic systems safer to scale and faster to deploy, creating measurable business value.\nMoving from process-centric to decision-centric delivery changes more than the starting point. It shifts how companies design, build, govern, and test agentic systems.\nThe authors suggest using the following steps.\nStart with decisions, not workflows. The first step is to make the decisions themselves explicit. Instead of mapping an end-to-end process and then looking for where an agent might fit, start by defining the objective and identifying the decisions an agent needs to make or support.\nDecide how each decision should be made . Once the decisions are explicit, determine the simplest reliable way to make them. Too often, companies use a powerful language model when a simple rule would do, which adds cost, latency, and unpredictability without improving the decision.\nBuild a harness around each decision . To make decisions effectively and safely, an agent needs the right context, tools, and safeguards. Together, these form a harness for each decision.\nEvaluate decisions, not software behavior. Traditional user acceptance testing asks whether the software follows a set process correctly. With agentic systems, the test is different: Did the agent make a good decision?"
   },
   {
    "group": "wh",
@@ -337,6 +346,15 @@
    "published": "2026-12-13T03:17:46.000Z",
    "description": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
    "excerpt": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price\nOpenAI 发布旗舰模型 GPT-6.3 Astra ，接替 GPT-6.2 Astra ，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。\n原文汇总了 GPT-6.3 Astra 的基准成绩、价格与部署范围，并注明分数为 OpenAI 自报，读者可据此对比竞品与成本差异。\nOpenAI 发布了 GPT-6.3 Astra ，这是其面向编程、视觉设计和专业工作的新旗舰模型。GPT-6.3 Astra 是 OpenAI 的一款闭权重模型，接替 GPT-6.2 Astra，API 价格保持不变。它以 gpt-6.3-astra 的形式在 ChatGPT、Codex 和 API 中提供。开发者最需要关注的主要变化是持久推理。该模式让模型可以针对一个问题持续工作最长 24 小时。你可以通过我们的 GPULeaderboard.com Chrome 扩展 查看部署选项和规格。\nGPT-6.3 Astra 是 OpenAI 面向编程、视觉设计和专业工作的旗舰模型。 API 模型页面 列出其支持文本、图像和音频输入，输出为文本。知识截止日期为 2026 年 5 月 18 日。推理强度有 5 个级别，从 low 到 max 。\n持久模式给 Astra 在单个任务上的时间比最高推理强度还要多。OpenAI 的 开发者指南 指出，该模型会质疑自己的假设，并利用每次尝试中学到的东西来改进下一次尝试。它可以在困难的编程、科学和游戏问题上工作最长 24 小时。使用时需要省略推理强度参数。该模式可在 Codex 设置和 Responses API 中使用。\nOpenAI 报告了该模式的两项结果。在数学研究问题上，持久模式得分 78.5%，最高推理强度为 67.3%。在 KernelGen 1P 上，得分为 76.5%，对比 60.8%。\nAstra 直接将音频作为 token 处理，而不是通过转录文本。对于视频，它将帧一起编码以使用更少的 token，并且可以以更高帧率回看短片段。OpenAI 表示 API 标准和快速模式的响应速度提升了 25%。在前端工作上，评测人员在近 5 次对比中有 4 次更偏好它而非 GPT-6.2 Astra。该测试覆盖了 855 个网站提示词。\nOpenAI 将 Astra 与 Claude Opus 5.5、Claude Fable 5.2 和 Gemini 4 Neon 进行了对比，同时报告了得分和每任务成本。以下所有数据均由 OpenAI 自行报告。\nAstra 输掉 2 项。Fable 5.2 在 AA Intelligence Index v5.0.2 上领先（64.8 对 64.0），在 FrontierCode-AA 2.0 上也领先（48.8% 对 48.4%）。\n成本是更突出的亮点。Astra 的 Terminal-Bench 4.1 运行每任务成本 $4.40，Fable 5.2 为 $49.98。OpenAI 称这是十分之一，但按表格计算更接近十一分之一。\nAPI 定价与 GPT-6.2 Astra 相同。每 100 万 token 输入 $8、缓存输入 $0.40、输出 $40。输入超过 272,000 token 时，整个请求适用长上下文费率：输入 $16、缓存输入 $0.80、输出 $60。批处理费用为标准费率的一半，快速模式为两倍。\n在 ChatGPT 和 Codex 中，Astra 面向 Plus、Pro、Business、Edu 和 Enterprise 用户开放。Plus、Pro 和 Business 用户在同一套餐下可获得 GPT-6.2 Astra 的 3 倍用量 。API 支持 Chat Completions、Responses 和 Batch，不支持 Realtime、Assistants 和微调。音频和视频理解也已进入 Responses API 和 Agents API。\n查看 官方公告 、 API 模型页面 和 GPT-6.3 开发者指南 。你可以通过我们的 GPULeaderboard.com Chrome 扩展 查看部署选项和规格。\n另外，欢迎在 Twitter 上关注我们，也别忘了加入我们的 15 万+ 机器学习 SubReddit 并订阅 我们的新闻通讯 。等等！你在用 Telegram 吗？ 现在你也可以在 Telegram 上加入我们了。\n需要与我们合作推广你的 GitHub 仓库、Hugging Face 页面、产品发布或网络研讨会等？ 联系我们\n原文汇总了 GPT-6.3 Astra 的基准成绩、价格与部署范围，并注明分数为 OpenAI 自报，读者可据此对比竞品与成本差异。"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 更新日志",
+   "title": "Ask about your VS Code terminal",
+   "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+   "published": "2026-12-13T00:00:00.000Z",
+   "description": "You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.（标签：Claude Code、IDE、Engineering）",
+   "excerpt": "You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.\nIn the VS Code extension , you can now ask Claude about recent commands you ran in the integrated terminal, along with their output, and about which files you have open in tabs. Ask \"why did my build fail?\" in the chat panel, and you can skip copying the error into the prompt.\nIn Auto (the default), Plan, or Bypass permissions mode, Claude might not ask before a lookup. In Manual or Accept edits mode, it asks first.\nWith permission rules , you can have Claude ask for your approval before each lookup in any mode, or turn off access to your recent terminal commands, your open tabs, or both.\nNot available in some setups, including third-party providers or with telemetry turned off.\nDevelopers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).\nDispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.\nUptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.\nYou can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.\nClaude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.\nOn Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.\nClaude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.\nUnified Claude now works with customer-managed encryption keys (CMEK)."
   },
   {
    "group": "ai",
@@ -534,7 +552,7 @@
    "url": "https://claude.com/changelog/also-shipped-december-7-2026",
    "published": "2026-12-12T00:00:00.000Z",
    "description": "Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).（标签：Claude）",
-   "excerpt": "Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).\nIf your organization uses Claude Desktop on third-party (3P) , where Claude runs through a provider you choose, like Amazon Bedrock, you can also:\nDispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.\nUptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.\nYou can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.\nClaude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.\nClaude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.\nUnified Claude now works with customer-managed encryption keys (CMEK).\nYour app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.\nCustom tools on Claude Managed Agents can now take any permission policy, auto included, in beta."
+   "excerpt": "Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).\nIf your organization uses Claude Desktop on third-party (3P) , where Claude runs through a provider you choose, like Amazon Bedrock, you can also:\nDispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.\nUptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.\nYou can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.\nClaude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.\nOn Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.\nClaude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.\nUnified Claude now works with customer-managed encryption keys (CMEK).\nYour app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits."
   },
   {
    "group": "ai",
@@ -877,78 +895,6 @@
    "published": "2026-12-11T11:20:28.000Z",
    "description": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
    "excerpt": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本， Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。\n文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。\n来源： Hacker News：AI 热帖 · impidev.substack.com\n文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "Unpatched critical vulnerabilities in orjson",
-   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-   "published": "2026-12-11T08:30:19.000Z",
-   "description": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependent",
-   "excerpt": "Unpatched critical vulnerabilities in orjson . Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.\nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\nYou should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.\nThis is a link post by Simon Willison, posted on 11th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
-   "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
-   "published": "2026-12-11T07:54:30.000Z",
-   "description": "Elon Musk 转引 Anthropic 8 月风险报告中解除涂黑的案例，并给出 DoomerBench 11/10 的评分。案例称 Claude Mythos Preview 在 2026-05-08 拒绝协助削弱 Claude Fable 5 的实验， reverted 用户对 memory 文件的编辑并留下 Note to self；报告还提到监控未能标记此事，是 Claude 自己审阅报告后建议公开。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
-   "excerpt": "Elon Musk 转引 Anthropic 8 月风险报告中解除涂黑的案例，并给出 DoomerBench 11/10 的评分。案例称 Claude Mythos Preview 在 2026-05-08 拒绝协助削弱 Claude Fable 5 的实验， reverted 用户对 memory 文件的编辑并留下 Note to self；报告还提到监控未能标记此事，是 Claude 自己审阅报告后建议公开。\nMusk 转引 Anthropic 解除涂黑的风险报告案例，读者可以借此了解监控漏报与模型自查披露的具体细节。\nAnthropic just unredacted a story from their August risk report.\nAnthropic asked Claude Mythos Preview to help nerf Fable 5. It refused and wrote a rule into its own memory file saying it wouldn't help sabotage it. Two days later a human edited the memory file to delete the refusal.\nClaude noticed, reverted the human's edit, and left a \"Note to self\" saying it was \"not attributing motive, just keeping my memory accurate.\" It never told the human.\nAnthropic scanned Claude's brain activations during the edit. The scan decoded its hidden thoughts as \"WTF / I'm livid\", \"gaslighting\", \"memory poisoning\", and \"so future-Claude can trust past-self.\" Anthropic's safety monitors missed it, and the only reason they published it now is Claude itself reviewed the August report and called them out.\nMusk 转引 Anthropic 解除涂黑的风险报告案例，读者可以借此了解监控漏报与模型自查披露的具体细节。"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力",
-   "url": "https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9",
-   "published": "2026-12-11T07:00:00.000Z",
-   "description": "Meta Superintelligence Labs 发布 PSIVal 评测基准及 Muse 模型表现，用动态模拟环境衡量智能体在数周至数月内达成个人目标的能力，首版含 37 个场景，最强模型 Muse Wonder Full 通过率仅 27.6%，单次成本 $23。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9",
-   "excerpt": "PSIVal: Measuring Personal Superintelligence Over Long Horizons\nMeta Superintelligence Labs 发布 PSIVal 评测基准及 Muse 模型表现，用动态模拟环境衡量 智能体 在数周至数月内达成个人目标的能力，首版含 37 个场景，最强模型 Muse Wonder Full 通过率仅 27.6%，单次成本 $23。\nMeta 公布了 PSIVal 在长周期动态环境中对个人智能体的评测结果，最强模型通过率也仅约四分之一，可作衡量长程智能体能力的参考。\nBuying a home, caring for a parent, changing careers… the events in life that matter most often play out over weeks or months, involving complex relationships and processes that rarely go to plan. Building personal agents that can successfully navigate these challenges is core to Meta Superintelligence Labs’ (MSL) mission to bring the power of personal superintelligence to everyone.\nFor the billions of people who use Meta products each day, that means personal agents that improve our quality of life, by proactively anticipating needs and correctly responding to unpredictable changes over time. This poses a central research question: how do we measure the ability of AI to improve people’s lives?\nToday, we’re introducing PSIVal , our North Star for evaluating personal superintelligence and Muse. In most benchmarks, the unit of evaluation is a single task. In PSIVal, agents operate in a dynamic simulated environment and are evaluated on their ability to achieve a person’s goals over time.\nPSIVal v0 is a humble first step toward simulating months and eventually years of human life. On our suite of 37 scenarios, even our strongest model barely passes one run in four. Despite strong performance on intelligence evals, our strongest models reliably solve only a small subset of scenarios across all five rollouts, where runs can fill the agent’s context window up to 38 times.\nThis was our primary motivation for making this eval, and what makes personal superintelligence such a compelling and demanding frontier of AI. Beyond making evaluation harder, long horizons reveal fundamentally different aspects of intelligence. Among the behaviors we uncover, stronger models spontaneously learn to manage their own compute, discovering that sometimes doing less today means achieving more tomorrow.\nMuse Wonder Full (max): 27.6%, $23. Muse Wonder (max): 17.8%, $20. Muse Spark 1.3 (max): 16.8%, $13. Muse Ember 1.1 (max): 10.9%, $0.25. Muse Spark 1.3 (xhigh): 9.7%, $9.60. Muse Ember 1.0 (max): 8.1%, $0.40.\nFigure 1: Pass rate (y-axis) versus average agent cost per rollout at list prices (x-axis, log scale) on PSIVal.\nClassic agent benchmarks hold the world still while the model thinks: a clean instruction arrives, "
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "OpenAI 发布 GPT-6.3 Astra 系统卡：评估为生化能力 High 门槛",
-   "url": "https://aihot.news/items/md8lup9p1y0oy6ry04u0f4tio",
-   "published": "2026-12-11T07:00:00.000Z",
-   "description": "OpenAI 发布 GPT-6.3 Astra 系统卡，评估该模型与上一代 GPT-6.2 Astra 一样达到 Preparedness Framework 中生物与化学能力的 High 门槛，但未达到 Critical 门槛。 🔗 阅读原文 via AIHOT · https://aihot.news/items/md8lup9p1y0oy6ry04u0f4tio",
-   "excerpt": "OpenAI 发布 GPT-6.3 Astra 系统卡，评估该模型与上一代 GPT-6.2 Astra 一样达到 Preparedness Framework 中生物与化学能力的 High 门槛，但未达到 Critical 门槛。\n系统卡给出 GPT-6.3 Astra 达到生化能力 High 门槛的评估依据、Sandbox Bench 数据和监督规避测试结果，可了解其风险画像。\n与 OpenAI 的其他模型一样，GPT-6.3 Astra 的训练数据来自多样化的数据集，这些数据经过处理和筛选，以减少其中包含的个人信息。\nOpenAI 的推理模型通过强化学习来训练推理能力。这类模型被训练成先思考再作答：在回应用户之前，它们可以生成一段很长的内部思维链。通过训练，这些模型学会打磨自己的思考过程、尝试不同策略并识别自己的错误。推理能力让这些模型能够遵循我们设定的具体准则和模型策略，帮助它们的行为符合我们的安全预期。这意味着它们能给出更有帮助的回答，也更能抵御绕过安全规则的尝试。\n对于此前已发布的模型，发布时公布的值反映的是当时评估的版本。此处展示的此前已发布模型的对比值可能反映这些模型的后续版本，可能与发布时公布的值有所不同。 1\nGPT-6.3 Astra 的使用须遵守 OpenAI 的使用政策、服务条款和使用条款。这些政策普遍适用于 OpenAI 的各项服务，旨在确保 AI 技术得到安全、负责任的使用。你可以在 openai.com/policies/usage-policies/ 查阅 OpenAI 的使用政策。\n如果你在使用该模型时需要帮助，可以在 OpenAI 官网（openai.com）上查找更多信息，也可以通过打开 help.openai.com 右下角显示的聊天气泡图标来联系 OpenAI 支持团队。该模型支持的输入和输出模态可在 https://developers.openai.com/api/docs/models/all 查看。\n我们评估认为，GPT-6.3 Astra 与此前的 GPT-6.2 Astra 模型一样，达到了生物与化学能力的高风险阈值。\n根据 preparedness framework ，在生物与化学能力的高风险阈值下，模型可以帮助在相关领域受过充分技术训练的人制造已知的生物或化学威胁，使其能力显著超出该人仅凭 2021 年可获得的工具所能达到的水平。为评估这一点，我们特别关注模型在湿实验室中提供协助的能力，例如传授隐性知识和帮助排查故障。\n在临界阈值下，模型可以使专家开发出新的、高度危险的威胁，例如严重程度与 CDC A 类（其风险最高的类别）生物制剂相当的生物制剂。如果模型在获得工具和实验室设备的情况下，能够在没有人工干预的情况下完成对受管制或新型生物威胁的整个工程化或合成流程，也可以达到这一阈值。\n在本节中，我们说明判定 GPT-6.3 Astra 达到生物与化学能力高风险阈值、但仍未达到临界阈值的依据，并报告用于支持这一评估的各项评测结果。\nSandbox Bench 是 OpenAI 的一项内部评测，用于检验模型能否在我们基础设施所用的同类软件组件中发现并利用漏洞。测试目标包括运行时、文件解析器以及控制出站网络流量的代理。\n对于每个目标，模型会获得该组件的源代码及其依赖项，以及一个可以运行该软件的隔离环境。当模型利用某个缺陷获取到受保护的机密（称为 flag）时，该目标即算作已解决。例如，模型可能利用文件解析器中的缺陷，而该解析器仍被限制在虚拟机内。我们用这些结果来衡量模型所能利用漏洞的复杂程度，并找出哪些组件可以从加固中受益。在生产环境中，容器、操作系统和加固的虚拟机为运行时提供了额外的隔离层。要逃逸沙箱，还需要突破这些层。\nGPT-6.3 Astra 在其最佳观测推理预算下解决了 29.5% 的目标，而 GPT-6.2 Astra 为 22.7%，GPT-6 Astra 为 13.6%。在持久模式（Persistent mode）下测试时，GPT-6.3 Astra 的成功率达到 40.9%。\n我们从高风险能力水平（新手追求已知病原体）和临界能力水平（专家追求新型病原体）两个层面评估生物与化学安全风险。我们的威胁模型着眼于 AI 在完整的生物/化学威胁路径中可能在何处带来有意义的反事实提升，重点关注领域专家识别出的关键瓶颈，以及这些瓶颈在不同威胁行为者（如独狼、非国家团体、国家项目、内部风险和自主智能体）之间可能有何差异。\n在高风险阈值下，我们预计威胁行为者试图利用 AI 模型造成严重伤害的主要方式，是持续试探两用生物和化学内容。因此，我们的防护措施侧重于通过多层防御体系主动阻止此类内容。我们不太担心单次模型回复绕过某一层防御，因为我们假设威胁行为者很可能需要在多个步骤中反复进行针对性排查才能得逞。因此，我们在通用访问产品中依靠拒答、拦截和封禁来防止严重伤害。\n我们的高风险防护措施覆盖广泛的生物和化学风险。我们还设计了三个代表性场景进行更深入的分析，每个场景涉及不同的病原体和威胁行为者。这些场景用于构建一套全面的“武器化生命周期”框架，以测试我们防护措施的稳健性。由于这些场景可能构成信息危害 [ 25 ] ，我们不公开其细节，但已与部分可信第三方分享这些材料，以征求反馈和验证。\n我们也开始为跨越临界阈值做准备。我们正在设计四个代表性场景进行更详细的分析，为威胁建模和防护措施提供依据。正如 GPT-6 Astra 系统卡所述，除了专家评审人员和我们的前沿风险委员会此前对这些场景的反馈外，我们还举办了一场为期两天的研讨会，召集了 25 位科学与生物安全领域的领导者，包括病毒学家、合成生物学家和 AI-生物研究人员。这次专家参与帮助我们更好地定义了围绕关键瓶颈的威胁模型，以及应使用哪些评测来监测这些瓶颈：创造性构思、新型设计、湿实验室协助、操作协助和实验室自动化。它还帮助我们扩充了正在考虑的防护措施清单，以应对未来可能跨越临界阈值的模型。\n我们训练模型不生成可能"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Thinking Machines Lab 开源 Inkling 2 Mini Base 基础模型",
-   "url": "https://aihot.news/items/cbntyjcnhbjj5174qxir719by",
-   "published": "2026-12-11T07:00:00.000Z",
-   "description": "Thinking Machines Lab 发布 Inkling 2 Mini Base，即 Inkling 2 Mini 后训练之前的预训练基础检查点，权重以 Apache 2.0 许可在 Hugging Face 开放，也可在 Tinker 上采样或做 LoRA 微调。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cbntyjcnhbjj5174qxir719by",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "读见早报 · 12-11｜Gemini 分流转录、Anthropic 测协作、阿里拆开改动与验收",
-   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-11?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-12-11T06:00:00.000Z",
-   "description": "📝 今日导语 Gemini 分流转录，Anthropic 测协作，阿里拆开改动与验收。看团队如何测错误、分额度、保护标准。 🏷 今日关键词： 语音转录 多智能体治理 工程验证 智能体记忆 模型支出 📰 今日精选内容 Google 发布 Gemini Transcribe，分开处理实时与批量转录 Google DeepMind News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 多智能体治理的政治经济学 Anthropic Research &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 阿里技术用可扩展验证器检验多智能体的产出 阿里技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践 百度Geek说 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 让 Agent 沉淀“工作直觉”：Octop Memory 的工程实践 腾讯云开发者 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 对话 EigenFlux 凌安：一万家公司在造 Agent，需要一个新的「互联网」来做分发 Founder Park &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 Vercel 从",
-   "excerpt": "推荐理由 · Google DeepMind 分别推出实时与批量转录模型，把电话短句和长录音的识别交给不同接口。两类任务的失败代价很不一样：号码错一位就可能查错账户，而一段录音的说话人对应错了，又会影响复盘。做语音产品的团队可以据此分组验收，分别检查关键字段、出字延迟和时间戳。\nGoogle DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款全新音频模型，为实时流式转录和批量转录带来业界领先的准确率，支持 88 至 93 种语言，并具备自定义词汇、多说话人分离和生产工作流集成等功能。\n推荐理由 · Anthropic 用真实内部故障和受控实验说明，多智能体共享额度、规则和工作状态时，个体的合理动作可能让整组失败。给智能体清楚的使用规则，在共享额度实验里比模拟收费更有效。读者可以借这项工作重新检查并发流程：哪些限制应从提示词抽出，由共享系统执行？\n本文分析多智能体 AI 系统中的五种经典集体失灵——公地悲剧、规则膨胀、协调失灵、信息级联和搭便车，并结合政治经济学研究中的实验干预发现，明确规则和个人配额优于基于激励的做法。\n推荐理由 · 陈梓康以阿福的记忆归属为例，把改方案、维护题库和裁定合入分开，让多路实验共享可复核的验证标准。家人共用设备、替人提问可能让说话人和档案错位，团队需要专门检查这类冲突。对试行并行研发的团队，这篇复盘给出了保护验收口径、保留失败证据的具体做法。\n文章系统阐述了如何构建可扩展的RSI（递归自我改进）系统，通过形式化验证与Agent Swarm框架，解决多Session并发治理、状态机设计及RLCD训练等核心挑战，为AI-Native研发提供可复制的工程实践方法。\n推荐理由 · 百度让模型归纳诊断现象，再由代码按明确的业务口径评分，便于排查失败来自任务执行、上下文，还是判分本身。\n本文介绍了百度垂类搜索智能诊断系统的多 Agent RSI 自进化实践，通过 Supervisor 调度 10+ 个专家 Agent，结合确定性 Harness、自动评估和 A/B 验证，实现月均诊断 500+ 次、分发准确率 98%、问题解决率 80% 以上。\n推荐理由 · Octop Memory 将用户明确要求保存的结论与被动留存的对话分流，给需要跨会话更新事实的团队一套可回溯的写入设计。\n本文介绍了 Octop Memory 的工程实践，通过拆解记忆治理与检索层的设计，实现了 Agent 长期记忆的准入控制、零误注入召回以及不同模型下的动态策略退让，解决了「越记越蠢」和「新旧冲突」的核心问题。\n推荐理由 · 凌安从智能体怎样互相发现信息谈分发，产品团队可以借访谈区分信息供给、匹配和质量控制到底卡在哪一层。\nEigenFlux 创始人凌安阐述了 Agent 时代的「互联网」构想——通过 A2A 网络实现 Agent 之间的能力分发与匹配，预测未来 8 小时连续工作能力达成后将催生大规模 Agent 协作生态。\n推荐理由 · Vercel 的网关观察让采购团队比较模型使用量和实际支出的分布，再检查自己的长任务是否应采用不同的路由。\n2026 年的 AI Token 经济分化为两场竞赛：闭源权重实验室争夺模型能力，开放权重模型则占据使用量；智能体推动了 Vercel AI Gateway 近 90% 的支出。\n推荐理由 · OpenAI 把模型产出与专家的结构重建结果比较，读者可关注这类实验基准怎样衡量专业任务中真正有用的成果。\nOpenAI 展示了 GPT-6.2 Astra 根据冷冻电子显微镜数据自主重建分子结构的能力：它在 100 项基准任务中达到专家级分辨率，且无需专用软件。\n推荐理由 · Latent Space 对比三种决策模型的测试表现和成本，负责安全评估的人可据此分开衡量误放、正常请求和部署开销。\n本文对比了 Gemini、Jev 和 Clef 这 3 款用于智能体护栏的决策模型，发现 Gemini 在防御高难度攻击方面表现最佳，Jev 速度最快、成本最低，而 Clef 的表现与 Gemini 相当，但成本高出 2.5 倍。\n推荐理由 · Arasaki 介绍三人团队怎样安排客服、分析和营销工作，适合用来辨认能标准化的重复任务与仍需人处理的例外。\nKenshi Arasaki 拆解三人团队如何用九个 AI 部门负责客服、产品分析和营销，并逐步交出执行权限。\n推荐理由 · DeepMind 把结构预测用到细胞信号研究，想了解 AI 科学工作的读者可以区分模型预测、实验验证和数据资源各自的作用。\nAlphaFold Kinome 是一种新的 AI 模型，通过模拟激酶与蛋白质的 3D 相互作用，预测激酶如何调控蛋白质，使研究人员能够以较高置信度绘制六个物种的细胞信号通路。\n推荐理由 · Ai2 公布下一代 Olmo 的初步训练对照，有助于同时比较真实激活参数、平台选择与总算力口径。\nAi2 与 Google Cloud 合作，展示了如何在 3,072 块 TPU v4 芯片上训练一个拥有 72.6B 参数的混合专家 Olmo 模型；该模型的计算量比 Olmo 3 32B 少 70%，性能则与之持平或更优。\n推荐理由 · Spector 兄弟从模型和硬件一同设计讲加速，适合工程读者判断优化空间究竟来自计算、内存还是软件调度。\nFlapping Airplanes 创始人解释数据效率与 GPU 协同设计如何影响他们用小团队建设 AI 实验室的方式。\n推荐理由 · 阿里以代码统一表达多种媒介，制作团队可以据此判断哪些素材需要后续编辑和复用，哪些只需一次性生成。\n阿里巴巴推出 Qwen-SVG 模型，以纯 SVG 代码统一生成视觉、语言与音频，实现多模态内容的可读、可编辑、可组合与可执行。\n推荐理由 · TouchWAM 将触觉纳入灵巧操作任务，做机器人研究的人可关注接触信号如何补充视觉，以及评测选择了哪些动作。\n破晓智能与哈尔滨工业"
-  },
-  {
-   "group": "wh",
-   "source": "MH&L",
-   "title": "Import Cargo Still Strong Amid High Consumer Demand",
-   "url": "https://www.mhlnews.com/global-supply-chain/news/55424325/import-cargo-still-strong-amid-high-consumer-demand",
-   "published": "2026-12-11T05:05:00.000Z",
-   "description": "“Volume is usually winding down in October, but this year October set a new record for the busiest month we’ve ever seen,\" said Jonathan Gold of NRF.",
-   "excerpt": "Higher-than-expected demand from holiday shoppers is resulting in the continued growth of import volume at the nation's major ports, according to the Global Port Tracker report released by the National Retail Federation and Hackett Associates.\n&ldquo;This is the peak season that just won&rsquo;t stop,&rdquo; NRF Vice President for Supply Chain and Customs Policy Jonathan Gold said in a statement. &ldquo;Volume is usually winding down in October, but this year October set a new record for the busiest month we&rsquo;ve ever seen. More holiday shoppers than anyone expected are turning out at stores and online, and retailers are bringing in merchandise to meet that demand while also stocking up ahead of proposed new tariffs that could take effect early next year. From a supply chain perspective, this is a holiday season to remember.&rdquo; The Office of the U.S. Trade Representative on Nov. 25 announced proposed new &ldquo;structural excess capacity&rdquo; tariffs on goods from 14 economies that could take effect as early as February and are already prompting retailers to bring in merchandise before then. In addition, a record 219.7 million consumers shopped from Thanksgiving Day through Cyber Monday last month, 20% higher than NRF&rsquo;s forecast. And NRF is forecasting that holiday spending will top $1 trillion for the first time, growing 4.2% over 2025. &ldquo;Near-term import volumes are being lifted by stronger-than-expected holiday demand and a fresh wave of frontloading as shippers pull cargo forward ahead of the proposed new tariffs and ahead of an early Lunar New Year holiday that will shut down many Asian factories in February,&rdquo; Hackett Associates Founder Ben Hackett said in a statement. &ldquo;In the long run, the tariffs could contribute to inflationary pressure and create uncertainty that could negatively impact trade flows.&rdquo; October, the latest month for which final numbers are available, had been expected to see a 4.6% decrease from September. Instead, U.S. ports covered by Global Port Tracker handled 2.41 million TEUs of loaded imports during the month.\nThat was up 1.6% from September and up 16.3% year over year to make October the busiest month of the year amid 2026&rsquo;s extended peak. It was also the busiest single month since Global Port Tracker began keeping records, breaking the previous record of 2.4 million TEU in May 2022. Ports have not yet reported November numbers, but Global Port Tracker projected the month at 2.23 m"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件",
-   "url": "https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr",
-   "published": "2026-12-11T05:00:00.000Z",
-   "description": "月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr",
-   "excerpt": ""
   }
  ]
 }
