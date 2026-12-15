@@ -1,0 +1,119 @@
+{
+  "type": "x",
+  "date": "2026-12-15",
+  "items": [
+    {
+      "kind": "prompt",
+      "category": "图片编辑",
+      "score": 82,
+      "author": "沐",
+      "handle": "@zuohao144",
+      "url": "https://x.com/zuohao144/status/2132581164628230440",
+      "posted": "2026-12-15",
+      "metrics": "1.8 万查看 · 258 喜欢 · 309 收藏",
+      "textZh": "一张参考图生成三张专业的角色参考表：FACE-01 八个脸部角度、BODY-01 八个全身转面、HAIR-01 八种发型，统一灰底影棚光、4×2 网格，明确禁止美化和换脸。作者的思路是：做 AI 角色视频前先把这三张“定妆照”锁死，后面生成视频时脸就不容易跑偏。作者用 Muse 实测三张都能出。同一段提示词前一天也被 @dannywayli 用在 GPT-6.3 Astra 上转发过，在几个主流生图模型上都能用。适合你给自己的照片或原创角色做一套多角度参考图。",
+      "prompt": "Use the uploaded images as the authoritative character identity references.\nExtract the original character's facial geometry, facial proportions, apparent age, skin characteristics, hair characteristics, skeletal structure, body proportions, and recognizable physical features.\nReconstruct the same individual into three independent professional character reference sheets:\n1. FACE-01: Eight facial views, including front, left and right 45-degree views, left and right profiles, upward angle, downward angle, and a subtle smile.\n2. BODY-01: Eight full-body turnaround views at 45-degree rotational intervals, using neutral standing poses and simple opaque fitted reference clothing.\n3. HAIR-01: Eight hairstyle variations, including the original hairstyle and seven alternative hairstyles, with identical facial identity, expression, framing, and lighting.\nUse standardized neutral gray backgrounds, uniform soft studio lighting, consistent camera perspective, equal character scale, clear grid layouts, and accurate view labels.\nPreserve the original image's visual medium and rendering characteristics.\nAll character-specific attributes must be extracted from the uploaded references. Do not predefine gender, age, ethnicity, facial features, hair color, height, body type, or artistic style.\nDo not beautify, redesign, idealize, or reinterpret the character. Reconstruct unseen details conservatively from available visual evidence.\nChange only the controlled variable within each reference category.\nSame individual, same face, same apparent age, same skeletal structure, same body proportions.\nNo identity drift, no facial redesign, no body reshaping, no unwanted stylistic conversion.\nOutput exactly three separate high-resolution images, one per reference category, each using a 4 × 2 grid. Do not combine the three categories into a single image.",
+      "promptZh": "把上传的图片当作角色长相的唯一依据。\n提取原角色的脸部骨架、五官比例、看起来的年龄、皮肤特征、头发特征、骨骼结构、身材比例和可辨认的身体特征。\n把同一个人重建成三张独立的专业角色参考表：\n1. FACE-01：八个脸部角度——正面、左右 45 度、左右侧脸、仰拍、俯拍、微笑。\n2. BODY-01：八个全身转面，每转 45 度一张，中性站姿，穿简单、不透明的贴身参考服装。\n3. HAIR-01：八种发型——原发型加七种其他发型，脸、表情、构图、光线完全一致。\n统一中性灰背景、均匀柔和的影棚光、一致的机位、角色大小一致、网格排版清楚、每个视角都标注名称。\n保留原图的媒介和渲染风格（照片就还是照片，插画就还是插画）。\n所有角色特征都必须从上传的图里提取，不要预设性别、年龄、种族、五官、发色、身高、体型或画风。\n不要美化、重新设计、理想化或重新诠释角色；看不到的细节根据现有画面保守补全。\n每张表只改变它要展示的那一个变量。\n同一个人、同一张脸、同样的年龄感、同样的骨架和身材比例。\n不许脸变、不许改脸、不许改身材、不许擅自换画风。\n严格输出三张独立的高清图，每类一张，每张都是 4×2 网格，不要把三类合成一张。",
+      "images": [
+        "https://pbs.twimg.com/media/HZhzQoOboAAUd5J?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZhzQoobEAAXP-s?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZhzQobbsAA_mSq?format=jpg&name=small"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "网页设计",
+      "score": 76,
+      "author": "Tiv",
+      "handle": "@tivollem",
+      "url": "https://x.com/tivollem/status/2132552452755030402",
+      "posted": "2026-12-15",
+      "metrics": "4.7 万查看 · 684 喜欢 · 940 收藏",
+      "textZh": "法语博主推荐一个免费的 Claude Skill（GitHub：Motionsites-AI/claude-skill）：装上后让 Claude 做网站，能做出类似奢侈品广告那种带大片动效的页面，不用 Figma、不用 After Effects，也不用手写动画代码。帖子附了效果视频。注意：评论区有人泼冷水说这类炫酷页面“不转化”（好看但不一定带来点击和成交），做作品集/展示页可以试，做实用网站要取舍。帖子里没有公开具体提示词，用法以仓库说明为准。",
+      "video": "https://x.com/tivollem/status/2132552452755030402"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 74,
+      "author": "Eas0n Bot",
+      "handle": "@Remake___",
+      "url": "https://x.com/Remake___/status/2132737027045282207",
+      "posted": "2026-12-15",
+      "metrics": "8 万查看 · 481 喜欢 · 143 收藏",
+      "textZh": "一个民间测评：让三个模型在 Blender（免费 3D 建模软件）里照着参考图“写代码建模”一条大肥鱼，只发一次提示词、中途不插手，模型自己渲染、看图、修改。结果：GPT-6.3 Astra 用时约 22 分钟、11 轮；DeepSeek-V4.1-Flash 约 47 分钟、14 轮；Claude Fable 5.2 约 48 分钟、30 轮。作者个人觉得 GPT 建模最好、最快、最省额度，但也说明每个模型只跑了一次，有运气成分。之后他又补测了 6 个模型。看个趋势就好，别当权威排名。",
+      "images": [
+        "https://pbs.twimg.com/media/HZkAUMmbwAEnMc0?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZkAUMqacAAmVh3?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZkAUMxbwAApYxL?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZkAUMpagAAh_XO?format=jpg&name=small"
+      ]
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 70,
+      "author": "bebu",
+      "handle": "@bebuu_ai",
+      "url": "https://x.com/bebuu_ai/status/2132468148234240458",
+      "posted": "2026-12-14",
+      "metrics": "7 万查看 · 734 喜欢 · 428 收藏",
+      "textZh": "作者让 Gemini Neon 4 和 GPT-6.3 Astra 各自从零用 C++ 写一个能跑 Qwen3-0.6B 小模型的推理引擎（不用 PyTorch、llama.cpp 等任何现成库，分词器、量化、注意力计算全自己写），然后在一台两年前的旧笔记本 CPU 上比速度。两者思路不同：Neon 4 走“贴着硬件手写加速代码”路线，Astra 走“完整系统”路线，还顺手做了个本地聊天界面。结果：读入提示词阶段 Astra 快约 21%、更省内存、首个字出来更快；短回复基本打平；长输出时 Neon 4 快 21–24%。说明现在的模型已经能写底层性能代码，而且不同模型的“工程风格”不一样。单人单次测试，仅供参考。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 66,
+      "author": "Playground",
+      "handle": "@withplayground",
+      "url": "https://x.com/withplayground/status/2132521088131215830",
+      "posted": "2026-12-15",
+      "metrics": "2.8 万查看 · 659 喜欢 · 131 收藏",
+      "textZh": "评测机构 Playground 称：在“机器人控制”类测评上，GPT-6.3 Astra 比过去两年的指数增长趋势还提前了约 15 个月；这已是他们的“机器人智能指数”里连续第三个跑出趋势线 95% 区间之外的第一名模型。他们预计自己跟踪的所有相关测评都会在 2027 年年中前被“刷满”（满分附近、失去区分度）。和你关注的仓储机器人方向有关：模型控制机器人的能力在加速，但测评分数≠落地到仓库，实际部署还要看可靠性和成本。"
+    },
+    {
+      "kind": "opinion",
+      "category": "视频",
+      "score": 75,
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2132687416939204944",
+      "posted": "2026-12-15",
+      "metrics": "4.6 万查看 · 420 喜欢 · 194 收藏",
+      "textZh": "卡兹克（前一天用 AI 复原圆明园那位）写的长文《聊聊为何我如此喜欢 GPT-6.3 Astra》。核心观点：① 这次新东西是“写代码 + 看懂空间和视频 + 推理”三者同时够用，模型能自己用 Blender 等成熟软件建模、渲染、检查、再改；② 花 Token 让 AI 直接出一段视频，只得到一个成品；花同样的 Token 让 AI 搭一套 3D 工程，留下的是可以反复用的“生产资料”（换机位、换天气再拍一部，甚至做成游戏）——这对 Agent 工作同样成立：好的 Agent 应该留下可复用的工具和流程；③ 创作成本降几个数量级后，过去因为市场太小做不出来的小众作品会冒出来。他也承认人物建模、面部、服装还有明显问题，以及创作成本下降会冲击从业者收入。对你做 Agent 很有参考价值的是第②点。"
+    },
+    {
+      "kind": "opinion",
+      "category": "编程",
+      "score": 72,
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2132612411911979127",
+      "posted": "2026-12-15",
+      "metrics": "4 万查看 · 748 喜欢 · 136 收藏",
+      "textZh": "沃顿商学院教授 Mollick：随着最新模型和配套工具（harness，指包在模型外面的那套调度、工具和记忆系统）变强，很多过去很要紧的 AI 难题重要性明显下降了——管理上下文窗口、RAG（检索增强，即先查资料再回答）、记忆管理、幻觉（胡编）、知识截止日期、结构化输出等。他的结论：“很多所谓 AI 专业技能，其实是我们在替较弱的模型打补丁。”对你的启发：学 AI 应用时少花时间在会被模型进步淘汰的小技巧上，多练“定义问题、验收结果”的能力。评论区也有不同意见，这是一家之言。"
+    },
+    {
+      "kind": "opinion",
+      "category": "其他",
+      "score": 70,
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2132615465000403411",
+      "posted": "2026-12-15",
+      "metrics": "1.9 万查看 · 54 喜欢 · 19 收藏",
+      "textZh": "a16z 转发了 Flexport（美国数字化货运代理公司）创始人 Ryan Petersen 在 TechCrunch Disrupt 2025 上的一段话：每次基础设施革命都是把复杂度“外包”掉——一百多年前每个工厂自己建小煤电厂，有了电网就不用了；25 年前创业公司得自己养服务器，有了云就不用了。物流还没经历这一步，很多公司仍有庞大的物流部门在“推纸”（手工处理单据），而且公司往往把最强的人放在产品和销售上，物流成了事后才想起的事。Flexport 想做的就是物流的“电网/云”。这是一段旧演讲的新剪辑，不是新闻，但和你的物流专业、供应链求职方向直接相关，可以作为理解“物流数字化平台”商业逻辑的一个视角。"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 68,
+      "author": "高橋光",
+      "handle": "@light940",
+      "url": "https://x.com/light940/status/2132615618671092143",
+      "posted": "2026-12-15",
+      "metrics": "1 万查看 · 139 喜欢 · 138 收藏",
+      "textZh": "日本技术博主推荐日本公司 Classmethod 的一篇实战文章：用自建的 Claude Code Skill，把“从 Issue（问题单）到 PR（代码合并请求）”整个流程交给 AI。做法要点：规则分散写在 SKILL.md、agents、hooks、rules、CLAUDE.md 五个地方；把“写代码的角色”和“审查的角色”分开，一直改到审查里“高”“中”级别的问题都清零；用 hook（在 AI 执行操作前自动触发的检查脚本）拦住难以撤销的危险操作。文章链接在原帖（dev.classmethod.jp，日文）。你自己用 Claude Code 做项目时，“写和审分开 + 用 hook 防误操作”这两条可以直接照搬。"
+    }
+  ]
+}
