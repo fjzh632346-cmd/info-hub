@@ -1,0 +1,305 @@
+{
+ "type": "daily",
+ "date": "2026-12-16",
+ "headline": "OpenAI 发布能实时操控 Mac 的 Skydive，企业 AI 用量差距拉大到 8.1 倍；仓储方面值得读的是自动化项目为何上线后不达预期。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "OpenAI：企业 AI 用量加速，但公司之间的差距在拉大",
+     "source": "OpenAI",
+     "published": "2026-12-15",
+     "readMinutes": 8,
+     "summary": "OpenAI 用自家企业客户数据显示：2026 年典型企业（处于中位数）的 AI 用量增长一倍以上，但与前 10% 的“前沿企业”的差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。智能体类产品（ChatGPT Work、Codex 等）已占企业输出 token 的 76%，半年前为 38%。原文英文。",
+     "takeaways": [
+      "前沿企业让 AI 智能体自主操作网页和软件的频率是典型企业的 7 倍",
+      "案例：Asana 用最多 4 个 Codex 智能体并行，把预计 5 年的测试系统迁移约 2 周做完",
+      "token（模型处理文字的计量单位）里智能体占比一年内从 3% 升到 76%"
+     ],
+     "why": "你想走 AI 交付工程师（FDE，驻场帮企业落地 AI）方向，这份报告给出企业真实在怎么用、差距在哪，可作面试谈资；注意数据是厂商自己的客户样本。",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "tags": [
+      "报告",
+      "数据"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "Google 等：科学家究竟如何使用 AI（AI in Science 早期洞察）",
+     "source": "Google AI",
+     "published": "2026-12-15",
+     "readMinutes": 10,
+     "summary": "Google、DeepMind 与 MIT FutureTech 分析了超过 100 万条 Gemini 科研交互、18.5 万个 Antigravity 智能体科研工作流、2.2 万个专用 AI 工具，并调查了 1600 多名科学家。博客称近五分之四使用 AI 的科学家表示节省了时间。原文英文，另有完整论文可读。",
+     "takeaways": [
+      "样本覆盖交互日志、工作流、工具目录和问卷四类数据",
+      "多数受访科学家报告节省时间，并称能处理以前做不了的问题",
+      "数据来自 Google 自家产品，结论偏向使用者"
+     ],
+     "why": "你要读研、做科研型项目，可以看看研究者实际把 AI 用在哪些环节；这类研究设计也值得学习。",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "tags": [
+      "报告",
+      "数据"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "Google AI & Economy ATLAS 2.0：6000 万次 AI 交互说明了什么",
+     "source": "Google AI",
+     "published": "2026-12-15",
+     "readMinutes": 10,
+     "summary": "ATLAS 2.0 分析了 Gemini 应用、搜索 AI 模式和 API 的 6000 万条去标识交互，覆盖 151 个国家，是 7 月首版的 4 倍。结论是 AI 使用稳步扩散，年轻人领先，超过 90% 的职业有人用 AI 写作、分析数据等；互联网接入而非需求是全球普及的最大障碍。原文英文。",
+     "takeaways": [
+      "近 100 个国家已进入“早期大众”采用阶段",
+      "各职业共享写文档、分析数据、做计划等通用任务",
+      "AI 使用与当地生计、学习兴趣相关，扩散不均匀"
+     ],
+     "why": "想判断 AI 对物流、供应链岗位任务的渗透程度，这类按职业拆分的数据比新闻观点更可靠。",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+     "tags": [
+      "报告",
+      "数据"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "Hugging Face 下载量还能当作模型成功的指标吗？",
+     "source": "Interconnects",
+     "published": "2026-12-15",
+     "readMinutes": 10,
+     "summary": "作者长期用 Hugging Face 下载量衡量开源模型影响力，但近几个月下载量整体放缓（平台统计口径调整），同时本地模型格式 GGUF 的下载激增，让数据变得混乱。文中说明下载的统计定义，并用自家“相对采用度指标”（RAM）校正小模型下载远多于大模型的偏差。原文英文。",
+     "takeaways": [
+      "一次“下载”是对仓库文件的网络请求，分片、多格式会让计数复杂",
+      "本地模型（GGUF）兴起，说明用户越来越多在自己电脑上跑模型",
+      "看开源模型热度时要警惕单一指标"
+     ],
+     "why": "你常用 AI 做项目，了解怎样读懂开源模型的“热度数据”，选型时不会被榜单数字误导。",
+     "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+     "tags": [
+      "观点",
+      "数据"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": false,
+     "title": "OpenAI 推出 Skydive：语音实时操控 Mac，比原有电脑操作快 10 倍以上",
+     "source": "OpenAI",
+     "summary": "基于 GPT-6 系列，实时传送桌面视频和语音，先向非欧盟地区 Pro 与全球 Business Premium 用户开放。",
+     "url": "https://openai.com/index/meet-skydive",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Skydive 技术拆解：OSWorld 2.1 单任务从约 11 分钟降到约 2 分钟",
+     "source": "Latent Space",
+     "summary": "把“截图—行动”循环改为连续视频流，OpenAI 称响应速度提升 17–26 倍；暂无独立测评。",
+     "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "DeepSeek V4.1 Flash 1214 版：提速工具调用，开源权重",
+     "source": "读见早报（BestBlogs）",
+     "summary": "官方称由 NVIDIA GPU 与昇腾 950DT 联合训练，强化 Agent 与电脑操作能力；暂无独立测评。",
+     "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-15?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "腾讯混元 Hy ASR 3.0 语音识别上线，支持 9 种汉语方言",
+     "source": "读见早报（BestBlogs）",
+     "summary": "已上线元宝和腾讯云，改进方言、混语识别，并提供分档热词增强。",
+     "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-15?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Claude Design 并入 Claude，独立站点关闭",
+     "source": "Claude 更新日志",
+     "summary": "可在任意聊天、Claude Code 或 Artifacts 页发起设计，所有付费与免费计划可用。",
+     "url": "https://claude.com/changelog/claude-design-built-into-claude"
+    },
+    {
+     "pick": false,
+     "title": "Claude Enterprise 推出模型路由 Auto（测试版）",
+     "source": "Claude 更新日志",
+     "summary": "按每个新对话的首条消息，在 Haiku 5.5、Sonnet 5.5、Opus 5.5 间自动选模型和强度。",
+     "url": "https://claude.com/changelog/auto-model-router-beta"
+    },
+    {
+     "pick": false,
+     "title": "Claude 手机 App 可生成个人主屏幕小组件（测试版）",
+     "source": "Claude 更新日志",
+     "summary": "Pro、Max、Ultra 用户可让 Claude 做小组件，查询会计入用量额度。",
+     "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+    },
+    {
+     "pick": false,
+     "title": "VS Code 扩展现可直接询问终端命令输出和打开的标签页",
+     "source": "Claude 更新日志",
+     "summary": "问“构建为什么失败”时不用再手动复制报错。",
+     "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+    },
+    {
+     "pick": false,
+     "title": "Anthropic 一线工程师谈：别让基础设施拖慢 Agent 落地",
+     "source": "Claude 官方博客",
+     "summary": "称生产可用的 Agent 需单一受管通道、每次运行留记录、用真实业务数据评测；原文英文。",
+     "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": true
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "为什么仓储自动化项目上线后效果不及预期",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-14",
+     "readMinutes": 7,
+     "summary": "文章指出自动化项目业绩不达标很常见，根源多在上线前：需求定义不足，只按平均日而非峰值日设计，忽略 SKU 流速曲线、体积重量分布、退货量等；数据看似完整实则缺失，如物料主数据缺尺寸、库位假设过时。上线后吞吐停滞、异常队列增长，现场悄悄恢复人工。原文英文。",
+     "takeaways": [
+      "需求要写清订单画像、SKU 流速、峰均比、未来 5–10 年变化",
+      "按峰值日而非平均日做设计，否则系统一开始就偏小",
+      "上线前先清洗主数据（尺寸、库位）"
+     ],
+     "why": "这正是物流工程专业的核心问题（规划与仿真输入数据），可直接用在课程设计、面试里讲“项目为什么会失败”。",
+     "url": "https://logisticsviewpoints.com/2026/12/14/when-the-robots-arrive-but-the-results-dont-why-warehouse-automation-projects-underperform/",
+     "tags": [
+      "观点",
+      "案例"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "WMS 中的 AI：是增强，不是替代",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-14",
+     "readMinutes": 6,
+     "summary": "作者反驳“AI 将终结传统企业软件”的说法：成熟仓储管理系统（WMS，管库存、库位和作业调度的软件）沉淀了数千次实施的库存模型、执行逻辑、劳动力管理和集成框架，AI 更可能加速其开发、文档、测试和支持，而不是取代。仓库转型仍依赖行业知识和实施经验。原文英文。",
+     "takeaways": [
+      "AI 降低开发与实施成本，但行业 know-how 不会被自动化",
+      "价值在多年实施积累的流程和模型，不只是代码",
+      "适合用来判断 WMS/WCS 岗位的前景"
+     ],
+     "why": "你关注北自、今天国际等做 WMS/WCS 的公司，这篇帮你理解 AI 对这类软件岗位的影响；作者立场偏行业厂商。",
+     "url": "https://logisticsviewpoints.com/2026/12/14/ai-in-warehouse-management-systems-enhancement-not-replacement/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": true,
+     "title": "报告：2027 年包裹运费涨幅将超过 FedEx/UPS 公布的 5.9%",
+     "source": "DC Velocity",
+     "published": "2026-12-14",
+     "readMinutes": 4,
+     "summary": "FedEx、UPS 连续第四年公布相同的 5.9% 基础涨价，DHL Express 美国账户同样，美国邮政提议平均 5.9%。Reveel 报告称承运商更多靠燃油、重量、距离等附加费增收，2026 年 FedEx、UPS 客户实际中位涨幅分别为 7.5% 和 6.4%。原文英文。",
+     "takeaways": [
+      "表面涨幅只是下限，附加费才是实际成本变量",
+      "物流成本分析要看“实付”而非“公布价”",
+      "报告来自运费管理平台 Reveel，有商业立场"
+     ],
+     "why": "做供应链岗位的成本分析时，这是一个具体、可引用的数据案例；篇幅短，读起来轻松。",
+     "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/report-shippers-will-pay-more-than-the-5-9-rate-increase-posted-by-fedex-ups-dhl-and-usps",
+     "tags": [
+      "数据",
+      "报告"
+     ],
+     "vendorClaim": false
+    },
+    {
+     "pick": false,
+     "title": "三菱地所在东京总部测试 2 款智元人形机器人，为物流设施试验做准备",
+     "source": "Robotics & Automation News",
+     "summary": "首期验证 2026 年 11 月至 2027 年 2 月底，测试搬运、推车、识别放置；之后进入物流设施。",
+     "url": "https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/"
+    },
+    {
+     "pick": false,
+     "title": "CoreWeave 预测：2027 年工厂车间成为物理 AI 最有价值的训练场",
+     "source": "Robotics & Automation News",
+     "summary": "作者认为部署后的真实运行数据将成为机器人公司的关键资产，混合机器人车队成需求。",
+     "url": "https://roboticsandautomationnews.com/2026/12/15/2027-predictions-the-factory-floor-becomes-physical-ais-most-valuable-training-ground/108706/",
+     "tags": [
+      "观点"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "人形机器人的手为什么不必长得像人手",
+     "source": "Robotics & Automation News",
+     "summary": "Innodata 的作者主张脱离人手形态，可让人形机器人更耐用、更便宜；原文英文。",
+     "url": "https://roboticsandautomationnews.com/2026/12/14/why-humanoid-hands-dont-need-to-look-like-human-hands/108640/",
+     "tags": [
+      "观点"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "11 月美国集装箱进口 240.7 万 TEU，为历史同期第二高",
+     "source": "DC Velocity",
+     "summary": "环比下降 10.0%、同比增长 10.3%；自中国进口环比降 18.5%。Descartes 数据。",
+     "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/u-s-container-imports-posted-second-highest-november-on-record",
+     "tags": [
+      "数据"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "Helly Hansen 将关闭华盛顿州配送中心",
+     "source": "Supply Chain Dive",
+     "summary": "服装品牌关闭一处配送中心，细节见原文。",
+     "url": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159/"
+    },
+    {
+     "pick": false,
+     "title": "美国海关放宽即将实施的进口规则调整",
+     "source": "Supply Chain Dive",
+     "summary": "在利益相关方强烈反对后，CBP 放缓部分规则变化。",
+     "url": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/"
+    },
+    {
+     "pick": false,
+     "title": "Cisco 谈制造业物理 AI 的基础设施缺口（书面访谈）",
+     "source": "Robotics & Automation News",
+     "summary": "强调边缘与集中算力分布式配合；回答由 Cisco 提供，未编辑，属厂商观点。",
+     "url": "https://roboticsandautomationnews.com/2026/12/15/interview-ciscos-jeremy-foster-on-the-infrastructure-gap-in-manufacturing-physical-ai/108708/",
+     "tags": [
+      "观点"
+     ],
+     "vendorClaim": true
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "抓取失败的信源：Epoch AI(403)、Import AI(403)、Symbotic IR(403)、Interact Analysis、The Robot Report 物流(403)、Locus Robotics(410)、Automated Warehouse(403)、AIHOT(522，aihot.json 全部接口失败)、国家统计局(超时)；36氪快讯无条目。",
+  "未读取 AIHOT，已用 WebSearch 核对 DeepSeek 动态；DeepSeek 与 Skydive 的性能数据均为厂商说法，暂无独立测评。",
+  "今日仓储一手来源偏少，精读 3 篇均为英文行业媒体。"
+ ]
+}
