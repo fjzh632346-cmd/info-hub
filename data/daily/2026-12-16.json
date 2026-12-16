@@ -1,7 +1,7 @@
 {
  "type": "daily",
  "date": "2026-12-16",
- "headline": "OpenAI 发布能实时操控 Mac 的 Skydive，企业 AI 用量差距拉大到 8.1 倍；仓储方面值得读的是自动化项目为何上线后不达预期。",
+ "headline": "OpenAI 发布 Skydive 与 GPT-6.3 Astra，Anthropic 经济指数显示高暴露行业生产率加速但就业未见明显变化；仓储方面，Gartner 提示机器人投资的合规风险。",
  "sections": [
   {
    "key": "ai",
@@ -29,23 +29,24 @@
     },
     {
      "pick": true,
-     "title": "Google 等：科学家究竟如何使用 AI（AI in Science 早期洞察）",
-     "source": "Google AI",
+     "title": "Anthropic Economic Index：AI 高暴露行业生产率加速，失业与工资暂无明显变化",
+     "source": "Anthropic",
      "published": "2026-12-15",
-     "readMinutes": 10,
-     "summary": "Google、DeepMind 与 MIT FutureTech 分析了超过 100 万条 Gemini 科研交互、18.5 万个 Antigravity 智能体科研工作流、2.2 万个专用 AI 工具，并调查了 1600 多名科学家。博客称近五分之四使用 AI 的科学家表示节省了时间。原文英文，另有完整论文可读。",
+     "readMinutes": 15,
+     "summary": "Anthropic 按 Claude 实际使用情况把行业和职业分成高/低「暴露度」（受 AI 影响程度），比较两组趋势。2025 年以来高暴露行业的劳动生产率增速明显更快，报告估计 AI 对美国生产率的贡献约每年 0.3–1 个百分点，但强调 AI 并非唯一原因。高低暴露职业的失业率和工资增长差距自疫情后基本稳定。原文英文。",
      "takeaways": [
-      "样本覆盖交互日志、工作流、工具目录和问卷四类数据",
-      "多数受访科学家报告节省时间，并称能处理以前做不了的问题",
-      "数据来自 Google 自家产品，结论偏向使用者"
+      "高暴露行业年度劳动生产率增速比其他行业高约 6 个百分点，但属相关性分析，难排除远程办公、利率等因素",
+      "认为 AI「大幅」提升效率的受访者在高暴露职业中从 73% 升至 84%；估计 AI 可独立完成的任务占比从 36% 升至 44%",
+      "四年制高校计算机专业入学人数较 2024 年峰值下降近 20%",
+      "局限：调查为 Claude 个人订阅用户、样本小；失业数据难反映应届毕业生"
      ],
-     "why": "你要读研、做科研型项目，可以看看研究者实际把 AI 用在哪些环节；这类研究设计也值得学习。",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "why": "你正在权衡考研与就业方向，这份报告用数据而非情绪回答「AI 到底有没有改变就业」，也提醒应届生数据缺口；读方法和局限部分能训练判断此类报告的可信度。",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
      "tags": [
       "报告",
       "数据"
      ],
-     "vendorClaim": true
+     "vendorClaim": false
     },
     {
      "pick": true,
@@ -88,11 +89,42 @@
      "vendorClaim": false
     },
     {
-     "pick": false,
-     "title": "OpenAI 推出 Skydive：语音实时操控 Mac，比原有电脑操作快 10 倍以上",
-     "source": "OpenAI",
-     "summary": "基于 GPT-6 系列，实时传送桌面视频和语音，先向非欧盟地区 Pro 与全球 Business Premium 用户开放。",
-     "url": "https://openai.com/index/meet-skydive",
+     "title": "Google 汇总科学家使用 AI 的早期洞察",
+     "source": "Google AI",
+     "summary": "Google 发布科研人员实际如何使用 AI 的数据与案例（原文英文），可作为科研向用法参考。",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    },
+    {
+     "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
+     "source": "TechCrunch / AIHOT",
+     "summary": "据 Reuters 匿名消息，L20、RTX Pro 6000D 等四款将停售，尚未获官方证实。",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
+    {
+     "title": "Lyria 4 音乐模型：先规划歌曲结构，可改单段和单个乐器",
+     "source": "Google DeepMind",
+     "summary": "支持用自己的录音做参考，最长五分钟，目前面向 Ultra 订阅用户和 API；暂无独立测评。",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "Gemini Decision 2：直接输出概率打分的决策模型",
+     "source": "Google DeepMind",
+     "summary": "Artificial Analysis Decision Index 79 分并列第一（厂商说法），延迟 120–170ms，输入 $0.10/百万 token，输出免费。",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "title": "GPT-6.3 Astra 发布：编码、视觉设计和多模态理解增强，Plus 及以上套餐用量为 6.2 的 3 倍",
+     "source": "OpenAI / AIHOT 整理",
+     "summary": "据 AIHOT 与社区实测：原生视频音频理解，可复原碎纸文档；暂无独立测评，国内经 WorkBuddy 可用。",
+     "url": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1",
      "tags": [
       "新模型"
      ],
@@ -100,10 +132,10 @@
     },
     {
      "pick": false,
-     "title": "Skydive 技术拆解：OSWorld 2.1 单任务从约 11 分钟降到约 2 分钟",
-     "source": "Latent Space",
-     "summary": "把“截图—行动”循环改为连续视频流，OpenAI 称响应速度提升 17–26 倍；暂无独立测评。",
-     "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+     "title": "OpenAI 推出 Skydive：语音实时操控 Mac，比原有电脑操作快 10 倍以上",
+     "source": "OpenAI",
+     "summary": "基于 GPT-6 系列，实时传送桌面视频和语音，先向非欧盟地区 Pro 与全球 Business Premium 用户开放。",
+     "url": "https://openai.com/index/meet-skydive",
      "tags": [
       "新模型"
      ],
@@ -141,31 +173,6 @@
      "source": "Claude 更新日志",
      "summary": "按每个新对话的首条消息，在 Haiku 5.5、Sonnet 5.5、Opus 5.5 间自动选模型和强度。",
      "url": "https://claude.com/changelog/auto-model-router-beta"
-    },
-    {
-     "pick": false,
-     "title": "Claude 手机 App 可生成个人主屏幕小组件（测试版）",
-     "source": "Claude 更新日志",
-     "summary": "Pro、Max、Ultra 用户可让 Claude 做小组件，查询会计入用量额度。",
-     "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
-    },
-    {
-     "pick": false,
-     "title": "VS Code 扩展现可直接询问终端命令输出和打开的标签页",
-     "source": "Claude 更新日志",
-     "summary": "问“构建为什么失败”时不用再手动复制报错。",
-     "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
-    },
-    {
-     "pick": false,
-     "title": "Anthropic 一线工程师谈：别让基础设施拖慢 Agent 落地",
-     "source": "Claude 官方博客",
-     "summary": "称生产可用的 Agent 需单一受管通道、每次运行留记录、用真实业务数据评测；原文英文。",
-     "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-     "tags": [
-      "案例"
-     ],
-     "vendorClaim": true
     }
    ]
   },
@@ -173,6 +180,26 @@
    "key": "wh",
    "title": "仓储物流自动化",
    "items": [
+    {
+     "pick": true,
+     "title": "Gartner：地缘政治监管风险威胁仓储机器人投资",
+     "source": "DC Velocity（引 Gartner 报告）",
+     "published": "2026-12-15",
+     "readMinutes": 5,
+     "summary": "Gartner 对 348 位供应链高管（2026 年 8–9 月，北美、欧洲、亚太）的调查显示，企业计划未来 24 个月把物理 AI（含仓储机器人）投入平均提高近 30%。但各国对机器人及部件产地的审查趋严，可能让已部署机器人日后无法扩容、升级或换件，沦为「搁浅资产」。高初始成本（34%）和 ROI 不确定（27%）仍是最大财务顾虑。原文英文。",
+     "takeaways": [
+      "选型要同时问「现在能用」与「全生命周期能否合法扩容、升级、替换」",
+      "报道提到美国 7 月已限制部分进口机器人，可能影响 AMR/AGV 类物流机器人（文中为分析师判断）",
+      "报告未点名具体法规，细节需看 Gartner 原报告"
+     ],
+     "why": "你关注极智嘉、海康机器人等 AMR 企业，这篇说明出海与美国市场的合规风险会影响项目与岗位，是做行业判断和面试聊天的好素材。",
+     "url": "https://www.dcvelocity.com/transportation/regulation-government/gartner-geopolitical-risks-threaten-warehouse-robotics-investments",
+     "tags": [
+      "报告",
+      "数据"
+     ],
+     "vendorClaim": false
+    },
     {
      "pick": true,
      "title": "为什么仓储自动化项目上线后效果不及预期",
@@ -298,8 +325,8 @@
   }
  ],
  "notes": [
-  "抓取失败的信源：Epoch AI(403)、Import AI(403)、Symbotic IR(403)、Interact Analysis、The Robot Report 物流(403)、Locus Robotics(410)、Automated Warehouse(403)、AIHOT(522，aihot.json 全部接口失败)、国家统计局(超时)；36氪快讯无条目。",
-  "未读取 AIHOT，已用 WebSearch 核对 DeepSeek 动态；DeepSeek 与 Skydive 的性能数据均为厂商说法，暂无独立测评。",
-  "今日仓储一手来源偏少，精读 3 篇均为英文行业媒体。"
+  "抓取失败的信源：Epoch AI(403)、Import AI(403)，其余失败信源见 latest.json status；36氪快讯无相关条目。",
+  "本期为傍晚更新：AIHOT 接口可用，已据此补漏；GPT-6.3 Astra、Gemini Decision 2、Lyria 4 仅读到厂商发布或二手实测，暂无独立测评。",
+  "仓储一手来源偏少，精读多为英文行业媒体；Economic Index 为打开原文读过。"
  ]
 }
