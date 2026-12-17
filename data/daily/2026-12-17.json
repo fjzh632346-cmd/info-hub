@@ -1,0 +1,302 @@
+{
+  "type": "daily",
+  "date": "2026-12-17",
+  "headline": "Google 发布能边看边听边说的全双工语音模型；前员工证词把 AI 公司的安全流程推到台前；仓储侧，FedEx 与 Walgreens 给出了真实部署数据。",
+  "sections": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "Gemini Live 1 与全双工模型 Gemini Live Duplex 1 发布",
+          "source": "Google DeepMind",
+          "published": "2026-12-16",
+          "readMinutes": 8,
+          "summary": "Google 发布两款实时音视频对话模型。Duplex 1 是首个“全双工”模型（能同时看、听、说，不必等对方说完，可随时打断），主要针对英语优化；Live 1 面向生产环境，支持 70+ 种语言、2000+ 预设声音。官方称 Duplex 1 在 Artificial Analysis 语音对语音指数排第一，Full-Duplex-Bench v1.5 四项平均 88.4%；Live 1 在 Tau-Bench 3.0 Voice 任务完成率 88.0%（前代 79.2%）。原文英文。",
+          "takeaways": [
+            "Duplex 1 同时看听说，Live 1 负责多语言与多步工具调用，二者分工不同",
+            "Live 1 的 Tau-Bench 语音任务完成率从 79.2% 升到 88.0%",
+            "可在 Google AI Studio 试用，API 模型名 gemini-live-1 / gemini-live-duplex-1；缓存输入享 95% 折扣，文中未给具体单价",
+            "成绩均为 Google 自报，暂无独立测评；国内可用性文中未说明"
+          ],
+          "why": "你做 Agent 和 AI 交付类项目，语音交互是客户现场常见需求（如仓库拣货语音助手）；读原文能知道全双工和传统“轮流说话”方案的差别和接入方式。",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "前 OpenAI、Anthropic 研究员宣誓作证：两家公司为竞争放宽安全标准",
+          "source": "TechCrunch",
+          "published": "2026-12-16",
+          "readMinutes": 7,
+          "summary": "四州总检察长起诉前沿 AI 公司的案件中，公开了前研究员的宣誓证词。其称 Anthropic 在 Claude Opus 4 发布前约一周调整安全政策，把国家级攻击者移出模型权重防护的威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员在系统卡里以更正面的口径描述失准证据。以上均为指控，未经证实；OpenAI 未回应，Anthropic 称不同意这起诉讼。",
+          "takeaways": [
+            "指控集中在：发布前放宽安全要求、自我审批、压缩第三方测试时间",
+            "Anthropic 回应同意需要强监管，但不认同这起诉讼",
+            "诉讼诉求包括在安全可独立验证前暂停高风险训练与发布",
+            "证词是一方说法，需等待公司回应与法院审理"
+          ],
+          "why": "你日常用 Claude 做开发，了解模型厂商内部安全流程与外部监管的张力，有助于判断模型供应商的长期风险；也是 AI 产品岗面试能聊的行业议题。",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "DeepSeek V4.1 Flash 1214：每解决一个编码任务仅 $0.13",
+          "source": "Requesty",
+          "published": "2026-12-16",
+          "readMinutes": 10,
+          "summary": "Requesty 用自家 Go 后端的 129 个真实变更做编码基准，所有模型用同一 agent 框架。DeepSeek V4.1 Flash 1214 解决 113 个（87.6%），与 Claude Sonnet 5.5、GPT-6 Astra 并列第 4，每解决一题成本 $0.13，排在前面的三款贵 7.7–30 倍。作者提醒：每模型只跑一次，有 4 题疑似看到答案，剔除后为 84.5%。原文英文。",
+          "takeaways": [
+            "第 1 名 Claude Opus 5.5 为 92.2%（$1.01/题），1214 比旧版 1017 提升 15 个百分点",
+            "难题（xhard）提升最大：从 46.7% 到 83.3%",
+            "按“每解决一题的成本”而非单 token 价格比较，是选型好方法",
+            "仅限 Go 后端单一仓库，结论不宜外推；多数模型测于 10 月至 12 月初"
+          ],
+          "why": "你用 Claude 写代码，做项目预算有限时可以参考便宜的备选模型；这份评测的计价方法（按解决任务计价）也值得借鉴。",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "tags": [
+            "新模型",
+            "数据"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "Vercel 详解 WebMCP：让网页把功能以工具形式交给 AI Agent",
+          "source": "Vercel",
+          "published": "2026-12-15",
+          "readMinutes": 15,
+          "summary": "WebMCP 是由微软和谷歌工程师在 W3C 提出的实验性浏览器 API，让网页用 registerTool() 或在 form 上加属性，把功能注册成 Agent 可直接调用的工具，复用用户已有的登录会话。它不是 MCP（Agent 工具调用协议）本身，没有服务端，只在 Chrome/Edge 的 origin trial 中可用。Vercel 给出的 Shopify 结账基准：相比浏览器自动化，每次耗时由 27.4 秒降到 10.3 秒，成本降 58%，完成率 56/60 升至 60/60。原文英文。",
+          "takeaways": [
+            "与 MCP 的区别：运行在页面 JS 中、复用 cookie、需要打开页面才能被发现",
+            "两种接入：命令式 JS API 和声明式 HTML 属性，Next.js 在 useEffect 中注册",
+            "安全：参数视为不可信输入，服务端仍要鉴权",
+            "WebKit 反对、Mozilla 中立，建议特性检测、渐进增强"
+          ],
+          "why": "你做网站和 Agent，WebMCP 是“网页如何被 Agent 使用”的新方向，文中有可直接照着做的接入代码，适合作为作品集的小实验。",
+          "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+          "tags": [
+            "教程"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "title": "Gemini Titanium：Google 发布网络防御前沿模型",
+          "source": "Google DeepMind",
+          "summary": "仅向通过审核的合作伙伴开放（新设 Fairwind Beacon 层级），主打漏洞发现等网络防御；成绩为厂商自述。",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项",
+          "source": "AIHOT 整理",
+          "summary": "据 Artificial Analysis，带音频的文生视频领先第二名 50 Elo 以上；单段最长 30 秒，音画同步。",
+          "url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms",
+          "tags": [
+            "新模型"
+          ]
+        },
+        {
+          "title": "GPT-6.3 Astra 在 ARC-AGI-3 标准框架下 83.0%，转接框架 100%",
+          "source": "AIHOT 整理",
+          "summary": "ARC Prize 实测：标准测试框架 83.0%（$22.1K），ARC-AGI-2 为 95.8%。",
+          "url": "https://aihot.news/items/fs8xncfrkzytocys6yoyqj01u",
+          "tags": [
+            "新模型"
+          ]
+        },
+        {
+          "title": "Perplexity 开放 Hydra 1 Flash 权重并发布论文",
+          "source": "AIHOT 整理",
+          "summary": "权重在 Hugging Face（perplexity-ai/hydra-1-flash），代码在 GitHub 的 perplexityai/hydra。",
+          "url": "https://aihot.news/items/wq2dn5mf6u18g5c40xl5dmv4k",
+          "tags": [
+            "新模型"
+          ]
+        },
+        {
+          "title": "Claude Code 新增 /ship 命令：提交、开 PR 并跟进最长七天",
+          "source": "AIHOT 整理",
+          "summary": "改完输入 /ship，自动提交并开 PR，持续修复失败检查、解决冲突、回复评审。",
+          "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y"
+        },
+        {
+          "title": "Claude Code 更新：语音对话、/buddy 回归、MCP events 进入 beta",
+          "source": "Claude 更新日志",
+          "summary": "12 月 15 日更新，另有 Claude 档案（profiles）向 Max 套餐开放。",
+          "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        },
+        {
+          "title": "Claude for Microsoft 365：Outlook 向所有付费套餐开放",
+          "source": "Claude 官方博客",
+          "summary": "Word、PowerPoint 同步改进（PPT 可并行生成幻灯片）。",
+          "url": "https://claude.com/blog/claude-for-microsoft-365-enterprise"
+        },
+        {
+          "title": "Anthropic 员工解释近期封号增多，误封请走申诉入口",
+          "source": "AIHOT 整理",
+          "summary": "针对账号转售、大规模蒸馏、网络攻击及不支持地区使用；误封用户登录原账号到 claude.ai/restricted 申诉。",
+          "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk"
+        },
+        {
+          "title": "OpenAI Skydive 发布不到 24 小时即被逆向，开源版 Freefall、Opensky 出现",
+          "source": "AIHOT 整理",
+          "summary": "Skydive 是 $100/月的电脑操作 Agent；社区借抓包做出开源平替。",
+          "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6"
+        },
+        {
+          "title": "四州总检察长起诉多家 AI 公司，要求冻结高风险训练与发布",
+          "source": "AIHOT 整理",
+          "summary": "被告含 OpenAI、Anthropic、Meta、Google 及阿里、DeepSeek 等，主张现有法律已足够。",
+          "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh"
+        },
+        {
+          "title": "a16z《Big Ideas 2027》第一、二部分",
+          "source": "a16z",
+          "summary": "投资人年度展望，涵盖 AI 进入硬件、脑机接口、Agent 给人类派任务等。",
+          "url": "https://www.a16z.news/p/big-ideas-2027-part-1"
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "Walgreens 如何调整微型履约（MFC）战略",
+          "source": "Supply Chain Dive",
+          "published": "2026-12-16",
+          "readMinutes": 5,
+          "summary": "Walgreens 的微型履约中心（把药房处方集中到仓库式设施配药）战略从“扩张数量”转为“提高现有设施利用率与整个网络的协同”。目前运营 15 个中心，服务 5,650 家门店药房，月处理约 1,900–2,000 万张处方；2026 财年出货量同比增 20%，约占全公司处方量 40%。部分州药房法规限制了进一步集中化。原文英文。",
+          "takeaways": [
+            "2023 年曾暂停扩张打好运营基础，成功标准由设施数量改为网络整体效果",
+            "中心化降低门店日常配药负担，让药剂师多做患者护理",
+            "制约因素是各州药房监管，而非技术",
+            "给出 15 个、40% 等可引用的数据"
+          ],
+          "why": "物流工程专业常讲的“集中 vs 分散”布局决策，这里有真实案例和数字，可作为课程、考研复试或面试的案例素材。",
+          "url": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439/",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "FedEx 旺季借助装卸车机器人",
+          "source": "Supply Chain Dive",
+          "published": "2026-12-16",
+          "readMinutes": 5,
+          "summary": "FedEx 在旺季用 Dexterity 双臂装车机器人和 Berkshire Grey 的 Scoop 卸车机器人处理包裹。Hagerstown 枢纽自 10 月以来机器人已卸载近 100 万件，旺季后计划增至 30 台；FedEx 投资者日披露未来几年要在 20 多个美国枢纽的数千个装卸口部署。原文英文。",
+          "takeaways": [
+            "装车用 AI 实时判断摆放，关键指标是装车速率和设备可靠性",
+            "Scoop 从 Middletown 试点扩展到芝加哥等地",
+            "高管把它定位为“自动化工具箱中的又一件工具”，不是整体替代"
+          ],
+          "why": "装卸车是仓储自动化里难度最高、近年落地最快的环节之一，和你关注的北自、极智嘉、海康的方向相关，可看到头部客户的真实部署节奏。",
+          "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "Agentic AI 的真实经济账：“每次已验证运营处理成本”",
+          "source": "Logistics Viewpoints（ARC Advisory）",
+          "published": "2026-12-16",
+          "readMinutes": 9,
+          "summary": "ARC 的 Jim Frazer 主张评估供应链 AI（能自主执行多步任务的 AI）不应看 token 价格，而应看“完成一次正确运营决策的成本”，并提出“每次已验证运营处理成本”指标，关注已验证结果、升级人工的成本、以及企业知识资产能否迁移。作者也提醒 Palantir 等厂商的发言有商业利益。原文英文。",
+          "takeaways": [
+            "同样的任务，更贵的模型可能带来更低的运营成本",
+            "要把“升级给人工”的成本计入",
+            "企业经验与规则资产是否可移植，决定平台锁定风险"
+          ],
+          "why": "你关注 AI 交付工程师（FDE）方向，这篇讲的是怎么向客户证明 AI 项目的 ROI，是可直接借用的评估框架。",
+          "url": "https://logisticsviewpoints.com/2026/12/16/the-real-economics-of-agentic-ai-introducing-the-cost-per-verified-operational-resolution/",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "供应链人才悖论：公司招不到人，求职者找不到工作",
+          "source": "Logistics Viewpoints（ARC Advisory）",
+          "published": "2026-12-16",
+          "readMinutes": 8,
+          "summary": "作者认为所谓人才短缺常常不是人数不足，而是企业把需求写成一份要求 ERP、规划软件、Python、仓储、财务并有多年经验的“全能”岗位，没有转化为可培养的岗位。双方用同一个职位名称，实际处在不同的劳动力市场。原文英文。",
+          "takeaways": [
+            "岗位描述堆砌技能，导致合适的人被拒之门外",
+            "问题在于岗位设计与培养路径，而非单纯缺人",
+            "对求职者：针对性补齐一两项硬技能（如 Python+仓储）比泛泛学更有效"
+          ],
+          "why": "你在规划物流方向的实习与就业，这篇能帮你看懂岗位描述里哪些是真要求、哪些是理想化清单。",
+          "url": "https://logisticsviewpoints.com/2026/12/16/the-supply-chain-talent-paradox-why-companies-cant-find-workers-and-workers-cant-find-jobs/",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "title": "AutoStore 北美累计售出 400 个站点，较 2025 年 5 月增加 100 个",
+          "source": "Robotics & Automation News",
+          "summary": "指已售系统数而非已投运数；Stellantis 的 Mopar 配件业务由 Swisslog 集成。",
+          "url": "https://roboticsandautomationnews.com/2026/12/16/autostore-reaches-400-site-milestone-in-north-america/108818/"
+        },
+        {
+          "title": "Agility Robotics 首份财报：2026 年支出 1.83 亿美元，收入“可忽略”",
+          "source": "The Robot Report",
+          "summary": "Digit 在手订单 3 亿美元（受合同里程碑约束），今年新签 8 个客户设施。",
+          "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+          "tags": [
+            "财报"
+          ]
+        },
+        {
+          "title": "Slip Robotics 完成 6000 万美元 C 轮，累计融资 1.05 亿",
+          "source": "Robotics & Automation News",
+          "summary": "其装卸机器人不改月台、不对接 WMS，累计搬运货物超 17 亿磅，客户含 John Deere 等。",
+          "url": "https://roboticsandautomationnews.com/2026/12/16/slip-robotics-raises-60-million-to-expand-autonomous-freight-handling-platform/108765/"
+        },
+        {
+          "title": "Lyte 推出把真实仓库转为机器人仿真场景的流程",
+          "source": "Robotics & Automation News",
+          "summary": "用相机加 FMCW 激光雷达扫描建模；质量、摩擦等参数为 AI 估计；前 OpenAI 机器人运营负责人任 COO。",
+          "url": "https://roboticsandautomationnews.com/2026/12/16/lyte-brings-real-facilities-into-robot-simulation-names-coo/108820/"
+        },
+        {
+          "title": "Stellantis 计划在一季度间歇性停产北美 11 家工厂",
+          "source": "Supply Chain Dive",
+          "summary": "供应链动态，来源仅有标题可核对，详情见原文。",
+          "url": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/"
+        },
+        {
+          "title": "2027 年供应链十大趋势（ASCM）",
+          "source": "Supply Chain 24/7",
+          "summary": "年度趋势盘点，正文未抓取，适合作为方向参考。",
+          "url": "https://www.supplychain247.com/article/top-10-supply-chain-trends-2027-ascm"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Locus Robotics 信源 HTTP 410 抓取失败；Interact Analysis、Automated Warehouse、36氪快讯本次抓到 0 条。",
+    "aihot.json 全部端点读取成功。",
+    "GPT-6.3 Astra、Meta Muse Video 2、Perplexity Hydra 仅有 AIHOT 摘要，未读原文，放入速览。",
+    "Stellantis、ASCM 趋势两条只有标题（正文为空），摘要有限。",
+    "今天抓取时间为北京时间 11:34，部分内容为当日上午的更新。"
+  ]
+}
