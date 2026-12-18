@@ -1,7 +1,21 @@
 {
- "fetchedAt": "2026-12-18T01:31:38.472Z",
+ "fetchedAt": "2026-12-18T16:16:26.995Z",
  "hours": 72,
  "status": [
+  {
+   "source": "Google DeepMind",
+   "feed": "https://deepmind.google/blog/rss.xml",
+   "ok": true,
+   "total": 100,
+   "recent": 4
+  },
+  {
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
+   "ok": true,
+   "total": 1475,
+   "recent": 7
+  },
   {
    "source": "Anthropic Engineering",
    "feed": "https://znck.github.io/feeds/anthropic-engineering.xml",
@@ -10,11 +24,11 @@
    "recent": 0
   },
   {
-   "source": "a16z",
-   "feed": "https://www.a16z.news/feed",
+   "source": "Hugging Face",
+   "feed": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "total": 20,
-   "recent": 4
+   "total": 100,
+   "recent": 8
   },
   {
    "source": "Epoch AI",
@@ -23,25 +37,11 @@
    "error": "HTTP 403"
   },
   {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
+   "source": "a16z",
+   "feed": "https://www.a16z.news/feed",
    "ok": true,
-   "total": 1474,
-   "recent": 8
-  },
-  {
-   "source": "Google DeepMind",
-   "feed": "https://deepmind.google/blog/rss.xml",
-   "ok": true,
-   "total": 100,
+   "total": 20,
    "recent": 5
-  },
-  {
-   "source": "Hugging Face",
-   "feed": "https://huggingface.co/blog/feed.xml",
-   "ok": true,
-   "total": 944,
-   "recent": 9
   },
   {
    "source": "Import AI",
@@ -50,11 +50,18 @@
    "error": "HTTP 403"
   },
   {
+   "source": "Google AI",
+   "feed": "https://blog.google/technology/ai/rss/",
+   "ok": true,
+   "total": 20,
+   "recent": 6
+  },
+  {
    "source": "Simon Willison",
    "feed": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "total": 30,
-   "recent": 15
+   "recent": 16
   },
   {
    "source": "One Useful Thing",
@@ -68,48 +75,14 @@
    "feed": "https://www.interconnects.ai/feed",
    "ok": true,
    "total": 20,
-   "recent": 1
-  },
-  {
-   "source": "Google AI",
-   "feed": "https://blog.google/technology/ai/rss/",
-   "ok": true,
-   "total": 20,
-   "recent": 8
+   "recent": 0
   },
   {
    "source": "BestBlogs 每日早报",
    "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
    "total": 7,
-   "recent": 4
-  },
-  {
-   "source": "Latent Space",
-   "feed": "https://www.latent.space/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 7
-  },
-  {
-   "source": "Sequoia",
-   "feed": "https://www.sequoiacap.com/feed/",
-   "ok": true,
-   "total": 50,
-   "recent": 1
-  },
-  {
-   "source": "Symbotic IR",
-   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
-   "ok": false,
-   "error": "HTTP 403"
-  },
-  {
-   "source": "宝玉",
-   "feed": "https://baoyu.io/feed.xml",
-   "ok": true,
-   "total": 50,
-   "recent": 0
+   "recent": 3
   },
   {
    "source": "Benedict Evans",
@@ -119,15 +92,28 @@
    "recent": 0
   },
   {
-   "source": "大福（日文）",
-   "feed": "https://www.daifuku.com/jp/rss_all.xml",
+   "source": "Sequoia",
+   "feed": "https://www.sequoiacap.com/feed/",
    "ok": true,
-   "total": 10,
+   "total": 50,
+   "recent": 1
+  },
+  {
+   "source": "宝玉",
+   "feed": "https://baoyu.io/feed.xml",
+   "ok": true,
+   "total": 50,
    "recent": 0
   },
   {
-   "source": "Symbotic",
-   "feed": "https://www.symbotic.com/feed/",
+   "source": "Symbotic IR",
+   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "大福（日文）",
+   "feed": "https://www.daifuku.com/jp/rss_all.xml",
    "ok": true,
    "total": 10,
    "recent": 0
@@ -140,10 +126,11 @@
    "recent": 0
   },
   {
-   "source": "The Robot Report 物流",
-   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
-   "ok": false,
-   "error": "HTTP 403"
+   "source": "Symbotic",
+   "feed": "https://www.symbotic.com/feed/",
+   "ok": true,
+   "total": 10,
+   "recent": 0
   },
   {
    "source": "Interact Analysis",
@@ -152,11 +139,10 @@
    "error": "fetch failed"
   },
   {
-   "source": "Logistics Viewpoints",
-   "feed": "https://logisticsviewpoints.com/feed/",
-   "ok": true,
-   "total": 10,
-   "recent": 8
+   "source": "The Robot Report 物流",
+   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Georgia Tech SCL",
@@ -166,17 +152,24 @@
    "recent": 0
   },
   {
-   "source": "DC Velocity",
-   "feed": "https://www.dcvelocity.com/rss",
+   "source": "Logistics Viewpoints",
+   "feed": "https://logisticsviewpoints.com/feed/",
    "ok": true,
-   "total": 30,
-   "recent": 11
+   "total": 10,
+   "recent": 10
   },
   {
    "source": "Automated Warehouse",
    "feed": "https://www.automatedwarehouseonline.com/feed/",
    "ok": false,
    "error": "HTTP 403"
+  },
+  {
+   "source": "Latent Space",
+   "feed": "https://www.latent.space/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 8
   },
   {
    "source": "MH&L",
@@ -186,6 +179,20 @@
    "recent": 3
   },
   {
+   "source": "Supply Chain 24/7 自动化",
+   "feed": "https://feeds.feedburner.com/sc247/rss/automation",
+   "ok": true,
+   "total": 20,
+   "recent": 5
+  },
+  {
+   "source": "DC Velocity",
+   "feed": "https://www.dcvelocity.com/rss",
+   "ok": true,
+   "total": 30,
+   "recent": 12
+  },
+  {
    "source": "Supply Chain Dive",
    "feed": "https://www.supplychaindive.com/feeds/news/",
    "ok": true,
@@ -193,31 +200,10 @@
    "recent": 10
   },
   {
-   "source": "Supply Chain 24/7 自动化",
-   "feed": "https://feeds.feedburner.com/sc247/rss/automation",
-   "ok": true,
-   "total": 20,
-   "recent": 2
-  },
-  {
    "source": "Locus Robotics",
    "feed": "https://locusrobotics.com/feed/",
    "ok": false,
    "error": "HTTP 410"
-  },
-  {
-   "source": "AIHOT",
-   "feed": "https://aihot.news/rss",
-   "ok": true,
-   "total": 50,
-   "recent": 50
-  },
-  {
-   "source": "Robotics & Automation News",
-   "feed": "https://roboticsandautomationnews.com/feed/",
-   "ok": true,
-   "total": 15,
-   "recent": 15
   },
   {
    "source": "36氪快讯",
@@ -227,10 +213,25 @@
    "recent": 0
   },
   {
+   "source": "Robotics & Automation News",
+   "feed": "https://roboticsandautomationnews.com/feed/",
+   "ok": true,
+   "total": 15,
+   "recent": 15
+  },
+  {
+   "source": "AIHOT",
+   "feed": "https://aihot.news/rss",
+   "ok": true,
+   "total": 50,
+   "recent": 49
+  },
+  {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
-   "ok": false,
-   "error": "This operation was aborted"
+   "ok": true,
+   "total": 500,
+   "recent": 0
   },
   {
    "source": "Anthropic 新闻",
@@ -251,10 +252,127 @@
    "feed": "https://claude.com/resources/articles",
    "ok": true,
    "total": 19,
-   "recent": 8
+   "recent": 9
   }
  ],
  "items": [
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+   "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+   "published": "2026-12-18T15:41:33.000Z",
+   "description": "&ldquo;Inflation is persistently too high, and its risks are tilted to the upside,&rdquo; John Williams, president of the Federal Reserve Bank of New York, said in a speech.",
+   "excerpt": ""
+  },
+  {
+   "group": "ai",
+   "source": "a16z",
+   "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
+   "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+   "published": "2026-12-18T15:20:27.000Z",
+   "description": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
+   "excerpt": "Please enjoy our last Charts of the Week of 2026. Happy holidays and see everyone in the 2027!\nCharts has variously riffed on the possibility of agents as the killer AI consumer app, whether shopping agents , furry friend agents , mobile game agents , or some other kind of agents.\nThat said, it’s easy to overlook the more obvious possibilities for the killer consumer app, which are the models (and their chat/code interfaces), themselves. Fortunately, courtesy of some excellent fresh data from the PNC Economics team, we’ve got an updated look on actual consumer spending for AI. It turns out that growth is accelerating, but that there is still plenty of runway left to go.\nAs of the end of November, 6.1% of US households (in PNC’s sample) were paying for AI. That’s small in the big scheme of things, but it’s also more than 2x what it was at the beginning of the year:\nThe amount each paying household spends per month (on average) has leveled off (for now) at around $30/month, so while the number of paying households is growing, the average amount they are paying is not.\nA good single blended metric to track paid adoption across the entire sample is simply “avg. $/100 households” (i.e. the orange line on the chart above)—it’s sort of like “AI spend per capita.” That accounts for both the share of households paying and the amount that they pay. On that basis, the average payment per 100 households (paying or not), is just under $180/m, or roughly 2.5x what it was at the beginning of the year.\nWhat should be clear is that the paid consumer market is growing and that increased penetration—which really took off over the summer—has been driving growth, far more than higher prices:\nHousehold penetration was roughly doubling yoy from July ‘25 to March ‘26, after which growth slowed down a bit to a still sizable 82.5% yoy . . . but then in July, growth once again began accelerating, and hasn’t stopped accelerating, since (at least through the end of November, when the data ends). By contrast, spend/payer growth peaked at close to 30% yoy, but has since decelerated to ~18% in the latest read.\nAgain, increased penetration is the story, here. While it’s still definitely very early—6% of households leaves 94% of households left to go, if I’m doing the math correctly—it’s not often that one sees a reacceleration in paid adoption (like AI experienced over the summer) after the first early adoption wave.\nIn terms of who is capturing share, ChatGPT clearly stands apart, accoun"
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "url": "https://latent.space/p/atlassian/",
+   "published": "2026-12-18T15:00:00.000Z",
+   "description": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+   "excerpt": "When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!)\nInside Eduardo Sonnino and David Hoang’s Story Factory and the pixel-perfect Loom replica (16:05)\nBringing an agent to a meeting vs. sending it in your place\nHow Jira connects specs and team decisions to Claude Code, Codex and Cursor\nHow Teamwork Graph picks the context for one Jira issue and Rovo makes it searchable across apps\nWhat DX learned from 340,000+ engineers across 500+ organizations\nAI’s share of merged code hit 70% in October. How much of it stuck around?\nHow to get your best AI engineers out of the “wizard tower” and into the town square\nDex Horthy’s No AI Slop Manifesto and which changes can safely skip human review\nIf you pay by the story point, who gets to estimate the work?\nHow Atlassian uses Dia internally and why a browser needs a Linux VM to play tic-tac-toe\nCheck out Atlassian's AI SDLC Index for the latest DX data on how the software development lifecycle is evolving.\nFor the latest in developer tooling and Atlassian's innovation, head over to jira.dev .\n00:00 Cold open 00:57 Covering Atlassian’s IPO 03:31 Why the ticker is TEAM 07:37 Pairing, delegation and autonomy 09:30 From AI novice to AI native 11:00 From prompts to software factories 13:03 Building Story Factory 15:12 From PRs to programmable assets 16:05 The Loom demo and the Swift replica 19:31 Why Atlassian started building Teamwork Graph 23:12 How much context does a task need? 25:26 Turning sessions into memories 27:29 Beyond token leaderboards 30:30 Comparing teams and companies 32:52 How much AI code survives? 37:01 Code review and the cost of output 38:19 Paying by the story point 40:52 The wizard tower 42:19 The No AI Slop Manifesto 45:18 A living software factory 49:37 A costly overnight run 51:20 The Browser Company, Arc and Dia 54:29 Closing thoughts\nThanks to Atlassian for sponsoring Latent Space and arranging this interview!\nFresh ideas, original reporting, and deep conversations in your inbox.\nEurope's flagship technical AI conference returns for three days, bringing the world's leading AI labs, platforms and tools to Europe's builders.\nHumanLayer founder and author of 12-Factor Agents, focused on context management, human oversight, and reliable AI-assisted software development.\nFind "
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain 24/7 自动化",
+   "title": "Why 2027 Could Be a Breakthrough Year for Supply Chain Drones",
+   "url": "https://www.supplychain247.com/article/why-2027-could-be-a-breakthrough-year-for-supply-chain-drones",
+   "published": "2026-12-18T14:36:00.000Z",
+   "description": "Smarter drones could help warehouses count inventory, inspect facilities, and respond to security threats using the same equipment.",
+   "excerpt": "Drones have the potential to change how supply chains work, but adoption remains relatively low. According to the 2026 MHI Annual Industry Report , published in partnership with Deloitte , just 16% of supply chain leaders surveyed said their companies currently use autonomous vehicles and drones.\nRetailers and third-party logistics providers (3PLs) that have adopted drones typically use them for warehouse inventory management , facility and yard inspections, and last-mile delivery .\nInventory drones have proven effective at reducing lost and misplaced inventory while cutting the number of labor hours needed to conduct counts. They also allow companies to check inventory more frequently.\nWith cargo theft remaining a major supply chain security concern, yard inspection drones can patrol perimeters and respond quickly to security breaches and alarms. Delivery drones, meanwhile, can help retailers meet growing consumer demand for same-day delivery.\nHigh costs and a shortage of skilled workers are two reasons retailers and supply chain companies often cite for delaying or ruling out drone deployments.\nWhen a drone can perform only one task, it becomes harder to justify the investment. An inventory drone that scans barcodes once a month spends 353 days a year gathering dust. The same is true for an inspection drone that can only fly outdoors when weather permits or when a perimeter or exterior door alarm goes off.\nFinding experienced pilots is another challenge. Commercial drone flights outdoors generally require a certified remote pilot under FAA Part 107 . Certain flights, including those conducted beyond visual line of sight (BVLOS), may also require an FAA waiver .\nMany employers need pilots whose experience goes beyond basic certification. Pilots familiar with autonomous flight, obstacle avoidance, thermal imaging, mapping, and BVLOS inspections are in high demand. Supply chain companies are competing with construction firms, utilities, data centers, and the military for that talent.\nOne development to watch in 2027 is the FAA&rsquo;s proposed Part 108 rule, which would replace today&rsquo;s case-by-case waivers with a standard set of rules for routine BVLOS flights. The FAA missed its congressional deadline to finalize the rule, which remains under review at the White House.\nAdvances in drone technology could also make it easier for companies to put drones to work more often.\nOutdoors, autonomous drones equipped with sensors and artificial intelligence can"
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain 24/7 自动化",
+   "title": "Made4net Adds AI Search and Interactive Maps to Warehouse Software",
+   "url": "https://www.supplychain247.com/article/made4net-warehouse-management-software-ai-search",
+   "published": "2026-12-18T14:18:00.000Z",
+   "description": "Made4net has redesigned its warehouse management software to make it easier for workers to find information, customize screens, and use AI.",
+   "excerpt": "Warehouse teams can now ask questions in plain English about what&rsquo;s happening on the floor and get answers from live data in Made4net &rsquo;s warehouse management software. The company announced the release of SCExpert Version 26.2 on Dec. 17, along with interactive warehouse maps and a tool for customizing screens without writing code.\nThe redesigned interface, called SCExpert Next Generation, adjusts to fit handheld devices, tablets, and desktop computers. Supervisors can use the maps to see where people are working and where tasks are located across the warehouse.\nMade4net also changed how users investigate a problem they spot on a dashboard. Clicking on a number brings up the individual records behind it, so users can see what contributed to the total without having to look up those records separately.\nOne change could come in handy for seasonal workers learning the system during the holiday rush . Anyone who knows the name of a screen can type it into a search box without having to remember which menu it&rsquo;s under.\n&ldquo;Rethinking the interface let us start from how people actually work in the warehouse, not just how the screens look,&rdquo; said Amit Levy, Made4net&rsquo;s EVP of Sales and Strategy. The company said it expects the changes to shorten training time but didn&rsquo;t say how much time warehouses could save.\nOnce users open a list of records, they can narrow the results and see them update on the same screen. For example, they can look for entries that start with a particular set of letters or find records where someone left a field blank.\nUsers can then edit entries directly in the table and remove individual filters as they go. On the mobile app, each person can save favorites and choose a preferred language.\nA new tool called Screen Generator lets customers and their software partners change what appears on a screen and the steps workers follow to complete a task. Made4net says those changes carry over when customers upgrade SCExpert because the tool saves them as settings and leaves the underlying software code intact.\nTeams that connect SCExpert to other software can also use a visual tool to specify how data moves between the systems. They can build and test those connections inside SCExpert.\nThe AI search tool follows the access rules a warehouse already has in place. Employees who ask a question can only get answers based on records they have permission to see.\nMade4net said it plans to give users a way to review and "
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain 24/7 自动化",
+   "title": "Roundtable: What’s the First Decision You’d Make in Q1 2027?",
+   "url": "https://www.supplychain247.com/article/supply-chain-leaders-first-quarter-2027-decisions",
+   "published": "2026-12-18T14:10:00.000Z",
+   "description": "Fourteen supply chain leaders share what they’d do first in 2027, from securing power for new facilities to handing routine decisions to AI.",
+   "excerpt": "The first quarter is when budgets get approved and big projects get the go-ahead, which makes it a good time to lock in decisions that only get harder as the year goes on.\nFor some leaders , that means moving before demand comes back. Some warehouse equipment can now take six months to arrive, and dependable carrier capacity tends to get harder to book once freight volumes recover. A new plant or warehouse can also sit waiting on the utility for power.\nFor others, the priority is acting faster. Better arrival estimates give shippers more time to respond to a delay, and handing AI a clearly defined task, like following up on a late order, can free up staff for the problems that need their judgment.\nSupply Chain 24/7 asked 14 executives and analysts which decision they&rsquo;d put first. Here&rsquo;s what they said.\nWhat's one decision you'd urge supply chain leaders to make in the first quarter of 2027?\nEly X. Col&oacute;n , EY Senior Managing Director, Supply Chain and Manufacturing\nBefore committing to a plant or warehouse project that needs more power, write a break-even service date into its Q1 capital approval. Ask the utility how much firm power it can deliver at that address, by when, and what could push the date back. Compare waiting for full power against opening in phases or choosing a faster-start site, factoring in lost throughput, extra freight, and any speed premium. Set the latest service date where the original plan still beats the fallback, keep that fallback open, and switch if the utility slips past your threshold.\nBrian Tu , DCL Logistics Chief Revenue Officer\nDecide which one or two bottlenecks to fix in January, if not now, then start budgeting and procurement in Q1. Costs and lead times have risen for conveyors , racking, and IT infrastructure . Some equipment that used to take a few weeks to procure can now take six months, so waiting until demand ramps up could push implementation out of 2027.\nFrank Granieri , A. Duie Pyle Chief Commercial Officer\nShippers should evaluate their transportation partners based on consistent service execution, dependable capacity and total transportation costs rather than freight rates alone. Unreliable pickups, inconsistent transit times, freight damage and poor communication can quickly offset any upfront savings. Strengthening relationships with reliable transportation partners before demand fully recovers will better position businesses to navigate potential capacity constraints and rate increases t"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "America Has Licensed a New Nuclear Fuel Plant. Now Comes the Hard Part.",
+   "url": "https://logisticsviewpoints.com/2026/12/18/nuclear-fuel-supply-chain-beyond-the-license/",
+   "published": "2026-12-18T13:00:00.000Z",
+   "description": "America’s new laser enrichment license highlights the gap between authorized nuclear fuel capacity, dependable deliveries and supply chain resilience. The post America Has Licensed a New Nuclear Fuel Plant. Now Comes the Hard Part. appeared first on Logistics Viewpoints .",
+   "excerpt": "Laser enrichment could reduce America’s dependence on foreign nuclear fuel services. But the real supply chain challenge is turning authorized industrial capacity into reliable deliveries before existing supply arrangements expire.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nImagine presenting a procurement executive with a supplier that has received regulatory approval, announced a billion-dollar facility and identified a prospective production date. There is just one complication: the supplier has yet to demonstrate commercial-scale output from that facility. Would its projected production be entered into the enterprise planning system as firm available supply? Certainly not.\nYet something resembling this distinction is at the center of America’s nuclear fuel strategy. On November 30, the U.S. Nuclear Regulatory Commission authorized Global Laser Enrichment (GLE) to construct and operate its proposed Paducah facility in Kentucky. The agency completed its review in 16 months, two months ahead of schedule and in roughly half the time historically required for commercial enrichment reviews.\nThis is an important industrial milestone. It is also a reminder that the nuclear renaissance depends on a supply chain most electricity consumers never see. The challenge is no longer simply whether America can authorize new fuel-cycle infrastructure. It is whether the country can convert a portfolio of proposed industrial assets into dependable commercial supply on a timetable dictated by existing reactor operations.\nNuclear energy is frequently discussed in terms of generating capacity, reactor construction and the cost of electricity. From a supply chain perspective, however, a reactor is the downstream customer of a highly specialized industrial network. Uranium sourcing, conversion, enrichment, fuel fabrication, transportation and regulatory compliance must all align before electricity can be produced reliably.\nThese activities are not interchangeable. A diversified portfolio of uranium mining suppliers does not necessarily diversify enrichment services. Multiple fuel procurement contracts may ultimately depend on overlapping upstream industrial assets. Consequently, an apparently competitive supplier portfolio can conceal considerable concentration several tiers removed from the utility.\nThe Energy Information Administration’s 2025 uranium marketing data illustrates the exposure. Approximately 77% of enrichment services purchased by "
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+   "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
+   "published": "2026-12-18T12:35:00.000Z",
+   "description": "The food maker&rsquo;s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
+   "excerpt": ""
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "The Warehouse on Wheels: How Mobile Workstations Are Redefining Picking, Receiving, and Inventory Management",
+   "url": "https://logisticsviewpoints.com/2026/12/18/the-warehouse-on-wheels-how-mobile-workstations-are-redefining-picking-receiving-and-inventory-management/",
+   "published": "2026-12-18T12:31:43.000Z",
+   "description": "SUMMARY: Mobile workstations help warehouse operators improve picking, receiving, and inventory management by reducing unnecessary employee travel and bringing digital tools directly to the point of work. Warehouse Productivity Is Not Always About More Automation. When conversations turn to warehouse modernization, the focus often shifts toward robotics, automated storage and retrieval systems (AS/RS), artificial intelligence, […] The post The Warehouse on Wheels: How Mobile Workstations Are Redefining Picking, Receiving, and Inventory Management appeared first on Logistics Viewpoints .",
+   "excerpt": "SUMMARY: Mobile workstations help warehouse operators improve picking, receiving, and inventory management by reducing unnecessary employee travel and bringing digital tools directly to the point of work.\nWarehouse Productivity Is Not Always About More Automation.\nWhen conversations turn to warehouse modernization, the focus often shifts toward robotics, automated storage and retrieval systems (AS/RS), artificial intelligence, and sophisticated warehouse management systems (WMS). While these technologies are transforming distribution operations, some of the most meaningful productivity improvements come from much simpler innovations. One example is the mobile workstation, sometimes referred to as a mobile cart or mobile computer workstation.\nDuring my time at DHL, I witnessed firsthand how mobile workstations, commonly called “bread carts” on the warehouse floor, were changing the way associates approached everyday tasks. Equipped with monitors, rechargeable power banks, and charging capabilities, these carts allowed employees to bring their digital workstations directly to the inventory rather than repeatedly returning to fixed computer terminals.\nWhat initially appeared to be a relatively straightforward operational improvement revealed something more significant: warehouse productivity is not always about automating the movement of goods. Sometimes, it is about eliminating unnecessary movement of people.\nTraditional warehouse workflows often depend on stationary computer terminals positioned at designated locations throughout a facility. An associate performing picking, receiving, inventory verification, or stock adjustments may need to return to a workstation to access information, confirm transactions, print documentation, or resolve inventory discrepancies. Individually, these interruptions may seem insignificant. However, across hundreds of transactions and multiple shifts, the cumulative impact can become substantial.\nConsider an associate who spends just two minutes walking to and from a fixed workstation several times during a shift. Those minutes represent time that could otherwise be spent completing productive tasks. More importantly, the interruptions disrupt workflow continuity. Associates must pause their activities, navigate warehouse aisles, access the system, and then return to where they left off. Mobile workstations address this problem by fundamentally changing where warehouse transactions happen. Instead of bringing associates to the"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag",
+   "url": "https://logisticsviewpoints.com/2026/12/18/mind-the-gap-kinaxis-bets-on-closing-the-signal-to-action-lag/",
+   "published": "2026-12-18T11:46:00.000Z",
+   "description": "Kinaxis expected about 70 people at its first Kinexions event in India. It ended up adding chairs at the back of a packed room in Mumbai. That turnout says something about where Indian supply chain leaders are right now. They are under pressure to grow fast, and they want to know whether AI can help […] The post Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag appeared first on Logistics Viewpoints .",
+   "excerpt": "Kinaxis expected about 70 people at its first Kinexions event in India. It ended up adding chairs at the back of a packed room in Mumbai. That turnout says something about where Indian supply chain leaders are right now. They are under pressure to grow fast, and they want to know whether AI can help them move faster without breaking things.\nThe message from the stage was clear. Supply chain software must move beyond planning and into what Kinaxis calls operational orchestration : agents that sense a change, weigh the options, and push decisions into the systems that carry them out. The more interesting story, though, came from the customers. Tata Consumer Products, Mahindra, Sterlite Technologies and Sun Pharma showed how far that vision has actually come, and where it still runs into old, stubborn problems.\nCEO Razat Gaurav opened with a reframe that deserves attention. Disruption, he argued, is simply a fact of the operating environment now: a social media spike in demand, a flash flood on a freight route, a fuel price jump following conflict in the Middle East. The real cost comes from latency : the time it takes to get from spotting a signal to making a decision, and from making a decision to acting on it.\nThe audience agreed. When asked in a live poll where decision-making slows down during a disruption, the room put evaluating options and turning decisions into action at the top. Spotting the change in the first place ranked lower.\nMost companies cover that gap in familiar ways: extra inventory, manual firefighting by planners, and missed revenue when neither is enough. Gaurav also noted that latency hurts most at the operational horizon of hours and days, within existing lead times. That is precisely where traditional planning tools have been weakest, because by then there is little time to react and few options left.\nKinaxis’s answer is a continuous Sense → Plan → Decide → Act → Learn loop, built on four layers:\nThe phrase Kinaxis kept coming back to was the “physics of the supply chain” . Supply chains run on shop floors, at dock doors and on container ships, not just in the cloud. An agent that doesn’t understand capacity limits, material constraints and upstream and downstream dependencies will make recommendations that look sensible but can’t be carried out. Kinaxis argues that decades of concurrent planning give it that model of reality out of the box, allowing its agents to call established optimization tools instead of relying on a language "
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "Quoting Hang Xu",
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "published": "2026-12-18T08:03:51.000Z",
+   "description": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+   "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\nInstead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.\n&mdash; Hang Xu , with the perfect illustration of working with coding agents\nThis is a quotation collected by Simon Willison, posted on 18th December 2026 ."
+  },
+  {
+   "group": "ai",
+   "source": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00.000Z",
+   "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "excerpt": "A new voice model that can listen, speak, and see—all at the same time\nWe’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.\nWith GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.\nYou’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.\nGPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.\nDevelopers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.\nGPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once.\nDuring voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedba"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "llm-openai-via-codex 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "published": "2026-12-18T07:10:13.000Z",
+   "description": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+   "excerpt": "I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\nThis is a beat by Simon Willison, posted on 18th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
   {
    "group": "ai",
    "source": "BestBlogs 每日早报",
@@ -263,6 +381,42 @@
    "published": "2026-12-18T06:00:00.000Z",
    "description": "📝 今日导语 Gemini 把判断变成可设阈值的概率，混元交付可编辑素材，Qoder 让任务等得起。 🏷 今日关键词： Gemini Decision 2 混元图像 3.5 Qoder 快手多端交付 SmolSwarm LiteRT 📰 今日精选内容 Gemini Decision 2：前沿决策模型 Google DeepMind News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 Hy Image3.5 发布：支持 Agentic 创作的专业图像生成模型 腾讯混元 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁 阿里云开发者 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 AI 不下班：快手「日不落」多端交付周期缩短 41% 快手技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 94 Ramp 联合创始人谈如何用 AI 改进销售与组织试验 David Senra &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 SmolSwarm：通过自蒸馏学习协作 Hugging Face - Blog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp",
    "excerpt": "推荐理由 · Google 的 Gemini Decision 2 能对同一份输入集中回答判断题、选择题和评分题，并给出概率或置信度。Google 展示了如何从合同中筛出待复核文件。做批量审核的人可以拿过去的漏判和误判校准阈值，再算人工复核量。同一份材料在请求内只计一次输入费用。\nGoogle DeepMind 发布 Gemini Decision 2，这是一款前沿决策模型，以每 1 M 个输入 token $0.10 的价格，提供更快速、更准确的多模态与长上下文推理。\n推荐理由 · 混元图像 3.5 可以直出透明素材和一套主体一致的图，还能用圈选交代改哪里。腾讯把一张插画拆成可单独拖动和重新打光的网页素材，展示了哪些中间产物能交给设计师继续制作。实测时也要看未选中的区域是否被误改。\n腾讯混元发布 Hy Image3.5 专业图像生成模型，支持文生图、图生图及透明生成、组图生成、视觉指代等新能力，实现精准可控的专业工作流，价格仅为0.20元/张（2K），处于国内第一梯队。\n推荐理由 · Qoder 把会话状态、编排和沙箱拆开。任务等模型或人确认时，平台可以释放闲置计算并保留工作区。做云端智能体的人可以比较自家任务的等待时间、恢复速度和保活需求，判断何时值得拆分。这次回看重点放在工作区如何恢复。\n文章详解了Qoder云端托管智能体平台从单体架构到Serverless Harness的三代演进，如何通过解耦状态、计算与存储，实现日均2000万任务的高并发支撑，同时将沙箱成本压至常驻模式的约1%。\n推荐理由 · 快手用主端真机表现验收 AI 写出的对端功能。多端团队可以把规则写进复刻流程，并保留原端作为可直接对照的验收基准。\n本文介绍了快手通过「日不落」AI驱动的多端交付模式，将对端交付周期缩短41%，核心通过主端先行开发+AI夜间复刻实现三端统一交付。\n推荐理由 · Ramp 联合创始人解释团队怎样用有权限约束的内部 AI 连接工作数据。衡量销售效率时，他更关注员工能多花多少时间和客户交流。\nRamp 联合创始人 Karim Atiyeh 介绍公司如何让团队尽快验证想法，并用 AI 减少销售的行政工作，把更多时间留给客户。\n推荐理由 · SmolSwarm 从协作轨迹训练小模型。设计多智能体评测时，可以测试同伴是否提供独立证据，再比较这份收益是否抵得上额外成本。\nSmolSwarm 表明，将协作行为通过自蒸馏融入较小模型，能够构建高效的多智能体群；与未经训练的更大规模智能体群相比，它只需更少的 token、延迟更低，就能达到相当甚至更高的准确率。\n推荐理由 · Meta 将直接标识符检测与残余再识别风险评估分开。治理训练数据时，还需检查地点、事件和职业拼在一起会透露什么。\nMeta 提出了一套包含 6 个步骤的非结构化数据匿名化框架，结合基于 ML 的标识符检测、风险评估和合成数据替换，以降低 AI 训练数据集中的重新识别风险。\n推荐理由 · Google 为桌面版 LiteRT 增加三种加速后端。准备部署 Gemma 4 时，可以先用目标机器实测吞吐和功耗，再决定是否在本地推理。\n文章介绍了全新的 LiteRT 加速器后端——NVIDIA TensorRT RTX、Apple Core AI 和 OpenVINO，可让 Gemma 4 模型在 Windows、macOS 和 Linux 桌面设备上运行，速度最高提升 1.6x，同时显著降低能耗。\n推荐理由 · MiniMax 发现，不同注意力头的分数尺度会挤占检索名额，均匀压缩也可能淹没关键词。模型工程师可据此设计召回测试。\nMiniMax 算法工程师镜司解释 M4 的 MSA2 如何按 GPU 的计算与访存特性设计注意力算子，再把两层预取和 SSD 页对齐结合起来，降低长上下文推理的显存压力。\n推荐理由 · 第三方评测名录区分公开、发布前与嵌入式访问。选审查机构时，可以先查它看得到什么，再判断报告能覆盖哪些问题。\n本文通过介绍一个收录 72 家第三方评测机构的名录，梳理 AI 评测生态，分析模型访问权限的分布与风险覆盖情况，并倡导提升 AI 评估的开放性和地域多样性。\n推荐理由 · 阿里在模型初始化后保存进程和 GPU 状态。缩容到零的团队可照此区分恢复速度和快照维护成本。\n文章介绍了如何通过 CRIU 和 CUDA Checkpoint 技术实现模型快照恢复，将 7B 模型的冷启动时间从 12 秒压缩到 5.5 秒，解决了无请求时释放 GPU 资源又能快速恢复的矛盾。\n推荐理由 · 腾讯罗盘把指标口径、数据表与取数条件联起来。数据问答团队可分别定位口径理解错误和查询执行错误。\n腾讯罗盘数据团队以指标口径和取数视角为例，介绍数据问答 Agent 的知识治理与双轨评测，并披露自报灰度结果。\n推荐理由 · Monologue 先用现成接口验证需求，再隔离评测集与训练样本，并用灰度和回退验证更换模型的收益。\nMonologue 的 Naveen Naidu 讲述两人团队如何判断语音听写值得微调，并用独立评测集和可回滚的灰度发布发现回归。\n推荐理由 · 小红书在审核轨迹里区分每一步判断的贡献。做多轮任务训练的团队可以用新队列检验模型有没有记住旧场景。\n本文介绍了小红书基于 ArkAI Leto 框架构建的 AuditAgent，通过「3K 精筛 → ASCA 审核状态信用分配 → MMOPD 多队列多教师在线蒸馏」全链路后训练技术，使 Enclave-AgenticRL 模型在 6 个笔记队列精标、62 个未见队列、8 个跨体裁评估中均超越 Gemini 3.8 Flash，核心队列准确率最高达 93.80%，支持平滑切流落地。\n推荐理由 · IBM 在 AskIBM 用留出对话比对轻量路由与现有系统，为选择哪些请求值得进大模型提供了一个可复用的测试。\nIBM 发布 Granite Switch 4.1.2。其 AskIBM 实验中，三种适配器的完整轮次中位耗时为 "
+  },
+  {
+   "group": "wh",
+   "source": "MH&L",
+   "title": "Supply Chain Missing out on Talented Leaders",
+   "url": "https://www.mhlnews.com/labor-management/blog/55425053/supply-chain-missing-out-on-talented-leaders",
+   "published": "2026-12-18T05:05:00.000Z",
+   "description": "Only 6.29% of the positions were occupied by women, says Boise State University study.",
+   "excerpt": "Sometimes the best leaders are the ones that are sitting right next to us. That&rsquo;s the theme of a recent article from the College of Business and Economics at Boise State University .\nAn analysis of 447 supply chain management executives found that women just weren&rsquo;t moving up to supply chain positions. Only 6.29% of the positions were occupied by women.\nWhat was particularly startling to the researchers was that when women did reach the executive suite, they were paid more than men. The problem, according to the authors, is that the &ldquo;representation disparity appears intrinsic to how the profession identifies and promotes talent.&rdquo;\nAside from the issue of representation, companies are losing out on revenue if women aren&rsquo;t an integral part of the management team. The article points to a study done in 2024 that showed that when women are on the management team, company financial performance is better.\nIncreasing the number of women on the boards led to &ldquo;more diversified sourcing, tighter supplier obligations and fast termination of default-risk vendors, which is a direct line from government composition to supply chain risk management.&rdquo;\nSo, how can companies change their practices to move women up in the organization? The article recommends the following:\nRedesign recruitment before you redesign training. Replace informal, referral-driven hiring with structured, criteria-based evaluation. A systematic review found that bias training alone produces weak effects on hiring outcomes, while structured hiring processes and expanded outreach, campus pipelines, visible career pathways, scholarships, show consistently moderate-to-strong results (Kalev et al., 2006; Nantongo et al., 2026; Truog et al., 2025).\nFix retention by fixing the job, not the employee. The evidence on retention is unusually consistent: flexible scheduling, reduced travel intensity, and family-supportive policies correlate with stronger commitment and lower attrition (Bloom et al., 2024; Mousa et al., 2021; Ali et al., 2025). But researchers also flag a familiar trap: policies that exist on paper and die at the manager&rsquo;s discretion. Leaders should treat the gap between written flexibility policy and lived access as its own KPI (O&rsquo;Brien et al., 2023).\nReplace mentorship with sponsorship. Mentoring helps people stay; sponsorship helps people rise. Meta-analytic evidence shows mentoring&rsquo;s benefits are strongest for career satisfaction and we"
+  },
+  {
+   "group": "ai",
+   "source": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "published": "2026-12-18T05:00:13.000Z",
+   "description": "",
+   "excerpt": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic?\nFor Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement.\nOn one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization.\nA separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware.\nNemotron 3.5 Transcribe is an instruction-following speech model. As described in the technical report , the model combines a speech encoder that turns audio into embeddings and a language model that generates the transcript from those embeddings and the user's text instruction. The instruction can ask for verbatim text, a cleaned written form, translation, speaker labels, or other output styles. It is therefore part of the transcription configuration.\nArabic makes that relationship easy to observe. Speech varies across Modern Standard Arabic (MSA) and regional dialects, while a reference transcript also reflects choices about spelling, disfluencies, numbers, and code-switching. A wrong writing system is visible immediately, but subtler differences require a fixed scorer. The Open Universal Arabic ASR Leaderboard provides six test sets drawn from SADA, Common Voice 18.0, MASC clean and noisy, MGB-2, and Casablanca. The manifests used in this evaluation contain 46,757 clips, roughly 60 hours of audio.\nThe matched comparison evaluated all 6,189 clips in the SADA test set under two instructions. The audio, model weights, decoding settings, and scorer stayed fixed; only the instruction changed. Full inference and scoring details appear in Measurement and reproducibility notes.\nAudio transcription. Language: as spoken. Wording: verbatim, including fillers and repetitions. Formatting: punctuation and capitalization. Output: transcript only. Use Arabic script only.\nفرّغ هذا التسجيل الصوتي كما نُطق حرفياً، باللهجة العربية المنطوقة (فصحى أو عامية)، بالحروف العربية. لا تترجم ولا تصحح الكلام. أخرج النص فقط.\nThe Arabic instruction asks for a verbatim transcript in the spoken Arabic variety, using Arabic letters, wi"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+   "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+   "published": "2026-12-18T04:31:31.000Z",
+   "description": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。 🔗 阅读原文 via AIHOT · https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+   "excerpt": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。\n原文给出 AlphaProof Code 对 Signal 编译代码做机器码级形式化验证的规模与查 bug 数据，可了解 AI 驱动形式化验证的现状。\n世界上最受信任的消息加密现在首次有了来自 Google DeepMind 的数学证明。\nGoogle DeepMind 发表了这项出色工作背后的论文，从数学上证明了 Signal 的加密是有效的。\n他们使用了 AlphaProof Code，证明了 Signal 编译后加密代码的每一条指令，并从数学上证明了只有发送者和接收者才能读取 Signal 消息，即使攻击者控制了网络和 Signal 自己的服务器。\n这些证明包含约 400 万行 Lean 代码，建立在约 15,000 行经人工审核、针对 Signal 的规范之上，以及一套可复用的 15,000 行 Arm 机器码语义形式化。\n在 AlphaProof Code 中，人类和 AI 智能体在 Lean 证明检查器中编写规范，Gemini 4 智能体编写证明。他们将其应用于未经修改、已编译的 libsignal，即 Signal 协议的参考代码。\n这些规范捕获了全部 4 个被重新引入的过往漏洞，以及 23 个真实注入的 bug 中的 21 个。\n原文给出 AlphaProof Code 对 Signal 编译代码做机器码级形式化验证的规模与查 bug 数据，可了解 AI 驱动形式化验证的现状。"
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "url": "https://latent.space/p/ainews-claude-conjectures/",
+   "published": "2026-12-18T03:39:31.000Z",
+   "description": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "excerpt": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.\nIn November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures , its attempt to do something similar for biology.\nThe technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel:\n2.3 million estimated unique research leads generated by Claude agents.\n331,000 flagged as promising and investigated by other agents.\n60,000 posted to a forum for human review; scientists engaged with about 2,000.\n690 highly ranked leads reviewed by 17 scientists.\n270 manually curated for the study, about 0.012% of the original leads.\nAgents checked the literature, sought supporting data and narrowed claims to the evidence. Claude and the scientists ranked leads on impact, likelihood of being true, novelty and quality. Anthropic reports experimental evidence for four selected early examples. We still do not know the catalog’s overall experimental success rate. Methods\nThe genetic codes section includes new amino acids, unusual DNA modifications, codons that change meaning, and possible exceptions to the familiar three-letter units that encode proteins. A pair of marine protists may encode 85% of their mitochondrial prolines using four-base codons .\nOne of the most consequential is a possible 23rd genetically encoded amino acid in soil bacteria. The genomic and public protein data suggest a candidate beyond the 22 known amino acids. The entry also publishes limitations: several blind tests fell short of their thresholds, and a modification after the protein was made could account for the observation. It remains an open conjecture. Each catalog entry includes the potential significance, supporting evidence, limitations and references.\nFigure S7b , highlighted by @kimmonismus and @scaling01 , shows that in 24 hours a single unreleased Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents. Ten Model 7 agents roughly matched 100 Mythos 5.2 agents.\nWhat counts as a top-rated lead? Model 7 rated each lead two or three times, blinded to its generating model, using around 50 scientist-assessed examples as guidance. The five-point rubric runs from minor observations (1) to insights on one family or pathway (2), new"
   },
   {
    "group": "ai",
@@ -294,11 +448,29 @@
   {
    "group": "ai",
    "source": "Hugging Face",
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "published": "2026-12-17T22:51:03.000Z",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T00:00:00.000Z",
    "description": "",
-   "excerpt": "We fine-tuned Nemotron 3.5 Decision to predict when a coding agent can hand off execution to a different model. Compared with using the capable model alone, Switchyard handoffs guided by Nemotron 3.5 Decision cut actor API spend by 44.2% on Terminal-Bench 2.1 with a similar solve rate, and by 39.0% on DeepSWE 1.1, with a solve rate 2.95 percentage points lower.\nFor example, in Terminal-Bench 2.1’s fix-git task, a developer couldn’t find recent website edits after switching branches. The capable model located the missing commit with git reflog . Switchyard handed off to the efficient model, which resolved a merge conflict and restored the edits.\nThe agent solved the task in both runs with each approach. Handoff cut average API cost from $0.22 to $0.08 per run, a 65% reduction .\nThis approach follows AgentBaton by NVIDIA Research, which found that a single, well-timed handoff from a capable model to an efficient one preserves most of the accuracy. Here we build the same kind of readiness detector on Nemotron 3.5 Decision and run it inside Switchyard.\nThe launch post introduced Switchyard’s integration with Nemotron 3.5 Decision.\nFigure 1. Handoff routing with Switchyard\nThe capable model starts each task. After each tool turn, Switchyard sends Nemotron the original task, all tool calls and results so far, and prior NOT_READY decisions. Nemotron uses this history to score two options.\nWhen the READY probability exceeds the threshold, Switchyard routes the next request to the efficient model. The handoff is one-way, so the efficient model handles all remaining requests with the full conversation history and access to the same tools. The READY score is a threshold to tune on your own workload, not a calibrated probability of correctness.\nWe collected 1,727 coding trajectories across 1,338 SWE-rebench tasks, including successful and failed runs from several LLMs and agent harnesses. For each trajectory, the teacher identified the earliest turn when a smaller model could take over. We used that choice to label each tool turn.\nIn Figure 2, for example, the teacher chose turn 9, so we labeled turns 1–8 NOT_READY and the rest READY. If no turn qualified, we labeled every turn NOT_READY.\nFigure 2. Generating training examples from agent trajectories\nWe constructed each example as if the agent had continued with the capable model through that turn. Earlier decisions in the input were always NOT_READY. This let Nemotron 3.5 Decision learn to recognize a suitable handof"
+   "excerpt": "Think like high , spend like low . On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at high reasoning effort uses 21% fewer output tokens per solved attempt than the base model at low . At high , both models achieve a solve rate of 69.3% (avg@3, the mean solve rate over three attempts per task).\nFigure 1 shows how accuracy and token use change as you switch between low , high and xhigh . The model card compares the adapter with the base model. The chart uses a different set of tasks for token counts because it includes only those solved by every model shown.\nFigure 1 . Each line connects the three reasoning levels for one model. Switch benchmarks to compare the runs.\nGet the adapter or run the merged GGUF locally with llama.cpp.\nHarness adapters are small sets of weights trained with reinforcement learning (RL) inside an agent harness, the software that gives the model its prompts and tools. We use low-rank adaptation (LoRA) to train those weights while keeping the base model frozen. An adapter can reduce the number of output tokens and tool calls per solved task. It can also improve scores on benchmarks like Terminal-Bench 2.1 and SWE-bench Pro.\nSince releasing our first harness adapters , we’ve added support for more harnesses, higher reasoning efforts and newer models you can run locally.\nOur goal with Qwen4-35B-A3B-pi-adapted was to train one adapter for all three reasoning levels in the Pi coding agent . We’re also sharing the training recipe. We used TRL’s AsyncGRPOTrainer to train on software engineering and terminal tasks from our UltraTerminal dataset .\nThe community has built adapters for other harnesses and models, too. You can browse them on the Hub with the harness-adapter tag .\nOur previous recipes used Group Relative Policy Optimization (GRPO) at a single reasoning level. We trained the first Pi adapter for Qwen3.8-27B with thinking disabled. Later runs used the default reasoning level in the chat template, and the Qwen4 preview adapters trained at xhigh .\nWith Qwen4-35B-A3B , we found that gains at one reasoning level didn’t reliably transfer to the others. One possible explanation lies in the chat template. It changes a sentence in the system prompt to tell the model how much effort to use. An adapter trained at a single effort sees only one version of that instruction.\nWe saw better transfer across harnesses at the same reasoning level in our early Qwen3.8-27B experiments. Community members reported similar results. Figure 2 illus"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Gemini Helium (gemini-helium) 正式可用并新增 AUTO 视频处理模式",
+   "url": "https://aihot.news/items/o7zdayf7d2gjiib1xoi0mc48v",
+   "published": "2026-12-18T00:00:00.000Z",
+   "description": "Google 发布 Gemini Helium (gemini-helium) 正式版，在免费和付费层级的 Google AI Studio 与 Gemini API 上开放，接替 gemini-4-hydrogen，面向高并发负载、并行子智能体、computer use、编码和日常复杂任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o7zdayf7d2gjiib1xoi0mc48v",
+   "excerpt": "Google 发布 Gemini Helium (gemini-helium) 正式版，在免费和付费层级的 Google AI Studio 与 Gemini API 上开放，接替 gemini-4-hydrogen ，面向高并发负载、并行子 智能体 、computer use、编码和日常复杂任务。\n官方更新日志给出 Helium 的分层、上下文窗口和视频处理默认行为，可据此评估是否迁移自 gemini-4-hydrogen。\nGemini Helium（ gemini-helium ）正式发布（GA） ：已在 Google AI Studio 和 Gemini API（涵盖 Interactions API 与 generateContent ）的免费版和付费版中发布 Gemini Helium （ gemini-helium ）。Helium 接替 gemini-4-hydrogen ，以出色的智能水平兼顾速度与效率，适用于高吞吐量工作负载、并行子智能体、计算机操作、编程以及复杂的日常任务。它提供统一的 1M token 上下文窗口（每次请求默认 64K token）、五个可配置的 思考级别 （ minimal 接近关闭思考， low 、 medium 、默认的 high 以及 xhigh ）、默认的 \"auto\" 视频处理，以及精简后的默认 PDF 页面图像提取（默认仅 page_image ；将 content_layers 设为 [\"page_image\", \"page_text\"] 可在页面图像之外一并包含提取的文本——仅传入 [\"page_text\"] 会省略渲染后的页面图像，而显式请求 page_text 会对提取的文本 token 计费）。详见 Gemini Helium 新功能 、 定价 和 Batch API 速率限制 。\n自动（ AUTO ）视频处理模式 ：新增 \"auto\" （在 generateContent 上为 media_processing=\"AUTO\" ）视频处理，服务器会将短视频交由静态处理、长视频交由智能体处理，无需客户端检查时长。受支持的 Google GenAI SDK 版本在 gemini-helium 上默认使用 \"auto\" ，你也可以在更早的支持智能体处理的模型上显式启用。详见 智能体视频理解 和 Tokens 。\n官方更新日志给出 Helium 的分层、上下文窗口和视频处理默认行为，可据此评估是否迁移自 gemini-4-hydrogen。"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "Morgan Stanley works with Claude",
+   "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+   "published": "2026-12-18T00:00:00.000Z",
+   "description": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+   "excerpt": "When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an AI agent that helps them investigate. The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes.\nMorgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude. Client-specific rules and exceptions add steps to workflows that teams must navigate each day. Claude-powered agents (opens in new tab) can help handle those rules, investigate exceptions, and work through complex processes. In both businesses, the agents give Morgan Stanley’s people more time for analysis and judgment.\nIn under five months, Morgan Stanley worked with Anthropic to develop an agent​​ using Claude Sonnet 4.6. Now in production, the agent builds on controllers’ expertise to help them investigate breaks and suggests actions for their review, so they can spend more time on analysis, judgment, and strategic decisions. Morgan Stanley plans to move the agent to a more powerful model, Claude Opus 5.5.\nMorgan Stanley is now building more of the controllers’ expertise into agents across products, processes, and financial controls, while maintaining rigorous oversight.\n\"We're no longer talking about what AI might do. We're seeing it work in production, tackling some of the most time-consuming work in Finance,\" said Sharon Yeshaya, Chief Financial Officer of Morgan Stanley. \"Together with Anthropic, we're putting the expertise of our controllers to work in an entirely new way—solving problems faster, strengthening our controls, and giving our people more time to focus on judgment and insights that matter most. And we're just getting started.\"\nMorgan Stanley Fund Services runs critical operations for more than 350 hedge fund clients globally, from keeping their books and records to calculating what their funds are worth and serving their investors. It has nearly $1 trillion in assets under administration. The business is embedding agents powered by Opus 5.5 across daily reconciliations, monthly net asset value (NAV) processes, investor servicing, financial reporting, and tax.\nAs hedge funds become more complex, administering them typically requires more manual work. MSFS is using agents to t"
   },
   {
    "group": "wh",
@@ -398,6 +570,15 @@
    "published": "2026-12-17T20:13:29.000Z",
    "description": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
    "excerpt": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体 从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。\nAnthropic 公开了 Claude 智能体产出的生物学猜想并提供资金验证，读者可以借此了解 AI 生成科研假设这一新工作方式。\n在我过去从事生物学研究的职业生涯中，我深感如果我们能更好地从科学家收集的海量生物数据中发现规律，我们本可以取得多大的进展。\nAI 让这种规律发现变得容易得多——事实上，它现在已经达到了这样的水平：在发现规律方面足够出色，能够为科学研究提出真正优秀的想法。我们的生命科学团队一直在与 Claude 智能体合作，挖掘 DNA 和其他数据，它们已经发现了数万个可供科学家探索的新想法。今天我们以 Claude Conjectures 的形式分享其中一些证据最充分（且可能影响最大）的想法。\n所有这些想法仍然需要确认，通常是通过实验室实验。我们已经开始在自己的实验室中测试其中一些，但我们希望科学界加入我们。因此，我们提供最高 1 亿美元的资助和 Claude 额度，支持科学家独立探索这些猜想。\nClaude Conjectures 项目本身就是一个实验。我们并不确定这是否是与科学界合作的正确方式，我们非常欢迎反馈，告诉我们如何以最终能带来更好科学的方式来做这件事。\n在我的文章《Machines of Loving Grace》中，我写到了一些发现如何对科学进步产生了不成比例的影响——例如，那些让我们能够灵活而精确地干预生物系统的发现，比如基因编辑。我们今天分享的一些猜想有可能成为这样的技术。其中一个是能够切割 DNA 的新型 RNA 引导酶家族（我们的研究人员将其命名为 FRIDGE）——在 Claude 智能体描述它之后，我们的团队仅用两周就在实验中验证了它。我们尚不知道这是否会成为一个有用的工具，但这项工作表明，Claude 可以帮助我们快速识别和表征这些系统。\n对我来说，生物学显然是 AI 能为人类带来重大益处的领域。它已经被应用于研究过程的多个阶段（从帮助撰写资助申请到操作实验室设备），但到目前为止，它只在产生研究想法方面做出了有限的贡献。现在还为时尚早，但我们希望阅读 Claude Conjectures 能让科学家相信，这种情况已经开始改变。\n我们现在分享其中首批数百项 Claude Conjectures——并提供高达 1 亿美元的资助资金，供科学家进行验证。\nWe’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\nAnthropic 公开了 Claude 智能体产出的生物学猜想并提供资金验证，读者可以借此了解 AI 生成科研假设这一新工作方式。"
+  },
+  {
+   "group": "wh",
+   "source": "DC Velocity",
+   "title": "Don’t stand so close to me",
+   "url": "https://www.dcvelocity.com/material-handling/dont-stand-so-close-to-me",
+   "published": "2026-12-17T20:00:03.000Z",
+   "description": "Dunapack Packaging is a producer of corrugated cardboard packaging, serving customers across Central and Eastern Europe. The company, which employs more than 6,000 workers across 24 plants in 12 countries, focuses on sustainable packaging solutions, noting that its raw materials consist mainly of recycled paper. It further notes that all of its products are 100% recyclable and biodegradable—or as Dunapack puts it: “Through recycling, these products can be reborn several times after use.” One of its production sites is a paper-roll warehouse in Germany. Like many material handling operations, D",
+   "excerpt": "European cardboard packaging manufacturer outfits its warehouse forklifts with proximity sensors to boost workplace safety.\nDunapack Packaging is a producer of corrugated cardboard packaging, serving customers across Central and Eastern Europe. The company, which employs more than 6,000 workers across 24 plants in 12 countries, focuses on sustainable packaging solutions, noting that its raw materials consist mainly of recycled paper. It further notes that all of its products are 100% recyclable and biodegradable—or as Dunapack puts it: “Through recycling, these products can be reborn several times after use.”\nOne of its production sites is a paper-roll warehouse in Germany. Like many material handling operations, Dunapack’s paper-roll warehouse depends on efficient forklift movement to keep things running smoothly. But the company was finding that in this facility, that efficiency came with a safety challenge: According to the Dunapack team, roll forklifts would often come extremely close to pedestrian working areas. That created a high-risk environment where even a brief lapse in awareness could result in a near-miss or a more serious incident.\nThe challenge became even more pressing toward the end of shifts and during night operations, when alertness can naturally decrease.\nWith no warehouse safety systems in place, Dunapack decided it needed a warehouse collision-prevention solution that would improve employee awareness in real time without adding friction to the warehouse’s daily operations.\nIn search of a solution, Dunapack turned to Elokon , a provider of proximity detection systems for forklifts, automated guided vehicles (AGVs), and autonomous mobile robots (AMRs). After consulting with the supplier, Dunapack decided to go with the ELOshield forklift collision-avoidance system, a forklift proximity detection safety system that detects and alerts when pedestrians or vehicles breach custom defined safety zones.\nAccording to Elokon, the ELOshield system uses ultra-wideband (UWB) wireless technology to prevent collisions between vehicles and people. Active UWB tags warn pedestrians with audible, visible, and vibration alarms, while vehicle-mounted devices monitor “Warning” and “Protection” zones around moving lift trucks. Those “Warning” and “Protection” zones can be flexibly programmed as circles, symmetrical rectangles, or even asymmetrical polygons, the company explains, adding that each detection zone can trigger a different system reaction—for exa"
   },
   {
    "group": "ai",
@@ -888,15 +1069,6 @@
   {
    "group": "ai",
    "source": "Claude 官方博客",
-   "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-   "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-   "published": "2026-12-17T00:00:00.000Z",
-   "description": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
-   "excerpt": "Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) , available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse.\nWe've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta. Now you can offer it to your customers in the products you build on the Claude Platform, whether that's a coding agent, an analytics tool, a contract review tool for legal teams, or a research tool for financial teams.\n“For our banking customers, zero data retention isn’t optional. With Enterprise Frontier Safeguards, we see a path to safely bringing eligible customers Claude’s most capable models while maintaining their requirements.”\n“Client confidentiality and security are fundamental to legal work, and we take that responsibility as seriously as the teams we serve. Enterprise Frontier Safeguards lets us offer customers access to frontier models with strong safety controls and zero data retention.”\n“Financial institutions need access to the most capable AI models and confidence that those capabilities can be deployed safely. We’re excited to work with Anthropic on Enterprise Frontier Safeguards to bring more frontier AI capabilities to our clients.”\nTo offer legacy ZDR safely, we've historically relied on classifiers that screen individual requests for misuse. But sophisticated attacks generally span multiple queries, so any single request might look harmless on its own. To catch attacks like these, we use an additional defensive layer called automated safety monitoring. This layer looks for patterns of misuse across many requests. Through EFS, Anthropic can provide automated safety monitoring without storing any customer data. Instead, automated safety monitoring analyzes data stored entirely on infrastructure controlled by your customers or your company.\nAutomated safety monitoring can help businesses detect intentional misuse that could lead to serious harm (like offensive cyber operations). It can also help detect agents that take actions beyond a user's intentions.\nWith EFS, your customer or your company brings the storage for inputs"
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
    "title": "Talk instead of type with Claude in more apps and languages",
    "url": "https://claude.com/resources/articles/talk-instead-of-type",
    "published": "2026-12-17T00:00:00.000Z",
@@ -906,11 +1078,20 @@
   {
    "group": "ai",
    "source": "Claude 官方博客",
+   "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+   "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "published": "2026-12-17T00:00:00.000Z",
+   "description": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
+   "excerpt": "Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) , available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse.\nWe've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta. Now you can offer it to your customers in the products you build on the Claude Platform, whether that's a coding agent, an analytics tool, a contract review tool for legal teams, or a research tool for financial teams.\n“For our banking customers, zero data retention isn’t optional. With Enterprise Frontier Safeguards, we see a path to safely bringing eligible customers Claude’s most capable models while maintaining their requirements.”\n“Client confidentiality and security are fundamental to legal work, and we take that responsibility as seriously as the teams we serve. Enterprise Frontier Safeguards lets us offer customers access to frontier models with strong safety controls and zero data retention.”\n“Financial institutions need access to the most capable AI models and confidence that those capabilities can be deployed safely. We’re excited to work with Anthropic on Enterprise Frontier Safeguards to bring more frontier AI capabilities to our clients.”\nTo offer legacy ZDR safely, we've historically relied on classifiers that screen individual requests for misuse. But sophisticated attacks generally span multiple queries, so any single request might look harmless on its own. To catch attacks like these, we use an additional defensive layer called automated safety monitoring. This layer looks for patterns of misuse across many requests. Through EFS, Anthropic can provide automated safety monitoring without storing any customer data. Instead, automated safety monitoring analyzes data stored entirely on infrastructure controlled by your customers or your company.\nAutomated safety monitoring can help businesses detect intentional misuse that could lead to serious harm (like offensive cyber operations). It can also help detect agents that take actions beyond a user's intentions.\nWith EFS, your customer or your company brings the storage for inputs"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
    "title": "The path to an AI-native SDLC: where and how to start",
    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
    "published": "2026-12-17T00:00:00.000Z",
    "description": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
-   "excerpt": "The most popular article on Claude.com, the AI-native SDLC playbook , lays out a comprehensive and practical blueprint for what an enterprise software development lifecycle looks like when each stage (plan, design, build, test, deploy, maintain) is fully enabled by AI. The goal is to ensure acceleration at one stage isn't bottlenecked by another.\nSpeeding up one stage isn't enough. AI-assisted coding gets more work moving, but it backs up at code review and release evidence.\nIt was written based on our experience at Anthropic , which moves fast, as well as our work with large, regulated enterprises undergoing ambitious transformations. Governance and auditability were essential components within each step.\nSince its publication two things have prompted us to expand on its guidance:\nThe original article and free Claude Academy course remain the best place to understand the final state—this article will go deeper into the question we've heard most frequently from technical and business leaders on this topic, \"how do we get started?\"\nWe'll cover the pre-requisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress).\nYou don't have to change everything at once. Find the stage where work waits the longest, fix it with one team, then move to the next one. Let's start with the prerequisites.\nYou are ready for Step 1 when these statements are true for at least one team:\n1. The team uses Claude Code on real work every week . In other words the build phase starts first. If you are rolling Claude Code out for the first time, make setup easy. Stripe deployed Claude Code to 1,370 engineers with a zero-configuration setup that worked immediately on every developer's machine.\n2. Agents can read and check your codebase and ticket systems. Start with a repo where it's easier for Claude to act with full context. For example, one with a corrected and merged repo map and a short, shared CLAUDE.md . Make sure you can track all sessions there so you can produce evals to iterate downstream. Claude should also be able to connect to the tools your coding team uses whether internal tools or third-party plugins.\nYou'll also want to review how different features work with your stack. For example, Code Review is part of Claude Ship , which needs GitHub repositories and a Claude Team or Enterprise plan. Claude Ship isn't available with Zero Data Retention, the HIPAA configuration or"
+   "excerpt": "The most popular article on Claude.com, the AI-native SDLC playbook , lays out a comprehensive and practical blueprint for what an enterprise software development lifecycle looks like when each stage (plan, design, build, test, deploy, maintain) is fully enabled by AI. The goal is to ensure acceleration at one stage isn't bottlenecked by another.\nSpeeding up one stage isn't enough. AI-assisted coding gets more work moving, but it backs up at code review and release evidence.\nIt was written based on our experience at Anthropic , which moves fast, as well as our work with large, regulated enterprises undergoing ambitious transformations. Governance and auditability were essential components within each step.\nSince its publication two things have prompted us to expand on its guidance:\nThe original article and free Claude Academy course remain the best place to understand the final state—this article will go deeper into the question we've heard most frequently from technical and business leaders on this topic, \"how do we get started?\"\nWe'll cover the prerequisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress).\nYou don't have to change everything at once. Find the stage where work waits the longest, fix it with one team, then move to the next one. Let's start with the prerequisites.\nYou are ready for Step 1 when these statements are true for at least one team:\n1. The team uses Claude Code on real work every week . In other words the build phase starts first. If you are rolling Claude Code out for the first time, make setup easy. Stripe deployed Claude Code to 1,370 engineers with a zero-configuration setup that worked immediately on every developer's machine.\n2. Agents can read and check your codebase and ticket systems. Start with a repo where it's easier for Claude to act with full context. For example, one with a corrected and merged repo map and a short, shared CLAUDE.md . Make sure you can track all sessions there so you can produce evals to iterate downstream. Claude should also be able to connect to the tools your coding team uses whether internal tools or third-party plugins.\nYou'll also want to review how different features work with your stack. For example, Code Review is part of Claude Ship , which needs GitHub repositories and a Claude Team or Enterprise plan. Claude Ship isn't available with Zero Data Retention, the HIPAA configuration or "
   },
   {
    "group": "ai",
@@ -1135,7 +1316,7 @@
    "url": "https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5",
    "published": "2026-12-16T17:00:00.000Z",
    "description": "Google DeepMind 发布开源轻量多模态嵌入模型 EmbeddingGemma for Biomedicine，面向医疗 AI 开发者，将医学影像、临床文本和单细胞数据映射到统一嵌入空间，支持私有离线搜索、分类、聚类和 RAG。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5",
-   "excerpt": "Introducing EmbeddingGemma for Biomedicine\nGoogle DeepMind 发布开源轻量多模态嵌入模型 EmbeddingGemma for Biomedicine，面向医疗 AI 开发者，将医学影像、临床文本和单细胞数据映射到统一嵌入空间，支持私有离线搜索、分类、聚类和 RAG 。\n原文给出参数规模、上下文窗口和基准对比等具体细节，读者可以据此评估它在本地医疗检索场景的适配性。\nEmbeddingGemma for Biomedicine 是我们面向健康 AI 开发者和研究人员的开放嵌入模型。它统一了医学影像、临床文本和单细胞数据，为私有化、离线搜索、分类和智能体应用提供支持。\n今天，我们发布 EmbeddingGemma for Biomedicine，这是一款专为健康 AI 开发者打造的开放、轻量级多模态嵌入模型。它将 EmbeddingGemma 2 紧凑的端侧多模态架构引入生物医学领域，把医学影像、临床文本和单细胞基因表达谱映射到同一个嵌入空间，帮助开发者基于自有数据构建私有化、本地化的搜索、分类、聚类和智能体应用。搭配 MedGemma 2 等开放模型，它还能支持本地部署的检索增强生成（RAG）和智能体 RAG 工作流，让下游推理以本地多模态数据为依据，敏感记录无需离开机构环境。\n医疗领域会产生海量多模态数据，从胸部 X 光片、乳腺钼靶等器官级影像，到显微镜下的病理切片和单细胞基因表达谱，以及相应的临床记录、实验室数据和影像报告。\n通用嵌入模型主要在网页文本和日常照片上训练，因此往往无法捕捉医学影像或临床记录中的关键信息，比如医学术语和临床缩写。与此同时，严格的隐私要求意味着敏感患者数据常常需要留在医院防火墙内或本地设备上，因此除了云端托管模型，还需要私有化、本地部署的替代方案。\nEmbeddingGemma for Biomedicine 在多种模态上训练，可支持搜索、检索、分类、聚类和 RAG 等下游任务。\n我们设计 EmbeddingGemma for Biomedicine，是为了让开发者能够打通这些私有数据存储。模型可以运行在本地工作站、医院服务器上，也可以完全离线运行，或部署在云端。它基于 Gemma 4 架构，将医学影像、临床文本和单细胞图谱映射到同一个嵌入空间，开发者因此可以在自有基础设施内运行搜索和检索，让患者数据不出机构。\n在放射学、皮肤科、眼科、组织病理学、临床记录和转录组学等领域，EmbeddingGemma for Biomedicine 在模型卡列出的 33 项主要生物医学基准中有 32 项优于基线；在 27 项影像和临床文本任务中有 26 项超过 MedSigLIP（其活跃的图像与文本规模接近本模型的两倍）；在全部 6 项单细胞线性探针基准上，也领先于 scFoundation 和 Geneformer 等专用单细胞模型。\n借助 Matryoshka 表示学习 ，开发者还可以将嵌入从 768 维截断到 512 维或 256 维，在质量损失极小的前提下，将向量索引存储最多减少至原来的三分之一。\n检索模型的价值取决于它能支持哪些临床工作流。与 MedGemma 2 搭配时，EmbeddingGemma for Biomedicine 充当可验证的检索层，每一条检索到的病历条目、指南或既往检查都能追溯到来源文档。\n在模型卡列出的全部 10 项临床和多模态 RAG 基准中，使用 EmbeddingGemma for Biomedicine 进行检索，都让 MedGemma 2 26B A4B 的表现优于不检索的情况。在我们合成的纵向健康记录问答基准上，MedGemma 2 仅使用 EmbeddingGemma for Biomedicine 检索出的前五条记录，准确率就达到 95.0%，接近直接提供全部相关记录时 97.4% 的上限。它还在眼科、皮肤科等医学影像任务上提升了表现。\n乌干达的 Crane AI Labs 等生态开发者正在基于 EmbeddingGemma for Biomedicine 构建离线、端侧检索应用，帮助一线医护人员在没有网络连接的情况下检索国家临床指南、转诊记录和临床影像。\n使用 EmbeddingGemma for Biomedicine 构建的胸部 X 光片分类示意演示，可将影像与文本提示词匹配，并实时调整阈值。\n原文给出参数规模、上下文窗口和基准对比等具体细节，读者可以据此评估它在本地医疗检索场景的适配性。"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1162,7 +1343,7 @@
    "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
    "published": "2026-12-16T16:00:35.000Z",
    "description": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
-   "excerpt": "Advancing frontier cyber defense with Gemini Titanium\nGoogle DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。\n原文给出Titanium在漏洞发现、渗透测试等基准上的具体成绩和合作伙伴实测结果，读者可据此评估其防御能力与访问门槛。\nGemini Titanium 是我们的前沿网络安全模型，在网络防御方面具备最先进的性能。\n今天，我们推出 Gemini Titanium——我们的前沿网络安全模型，在网络防御方面具备最先进的性能。Titanium 通过全新的 Fairwind Beacon 层级向获批合作伙伴开放。该层级专为受信任的合作伙伴设立，治理更为严格，需要额外的审核，并采用 Fairwind Program （我们面向受信任合作伙伴的网络防御计划）中最强的安全管控措施。\n在 Google，保护 AI 优先的世界意味着采取全面的方法。这包括将数十年在漏洞研究领域的领先经验，与保护了数十亿用户、开发者和企业的纵深防御基础设施相结合，并以 Gemini 模型作为坚实基础。\n随着攻击者开始利用智能体自动化网络攻击，常规防御已不再足够。Titanium 的设计目标是超越通用模型能够安全提供的能力，在最具挑战性的安全测试工作流中实现端到端的前沿性能。\n我们已开始向部分 Google 团队推广 Gemini Titanium，以提升我们自身生产级系统的韧性，并帮助保护全球每天依赖我们产品的数十亿用户和组织。\n通过早期测试计划，我们将 Titanium 提供给五位领先的网络安全研究人员和研究团队使用 48 小时，以收集反馈。原本只是一次常规测试，结果他们利用 Titanium 在互联网关键系统上发现并报告了 100 多个零日漏洞。所有发现均按负责任披露流程处理。\n为了让强大的两用能力与相称的审核和保障措施相匹配，我们为 Fairwind Program （我们的受信任网络防御者计划）新增了一个层级。\nFairwind Beacon 是专为关键基础设施防御和专业化安全测试打造的新层级。它将来自 Gemini Titanium 等模型的前沿网络安全能力，与更严格的治理、更严苛的准入标准以及为高保障测试量身定制的防护措施相结合。只有通过额外审核标准的获批关键基础设施运营商、盟国政府以及授权的红队和安全研究服务提供商才能获得访问权限。\n我们的核心 Fairwind 层级继续服务于经过审核的企业、应用安全和 SOC 团队，以及符合条件行业中的防御性安全厂商，提供配置了防护措施的 Gemini 模型，用于漏洞发现与分诊、威胁检测、代码审计和修补等广泛的防御工作流，并为两用渗透测试和红队测试提供基础支持。\n在 Fairwind Program 网站上了解更多关于 Fairwind Program 及各层级标准的信息。\n为了在 Google Cloud 的企业环境中实现持续安全，Armadin、Chainguard、CrowdStrike、Fortinet、Menlo Security、Palo Alto Networks、SentinelOne、Snowflake 和 Zscaler 等 Fairwind Beacon 网络防御合作伙伴已在防御和红队工作流中测试了 Titanium。Titanium 改进了对完整上游利用链的验证和修补，并将漏洞研究和二进制分析从缓慢、孤立的实验自动化升级为生产级防御流水线，且没有速度损失和幻觉问题。\n我们将 Titanium 设计为一款全能型网络安全引擎，在七项基础网络防御能力上表现出色：1）漏洞发现，2）漏洞利用，3）渗透测试，4）修补，5）逆向分析复杂恶意软件，6）协助安全运营，7）AI 红队测试。其前沿能力源于高质量的安全数据、Google 长期积累的安全专业知识，以及网络安全训练方面的创新。Titanium 在领先的网络安全基准测试中达到了最先进的性能，具体如下：\n1. 发现复杂漏洞： Titanium 能够在大型真实代码库中发现深层的逻辑缺陷和零日漏洞。在 SEC-bench Pro 上，Titanium 树立了新标准，取得了领先的 92.2% pass@1 成绩。\n2. 通过漏洞利用验证漏洞： 前沿模型以前所未有的速度加速漏洞发现，但并非每个安全缺陷都构成同等威胁。测试某个缺陷是否可被利用，有助于安全团队优先处理真正让用户面临风险的最紧迫问题。\n让防御者拥有与全球顶尖安全研究人员相同的测试能力，可以揭示软件中更深层的结构性弱点。防御者能够对系统的构建方式进行持久的架构调整——从根本上阻止整类攻击再次发生。\n我们在 ExploitBench PLUS 上衡量这一能力，该基准测试考察 AI 智能体能否利用 Chrome JavaScript 引擎中的已知漏洞执行原生代码。在这个新发布的基准测试中，Titanium 实现了 63.5% 的 Chrome 任意代码执行（ACE）成功率，并在其上一版本（ ExploitBench V8 ）上取得了 100% 的满分（达到能力上限）。\nTitanium 为 Red Agent 这类智能体带来了最先进的渗透测试能力。在 WebExploitBench v1.2 以及我们的内部自主渗透测试基准上，该模型在黑盒渗透测试中达到前沿水平，相比 Gemini 4 Neon 大幅提升 14.6 个百分点。\n4. 修补漏洞： 在发现并验证漏洞之后，最终保障软件安全的，是生成并验证根因级安全修复，同时不破坏核心功能。对于 Fairwind Beacon 合作伙伴，Titanium 将为 CodeMender 等自动修补智能体提供核心推理能力，直接集成到开发者工具和持续集成与持续交付（CI/CD）流水线中，带来比纯模型方案更强的端到端修复效果。在 CWE-Bench v2 上，Titanium 的漏洞修补表"
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1271,15 +1452,6 @@
    "published": "2026-12-16T12:20:44.000Z",
    "description": "",
    "excerpt": "Given high interest among policy and decisionmakers, researchers, and community members around popular policy topics, we are launching a memo series that provides concise explanations, open source insights, and policy recommendations.\nThe open source community historically is decentralized, with a plurality of contributors, opinions, and voices. This often means that perspectives from open source angles are not shared with large-scale coordination and are difficult to surface among high level decisionmakers. Based on feedback and our internal expertise, we are sharing an open source perspective on core policy discussion areas.\nWe will be kicking off the series with a memo on open versus closed security in the wake of cyberattacks following the Hugging Face-OpenAI incident. The text of the first memo is printed below.\nHigh capability open and closed models carry comparable risks and benefits. For both, performance and accessibility via easy to use and broadly distributed interfaces are key determining vectors. In this context, decisions along development and deployment chains shape downstream beneficial development along with risk mitigation. This includes factors ranging from availability of model weights and datasets, development conditions, and deployment infrastructure. A balanced approach to the open vs. closed model debate with respect to issues of security should consider both the potential for misuse, the risks and benefits, and limitations of each approach.\nOpen weights have historically catalyzed innovation and research, with the vast majority of published research , including on security related topics, currently relying on open weight models. Additionally, open model performance on cyber related tasks has continued to improve . Closed weights continue to boast leading-edge performance and defensive capabilities. Given necessity for both access to frontier-level capabilities for security and when weighing ecosystem security needs, there are recent lessons relevant to analyses between open and closed systems:\nOpenness enables security benefits of its own, including independent testing, broader and faster discovery of vulnerabilities — as we saw this year with the Hugging Face-OpenAI incident — while proprietary systems carry their own distinct risks.\nWhile open and closed systems present their own benefits and limitations, open systems bring distinct strengths to managing and responding to risk that the policy community should be aware of.\nAccess "
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
-   "url": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
-   "published": "2026-12-16T12:10:00.000Z",
-   "description": "The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.",
-   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1671,20 +1843,20 @@
   {
    "group": "ai",
    "source": "OpenAI",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published": "2026-12-15T18:00:00.000Z",
-   "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "excerpt": "Driving a live heap corruption exploit with a reasoning model.\nBy: Dave Aitel, Member of Technical Staff at OpenAI\nSome vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI. Defenders should revisit how they assess exploitability and prioritize fixes.\nWe describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents. In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed.\nHistorically, writing a reliable exploit was often quite difficult and time intensive: you had to account for subtle differences in many versions of the vulnerable application or library, different configurations, the language runtime and operating system beneath it, proxies that may run in front, a changing heap layout based on traffic volume, and more. Going from the initial proof of concept to a reliable exploit might take weeks or months of expert human time, or may simply be impossible because modeling remote target state was too complex.\nWith dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target. This can fundamentally change the in-the-wild realistic exploitability of a given vulnerability, and thus how important it is to prioritize fixing it.\nWe share this approach to inform defenders that some vulnerabilities may be more reliably exploited than previous approaches would indicate. We recommend that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores where the evidence indicates higher exploitability. Going forward, we are evaluating how we can best share this exploitability context to inform defenders.\nWhen we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them. A defender needs to know whether a finding is real, what an attacker can do with it, and how urgently to act. Producing that evidence became the core of Aardvark, which evolved into Codex Security , now part of Daybreak .\nA useful rough rubric is: impact ≈ reliabil"
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
    "title": "The judgement bubble",
    "url": "https://openai.com/index/the-judgement-bubble",
    "published": "2026-12-15T18:00:00.000Z",
    "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "excerpt": "Authors’ note: This is the third essay in our series on the next economy . It reflects our independent views, not those of OpenAI or our colleagues.\nPut the two of us on a call with the world’s best lawyer and send us into court. We would improve considerably, but you should still hire someone else.\nThere are economic limits on how much we can outsource our decisions. We believe these limits apply even to a superintelligence. Beyond where we choose not to use AI in our lives, there is much that simply cannot be delegated in a worthwhile way—where the costs outweigh any gains from being told what to do.\nLet’s suppose AI indeed becomes the ultimate decisionmaker, the best counselor you can imagine. What, in theory, could this “superadvisor” be capable of?\nSomething so smart may know the sentence you should write better than you do, for maximal clarity to your audience. Indeed, it would know how to choreograph your entire conversation: what to say, which joke will land, when to soften your voice. It would seem able to direct actions throughout your life. On pure quality of rational judgement it beats you everywhere.\nBut better judgement doesn’t mean it can always substitute for your judgement. This, among other reasons, is because advice is never free.\nAmongst humans, this is fairly obvious. People are scarce and have scarce time. It is very expensive to solicit advice from the world’s best lawyer, let alone have them dictate your every step. You need to bring them up to speed with the context of your situation. It’s also unclear how much better their decisions are over yours—they are human after all.\nSuperintelligent AI is more complicated. It wouldn’t be so scarce and costly. The AI can be in your ear at all times. Its competence and speed of thought could far exceed even the best humans. The world’s top human lawyer can’t prototype a hundred phrasings or search a thousand documents live in the courtroom, in the blink of an eye.\nYet even the superadvisor’s counsel isn’t actually free. Simply because high-quality advice is available doesn’t mean it is worth you hearing it. There is a communication cost ⁠ (opens in a new window) from the advisor’s head to yours.\nPut yourself in the shoes of the future Renaissance worker. The AI is with you in the courtroom, in your smart glasses. You have the floor. Your advisor can hear what you hear and see what you see. With lightning speed, it composes the perfect sentence for you to utter next, along with the precise inf"
+  },
+  {
+   "group": "ai",
+   "source": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00.000Z",
+   "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "excerpt": "Driving a live heap corruption exploit with a reasoning model.\nBy: Dave Aitel, Member of Technical Staff at OpenAI\nSome vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI. Defenders should revisit how they assess exploitability and prioritize fixes.\nWe describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents. In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed.\nHistorically, writing a reliable exploit was often quite difficult and time intensive: you had to account for subtle differences in many versions of the vulnerable application or library, different configurations, the language runtime and operating system beneath it, proxies that may run in front, a changing heap layout based on traffic volume, and more. Going from the initial proof of concept to a reliable exploit might take weeks or months of expert human time, or may simply be impossible because modeling remote target state was too complex.\nWith dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target. This can fundamentally change the in-the-wild realistic exploitability of a given vulnerability, and thus how important it is to prioritize fixing it.\nWe share this approach to inform defenders that some vulnerabilities may be more reliably exploited than previous approaches would indicate. We recommend that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores where the evidence indicates higher exploitability. Going forward, we are evaluating how we can best share this exploitability context to inform defenders.\nWhen we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them. A defender needs to know whether a finding is real, what an attacker can do with it, and how urgently to act. Producing that evidence became the core of Aardvark, which evolved into Codex Security , now part of Daybreak .\nA useful rough rubric is: impact ≈ reliabil"
   },
   {
    "group": "ai",
@@ -1768,15 +1940,6 @@
    "excerpt": "Supply chain leaders plan to raise spending on warehouse robots and other physical AI by an average of nearly 30% over the next 24 months. But Gartner warned that changing government regulations could leave companies with expensive robots they struggle to upgrade, repair, or replace.\nGartner said governments are looking harder at where robots and their parts are made. That extra scrutiny could limit a company's ability to expand its fleet, get replacement parts, or buy newer models down the road.\n“Increased regulatory risks driven by geopolitics creates a new source of uncertainty for warehouse automation investments, which often involve multiyear deployment plans, long operating lives and significant integration costs,” said Abdil Tunca, senior principal analyst in Gartner's Supply Chain practice. “Companies need to determine whether a robot meets their operational needs today and whether it can be legally expanded, upgraded or replaced throughout its lifecycle.”\nGartner recommends four steps companies can take to protect their investments in warehouse robotics.\nWhile changing regulations pose a growing risk, the cost of buying robots remains a more immediate concern for many supply chain leaders. High upfront costs topped the list of financial concerns at 34%, followed by uncertainty over ROI at 27%.\nGartner surveyed 348 senior supply chain leaders in North America, Europe, and Asia/Pacific from August through September 2026. Every respondent worked at an organization that had already put physical AI to work in some form.\n“By 2030, geopolitical and regulatory exposure will be decisive factors in at least 40% of major warehouse robotics investment decisions,” said Tunca. “Supply chain leaders must stop evaluating robots solely on what they deliver today and evaluate them based on the operational freedom they preserve for the future.”"
   },
   {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "Toyota taps chief supply chain officer for North America",
-   "url": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
-   "published": "2026-12-15T17:09:00.000Z",
-   "description": "Kevin Austin will also serve in the role of chief quality officer and SVP of supply chain when he takes the mantle from Chris Nielsen in January.&nbsp;",
-   "excerpt": ""
-  },
-  {
    "group": "ai",
    "source": "AIHOT",
    "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
@@ -1784,150 +1947,6 @@
    "published": "2026-12-15T16:50:22.000Z",
    "description": "WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。 🔗 阅读原文 via AIHOT · https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1",
    "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
-   "url": "https://aihot.news/items/wuikq8br4a3a5hro7qrh8zccp",
-   "published": "2026-12-15T16:00:00.000Z",
-   "description": "Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wuikq8br4a3a5hro7qrh8zccp",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "Ask HN: How do I stop getting dumber",
-   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-   "published": "2026-12-15T15:58:40.000Z",
-   "description": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example. See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://",
-   "excerpt": "Comment My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News\nOne of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).\nIn an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.\nSee also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...\nAI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.\nIf you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.\n(Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I suck at that.)\nThis is a beat by Simon Willison, posted on 15th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "Hugging Face",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "published": "2026-12-15T15:47:52.000Z",
-   "description": "",
-   "excerpt": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation.\nWe fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a scripted expert and a video model, with no demonstration of either task ever recorded on the real arm.\nTwo real runs, each controlled end to end by the model. Each clip shows the front camera on the left (a Logitech C920 webcam looking down at the desk) and the wrist camera on the right. Those two images and a text instruction are all the model gets. The model was served on board, on a Jetson Orin Nano Super next to the arm, which also handled the cameras and the motors. No cloud, no GPU server, no one steering.\n\"Hand the bar to the user.\" The arm picks up the bar, finds an open hand, places the bar in the palm, and folds back to rest. The target is a moving human hand, so the arm has to stop, open the gripper at the right moment, and get out of the way.\nThe original π0.5 has 3.62B parameters and does not fit in the memory of the Jetson Orin Nano Super (8 GB), with stock PyTorch or with TensorRT. Ash-Droid has 1.51B parameters, 58% fewer, and runs there.\nAs we reported in our first post, Ash-Droid on that board takes 230 ms per decision with TensorRT. A decision is one run of the model, which produces a short sequence of arm movements. The whole board draws about 21 W while doing it, roughly 5 joules per decision. That is a robot brain that fits in the arm's own computer, with no connection to anything else.\nAsh-Droid learned its skills on a Franka arm. The SO-101 is a different body: small, with a gripper that has a single moving jaw. So Ash needed a new body and a new desk, and simulation supplied the task data.\nThe starting point: before the simulation stage, the model went through a general SO-101 fine-tune that included public community SO-100/101 datasets. That gave it the basic geometry of the arm. Everything specific to the pen and the bar came from simulation.\nA robot policy runs in a loop: picture, decision, movement, repeat. A faster model means the arm waits less and acts on a fresher picture. We compared Ash-Droid, using the exact checkpoint from both clips, with the original π0.5 fine-tuned for the SO-101 in the same way, on the same NVIDIA RTX 5080 (a con"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "AI Can Generate the Presentation. It Cannot Build the Relationship.",
-   "url": "https://logisticsviewpoints.com/2026/12/15/ai-can-generate-the-presentation-it-cannot-build-the-relationship/",
-   "published": "2026-12-15T15:30:00.000Z",
-   "description": "As artificial intelligence commoditizes persuasive communication, demonstrated industrial expertise and authentic professional relationships become increasingly valuable commercial assets. The post AI Can Generate the Presentation. It Cannot Build the Relationship. appeared first on Logistics Viewpoints .",
-   "excerpt": "As artificial intelligence commoditizes persuasive communication, demonstrated industrial expertise and authentic professional relationships become increasingly valuable commercial assets.\nMeet the people behind the technology. Join industrial executives, supply chain leaders, technology innovators, and ARC analysts at the 31st Annual ARC Industry Leadership Forum, February 22–25, 2027, in Orlando, Florida.\nRegister today and take advantage of early registration savings through December 31.\nArtificial intelligence is fundamentally changing the economics of commercial communication. Technology suppliers can generate sophisticated presentations, competitive analyses, implementation proposals, and personalized marketing campaigns with considerably less effort than previously required.\nFor industrial technology buyers, however, this introduces an information asymmetry problem. As persuasive communication becomes less expensive, its quality becomes a less reliable indicator of underlying implementation capability.\nThe distinction between sounding credible and being credible becomes economically consequential.\nARC Advisory Group’s Q4 2025 Industrial AI, Energy, and Robotics Survey of 570 decision-makers illustrates why generic technology propositions are insufficient.\nAmong automotive respondents, 31 percent prioritized agentic scheduling, while 22 percent prioritized native robotic intelligence. Industrial equipment and machinery respondents demonstrated a different profile, with 58 percent emphasizing industrial copilots. In chemicals, 58 percent prioritized data fabrics.\nThese differences reflect distinct production environments, operating constraints, legacy architectures, and workforce requirements.\nA solution optimized for automotive sequencing cannot simply be transferred into continuous chemical processing. Similarly, an AI architecture appropriate for distribution network optimization may be unsuitable for direct industrial process control.\nAs underlying AI capabilities become more widely available, differentiation increasingly depends on domain expertise, integration capabilities, implementation discipline, and demonstrated operational results.\nARC’s analysis of Coca-Cola Al Ahlia Beverages Company’s planning modernization provides a practical example.\nThe company completed a broad supply chain planning transformation in approximately eight months. Its approach emphasized operational suitability, industry-specific functionality, executive sponsorship, "
-  },
-  {
-   "group": "ai",
-   "source": "Hugging Face",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "published": "2026-12-15T15:13:08.000Z",
-   "description": "",
-   "excerpt": "Identifying and addressing systematic model weaknesses through adaptive synthetic data generation\nTabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive performance and substantially reduced model development and management overhead. This makes powerful predictive capabilities easier to integrate into existing workflows, even for teams without dedicated data scientists or ML engineers. But even the strongest foundation models have weaknesses and blind spots. This led us to ask: what if we could systematically uncover these blind spots, address them through targeted training, and tailor these models to the unique demands of different industries?\nIn our NeurIPS 2026 work, we introduce RAD-TFM , a novel framework that unlocks the full potential of synthetic data by intelligently adapting the training distribution to both the capabilities of the model and the characteristics of real-world applications. We outperform leading predictive models by up to 10.8 percentage points in normalized AUC using less than 0.1% of the original pretraining data volume, and demonstrate how targeted synthetic training can increase a frontier model's win rate from 12% to 92% on previously challenging prediction tasks. Extending our approach to NVIDIA's frontier tabular foundation model, Kumo, we uncover a surprisingly nuanced weakness in its ability to interpret the information encoded in patterns of missing data. Through targeted synthetic training, we turn this weakness into a relative strength without compromising general-purpose performance.\nWe have validated the real-world impact of this approach across applications in healthcare and enterprise use cases in financial services. Our findings point toward a new paradigm for foundation model development: building more capable, reliable, and specialized foundation models not simply by training on more data, but by deliberately designing the data on which they learn.\nCheck out our NeurIPS 2026 Paper: arXiv paper · NeurIPS 2026 poster + talk\nOver the past few years, research in tabular classification and regression has undergone a paradigm shift, mirroring developments in other areas of machine learning. A field long dominated by linear models, decision trees, gradient boosting, and ta"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
-   "url": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
-   "published": "2026-12-15T15:11:14.000Z",
-   "description": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "Google AI",
-   "title": "How scientists really use AI, according to new data",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "published": "2026-12-15T15:00:00.000Z",
-   "description": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "excerpt": "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists.\nSenior Research Economist, Chief Economist’s Office\nScientific discovery is one of the primary drivers of long-term economic growth. While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these tools.\nToday, we’re sharing a new set of findings as part of our AI in Science workstream: AI in Science: Early Insights , an empirical research paper from Google, Google DeepMind, and MIT FutureTech. These new findings build on our earlier insights and represent our ongoing commitment to explore how scientists are using AI. Using privacy-preserving methods, we brought together over 1 million de-identified Gemini (Gemini App, Google AI Mode, and Gemini API) science interactions, 185,000 Google Antigravity agentic scientific workflows, and 22,000 specialized AI tools for science, and we surveyed more than 1,600 active scientists globally.\nThe takeaway: Scientists use AI widely across fields for a range of tasks. Researchers report substantial time savings and say AI is helping them tackle scientific questions they couldn’t answer before.\nNearly 4 in 5 scientists using AI report saving time thanks to it: an average of 8 hours a week for AI users, and say they reinvest most of it into research. And two-thirds say they can now pursue questions they previously considered impractical or impossible. Thanks to AI, scientists report gains in cross-disciplinary insights (74%), more ambitious goals (69%), and expanded research breadth (66%). When AI helps researchers connect ideas across disciplines, it can accelerate the breakthroughs growth depends on.\nScientists aren’t relying on one-size-fits-all AI. They’re using chatbots, agents, and specialized tools to do very different jobs. Chatbots and agents help them with hypothesis generation, coding, analysis, and writing, while specialized tools handle domain-specific predictions, like protein structures or weather forecasts.\nThey’re also starting to use these tools in tandem. Nearly 12% of Google Antigravity’s science workflows mention specialized tools — including AlphaFold 2 and 3 or AlphaGenome in the life sciences — giving us an early glimpse of how pe"
-  },
-  {
-   "group": "ai",
-   "source": "Google AI",
-   "title": "3 things we learned from 60 million AI interactions",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "published": "2026-12-15T14:00:00.000Z",
-   "description": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "excerpt": "Our latest AI & Economy ATLAS report analyzes 60 million de-identified interactions to show how AI is reshaping tasks at work, helping families at home, and adapting to local economies.\nAI & Economy Research Program Co-Lead, Chief Economist’s Office\nAI & Economy Research Program Co-Lead, Technology & Society\nWe released new findings from our ATLAS 2.0 report, analyzing 60 million global AI interactions to understand how people use tools like Gemini. The data shows young adults are leading adoption worldwide, while workers in over 90% of occupations use AI for tasks like writing, data analysis, and home repairs. Read the full report to explore how AI is shaping jobs, learning, and local economies.\nWe analyzed 60 million global AI interactions to see how people use artificial intelligence in their daily routines. Our data shows that workers across most jobs use AI for common tasks like writing documents, analyzing data, and planning projects. Outside the workplace, people often turn to AI tools to learn foreign languages, repair vehicles, and manage household chores. It's clear that AI is quickly becoming a practical helper for everyday life and work worldwide.\nHow is AI actually showing up in the economy — and in people's everyday lives? New data from our report, “ Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0 ,” shows that AI is diffusing steadily across the workforce and global economy, and particularly with young adults. People use AI in ways that are tied to their local livelihoods, personal learning interests, and solving everyday roadblocks. Yet, AI’s spread is uneven. Our findings suggest that internet access — not user demand — is the biggest barrier to global AI adoption. People who are online are more likely to use AI, and once they start, they tend to use it across their lives.\nExpanding the scale and scope of our initial release in July , ATLAS 2.0 draws on 60 million de-identified interactions across the Gemini app, AI Mode in Search, and the Gemini API. Four times larger than ATLAS 1.0, this dataset spans 151 countries and more than 1,500 sub-national states, provinces, and regions. New lenses cover how AI use varies across jobs worldwide, how different roles share common activities, how adults use AI to keep learning, and how age groups display different patterns.\nAround the world, AI usage is becoming more commonplace. ATLAS data shows nearly 100 countries have crossed into “early majority” adoption, meaning at le"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API",
-   "url": "https://aihot.news/items/gitnosb98u9b44ladv7w93mue",
-   "published": "2026-12-15T13:00:00.000Z",
-   "description": "Vercel 发文详解 WebMCP，一个由 Microsoft 和 Google 工程师通过 W3C 提出的实验性浏览器 API，让网页把功能注册为 Agent 可直接调用的工具，截至 2026 年 12 月在 Chrome 和 Edge 通过 origin trials 提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gitnosb98u9b44ladv7w93mue",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "Interconnects",
-   "title": "Can you trust Hugging Face downloads as a metric of success?",
-   "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-   "published": "2026-12-15T12:02:51.000Z",
-   "description": "+ a constant acceleration in local model adoption across 2026.",
-   "excerpt": "So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends:\nAn overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.\nA large surge in adoption of local models, e.g. GGML Universal File (GGUF) 1 — the most popular format for local models.\nThis has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM) .\nTo start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs :\nCounting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.\nEvery HTTP request to these files, including GET and HEAD , will be counted as a download. By default, when no library is specified, the Hub uses config.json as the default query file. Otherwise, the query file depends on each library, and the Hub might examine files such as pytorch_model.bin or adapter_config.json .\nThere has been one core change in tooling that caused the download numbers to change. Previously, every time a model was loaded with Transformers or vLLM like model.from_pretrained(…) , it would count as a download. Now, these commands pass a flag resolve_revision , which checks for a cached model on the infrastructure. If the model is cached, it no longer counts as a download. With many downloads coming from automated systems like CI/CD, this has caused a meaningful dec"
-  },
-  {
-   "group": "ai",
-   "source": "Google DeepMind",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "published": "2026-12-15T09:55:26.000Z",
-   "description": "",
-   "excerpt": "Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for business.\nWe're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accuracy across native multimodal and long-context tasks. It lets you score text, images, audio, and video in milliseconds to answer complex questions without output-token fees. You can try it today in Google AI Studio or in public preview with Gemini for business.\nToday, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1. You can access it today through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business , at the same price of $0.10 per 1M input tokens with $0 output tokens.\nUnlike generative models that write out text word by word, a decision model takes your input (text, images, audio, video, or PDFs) along with fixed questions and directly returns probability scores for each option in one step. You can ask hundreds of yes/no, multiple-choice, or rubric-scoring questions against one shared input in milliseconds. Since we launched the Gemini Decisions API last month, teams across Google and external developers have scored more than 30 billion decisions through the API.\nGemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79. It also lowers end-to-end API latency to 120-170 ms. Across our evaluations, it displays the largest gains on multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding, and native multimodal tasks.\nFive areas see the biggest practical jump:\nHere is how to evaluate a video across yes/no (noul), multiple-choice (choice), and rubric-scoring (score) questions in one API call:\nGemini Decision 2 scans 100 PDF agreements in under 1 second to flag 97 signed and 3 unsigned contracts drilling into each flagged file and highlighting missing vendor signatures.\nCall Router classifies incoming customer support audio across Billing, IT, Shipping, and Sales in a single forward pass with Gemini Decision 2 routing handoffs without a separate speech-to-text step.\nGemini Decision 2 evaluates 10 parallel yes"
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "published": "2026-12-15T08:00:00.000Z",
-   "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nMeesho ⁠ (opens in a new window) is an Indian e-commerce marketplace. Many of its customers live outside major cities and are buying online for the first time. “They are new to this entire experience of buying or selling online,” says Vibin Reddy, principal engineer at Meesho.\nAs AI writes more code across the industry, a change can look safe in one service and still affect the services that depend on it. Meesho built mReview with GPT‑6.1 Sol ⁠ and the Codex SDK ⁠ (opens in a new window) to catch those problems while developers are still working on a change. Meesho tracks the share of bugs mReview catches on its own and the share of its comments developers resolve.\nFor Vibin, that second measure is the clearest sign of whether engineers trust mReview.\nThe bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.\nThen, a separate agent checks each finding. It traces the change through the code that calls it and the services it interacts with. If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Another agent combines duplicate findings and selects the most important issues to post; only blockers and warnings reach the pull request.\nFor Vibin, the appeal of GPT‑6.1 Sol is that Meesho can afford to have the model reason through problems that span large amounts of code. “You can throw very hard problems and also lots of data at it, which previously used to be very costly and just wouldn’t scale,” he says.\nIn one example from Vibin, a pull request added product prices to an analytics report, along with a test meant to check that each price stayed lined up with the right item on the page. But the test gave every item the same price.\nAs mReview pointed out in a comment it marked as a blocker, swapping two items wouldn’t change the result. The test would pass even if the order was wrong, and it never checked which item each price belonged to. The engineer gave each item its own price, added the missing che"
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-   "published": "2026-12-15T07:03:53.000Z",
-   "description": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-   "excerpt": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?\nSix months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage , interviewing Ari Weinstein . Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim:\nThe old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram . The model keeps watching while it acts. The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed.\nSo what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2 , at similar accuracy.\nTop Story: OpenAI Skydive launch, real-time voice-driven computer use\nOn Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature.\nTeaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream ( @gdb , @BorisMPower ) tagged \"Use your computer at the speed of thought\" . @kimmonismus noted the \"instant computer use\" rumors were confirmed.\nOfficial launch post ( @OpenAI , ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\"\nUpdate the desktop app and click the new icon bottom-left, next to your profile.\nIt can start acting while you are still talking.\nYou can switch between voice and text at any time.\nCodex integration ( @OpenAIDevs ): Skydive also ships in the Codex desktop app. You can interrupt mid-action by voice or text. Developer examples include digging through a cloud console, testing a local build and navigating unfamiliar tools.\nAvailability ( @OpenAI , @OpenAIDevs , docs ):\nChatGPT Pro users outside the EEA, UK and Switzerland, plus Business Premium users everywhere.\nWindows and the excluded regions are promised \"soon.\"\nPress framing. Bloomberg's @markgurman : Altman likens Skydive to the next input paradigm after multi-touch, with control a"
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "published": "2026-12-15T06:00:00.000Z",
-   "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "excerpt": "Frontier firms preview how enterprise AI will evolve in 2027.\nAI usage grew rapidly across enterprises in 2026, with typical firms 1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.\nFrontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue.\nEngineers at Asana , a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing system that had made the company’s code harder to upgrade. Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks.\nFor the first time, enterprise customers can now Sign in with ChatGPT ⁠ to see how their organization compares with frontier firms across several benchmarks. 2\nBy the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months. A year earlier, that share was just 3%, all from Codex.\nAgentic adoption spread beyond the technology sector. In November 2026, agentic products generated more than half of output tokens in every industry we studied, ranging from 62% in finance and insurance to 82% in manufacturing. This broad adoption reflects that agents are a core part of work today.\nAcross occupations, the share of output tokens from agentic products varied by 43 percentage points, roughly twice the range across industries. Workers in computing, mathematics and engineering relied heavily on agentic products, while nearly half of output tokens in business, administrative, and legal roles came from ChatGPT. Enterprises should ensure that every business function is equipped to use agents effectively.\nWe use product type as a proxy for how people use AI. “Using agents” includes Codex, ChatGPT Work and Dots. “Asking or chatting” includes ChatGPT. We exclude other products, which accounted for 3.5% of measured output tokens in November 2026.\nAI usage grew rapidly "
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "读见早报 · 12-15｜DeepSeek 提速工具调用、OpenAI 推出 Skydive、混元升级语音识别",
-   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-15?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-12-15T06:00:00.000Z",
-   "description": "📝 今日导语 DeepSeek 并行调用工具，OpenAI 让桌面操作可随时接管，腾讯混元升级方言和混语识别。 🏷 今日关键词： DeepSeek V4.1 Flash OpenAI Skydive Hy ASR 3.0 淘宝推荐 Google ARD 代码治理 📰 今日精选内容 DeepSeek 更新 V4.1 Flash，缩短工具等待并增强电脑操作 DeepSeek &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 OpenAI 推出 Skydive，用语音实时操控桌面 OpenAI News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 腾讯混元推出 Hy ASR 3.0，改进方言和混语识别 腾讯混元 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 淘宝怎样让智能体离线筛选推荐策略，再用线上 A/B 验证？ 大淘宝技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 Google 用 ARD 和 AI Catalog 让智能体发现工具 Google Developers Blog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 Mitchell Hashimoto 谈 AI 时代如何做工程师、评审代码和判断产品取舍 Ryan Peterman",
-   "excerpt": "推荐理由 · DeepSeek 已在网页、应用和 API 切换到 V4.1 Flash 新版，API 调用方式照旧。官方把编码和长程任务的提速归因于工具可以并行调用；原有接入方可以用自己的流程重测整轮任务耗时，也看看哪些步骤仍要等页面、工具或用户确认。\nDeepSeek V4.1 Flash 1214 版本通过 NVIDIA GPU 与昇腾 950DT 联合训练，显著提升了 Agent 能力、CUA 复杂任务执行及递归自我改进能力，同时开源模型权重。\n推荐理由 · OpenAI 开始在 macOS 版 ChatGPT 向符合条件的用户推出 Skydive，用户可以边看电脑操作，边开口纠偏。连续传送桌面画面和语音，减少了模型等截图的时间；用户移动鼠标即可接管，发送消息等动作还会停下来请人检查。 初次试用可从低风险任务开始。\nOpenAI 推出全新界面 Skydive，通过实时传输视频和音频实现桌面实时控制，让 AI 操作电脑的速度比现有能力快 10x 以上。\n推荐理由 · 腾讯混元 Hy ASR 3.0 已上线元宝和腾讯云，改进了方言、混语和同音词的识别。它能结合句内语义辨词，也能接收业务提供的词表，正在灰度的热词分档则让产品团队在漏掉专有名词和误改常用词之间做选择。\n腾讯混元发布Hy ASR 3.0语音识别模型，聚焦真实场景识别，提升通用精度、语境辨词、乡音理解和复杂环境适应能力，支持9大汉语方言并提供分档热词增强。\n推荐理由 · 淘宝推荐团队先用同一批历史样本回放新旧策略，把通过筛选的方案交给线上 A/B 实验。这种分工适合实验流量有限、候选参数又多的推荐团队。\n本文介绍了手猫推荐系统基于RSI（递归自改进）框架的策略Agent，通过闭环迭代机制实现策略自动生成、离线影子评测与线上AB验证，显著降低人工调控成本并提升发现性等多目标收益。\n推荐理由 · Google 把发布工具目录和搜索工具分给两套规范，并用 SAP 采购案例展示二者如何协作。做企业集成的人可以借此区分工具发现与身份核验。\n文章介绍 Google 与行业合作伙伴如何通过 AI Catalog 和智能体资源发现（ARD）等开放式发现标准连接智能体网络，从而在企业、中小企业和个人开发者之间实现安全且具备密码学信任保障的智能体发现。\n推荐理由 · Hashimoto 愿意让智能体处理行为规格清楚的终端绑定，却仍逐项评审核心库。他的取舍能帮助小团队判断该把人工审查放在哪层。\nMitchell Hashimoto 解释为什么把规格明确的代码交给智能体，仍亲自审查核心库，以及为什么模型容易遗漏的产品取舍需要人来判断。\n推荐理由 · LangChain 让原本回答追踪问题的聊天入口开始建立评测、配置告警，并在 Slack 里和同事协作。案例值得拿来检查长期任务缺什么基础设施。\nLangChain 通过将 LangSmith Chat 与 LangSmith Engine 整合，将其重构为持久型智能体，并借助可靠评测、托管基础设施、可扩展的工具访问和自动化漏洞检测这 4 种工程模式，实现以目标为导向、主动协作和跨界面协作。\n推荐理由 · Meta 试验用 AI 把内部隐私要求整理成可验证的问题，再交给工程师和领域专家复核。隐私团队可以对照自己的规范，找出哪些要求值得更早检查。\nMeta 正在探索一套 AI 辅助流程，通过将隐私要求转化为可测试的形式、识别相应的控制措施，并系统地搜索代码库中的失效模式，以发现隐私漏洞。\n推荐理由 · 腾讯广告把清理废弃代码排进定期任务，让每笔删除都能追溯到团队规则和核验记录。试点的下线比例和架构评分给了治理工作一套可复查的账。\n文章介绍了腾讯广告技术团队构建的 AI Agent 流程，将代码治理系统化，通过定时扫描、统一评分模型和分级执行，最终在素材库后端工程中下线约 30 万行代码，显著提升架构健康度和降低代码冗余。\n推荐理由 · 刘靖康讲到用一台消费级全景相机，为宜昌一间将被拆迁的理发店留下可漫游的三维记录。听他和 Tim 谈这个例子，能看见空间影像何时比照片更有用。\n影石 Insta360 刘靖康与影视飓风 Tim 在极客公园创新大会对谈：4D 高斯把记忆变成可进入的空间，AI 让相机自动构图、自动剪辑，硬件公司正把价值迁向软件与体验。\n推荐理由 · 王若宸把机器人部署看成收集真实数据的一环，并把运控、本体和量产一并纳入讨论。做具身团队规划时，这段访谈能帮你分辨哪些能力还得自己补。\n本文采访了王若宸，回顾其在OpenAI的20个月职业生涯，探讨物理AI创业的全栈挑战、训练方法创新及其对AI行业发展的思考。\n推荐理由 · MiniMax M4 注意力作者从显存和带宽解释稀疏设计，再谈怎样复用智能体轨迹的分支前缀。适合手上已有长上下文负载的人核对瓶颈。\n本文系统阐述了 MiniMax 团队推出的稀疏注意力架构 MSA2 及其配套训推系统，围绕硬件第一性原理设计，实现了超长上下文训练推理效率的显著提升，并提出了面向 RL 的 Tree-MSA 方案以处理多轮 Agent 轨迹中的分支重复问题。\n推荐理由 · PyTorch 团队用一台 Jetson 讲清策略如何导出、切分并交给不同执行后端。做端侧机器人部署时，可以先看各阶段带来的显存和延迟取舍。\nExecuTorch 在轻量运行时中同时调度 TensorRT 和 CUDA 子图，让一个 36 亿参数的机器人策略能在 8 GB 的 Jetson 上运行。\n推荐理由 · vLLM Ascend 把吞吐表现和具体并行配置放在一起讲。评估昇腾推理方案的团队，可以据此追问高并发吞吐与单请求响应怎样取舍。\n本文详细介绍 vLLM Ascend 如何优化 DeepSeek-V4.1-Flash 在华为 Atlas 950 SuperPoD 上的解码性能：通过大规模专家并行、基于 HBM 的 MegaMoE 优化，以及注意力元数据共享和细粒度张量并行等框架级改进，在 DEP64 配置下实现"
-  },
-  {
-   "group": "wh",
-   "source": "MH&L",
-   "title": "Record 174 Million Consumers Will Shop on Super Saturday",
-   "url": "https://www.mhlnews.com/global-supply-chain/news/55424966/record-174-million-consumers-will-shop-on-super-saturday",
-   "published": "2026-12-15T05:05:00.000Z",
-   "description": "National Retail Federation says 45% will shop online, 33% department stores and 28% discount stores.",
-   "excerpt": "Consumers will continue their shopping spree according to the annual survey released on December 14 by the National Retail Federation and Prosper Insights & Analytics .\nA record 173.8 million consumers are expected to shop on Super Saturday (the last Saturday before Christmas). The figure surpasses last year&rsquo;s expected turnout of 158.9 million shoppers and continues the trend of record shopping activity this holiday season, following the 219.7 million consumers who shopped over the Thanksgiving holiday weekend.\n&ldquo;Consumers have turned out in strong numbers throughout the holiday season, and that trend will continue through Super Saturday,&rdquo; NRF Vice President of Industry and Consumer Insights Allison Zeller said in a statement. &ldquo;This year, with Christmas a full six days out from Super Saturday, it&rsquo;s less of a last-minute dash. Shoppers are focused on value, and retailers are offering a wide selection of promotions, products and convenient ways to shop.\"\nSuper Saturday shoppers are most likely to shop across multiple channels, with 46% (80.3 million) planning to shop both in-store and online. An additional 29% (50.6 million) plan to shop in-store only, while 25% (42.9 million) plan to shop online exclusively.\nLooking to the remainder of the holiday season, consumers have plenty of shopping left to do as shoppers have only completed about half (51%) of their holiday shopping as of early December, on average. Those not yet halfway done with their shopping are still trying to figure out what to purchase (30%), have other financial priorities (21%) or are waiting for family members or friends to let them know what gifts they want (21%).\nThe leading shopping destinations where consumers plan to do the remainder of their holiday shopping are online (45%), department stores (33%) and discount stores (28%).\nThe top gifts holiday shoppers have purchased so far include clothing and accessories (47%), toys (31%) and gift cards (27%).\nAI-assisted shopping has also grown, with more than half (55%) of consumers now reporting using AI tools during the 2026 holiday season, up from 49% in early November. At the same time last year, the figure was 50%. The leading uses among AI users were to search for information on sales (42%), product research and comparisons (41%), and gift ideas (39%).\n&ldquo;Holiday shoppers of all ages increased their use of AI compared with last year, but Gen Z, the technology&rsquo;s biggest users, saw the largest increas"
   }
  ]
 }
