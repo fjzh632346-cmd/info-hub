@@ -1,0 +1,302 @@
+{
+ "type": "daily",
+ "date": "2026-12-18",
+ "headline": "Anthropic 总结了六家团队的模型评测做法；Google、Meta、Mistral 同日扎堆发布语音与基础模型。仓储侧 ARC 的两篇分析值得读：月台瓶颈和 Agent 的真实成本。",
+ "sections": [
+  {
+   "key": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "pick": true,
+     "title": "Anthropic：六家团队如何评测新模型，四条可照搬的做法",
+     "source": "Claude 官方博客",
+     "published": "2026-12-17",
+     "readMinutes": 10,
+     "summary": "Anthropic 走访交易公司、对冲基金、咨询公司和三家软件公司，总结它们评测新模型的共同做法：用真实工作造题、每个新模型把所有 effort 档位（推理投入档）都重测、除通过率外还看速度/成本/稳定性、并持续检查评测本身。文中举例：Rogo 的 BigFinance Bench 有 928 个任务、15,656 条评分标准；SWE-bench Pro 子集上 Claude Opus 5.5 为 89.9%、Claude Fable 5.2 为 93%，差距小到可能只是基础设施噪声。原文英文。",
+     "takeaways": [
+      "公开榜单已逼近饱和，几个点的差距不足以决定选型",
+      "评测题要由真正做这活的人来写题、参考答案和评分细则",
+      "同一模型不同 effort 档位表现差异大，新模型出来要全档重测",
+      "评分要把成本、延迟、稳定性和准确率放在一起看"
+     ],
+     "why": "你平时用 Claude 做网站和 Agent，将来做 FDE/AI 产品岗也要为客户选模型；这篇给了一套可以自己动手做小型评测的方法。",
+     "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+     "tags": [
+      "教程",
+      "案例"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "LangChain 创始人谈 Agent 工程现状：目标驱动、记忆与技能、失败怎么发现",
+     "source": "Latent Space",
+     "published": "2026-12-17",
+     "readMinutes": 80,
+     "summary": "Latent Space 对 LangChain 的 Harrison Chase 和 Julia Schottenstein 的长访谈（含时间轴，可挑章节看）。聊到公司内部把 Open SWE 演变成通用内部 Agent Robin、销售 Agent 如何靠销售反馈学习、哪些纠正该进记忆哪些该做成 skill、LangSmith Engine 如何发现反复得不到回应的请求，以及 Agent 治理。原文英文，播客加文字目录。",
+     "takeaways": [
+      "给 Agent 一个目标而不是任务时，要先想清楚怎么验收（“删库清零 bug”的反例）",
+      "一个通用 Agent 还是多个专才，取决于人在不在场",
+      "用户纠正应分流到记忆或 skill，而不是全塞进提示词",
+      "需要系统性地发现 Agent 反复失败的场景"
+     ],
+     "why": "想做 AI 交付工程师（FDE）和 AI 产品经理，需要了解真实公司怎么落地 Agent；建议按章节目录挑感兴趣的段落看，不必全听。",
+     "url": "https://latent.space/p/langchain-agents/",
+     "tags": [
+      "观点",
+      "案例"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "Google DeepMind 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+     "source": "Google DeepMind",
+     "published": "2026-12-16",
+     "readMinutes": 6,
+     "summary": "Gemini Live Duplex 1 是“全双工”模型（能同时听、说、看摄像头，不用等一方说完），Gemini Live 1 升级了现有 Live 的生产引擎。官方称在 Artificial Analysis 语音对语音指数上 Duplex 1 排第 1、Live 1 排第 3，Hume 的 VoiceEQ 榜也领先；两者已在 Google AI Studio 和 Live Interactions API 开放，Live 1 已进 Gemini 手机应用。Vercel AI Gateway 已上线。原文英文；国内可用性暂无信息，暂无独立测评（榜单为第三方，但解读来自厂商）。",
+     "takeaways": [
+      "全双工 = 边听边说可随时插话，对话更自然",
+      "排名来自第三方榜单，但宣传口径来自厂商",
+      "开发者可经 AI Studio 和 API 接入，做语音 Agent 多了一个选择"
+     ],
+     "why": "语音交互是 AI 产品经理的热门方向；了解主流实时语音模型的能力边界和接入方式，做 Demo 时能用上。",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版",
+     "source": "AIHOT 整理",
+     "published": "2026-12-17",
+     "summary": "Nano 95B（激活 7B）可单卡 Hopper 运行；Flash 422B（激活 24B），AA 智能指数 40.4，与 NVIDIA 合作开源。暂无独立测评。",
+     "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Thinking Machines 开放 Inkling Interaction 试用",
+     "source": "Thinking Machines Lab",
+     "published": "2026-12-17",
+     "summary": "基于 Inkling 2（约 410B 总参、11.6B 激活）的实时交互模型，能持续感知并行输出；演练场可试，API 候补中。",
+     "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Meta 发布语音模型 Muse Realtime Voice，Muse Video 2 登顶多项视频榜",
+     "source": "AIHOT 整理",
+     "published": "2026-12-17",
+     "summary": "语音模型经 Meta API、LiveKit 开放；Artificial Analysis 称 Muse Video 2 在六个视频榜中五项第一。",
+     "url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+     "tags": [
+      "新模型"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "Anthropic 发布 Claude Conjectures，设最高 1 亿美元验证资助",
+     "source": "AIHOT 整理",
+     "published": "2026-12-17",
+     "summary": "Claude 智能体从数据中挖出生物学猜想，首批公开数百条，FRIDGE 酶家族两周内获实验验证；均需实验确认。",
+     "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn"
+    },
+    {
+     "pick": false,
+     "title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
+     "source": "Google DeepMind",
+     "published": "2026-12-16",
+     "summary": "面向网络防御的前沿模型，仅通过 Fairwind Beacon 层向审核通过的合作伙伴开放。",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "Claude Sheets、Whiteboards、Motion 等转为正式可用",
+     "source": "Claude 更新日志",
+     "published": "2026-12-17",
+     "summary": "Sheets 面向含免费版在内所有计划；Claude 桌面端另加 quick write 语音输入 beta。",
+     "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+    },
+    {
+     "pick": false,
+     "title": "Claude Code 推出 /ship 命令",
+     "source": "AIHOT 整理",
+     "published": "2026-12-16",
+     "summary": "自动提交、开 PR 并跟进最长七天。",
+     "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y"
+    },
+    {
+     "pick": false,
+     "title": "腾讯混元 Hy Image3.5 正式版",
+     "source": "AIHOT 整理",
+     "published": "2026-12-16",
+     "summary": "新增透明图、组图和视觉指代；腾讯云 2K 图约 0.2 元/张；官方承认与 GPT-Image 2.6 仍有差距。",
+     "url": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1",
+     "tags": [
+      "新模型"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": false,
+     "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私公开作证",
+     "source": "TechCrunch",
+     "published": "2026-12-18",
+     "summary": "两党领导人致信要求听证，拒绝将发传票。",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    }
+   ]
+  },
+  {
+   "key": "wh",
+   "title": "仓储物流自动化",
+   "items": [
+    {
+     "pick": true,
+     "title": "ARC：装卸月台是现代仓库尚未完成的前沿",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-17",
+     "readMinutes": 7,
+     "summary": "ARC Advisory 的 Jim Frazer 指出：仓库内部有 AMR、WES、分拣自动化，门口却可能靠电话和手写纸条协调。月台连接仓库与运输两套各自管理的系统，仓库指标止于拣货打包，运输指标始于承运商接货。他用假设算例：8 个门、每天 16 小时、每车 2 小时，名义 64 车次；损失 20% 门时后约 51 车次；周期缩到 90 分钟则约 68 车次。原文英文，算例为假设。",
+     "takeaways": [
+      "瓶颈常在系统接口，而不是单个设备",
+      "月台周期从 2 小时压到 90 分钟，不新建仓库也能多约 3 成车次（假设算例）",
+      "月台改进要整合预约、场站管理、装卸设备和数据流程"
+     ],
+     "why": "物流工程的典型系统思维题：把“仓库”和“运输”接口量化成产能，既可作为专业课案例，也是投北自、今天国际等集成商面试时的话题。",
+     "url": "https://logisticsviewpoints.com/2026/12/17/the-loading-dock-is-an-unfinished-frontier-of-the-modern-warehouse/",
+     "tags": [
+      "观点"
+     ]
+    },
+    {
+     "pick": true,
+     "title": "Brightpick 助欧洲药房集团：30 台 Autopicker 全自动化拣选，人工减 95%",
+     "source": "DC Velocity",
+     "published": "2026-12-17",
+     "readMinutes": 5,
+     "summary": "Dr. Max 旗下 Viapharma 布拉格仓库自 2023 年起部署 Brightpick Autopicker（多功能 AMR，可拣选、补货、分拣），从 9 台扩到 30 台，日处理最多 2 万件，人工拣选减少 95%，仓库容量增加 40%，拣选错误消除；另两处仓库扩建后网络总机器人数将达 74 台。数据来自厂商和客户说法。原文英文。",
+     "takeaways": [
+      "从 9 台试点逐步扩到 30 台，是 AMR 常见的渐进落地路径",
+      "95% 人工减少、40% 容量提升是厂商案例口径",
+      "药品行业对准确率要求，是自动化的主要动力"
+     ],
+     "why": "是一个有数字的 AMR 落地案例，可以拿来对照极智嘉、海康机器人等国内同类方案，也适合写进课程或面试的案例积累。",
+     "url": "https://www.dcvelocity.com/material-handling/pharmacy-chain-wins-big-with-amrs",
+     "tags": [
+      "案例"
+     ],
+     "vendorClaim": true
+    },
+    {
+     "pick": true,
+     "title": "ARC：智能体 AI 的真实经济账——“每次经验证的运营解决成本”",
+     "source": "Logistics Viewpoints",
+     "published": "2026-12-16",
+     "readMinutes": 8,
+     "summary": "作者提出 CVOR（Cost per Verified Operational Resolution）：总全成本（推理、检索、集成、验证、人工监督、失败重试、返工）÷ 通过验收的已解决案例数。AI 给出建议不算解决，未验证的交易也不算。文中用 1,000 个运输异常的假设案例说明：模型更贵的系统可能运营更便宜，关键在转换成可验证结果的成本。算例均为假设。原文英文。",
+     "takeaways": [
+      "评估 Agent 看“每个解决案例的成本”，而非 token 单价",
+      "失败尝试和人工升级成本必须计入分子",
+      "假设算例不代表真实供应商表现"
+     ],
+     "why": "你关注 AI 交付与供应链结合：这篇给了评估供应链 Agent 价值的框架，可用于做项目或面试时的方案论证。",
+     "url": "https://logisticsviewpoints.com/2026/12/16/the-real-economics-of-agentic-ai-introducing-the-cost-per-verified-operational-resolution/",
+     "tags": [
+      "观点"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "MHI 与德勤：AI 将成 2027 年供应链第一大趋势",
+     "source": "DC Velocity",
+     "published": "2026-12-17",
+     "summary": "前五为 AI、人才短缺、通胀与资金成本、网络安全、技术采用节奏，来自 2027 MHI 年度报告调查。",
+     "url": "https://www.dcvelocity.com/finance-strategy/mhi-and-deloitte-ai-will-be-the-top-supply-chain-trend-of-2027",
+     "tags": [
+      "报告",
+      "数据"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "ASCM 2027 十大供应链趋势：关税超过 AI 居首",
+     "source": "Supply Chain 24/7",
+     "published": "2026-12-16",
+     "summary": "贸易政策升至第一，AI 退居第二，前四中三项与 AI 相关。",
+     "url": "https://www.supplychain247.com/article/top-10-supply-chain-trends-2027-ascm",
+     "tags": [
+      "报告"
+     ]
+    },
+    {
+     "pick": false,
+     "title": "中国将对部分足式机器人及相关物项实施出口管制",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-17",
+     "summary": "12 月 29 日起须申请出口许可，按技术指标界定，并非禁止所有人形机器人。",
+     "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/"
+    },
+    {
+     "pick": false,
+     "title": "人形机器人灵巧手面临量产考验",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-17",
+     "summary": "MISUMI 称灵巧手可达 20 多个自由度，触觉感知和拇指活动范围最难低成本复制。",
+     "url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/"
+    },
+    {
+     "pick": false,
+     "title": "ABB 发布面向物理 AI 开发者的 OmniCore RobotDriver",
+     "source": "Robotics & Automation News",
+     "published": "2026-12-16",
+     "summary": "面向物理 AI 开发者的机器人控制产品。",
+     "url": "https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/"
+    },
+    {
+     "pick": false,
+     "title": "NRF：假日退货率预计从 16.8% 升至 18.6%",
+     "source": "DC Velocity",
+     "published": "2026-12-17",
+     "summary": "退货压力上升，逆向物流负荷加大。",
+     "url": "https://www.dcvelocity.com/supply-chain/other-services/reverse-logistics/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6"
+    },
+    {
+     "pick": false,
+     "title": "UPS 将为货机机队新增 20 架波音飞机",
+     "source": "DC Velocity",
+     "published": "2026-12-17",
+     "summary": "扩充货运运力。",
+     "url": "https://www.dcvelocity.com/transportation/air/air-cargo/ups-to-add-20-boeing-aircraft-to-its-cargo-fleet"
+    },
+    {
+     "pick": false,
+     "title": "FedEx 旺季运营获机器人助力",
+     "source": "Supply Chain Dive",
+     "published": "2026-12-16",
+     "summary": "旺季中 FedEx 使用机器人分担处理压力。",
+     "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Epoch AI、Import AI 抓取失败（HTTP 403）；其余见 latest.json status。",
+  "未单独做 WebSearch 复核，重大新模型以 AIHOT 日报和热点榜为准。",
+  "Mistral 5、Hy Image3.5 仅有 AIHOT 摘要，放入速览。",
+  "仓储部分一手/深度材料有限，精读 3 条；ABB、UPS、NRF 等速览仅依据摘要，链接部分为信源首页或原文链接，请以原文为准。"
+ ]
+}
