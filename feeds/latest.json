@@ -1,14 +1,7 @@
 {
- "fetchedAt": "2026-12-19T01:23:17.814Z",
+ "fetchedAt": "2026-12-19T15:29:21.404Z",
  "hours": 72,
  "status": [
-  {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
-   "ok": true,
-   "total": 1481,
-   "recent": 9
-  },
   {
    "source": "Anthropic Engineering",
    "feed": "https://znck.github.io/feeds/anthropic-engineering.xml",
@@ -17,11 +10,18 @@
    "recent": 0
   },
   {
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
+   "ok": true,
+   "total": 1481,
+   "recent": 9
+  },
+  {
    "source": "a16z",
    "feed": "https://www.a16z.news/feed",
    "ok": true,
    "total": 20,
-   "recent": 4
+   "recent": 3
   },
   {
    "source": "Epoch AI",
@@ -34,7 +34,13 @@
    "feed": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "total": 100,
-   "recent": 7
+   "recent": 6
+  },
+  {
+   "source": "Import AI",
+   "feed": "https://importai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "One Useful Thing",
@@ -44,17 +50,11 @@
    "recent": 0
   },
   {
-   "source": "Import AI",
-   "feed": "https://importai.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403"
-  },
-  {
-   "source": "Simon Willison",
-   "feed": "https://simonwillison.net/atom/everything/",
+   "source": "Google DeepMind",
+   "feed": "https://deepmind.google/blog/rss.xml",
    "ok": true,
-   "total": 30,
-   "recent": 17
+   "total": 100,
+   "recent": 2
   },
   {
    "source": "Google AI",
@@ -64,11 +64,18 @@
    "recent": 5
   },
   {
+   "source": "Simon Willison",
+   "feed": "https://simonwillison.net/atom/everything/",
+   "ok": true,
+   "total": 30,
+   "recent": 16
+  },
+  {
    "source": "Interconnects",
    "feed": "https://www.interconnects.ai/feed",
    "ok": true,
    "total": 20,
-   "recent": 0
+   "recent": 1
   },
   {
    "source": "Latent Space",
@@ -78,13 +85,6 @@
    "recent": 8
   },
   {
-   "source": "Google DeepMind",
-   "feed": "https://deepmind.google/blog/rss.xml",
-   "ok": true,
-   "total": 100,
-   "recent": 2
-  },
-  {
    "source": "Benedict Evans",
    "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
    "ok": true,
@@ -92,24 +92,17 @@
    "recent": 0
   },
   {
-   "source": "Sequoia",
-   "feed": "https://www.sequoiacap.com/feed/",
-   "ok": true,
-   "total": 50,
-   "recent": 0
-  },
-  {
    "source": "BestBlogs 每日早报",
    "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
    "total": 7,
-   "recent": 4
+   "recent": 3
   },
   {
-   "source": "大福（日文）",
-   "feed": "https://www.daifuku.com/jp/rss_all.xml",
+   "source": "Sequoia",
+   "feed": "https://www.sequoiacap.com/feed/",
    "ok": true,
-   "total": 10,
+   "total": 50,
    "recent": 0
   },
   {
@@ -120,23 +113,23 @@
    "recent": 0
   },
   {
-   "source": "Symbotic",
-   "feed": "https://www.symbotic.com/feed/",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
    "source": "Symbotic IR",
    "feed": "https://ir.symbotic.com/rss/news-releases.xml",
    "ok": false,
    "error": "HTTP 403"
   },
   {
-   "source": "Interact Analysis",
-   "feed": "https://www.interactanalysis.com/feed/",
+   "source": "大福（日文）",
+   "feed": "https://www.daifuku.com/jp/rss_all.xml",
    "ok": true,
-   "total": 0,
+   "total": 10,
+   "recent": 0
+  },
+  {
+   "source": "Symbotic",
+   "feed": "https://www.symbotic.com/feed/",
+   "ok": true,
+   "total": 10,
    "recent": 0
   },
   {
@@ -145,6 +138,12 @@
    "ok": true,
    "total": 10,
    "recent": 0
+  },
+  {
+   "source": "Interact Analysis",
+   "feed": "https://www.interactanalysis.com/feed/",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "Georgia Tech SCL",
@@ -158,14 +157,7 @@
    "feed": "https://logisticsviewpoints.com/feed/",
    "ok": true,
    "total": 10,
-   "recent": 9
-  },
-  {
-   "source": "MH&L",
-   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
-   "ok": true,
-   "total": 25,
-   "recent": 3
+   "recent": 8
   },
   {
    "source": "Automated Warehouse",
@@ -175,11 +167,11 @@
    "recent": 0
   },
   {
-   "source": "DC Velocity",
-   "feed": "https://www.dcvelocity.com/rss",
+   "source": "MH&L",
+   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
    "ok": true,
-   "total": 30,
-   "recent": 8
+   "total": 25,
+   "recent": 2
   },
   {
    "source": "The Robot Report 物流",
@@ -189,31 +181,31 @@
    "recent": 2
   },
   {
-   "source": "Supply Chain Dive",
-   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "source": "DC Velocity",
+   "feed": "https://www.dcvelocity.com/rss",
    "ok": true,
-   "total": 10,
-   "recent": 10
+   "total": 30,
+   "recent": 8
   },
   {
    "source": "Supply Chain 24/7 自动化",
    "feed": "https://feeds.feedburner.com/sc247/rss/automation",
    "ok": true,
    "total": 20,
-   "recent": 4
+   "recent": 3
+  },
+  {
+   "source": "Supply Chain Dive",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "ok": true,
+   "total": 10,
+   "recent": 9
   },
   {
    "source": "Locus Robotics",
    "feed": "https://locusrobotics.com/feed/",
    "ok": false,
    "error": "HTTP 410"
-  },
-  {
-   "source": "AIHOT",
-   "feed": "https://aihot.news/rss",
-   "ok": true,
-   "total": 50,
-   "recent": 50
   },
   {
    "source": "36氪快讯",
@@ -230,25 +222,31 @@
    "recent": 15
   },
   {
+   "source": "AIHOT",
+   "feed": "https://aihot.news/rss",
+   "ok": true,
+   "total": 50,
+   "recent": 50
+  },
+  {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
-   "ok": true,
-   "total": 500,
-   "recent": 0
+   "ok": false,
+   "error": "This operation was aborted"
   },
   {
    "source": "Anthropic 新闻",
    "feed": "https://www.anthropic.com/news",
    "ok": true,
    "total": 14,
-   "recent": 0
+   "recent": 1
   },
   {
    "source": "Claude 更新日志",
    "feed": "https://claude.com/changelog",
    "ok": true,
    "total": 20,
-   "recent": 16
+   "recent": 19
   },
   {
    "source": "Claude 官方博客",
@@ -261,8 +259,35 @@
  "items": [
   {
    "group": "ai",
+   "source": "Interconnects",
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "published": "2026-12-19T14:24:43.000Z",
+   "description": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "excerpt": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research . This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is…"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "Stop Trying to Win the Negotiation. Start Changing the Game.",
+   "url": "https://logisticsviewpoints.com/2026/12/19/game-theory-supply-chain-competitive-advantage/",
+   "published": "2026-12-19T13:00:00.000Z",
+   "description": "How game theory helps supply chain leaders build lasting advantage through strategic alternatives, evidence, cooperation, and institutional intelligence. The post Stop Trying to Win the Negotiation. Start Changing the Game. appeared first on Logistics Viewpoints .",
+   "excerpt": "What game theory teaches supply chain leaders about strategic alternatives, institutional knowledge, and long-term cooperation.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nImagine a procurement executive negotiating a 5% price reduction from a critical supplier. Savings are recorded, and the team meets its annual objectives. Eighteen months later, the supplier encounters financial difficulties, production is interrupted, and emergency capacity costs several times the original savings.\nThe negotiation was successful. The strategy was not.\nGame theory, the study of strategic interactions among interdependent decision-makers, offers a useful lens for examining this distinction. Its value to supply chain management extends beyond bargaining tactics to understanding how incentives, information, alternatives, and commitments shape the outcomes available to each participant.\nThe objective is not simply to play the game better. It is to improve the structure of the game itself.\nConsider two distribution organizations resolving freight exceptions. One relies on experienced professionals, telephone calls, and spreadsheets. The other does the same work while systematically preserving root causes, carrier performance, verified resolution procedures, and decision histories.\nBoth deliver value today. Only the second systematically builds an asset that improves its ability to deliver value tomorrow.\nAn AI agent that resolves an exception may save fifteen minutes. An operating environment that retains validated knowledge from thousands of exceptions can improve future decisions. Harmonized data, reusable integrations, knowledge graphs, and experienced personnel become assets rather than incidental byproducts of operations.\nTechnology investment should be evaluated not only by the work it eliminates, but by the enduring capabilities it creates. Those capabilities must be maintained, verified, and made accessible if their value is to compound.\nAn enterprise dependent on a single supplier, carrier, or proprietary software platform may possess less bargaining power than its purchasing volume suggests. A qualified alternative changes the consequences of failing to reach an agreement. A theoretical alternative does not.\nThe NIST Manufacturing Extension Partnership Supplier Scouting program provides a practical example of systematically identifying domestic manufacturing capabilities.\nConsider a hypothetical manufacturer spending $20 million annual"
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+   "published": "2026-12-19T06:17:33.000Z",
+   "description": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+   "excerpt": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.\nFour days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API.\nDec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [ AINews Dec 2 ]\nDec 16 — Gemini Live Duplex 1 and Live 1 . Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [ AINews Dec 16 ]\nDec 17 — Inkling Interaction . Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [ AINews Dec 17 ]\nGPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes.\nOpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause.\nA few details from the new API docs worth highlighting:\nBring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task.\nMultimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user's most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docs\nVoice context compaction. At 90% of the 128K context window, GPT-Live starts a rep"
+  },
+  {
+   "group": "ai",
    "source": "BestBlogs 每日早报",
-   "title": "读见早报 · 12-19｜Helium 降低开销、GPT 开启视频对话、Uber 改造交付",
+   "title": "BestBlogs AI 早报 · 12-19｜Helium 降低开销、GPT 开启视频对话、Uber 改造交付",
    "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-19?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
    "published": "2026-12-19T06:00:00.000Z",
    "description": "📝 今日导语 Helium 重算任务成本，GPT-Live 接入实时视频，Uber CTO 谈智能体带来的交付压力。 🏷 今日关键词： Gemini Helium GPT-Live Uber 淘宝研发 智能界面 模型评测 📰 今日精选内容 Gemini Helium 正式发布 Google &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 推出具备全双工视频能力的 GPT-Live-1.2 OpenAI News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 Uber 如何应对智能体用量增长与代码交付压力 Claude &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战 大淘宝技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 我们如何在 ChatGPT 中构建智能 UI OpenAI News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 保持在环：衡量智能体介导的 AI 研究中的人类监督 OpenAI News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 为编程智能体构建 CLI LangChain Blog &nbsp;·&nbsp; ",
@@ -757,7 +782,7 @@
   {
    "group": "ai",
    "source": "BestBlogs 每日早报",
-   "title": "读见早报 · 12-18｜Gemini Decision 2、混元图像 3.5、Qoder 托管架构",
+   "title": "BestBlogs AI 早报 · 12-18｜Gemini Decision 2、混元图像 3.5、Qoder 托管架构",
    "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-18?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
    "published": "2026-12-18T06:00:00.000Z",
    "description": "📝 今日导语 Gemini 把判断变成可设阈值的概率，混元交付可编辑素材，Qoder 让任务等得起。 🏷 今日关键词： Gemini Decision 2 混元图像 3.5 Qoder 快手多端交付 SmolSwarm LiteRT 📰 今日精选内容 Gemini Decision 2：前沿决策模型 Google DeepMind News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 Hy Image3.5 发布：支持 Agentic 创作的专业图像生成模型 腾讯混元 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁 阿里云开发者 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 AI 不下班：快手「日不落」多端交付周期缩短 41% 快手技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 94 Ramp 联合创始人谈如何用 AI 改进销售与组织试验 David Senra &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 SmolSwarm：通过自蒸馏学习协作 Hugging Face - Blog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp",
@@ -897,6 +922,42 @@
    "published": "2026-12-18T00:00:00.000Z",
    "description": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
    "excerpt": "Why Europe’s search data sharing mandate puts users’ privacy at risk\nGoogle Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。\nGoogle 用自家搜索数据实测欧盟 DMA 匿名化规则，给出重识别、会话还原等具体攻击数字和可复核的失败机制。\n人们会用搜索来问一些最私密的问题——关于身体症状、财务忧虑，或者那些不好意思说出口的事。在 Google，我们拥有数十年安全处理这类查询的经验。\n在欧洲， 《数字市场法》 （DMA）要求 Google 将欧洲用户的搜索数据——包括查询文本、排序后的结果、点击和浏览记录——与其他搜索引擎共享。2026 年 7 月，欧盟委员会发布了一项决定，规定了 Google 在共享这些数据之前必须遵循的具体技术措施，以对数据进行匿名化处理。\n这些措施并没有依赖 k-匿名 或 差分隐私 这类成熟框架，而是采用了一种全新且未经检验的方法。历史表明，一旦发布的数据落入掌握外部信息、动机强烈的攻击者手中，这类临时拼凑的匿名化方案就会失效： 2006 年 AOL 搜索日志 、 Netflix Prize 数据集 、 墨尔本的 myki 交通卡 以及 美国人口普查汇总表 都被证明存在漏洞。\n我们着手评估欧盟委员会的匿名化措施是否有所不同。遗憾的是，正如我们在新论文《 如何错误地对搜索日志进行匿名化 》中所报告的，我们发现这些措施不足以保护用户隐私。此次数据发布暴露了四个相互叠加的攻击面：（1）查询直接识别出用户；（2）从查询和元数据中进行推断；（3）会话化（即把同一用户的多次查询关联起来）；（4）与外部数据集进行关联的能力。此外，借助现代 AI，其中许多攻击可以简单、低成本地实施。\n其他研究人员也发现了漏洞。例如， Sánchez 等人，2026 能够从数据中重新识别出用户。有时这些用户搜索的是个人话题，比如一名律师搜索自己遭遇的职场不当对待，或者某个人寻找治疗特定前列腺健康问题的药物。\n尽管这些漏洞新近得到证实，但在委员会修订相关措施之前，Google 无法修改这一匿名化方案。我们鼓励隐私研究界就这一重要问题与我们和委员会沟通，以便我们能够确信欧洲人的隐私将得到充分保护。\n对于欧洲经济区（EEA）——即 27 个欧盟成员国加上冰岛、列支敦士登和挪威——用户进行的每一次搜索，委员会决定中规定的规则要求 Google 共享查询文本、日期、用户信息（位置、语言、设备和会话 ID）、排序后的搜索结果、点击的链接、交互时间以及可见的页面标签。\n按上述规则处理前后的合成搜索记录（改编自 论文 ）。“Leukemia treatment stage 2”由四个常见搜索词（“leukemia”“treatment”“stage”和“2”）组成，因此通过了 13 个月内 50 名独立用户搜索的检查。\n实际上，只有 8.2% 的搜索事件被丢弃，剩下 91.8% 会被共享， 且用户查询文本原样保留 ——每年超过 7000 亿次搜索事件、10 万亿条搜索结果和 1 万亿次点击。\n我们首先想回答一个简单的问题：攻击者能否仅仅通过阅读已发布查询的文本就重新识别出某个人？\n我们的研究表明，这些规则迫使大量个人信息被逐字发布。在 30 天内，超过 28 亿条包含检测到的个人信息的不同查询——涵盖 5420 万个不同的值——会被共享。\n这些措施让普通人暴露在外；一个名字在 13 个月内被搜索 50 次，几乎谈不上让这个人出名。以法国公开的死亡记录为基准，近 6% 的人（按法国人口折算约 410 万人）通过了保护门槛，其全名可能出现在被发布的查询中。\n发布的数据每月还包含约 3.7 亿条含有两项或更多独立个人信息的查询，其中超过 1.16 亿条将姓名与位置、电话号码、电子邮件地址、金融账户或身份证号配对。\n在六个月的时间里，我们使用 AI 模型，仅考察三个类别，就发现了数千条包含潜在敏感细节的查询：\n这些查询之所以泄露，原因有几个，根源在于规范设计上的根本缺陷。特别是，规范只验证每个单独的单词[4b0e1c]在孤立情况下是否常见。然而，关于用户的精确信息可以从只使用常见单词的句子中提炼出来（例如“ owner largest hardware store Ballymara arrested fraud ”）。多个人也可能同名，因此该名字会获得足够多的搜索量从而通过过滤。但当姓名和常见地址出现在同一条查询中时，两者结合起来就可能唯一地识别出一个人。这些并非零散、孤立或理论上的风险。我们的发现表明，这些现象广泛存在，涉及地址、身份证号和税号。\n委员会的措施试图把用户隐藏在人群之中。措施规定，无论查询内容如何，同一位置、语言和设备类型下总体上至少要有 1,000 次查询。然而，这一要求并不能成功实现数据匿名化，因为查询及其结果是以原始形式发布的，而这些信息可以迅速将可能的搜索者从 1,000 人或更多缩小到某一个人。\n案例研究： 考虑查询“ tell me a joke appropriate 100th anniversary art gallery ”及其附带的位置（NUTS 3：马耳他戈佐）和查询日期。[8e2f3a] 只需在公开新闻中搜索该日期前后的戈佐，就能立即找到一篇当地新闻报道，内容是一名戈佐镇官员发表讲话，庆祝一家美术馆成立 100 周年。\n在这个案例中，尽管马耳他戈佐在数据中有超过 1,000 次查询，但只有一名用户在查询如何为演讲提供帮助，而我们能够识别出此人。\n这一核心漏洞可以扩展，用于大规模地锁定用户。例如，如果某用户是所在位置组中唯一偏好与查询语言不同的搜索结果语言的人（比如因为他们是双语者），就能借此把自己区分出来。如果我们用偏好的结果语言来划分更细的组，会发现其中 30.7% 的子组只包含一个人。\n同样"
+  },
+  {
+   "group": "ai",
+   "source": "Anthropic 新闻",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published": "2026-12-18T00:00:00.000Z",
+   "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+   "excerpt": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer\nWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.\nWe aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.\nAI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control. I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.\nWe don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests. We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives. We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.\nUnlike that safeguard, our training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.\nWe expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.\nOne way to boost an AI model’s capabilities is to give it"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 更新日志",
+   "title": "Privacy mode for Personal Finance is now available",
+   "url": "https://claude.com/changelog/personal-finance-privacy-mode",
+   "published": "2026-12-18T00:00:00.000Z",
+   "description": "You can now open Personal Finance, in beta, without showing your balances to everyone nearby.（标签：Beta、Claude、Individual）",
+   "excerpt": "You can now open Personal Finance, in beta, without showing your balances to everyone nearby.\nPrivacy mode now hides your balances in Personal Finance , though your chats aren't hidden.\nOn the web or desktop, go to Personal Finance > 3 dots menu > Turn on privacy mode . On iPhone or Android, turn it on in Personal Finance > Settings > Privacy mode , and while it's on, you can show your balances again by unlocking with Face ID or your passcode on iPhone, or your fingerprint or passcode on Android.\nPrivacy mode is part of Personal Finance, which is in beta on the Pro, Max, and Ultra plans in the US. Privacy mode works on the web, desktop, Android 13 or later, and iPhone with the latest version of the app.\nNow generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.\nIn beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.\nThe self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.\nYou can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.\nUpdate your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.\nDuring a browser task, you can now enter PINs and API keys in a secure form instead of the chat.\nOn Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.\nProject tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag."
+  },
+  {
+   "group": "ai",
+   "source": "Claude 更新日志",
+   "title": "Transfer files with connectors",
+   "url": "https://claude.com/changelog/files-now-work-with-connectors",
+   "published": "2026-12-18T00:00:00.000Z",
+   "description": "Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.（标签：Generally available、Plugins、Claude）",
+   "excerpt": "Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.\nYou can now ask Claude to send a file to a connected app, or save a file the app offers, like putting a deck Claude made into your cloud storage. It works with directory connectors whose developers have added file support, and Claude asks before it sends the first file to each app.\nFile transfers are generally available on the web, Claude Desktop, iOS, Android, and Claude Code, except Claude Code on the web. They're on for Pro, Max, and Ultra plans. On the Free plan, they work in chats only and are still rolling out. On Team and Enterprise plans, they stay off until an owner turns them on.\nIn beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.\nThe self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.\nYou can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.\nUpdate your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.\nDuring a browser task, you can now enter PINs and API keys in a secure form instead of the chat.\nOn Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.\nProject tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.\nAsk for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together."
+  },
+  {
+   "group": "ai",
+   "source": "Claude 更新日志",
+   "title": "Claude can now see images returned through the MCP connector",
+   "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+   "published": "2026-12-18T00:00:00.000Z",
+   "description": "In beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.（标签：Beta、Claude Platform、Engineering）",
+   "excerpt": "In beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.\nWhen a tool on a remote Model Context Protocol (MCP) server returns an image in its result, the MCP connector now passes that image to Claude. Before, Claude couldn't see the image and got only a line of text saying the tool had returned an image.\nThe change is in beta for developers who connect to remote MCP servers directly from the Messages API. To turn it on, send mcp-client-2026-11-21 as your only MCP beta header.\nThe self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.\nYou can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.\nUpdate your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.\nDuring a browser task, you can now enter PINs and API keys in a secure form instead of the chat.\nOn Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.\nProject tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.\nAsk for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.\nClaude Whiteboards, where your team brainstorms with Claude on a shared board, is now generally available."
   },
   {
    "group": "ai",
@@ -1143,6 +1204,15 @@
   },
   {
    "group": "ai",
+   "source": "AIHOT",
+   "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+   "url": "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q",
+   "published": "2026-12-17T16:00:00.000Z",
+   "description": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iruqcyqcsswqea054et9a6z4q",
+   "excerpt": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。\nAnthropic 联创亲述两道防线的原理与代价，并解释内部模型为何不受限，读者可以据此理解前沿实验室的安全权衡。\nAnthropic 联创亲述两道防线的原理与代价，并解释内部模型为何不受限，读者可以据此理解前沿实验室的安全权衡。"
+  },
+  {
+   "group": "ai",
    "source": "a16z",
    "title": "Stripe & the APIs of the Future",
    "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
@@ -1270,7 +1340,7 @@
   {
    "group": "ai",
    "source": "BestBlogs 每日早报",
-   "title": "读见早报 · 12-17｜Gemini 边听边说、Anthropic 迁移接口、Block 追问交付为何没提速",
+   "title": "BestBlogs AI 早报 · 12-17｜Gemini 边听边说、Anthropic 迁移接口、Block 追问交付为何没提速",
    "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-17?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
    "published": "2026-12-17T06:00:00.000Z",
    "description": "📝 今日导语 Gemini 能边说边听，Anthropic 让 Claude 核对新旧接口，Block 追问交付为何没提速。 🏷 今日关键词： Gemini Live Claude Goose 美团推理优化 AI 生产率 智能体评估 📰 今日精选内容 Google 推出 Gemini Live 1 和 Gemini Live Duplex 1，支持实时音视频对话 Google DeepMind News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 Anthropic 如何在持续开发新功能的同时，将 Messages API 从 Python 迁到 Rust Claude &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 93 Angie Jones 谈如何构建可靠的 AI 智能体：Block 推广 Goose 的经验 The Pragmatic Engineer &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 93 SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化 美团 · 技术团队 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 93 Anthropic 经济指数报告追踪美国劳动生产率、失业率和工资变化 Anthropic Research &nbsp;·&nbsp; 文章 &nb",
@@ -1301,7 +1371,7 @@
    "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
    "published": "2026-12-17T01:28:39.000Z",
    "description": "OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。 🔗 阅读原文 via AIHOT · https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-   "excerpt": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”\nOpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。\n原文汇总了 Freefall 与 Opensky 的实现思路和实测延迟数据，也给出开源版与 Skydive 真身的具体差距，读者可以据此判断复刻可行性。\n一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。\n就在昨儿， OpenAI 发布全新电脑操作 Agent Skydive 刚爆火不到 24 小之际，复制忍者们就火速到达现场了：\n有老哥直接用 Skydive 自己逆向了 Skydive， 花了 30 分钟就搓出一个完全开源的平替 —— Freefall ！\n背后用 Astra 6.3 和 Fable 5.2 驱动，不仅全开源，还支持随便换任意模型。\n比如，就有直接在名字上就给 OpenAI 原地「Open（打开）」的 Opensky 。\n它不仅逻辑跟 Skydive 一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。\n什么动动嘴帮你在网页上买东西、逛购物网站了；替你翻浏览器、接管整个桌面操作了，全都能搞定。\nOpenAI 刚发的这个 Skydive，彻底甩掉了以前「截张图、等半天、点一下」的便秘循环，改成了 30 FPS 连续推流桌面画面 。\n官方说最快档比旧版快了 26 倍 ，每分钟能狂点 300 多次。也就是说，它基本上能像人一样，丝滑地操作电脑。\n就昨天大伙已经颠到啥程度呢？整活的已经开始让它打《英雄联盟》、直接盖伦上路对线亚恒了。\n可就在群众呼声极高、觉得人机交互终于被 OpenAI 改写了的时候，100 刀每月的订阅费，每周限时 5 小时，多少有点阻碍家人们了。\n就拿这个目前已经 126.9 万浏览、狂揽 6.3k GitHub Star 的 Freefall 来说。（ IT之家 注：最新已有 18.6k Star）\n它不仅能白嫖现有的 ChatGPT 订阅，还能通过 Ollama 在本地接入像 DeepSeek 这样的免费开源模型。\n在功能复刻上，它甚至都不会像官方原版那样跟你抢鼠标，而是默认走 Background 后台模式 ，直接调系统无障碍元素在后台静默点击，不影响干其他的。\n而且，它顺手还塞了个 MCP Server ，让 Claude Code 和 Cursor 也能直接接管电脑。\n性能上， Freefall 本地内置命令 1 毫秒 直出，需要模型规划时就走 逐行流式执行 。\n再看另一位选手 Opensky 。它虽然在功能上和其他开源产品差不多，但老哥胜在透明详细。\n像「往下滚」这种固定动作，语音转成文字后，程序直接触发内置命令执行（如下图上方路线），不用截屏，也不用麻烦大模型，实测 266 毫秒 网页就已经滚起来了。\n只有像「指一下静音按钮」这种必须看清屏幕位置的活，才会走下面那条路线。先截屏，再丢给视觉模型找坐标。\n老哥拿自家软件里的 7 个按钮横评了一圈本地视觉模型，结果参数最小的 Qwen3-VL 2B 最干脆： 1.14 秒 ，7 个全中。\n反观参数更大的 4B、8B，耗时直接拖到 2.33 秒和 4.94 秒；Gemma 3 4B 虽然只要 1.58 秒，但 7 个按钮只蒙对了 1 个。\n接上目前公有 API 里最接近 Skydive 的 Gemini Live，说完话到发出第一个动作，中位数依然卡在 1.16–1.31 秒 （通过 OpenRouter 首次建连还要多等 3.47 秒）。\n更绷的是，Google 把视频流锁死在了 每秒 1 帧 。哪怕你在本地按 24 帧狂截屏，模型收到的还是每秒 1 张图，一个弹出菜单完全可以在两帧之间打开又关上。\n只要你的鼠标挪动超过 6 个像素 或者敲一下键盘，系统立刻叫停 AI，顺手把还在半路上传回来的旧指令全部作废，绝不会出现「人已经抢回鼠标，AI 上一秒的点击突然落下来乱点」的尴尬场面。\n他就是开着真身 Skydive，用它去操控 Astra 6.3 和 Fable 5.2 两个模型，一边盯着 Skydive 怎么跑，一边配合抓包逆向工具 REA 拦截客户端请求，看清它的流式调度和 API 逻辑。\n最搞笑的是，我是用 Skydive 自己去驱动这两个模型、帮我搞懂它怎么工作的。相当于让 Skydive 亲手造了自己的竞争对手。\n直接拿 DeepSeek 模型配合 REA 工具 去扒 Skydive 桌面端的代码包，把里面的请求结构拆得清清楚楚。\nSaad 直接打开 Codex ，挂上 GPT-6.3 Astra ，让 AI 一口气包揽了 Electron 桌面端代码、测试框架、流式连接调试和三端打包。\n换句话说，现在只要你手里有个趁手的编程 Agent，照着这套「本地语音短路 + 逐行流式执行 + 小模型视觉兜底」的思路，一个下午你也能搓出自己的贾维斯。\n不过咱也得实话实说，就目前来说，网友搓的「山寨版」跟 OpenAI 真身还是有硬差距的。\n前 Cloudflare 工程师、现 Omnara 团队工程师 Christian Sparks 专门搭了个极限盲测台，而且测的还只是真身 Skydive 的 Fast 档 （连最猛的 Fastest 档都没开），结果直接亮出了公有 API 的硬上限：\n首先是 动态感知帧率不行 。在 1 秒钟内高速闪过 5 个数字考记忆，Skydive 靠着 30 FPS 推流，实际有效感知能达到 3–5 FPS ，5 个数字稳稳记住 4 个；\n而目前开源社区能接到的最强公开实时 API（Gemini Live），视频流被死死锁在 1 FPS 。\n屏幕上一个灰点突然变绿立马去点，真身 Skydive 从画面变化到鼠标首击稳定在 "
+   "excerpt": ""
   },
   {
    "group": "ai",
@@ -1504,20 +1574,20 @@
   {
    "group": "ai",
    "source": "Claude 官方博客",
-   "title": "Talk instead of type with Claude in more apps and languages",
-   "url": "https://claude.com/resources/articles/talk-instead-of-type",
-   "published": "2026-12-17T00:00:00.000Z",
-   "description": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
-   "excerpt": "Today, we’re launching quick write in beta in the Claude desktop app. You can use it to talk instead of type in almost any app or website on your computer, or to have Claude write or edit something for you. We’re also launching live translation in beta, which translates out loud between you and someone who speaks another language, and adding more languages to voice mode and dictation. These updates join voice conversations in Claude Code (opens in new tab) , which we launched in beta on web and desktop earlier this week.\nIt’s often easier to say something out loud than to type it, especially when you’re still working out what you want to communicate. Now you can do that in more of the places where you work.\nOnce you turn on quick write in the Claude desktop app on Mac, Windows, or Linux, you can use it in your other apps. You need to click where you want to write, for example an email or a message to a coworker, then hold down a keyboard shortcut and start talking. The text appears right there, so you don’t have to copy it over from Claude. Claude can also tidy up what you said, so “Let’s meet at 3, actually, make it 4” becomes “Let’s meet at 4.”\nIf you want help with wording, use a second shortcut and tell Claude what you need, for example, “Tell him Thursday’s fine, but could we do 2?” Claude will draft the reply for you to check and send. You can also select text and ask Claude to change it, like making a paragraph shorter or friendlier.\nQuick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text (opens in new tab) . What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.\nThe feature is available in beta on Free, Pro, Max, and Ultra plans, and isn’t on Team or Enterprise yet. It doesn’t work in terminals or password fields. If your IT team manages your computer, they may need to allow it.\nOn all plans, you can now dictate in 60 languages (opens in new tab) , up from 23, and talk in voice mode in 50 languages (opens in new tab) , up from 15. Languages other than English are in beta.\nWith live translation, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you. It’s in beta on iPhone and Android, for Pro, "
-  },
-  {
-   "group": "ai",
-   "source": "Claude 官方博客",
    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
    "published": "2026-12-17T00:00:00.000Z",
    "description": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
    "excerpt": "Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) , available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse.\nWe've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta. Now you can offer it to your customers in the products you build on the Claude Platform, whether that's a coding agent, an analytics tool, a contract review tool for legal teams, or a research tool for financial teams.\n“For our banking customers, zero data retention isn’t optional. With Enterprise Frontier Safeguards, we see a path to safely bringing eligible customers Claude’s most capable models while maintaining their requirements.”\n“Client confidentiality and security are fundamental to legal work, and we take that responsibility as seriously as the teams we serve. Enterprise Frontier Safeguards lets us offer customers access to frontier models with strong safety controls and zero data retention.”\n“Financial institutions need access to the most capable AI models and confidence that those capabilities can be deployed safely. We’re excited to work with Anthropic on Enterprise Frontier Safeguards to bring more frontier AI capabilities to our clients.”\nTo offer legacy ZDR safely, we've historically relied on classifiers that screen individual requests for misuse. But sophisticated attacks generally span multiple queries, so any single request might look harmless on its own. To catch attacks like these, we use an additional defensive layer called automated safety monitoring. This layer looks for patterns of misuse across many requests. Through EFS, Anthropic can provide automated safety monitoring without storing any customer data. Instead, automated safety monitoring analyzes data stored entirely on infrastructure controlled by your customers or your company.\nAutomated safety monitoring can help businesses detect intentional misuse that could lead to serious harm (like offensive cyber operations). It can also help detect agents that take actions beyond a user's intentions.\nWith EFS, your customer or your company brings the storage for inputs"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "Talk instead of type with Claude in more apps and languages",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "published": "2026-12-17T00:00:00.000Z",
+   "description": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+   "excerpt": "Today, we’re launching quick write in beta in the Claude desktop app. You can use it to talk instead of type in almost any app or website on your computer, or to have Claude write or edit something for you. We’re also launching live translation in beta, which translates out loud between you and someone who speaks another language, and adding more languages to voice mode and dictation. These updates join voice conversations in Claude Code (opens in new tab) , which we launched in beta on web and desktop earlier this week.\nIt’s often easier to say something out loud than to type it, especially when you’re still working out what you want to communicate. Now you can do that in more of the places where you work.\nOnce you turn on quick write in the Claude desktop app on Mac, Windows, or Linux, you can use it in your other apps. You need to click where you want to write, for example an email or a message to a coworker, then hold down a keyboard shortcut and start talking. The text appears right there, so you don’t have to copy it over from Claude. Claude can also tidy up what you said, so “Let’s meet at 3, actually, make it 4” becomes “Let’s meet at 4.”\nIf you want help with wording, use a second shortcut and tell Claude what you need, for example, “Tell him Thursday’s fine, but could we do 2?” Claude will draft the reply for you to check and send. You can also select text and ask Claude to change it, like making a paragraph shorter or friendlier.\nQuick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text (opens in new tab) . What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.\nThe feature is available in beta on Free, Pro, Max, and Ultra plans, and isn’t on Team or Enterprise yet. It doesn’t work in terminals or password fields. If your IT team manages your computer, they may need to allow it.\nOn all plans, you can now dictate in 60 languages (opens in new tab) , up from 23, and talk in voice mode in 50 languages (opens in new tab) , up from 15. Languages other than English are in beta.\nWith live translation, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you. It’s in beta on iPhone and Android, for Pro, "
   },
   {
    "group": "ai",
@@ -1781,15 +1851,6 @@
    "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.\nDistinguished Research Scientist, Google DeepMind\nThe world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.\nToday, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program , our cyber defense program for trusted partners.\nAt Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models.\nAs attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.\nWe’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day.\nThrough an early testing program, we shared Titanium for 48 hours with five leading cyber researchers and research groups to collect feedback. What was going to be a routine testing session resulted in them discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium. All findings are going through responsible disclosure.\nTo match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the Fairwind Program , our trusted cyber defenders program.\nFairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing. It pairs our frontier cybersecurity capabilities from models like Gemini Titanium with heightened governance, stricter eligibility criteria, and tailored safeguards designed for high-assurance testing. Access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet these additional review "
   },
   {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
-   "url": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q",
-   "published": "2026-12-16T16:00:00.000Z",
-   "description": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jdqlqh03jora0d8chn1na926q",
-   "excerpt": ""
-  },
-  {
    "group": "wh",
    "source": "Supply Chain Dive",
    "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
@@ -1797,96 +1858,6 @@
    "published": "2026-12-16T15:45:00.000Z",
    "description": "The shutdowns planned for early 2027 come&nbsp;as demand and inventory continue to shift in opposite directions.",
    "excerpt": ""
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "FedEx’s peak season operations receive a helping hand from robots",
-   "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
-   "published": "2026-12-16T15:27:00.000Z",
-   "description": "The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "a16z",
-   "title": "Big Ideas 2027: Part 1",
-   "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
-   "published": "2026-12-16T15:01:27.000Z",
-   "description": "The biggest problems builders will tackle in 2027, according to our partners",
-   "excerpt": "Check out a16z’s companion podcast to our Big Ideas 2027 here .\nEvery year, investors and operating partners from across the firm all huddle together over the same Google Doc and answer one question: What is your Big Idea for 2027? To close out this year and usher in the holiday season, we’re sharing all of ours with you today.\nRead on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfaces, to agents giving humans jobs and objectives, to “experiencemaxxing.” And happy holidays!\nSpaceX taught us a lesson with Starlink: cost down matters. Gwynne Shotwell said that in 2020 it cost $3,000 to build the terminal, and by 2023 SpaceX was charging $599 and no longer subsidizing the terminal for users. That user terminal is a phased array antenna, a piece of technology that goes everywhere from fighter jets to missile defense radars, and SpaceX made it cheap enough to sit on a roof. We have seen the same happen in battery packs, where prices have fallen 93% since 2010.\nWhen we bring the cost down and produce at scale, America is all the better and safer for it. We saw in Ukraine what cost asymmetry in warfare means, with $4 million interceptors fired at drones that cost in the tens of thousands. The same cost problem shows up everywhere as we move towards a world with much more hardware.\nA generation of engineers learned firsthand at SpaceX and Tesla how to cost down everything, and it looks like this: question every requirement; delete and delete parts; swap components; verticalize; automate; and most importantly: commit to enough volume for the learning curve to do its work. In 2027, we take those same lessons and point them at interceptors, transformers, motors, satellites, reactors, sensors, chips, and much more. We need more hardware in America and we need it in volume, and to get there we need cost down everywhere.\nThe frontier models are getting good, really good, at hardware design. But design is the easy part: you still have to build, test, and iterate, and each step is progressively harder given the lossy interface between the digital and physical worlds.\nIt is hard to “write” changes from bits into atoms: procuring compatible parts, manufacturing custom components, bringing them together into complex assemblies, navigating vendors, and doing all of this at massive scale. It is also hard to “read” measurements back into a computer: the real world is non-uniform and constantly changing; data is spars"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "The Real Economics of Agentic AI: Introducing the Cost per Verified Operational Resolution",
-   "url": "https://logisticsviewpoints.com/2026/12/16/the-real-economics-of-agentic-ai-introducing-the-cost-per-verified-operational-resolution/",
-   "published": "2026-12-16T14:45:15.000Z",
-   "description": "The financial case for autonomous supply chains depends on verified outcomes, escalation economics and the portability of enterprise intelligence – not the price of a token. By Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group A supply chain executive evaluating two artificial intelligence platforms may discover that the system with the […] The post The Real Economics of Agentic AI: Introducing the Cost per Verified Operational Resolution appeared first on Logistics Viewpoints .",
-   "excerpt": "The financial case for autonomous supply chains depends on verified outcomes, escalation economics and the portability of enterprise intelligence – not the price of a token.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nA supply chain executive evaluating two artificial intelligence platforms may discover that the system with the more expensive model delivers the less expensive operation. The reason has little to do with the advertised price of intelligence. It has everything to do with the cost of converting intelligence into an operational result.\nIn a July 1, 2026, CNBC interview, Palantir CEO Alex Karp relayed an enterprise complaint about paying for “tokens that create no value,” according to Business Insider. His criticism deserves attention, although his commercial interest in Palantir’s application architecture is equally relevant.\nThe more productive question for supply chain executives entering 2027 is this: What does it cost to complete an operational decision correctly, and who controls the assets that make that possible?\nThe supply chain industry needs a measurement framework that moves beyond token consumption, model benchmarks and nominal automation rates.\nI propose Cost per Verified Operational Resolution (CVOR) as an analytical metric for evaluating the economic performance of agentic systems.\nCVOR = Total fully loaded workflow cost ÷ Verified completed resolutions\nThe numerator includes model inference, retrieval, infrastructure, allocated integration costs, verification, human oversight, failed attempts, escalation, rework and attributable recovery costs.\nThe denominator includes only distinct operational resolutions that satisfy predefined acceptance criteria, including applicable authorization, accuracy and service requirements.\nAn AI-generated recommendation is not a resolution. Neither is an unverified transaction or a case prematurely marked complete.\nUnsuccessful attempts contribute to cost without increasing the denominator. Human-assisted resolutions may qualify, but their costs must be included.\nThis extends the FinOps Foundation’s unit economics framework into the operational realities of supply chain management.\nConsider an illustrative distribution operation investigating 1,000 comparable transportation exceptions.\nIntegration, infrastructure and verification\nThese are hypothetical assumptions, not observed supplier results. Both architectures are assumed to resolve all remaining cases through man"
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain 24/7 自动化",
-   "title": "Top 10 Supply Chain Trends to Watch Heading Into 2027",
-   "url": "https://www.supplychain247.com/article/top-10-supply-chain-trends-2027-ascm",
-   "published": "2026-12-16T13:11:00.000Z",
-   "description": "Tariffs and changing trade policies top ASCM’s 2027 supply chain rankings, overtaking artificial intelligence as companies rethink sourcing.",
-   "excerpt": "Tariffs have bumped artificial intelligence from the top spot in the Association for Supply Chain Management&rsquo;s ( ASCM ) annual list of the 10 biggest supply chain trends .\nA year ago, AI topped the list , with trade policy coming in second. Heading into 2027, the two have switched places as companies wrestle with where to buy materials, where to make products, and how much it will cost to bring them into the country.\nThat doesn&rsquo;t mean there&rsquo;s any less interest in AI. In fact, three of the top four spots on this year&rsquo;s list have something to do with the technology , including a growing need for employees who know how to use it.\nASCM ranked each trend based on how likely it is to happen and how much of an impact it could have on supply chains. Here&rsquo;s a closer look at what made this year&rsquo;s list.\nA supplier offering the best price today might be a much more expensive option six months from now. That&rsquo;s one of the challenges companies face as tariffs and trade agreements continue to change.\nASCM expects companies to take another look at where they buy materials and make their products. Export restrictions could also make it harder to get certain parts, regardless of what companies are willing to pay.\nThere&rsquo;s a big difference between AI telling you that you&rsquo;re running low on inventory and actually placing an order to restock it. According to ASCM, some companies are already doing the latter.\nAI agents can now work directly within warehouse and transportation management systems to select freight carriers, replenish inventory, and adjust production schedules.\nKnowing how to use AI is one thing. Knowing when to question its recommendations is another.\nASCM says companies are having trouble finding people who understand both the technology and the ins and outs of running a supply chain. Experienced employees are retiring, and companies aren&rsquo;t training new workers fast enough to fill the gap.\nIf a supplier takes six weeks to deliver an order but a company&rsquo;s purchasing system says it takes three, AI could easily order those materials too late.\nAs companies give AI more responsibility, ASCM expects them to pay closer attention to the information that goes into these systems. They&rsquo;ll also need to decide which decisions AI can make on its own and which ones still need a person&rsquo;s approval.\nA company can have strong cybersecurity protections in place and still find itself dealing with the fallout "
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "Beyond the First Sale: Who Governs the Downstream Supply Chain?",
-   "url": "https://logisticsviewpoints.com/2026/12/16/beyond-the-first-sale-who-governs-the-downstream-supply-chain/",
-   "published": "2026-12-16T13:00:00.000Z",
-   "description": "Why product traceability must extend beyond the immediate customer, and how commercial governance can be embedded in distribution networks. The post Beyond the First Sale: Who Governs the Downstream Supply Chain? appeared first on Logistics Viewpoints .",
-   "excerpt": "By Jim Frazer, Vice President, ARC Advisory Group\nThe alleged diversion of advanced computing technology illustrates why product traceability must extend beyond the immediate customer—and why commercial governance must be embedded in the architecture of distribution networks.\nOn December 8, 2026, the U.S. Department of Justice announced a superseding indictment involving the alleged diversion of high-performance computer servers incorporating Nvidia technology to China. Prosecutors allege that individuals associated with the distribution and sale of these systems participated in a scheme involving approximately $2.5 billion in servers. The charges are allegations, and the defendants are presumed innocent unless proven guilty.\nThe Justice Department announcement raises an important question for supply chain executives that extends well beyond semiconductors: how much does a manufacturer actually know about its products after the first commercial transaction?\nFor decades, supply chain visibility has primarily concentrated on inbound materials, manufacturing operations, inventory and delivery to the customer. Once an order is fulfilled and the invoice settled, the manufacturer’s information about the subsequent life of a product often becomes considerably less complete.\nA purchase order identifies a commercial counterparty. It does not necessarily identify the organization that ultimately uses the product.\nManufacturers routinely rely on distributors, resellers, systems integrators and other intermediaries to reach customers efficiently. These relationships are essential to global commerce. But each additional commercial relationship can introduce an information gap between the original manufacturer and the eventual user.\nFor products subject to export controls, contractual distribution restrictions, safety requirements or other regulatory obligations, that gap can become consequential.\nThe U.S. Bureau of Industry and Security’s know-your-customer and red-flag guidance addresses circumstances that warrant further inquiry into the end use, ultimate user or destination of exported items.\nThe operational challenge is not simply screening a customer against a restricted-party list. It is establishing whether the available evidence supports the intended transaction, and whether material changes require additional scrutiny.\nKnowing where a shipment is located is not equivalent to knowing whether the underlying transaction is authorized.\nA more comprehensive approac"
-  },
-  {
-   "group": "ai",
-   "source": "Hugging Face",
-   "title": "Hugging Face Memo Series",
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "published": "2026-12-16T12:20:44.000Z",
-   "description": "",
-   "excerpt": "Given high interest among policy and decisionmakers, researchers, and community members around popular policy topics, we are launching a memo series that provides concise explanations, open source insights, and policy recommendations.\nThe open source community historically is decentralized, with a plurality of contributors, opinions, and voices. This often means that perspectives from open source angles are not shared with large-scale coordination and are difficult to surface among high level decisionmakers. Based on feedback and our internal expertise, we are sharing an open source perspective on core policy discussion areas.\nWe will be kicking off the series with a memo on open versus closed security in the wake of cyberattacks following the Hugging Face-OpenAI incident. The text of the first memo is printed below.\nHigh capability open and closed models carry comparable risks and benefits. For both, performance and accessibility via easy to use and broadly distributed interfaces are key determining vectors. In this context, decisions along development and deployment chains shape downstream beneficial development along with risk mitigation. This includes factors ranging from availability of model weights and datasets, development conditions, and deployment infrastructure. A balanced approach to the open vs. closed model debate with respect to issues of security should consider both the potential for misuse, the risks and benefits, and limitations of each approach.\nOpen weights have historically catalyzed innovation and research, with the vast majority of published research , including on security related topics, currently relying on open weight models. Additionally, open model performance on cyber related tasks has continued to improve . Closed weights continue to boast leading-edge performance and defensive capabilities. Given necessity for both access to frontier-level capabilities for security and when weighing ecosystem security needs, there are recent lessons relevant to analyses between open and closed systems:\nOpenness enables security benefits of its own, including independent testing, broader and faster discovery of vulnerabilities — as we saw this year with the Hugging Face-OpenAI incident — while proprietary systems carry their own distinct risks.\nWhile open and closed systems present their own benefits and limitations, open systems bring distinct strengths to managing and responding to risk that the policy community should be aware of.\nAccess "
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "读见早报 · 12-16｜Gemini 怎么测模型行为、PostHog 怎么挑任务、AI 建议何时太贵",
-   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-16?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-12-16T06:00:00.000Z",
-   "description": "📝 今日导语 Gemini 把用户反馈变成测试，PostHog 先筛问题再改代码，判断力泡沫一文追问委托的成本。 🏷 今日关键词： Gemini 后训练 PostHog 判断力泡沫 Lyria 4 Claude Code 智能体评估 📰 今日精选内容 从被看衰到拿下年度模型，Google 怎么在 AI 竞赛中取得领先？ Lenny&apos;s Podcast &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 90 PostHog 的智能体交付了 6000 个 PR，现在开始开发功能 AI Engineer &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 判断力泡沫 OpenAI News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 Lyria 4：让音乐生成迈向共同制作 Google DeepMind News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 用 Claude Code 做爬山优化，让客服助手真正变好 Claude &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 88 Alan Waxman 谈 AI 热潮背后的电力、芯片与资本 a16z &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 美团企业级 Agent 平台",
-   "excerpt": "推荐理由 · Gemini 后训练团队把模型抢答、虚构细节和越界改动等用户反馈拆成可反复测量的行为。负责人梅尔文还解释了团队如何恢复快速发布，以及为什么在部分能力指标和日常交互体验冲突时，愿意优先改善后者。做模型评估的人可以借这场访谈检查，自己的测试有没有覆盖用户真正嫌麻烦的地方。\nGemini 后训练负责人 Melvin 介绍 Google 如何缩短发布周期，并把用户对幻觉、任务范围和设计质量的反馈转化为训练和评估决策。\n推荐理由 · PostHog 先给产品问题排优先级，再让智能体为值得处理的报告提出改动，合并后继续检查回归。亚历克斯在演示里展示了重复报告怎样被压低、团队又怎样分别跟踪报告打开、后续行动和问题修复。正在把智能体接进产品流程的团队，可以据此设计从发现问题到复查结果的完整回路。\nPostHog 演示了怎样把产品信号整理成排序报告和修复建议，并说明团队如何检验哪些改动值得交付。\n推荐理由 · 两位作者在 OpenAI 官网刊文提出，给人转述上下文、解释建议和指导执行都要付出时间，判断即使更准也可能不值得交接。他们拿能异步交付的文稿与必须临场回应的谈话作对照，还解释了专业建议怎样帮人获得原本没有的选择。规划工作分工时，可以用这个框架逐项判断哪些决定值得交给模型。\n本文探讨了「判断力泡沫」：由于沟通成本和情境限制，AI 委派决策的能力存在边界，而人类判断力仍不可或缺。\n推荐理由 · Lyria 4 能围绕用户已有的录音编辑指定段落或乐器。文章交代了各入口的开放节奏，方便创作者判断自己的工作流何时能用上这些能力。\nGoogle DeepMind 推出的 Lyria 4 是一款音乐模型，支持用户在 Google 各个平台借助 AI 协作创作和编辑歌曲，共同制作、修改曲目。\n推荐理由 · Claude 的演示用真实客服问题和留出集约束优化，避免评分偏爱长答案或被测试集带偏。做客服评估时，可以借用它决定何时应停下迭代。\n这段 Claude Code 演示介绍了如何改进客服助手，避免评分偏爱长回答、助手对测试问题过拟合，或为了降成本而牺牲回答质量。\n推荐理由 · 艾伦·韦克斯曼把供电延迟放进算力项目的融资模型。读者可以据此追问，设备先到、并网稍晚时，谁承担资产闲置和利息支出。\nSixth Street 联合创始人 Alan Waxman 解释，供电延迟如何打乱 AI 基础设施融资，以及这为什么会改变他在供应链上想投的环节。\n推荐理由 · 美团把任务状态和隔离执行拆开，让沙箱可以短时运行，任务仍能接回人工工作流。适合企业平台团队对照自己的权限和资源回收设计。\n美团企业级 Agent 平台 Catpaw Studio 通过拆分配置、状态、执行、短周期沙箱和独立工作区，实现大规模、可治理、可隔离的 Agent 运行，并通过任务平台实现人与 Agent 的协作，提升业务效率。\n推荐理由 · MiniMax 解释了稀疏注意力为何要和硬件访存、跨卡调度一起设计。推理团队可以借图表区分算子账面节省和整套系统拿到的吞吐收益。\nMiniMax 发布 M4 模型及其 Sparse Attention 2 架构，实现超长上下文训推与 Agent RL 系统的高效率。\n推荐理由 · 爱范儿用动作戏、表演细节和长镜头观察可灵预览版。做视频分镜的人可以沿着这些样片检查，镜头拉长后哪类错误最早暴露。\n本文评测了可灵 AI 推出的 Kling 4.5 Preview 视频模型，重点考察其在 45 秒时长下的动作戏、角色表演和长镜头调度能力，验证了其在 AI 视频生成中的 SOTA 水平。\n推荐理由 · OpenAI 用输出量和工具调用观察不同企业的使用深度。制定推广计划的人可以据此分开看账号覆盖与工作流渗透，再配上业务结果指标。\n2026 年，企业 AI 采用率显著提升，但前沿企业（前 10%）与典型企业（中位数）之间的差距也在扩大：每位用户的输出 token 数之比从 4.9× 升至 8.1×，这表明领先企业比普通组织更有效地利用 AI 能力。\n推荐理由 · IBM 团队先找模型在什么样的表格上失手，再定向补合成数据。表格建模团队可以借它检查自己的测试是否覆盖上线后常见的缺失场景。\nRAD-TFM 提出了一种自适应合成数据生成框架，可识别并纠正模型弱点，使 TabPFN V2 的归一化 AUC 提升最高达 10.8%，并帮助 Kumo 在缺失数据任务上超越 TabPFN-3.5。\n推荐理由 · 杨朔用真实工位与触觉反馈来判断操作能否泛化。考虑上机器人产线的人可以据此区分场景集成成果和模型本身的能力。\n破晓智能创始人杨朔，26 岁成为哈工大长聘教授，带领团队开发 TouchWAM，将触觉集成到世界动作模型中，刷新四项基准，探索具身模型与通用大模型的协同，推动机器人从数字理解到物理操作的跨越。\n推荐理由 · Unsloth 让已量化的 GGUF 文件直接参与微调，省掉重新准备原始权重的步骤。做本地适配的人可以顺着显存开销评估迁移成本。\nUnsloth 推出 GGUF 直接微调能力，通过打包态驻留、寄存器内反量化和三级自动卸载机制，让仅需 8GB 显存即可本地完成 Qwen4-35B-A3B 等大模型的 LoRA 微调，显存峰值降至 5-6GB，训练后精度与 BF16 基本持平。\n推荐理由 · Nature 采访研究者解释一组数论预印本为何引起关注。读者可以比较机器检查能覆盖的部分和数学同行仍需确认的工作。\nOpenAI 发布了一系列预印本，声称解决了包括 abc 猜想和扩展黎曼猜想在内的重要数论问题；这些成果似乎相互关联，并建立在此前的计算复杂性理论研究之上，其迅猛进展令研究人员惊叹不已。\n推荐理由 · CogACT2 将静态图像加工成动作监督，并用真机结果检查收益。数据不足的机器人团队可以借此判断哪些场景值得补采交互轨迹。\n微软亚研推出 2.4B 参数的 CogACT2 模型，通过 ImageAct 将 2400 万张静态图像转化为动作监"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "datasette 1.0a49",
-   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-   "published": "2026-12-16T05:30:37.000Z",
-   "description": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a ",
-   "excerpt": "I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.\nThe release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks.\nDatasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies.\nThis interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible \"edit\" button or not.\nDatasette core now marks permission checks as \"used\" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request.\nThis is a beat by Simon Willison, posted on 16th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-   "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-   "published": "2026-12-16T05:10:37.000Z",
-   "description": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-   "excerpt": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?\nIn October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents. Nearly 9,000 teams signed up for the Shredder Challenge . They got scans of over 10,000 pieces . It took 33 days for one team to solve all five puzzles.\nThe winning team was, wonderfully, All Your Shreds Are Belong to U.S. Their software proposed matches and humans verified them. Writing the code and putting the pieces together took nearly 600 person-hours .\nFifteen years later, Thijs Simonian tried the same trick on GPT-6.3 Astra . He fed a W-9, a sample Social Security card, an invoice and a photo of his dog Albert through a P-4 cross-cut shredder . He says Astra put all four back together from an overhead scan in 20 minutes , without knowing what he’d shredded or how many pages to look for.\nThis ties in to a longer history in computer vision and algorithms:\nThere's also a remarkably direct lineage through computer vision research.\nGeography education popularizes the jigsaw puzzle.\nComputer solves a uniformly gray jigsaw using geometry alone.\nMichael Levison's The Siting of Fragments\nEarly computational reconstruction of fragmented ancient manuscripts.\nReconstruct images from shuffled square patches using visual compatibility and probabilistic inference.\nHuman-assisted computer vision reconstructs more than 10,000 fragments.\nInstagram turns image reconstruction into an engineering recruitment puzzle.\nResearchers demonstrate reconstruction of a 22,834-piece image puzzle.\nSolving jigsaws becomes a way to teach neural networks visual representations without human labels.\nOver 90% adjacency accuracy on 100 mixed strip-shredded documents containing 2,292 fragments.\nMultimodal LLMs evaluated on 756 documents, with substantial degradation as fragmentation increases.\nThijs reports perfectly recovering four cross-cut documents from one overhead scan in 20 minutes.\nModel Launches: Multimodal Decision Models, Lyria 4, Robotics and Orchestration\nGoogle Gemini Decision 2 : Google released its second-generation single-pass decision model supporting native text, image, audio, video, and PDF inputs across a 256K context window for fast routing, grading, and ranking without text generation ( @OfficialLoganK , @Google ).\nPricing and availability : $0.10 per 1M input tokens and $0 per output token, with a free tier live in Google AI Studio and the Gemini API"
-  },
-  {
-   "group": "wh",
-   "source": "MH&L",
-   "title": "Transportation, & Logistics: Deals 2027 Outlook",
-   "url": "https://www.mhlnews.com/transportation-distribution/news/55425214/transportation-logistics-deals-2027-outlook",
-   "published": "2026-12-16T05:05:00.000Z",
-   "description": "“Global capital is changing who wins US logistics deals. Domestic buyers should expect to bid against international investors for the most attractive assets,” said Arun Raisinghani, of PwC.",
-   "excerpt": "The transportation and logistics sector is in the early innings of a new consolidation cycle, according to a recent analysis by PwC.\nThe report notes that the latest transformational deals show companies chasing scale, network density, and technology advantages. International investors and selective private equity will add momentum.\nThe competitive map in US transportation and logistics is changing quickly. Scale is becoming a defining advantage, new buyers are arriving from overseas, and the freight market is turning in ways that favor operators who run tight networks. Here&rsquo;s what that means for dealmakers in 2027.\nGlobal capital is joining the race. The bidder across the table is increasingly likely to come from overseas. Two groups stand out.\nEvery big deal could force a counter move . C.H. Robinson has agreed to acquire RXO. DoorDash has agreed to acquire Instacart. And Union Pacific is seeking approval to combine with Norfolk Southern. Each deal changes the economics of its network, and competitors are weighing their own options. Expect three kinds of counter moves.\nTighter capacity helps, but it won&rsquo;t carry the deal. The freight market is turning, starting with supply. Carrier exits and stricter commercial driver&rsquo;s license enforcement are expected to firm up pricing before volumes meaningfully pick up. That&rsquo;s good news for earnings, but it isn&rsquo;t enough to clear the hurdle rate. The value has to come from running the network better with:\nThe strongest deal cases will rest on operating improvement, not the freight cycle.\nAI and specialization will change what&rsquo;s worth buying. AI is a productivity engine across the sector, but it won&rsquo;t lift every business equally.\nIn this cycle, standing still is a decision too&mdash;usually a costly one. The companies that move first on the right assets and then prove the gains in their operating numbers will set the terms for others.\nThe deal count dipped in 2026, but the deals that did get done were large enough to change the competitive picture. Over the past six months, volume slipped from 68 transactions to 63 transactions.\nAt the same time, disclosed value more than doubled, climbing 107% from $33.2 billion to $68.7 billion&mdash;and that&rsquo;s before counting the $89.5 billion Union Pacific-Norfolk Southern merger announced in Q3 2025. With a handful of megadeals driving the totals, quarterly value has swung sharply. Four storylines defined the period.\nOverseas buyers c"
   }
  ]
 }
