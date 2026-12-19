@@ -1,0 +1,303 @@
+{
+  "type": "daily",
+  "date": "2026-12-19",
+  "headline": "Google 发布更省钱的 Gemini Helium，OpenAI 披露研究员只看懂了智能体 51% 的关键决策；仓储侧人形机器人 Atlas 试点离量产仍差 2 倍速度。",
+  "sections": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "Google 发布 Gemini Helium：更便宜更快的高并发模型",
+          "source": "Google（经 AIHOT 转录）",
+          "published": "2026-12-18",
+          "readMinutes": 6,
+          "summary": "Google 推出 Gemini Helium，定位是跑高并发工作流和并行子智能体（让多个小 Agent 同时干活）的模型。官方称默认思考档智能得分与上一代 Hydrogen 最高档持平，输出 token 少 40% 以上；Artificial Analysis 指数 xhigh 档 55 分，Hydrogen 为 50。定价每百万输入 1.50 美元、输出 7.50 美元，上下文 100 万 token。",
+          "takeaways": [
+            "价格：输入 1.5 / 输出 7.5 美元每百万 token，100 万上下文",
+            "官方数据：AutomationBench v1.5 得分 52.0%，xhigh 档编码轮次最快快 2 倍",
+            "已进入 Gemini API、AI Studio、Antigravity 和 Gemini 应用；国内直连可用性原文未说明，暂无独立测评"
+          ],
+          "why": "你平时用 Claude 做 Agent，读这篇可以学到厂商怎样用「完成率+延迟+单次成本」三项一起比模型，选型时照着自己的任务复测。原文为中文转录，数据主要是 Google 自己的说法。",
+          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "OpenAI：测量人类对「智能体主导的 AI 研究」的监督能力",
+          "source": "OpenAI",
+          "published": "2026-12-18",
+          "readMinutes": 10,
+          "summary": "OpenAI 分析了 4–11 月 15 万个内部上下文窗口：Codex 做出的研究设计决策增长 16 倍，而流量只涨 8 倍。研究员被问到自己最看重的那项决策时，只有 51% 能选对智能体到底做了什么（随机猜是 33%）。原文英文。",
+          "takeaways": [
+            "20% 的研究对话包含至少一个由智能体驱动的设计决策",
+            "新入职研究员对内部系统的理解题答得比老员工差",
+            "智能体也能帮助监督，但人要保留最终决策责任"
+          ],
+          "why": "你自己用 Claude Code 写项目，这是少见的一手数据，说明『Agent 替你做了决定你却没看清』是真实问题；做 FDE/Agent 方向以后会常遇到人机审核设计。",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "tags": [
+            "报告",
+            "观点"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "Claude Conjectures：筛选漏斗：230 万条 AI 研究线索只留下 270 条",
+          "source": "Latent Space（AINews）",
+          "published": "2026-12-18",
+          "readMinutes": 8,
+          "summary": "Anthropic 公布 Claude Conjectures，为期 11 周、用 Claude 智能体在公开基因组和蛋白数据上生成研究假设，最多拿出 1 亿美元去验证。漏斗：约 230 万条线索，33.1 万条被其他智能体调查，6 万条发到论坛供人审，最终人工精选 270 条（约 0.012%）。原文英文，是资讯整理，技术论文细节需看 Anthropic 原文。",
+          "takeaways": [
+            "线索产出极多，真正过人工这关的比例极小",
+            "人审成为瓶颈，是 Agent 规模化后的共性问题",
+            "文中还提到 Anthropic 未发布的『Model 7』，仅为一瞥，没有细节"
+          ],
+          "why": "帮你直观理解『Agent 大量产出 + 人工把关』的真实比例，对以后设计 Agent 流程、做作品集里讲清评估环节都有参考价值。",
+          "url": "https://latent.space/p/ainews-claude-conjectures/",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "a16z：付费消费级 AI 的最新数据",
+          "source": "a16z",
+          "published": "2026-12-18",
+          "readMinutes": 5,
+          "summary": "根据 PNC 经济团队样本，截至 11 月底美国 6.1% 的家庭在为 AI 付费，比年初翻了一倍多；每个付费家庭月均花费稳定在约 30 美元，增长来自付费家庭变多而不是单价上涨。原文英文，短图表文。",
+          "takeaways": [
+            "付费渗透率 6.1%，年内翻倍以上",
+            "客单价约 30 美元/月，持平",
+            "『杀手级消费应用』可能就是模型本身的聊天和编码界面"
+          ],
+          "why": "做 AI 产品经理方向时，这类真实付费数据比『用户增长』口号更有用，5 分钟就能读完。",
+          "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+          "tags": [
+            "数据"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": false,
+          "title": "OpenAI GPT-Live-1.2：语音模型原生支持全双工视频",
+          "source": "OpenAI",
+          "published": "2026-12-18",
+          "summary": "ChatGPT 语音可边听边说边看摄像头或屏幕，已成 Plus/Pro/Business/Enterprise 默认语音模型。",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "pick": false,
+          "title": "GPT-6.3 Astra 上架 Arena，Direct Mode 限时测试到 12 月 21 日",
+          "source": "AIHOT 整理",
+          "published": "2026-12-18",
+          "summary": "OpenAI 称其在编程、视觉设计上达前沿，Plus/Pro/Business 额度为 GPT-6.2 Astra 的 3 倍；暂无独立测评。",
+          "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok"
+        },
+        {
+          "pick": false,
+          "title": "Meta 开源 Muse Glimmer 1.5：30B 稠密多模态，单张消费卡可跑",
+          "source": "AIHOT 整理",
+          "published": "2026-12-18",
+          "summary": "Apache 2.0 开源权重，主打本地智能体和编码，厂商称同尺寸最佳；暂无独立测评。",
+          "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r"
+        },
+        {
+          "pick": false,
+          "title": "Thinking Machines 发布 TinkerBench：测智能体微调模型的能力",
+          "source": "AIHOT 整理",
+          "published": "2026-12-18",
+          "summary": "20 个任务，最好的智能体平均让模型提升 30%，微调后推理成本仅为前沿模型的 1%。",
+          "url": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9"
+        },
+        {
+          "pick": false,
+          "title": "Claude Code 自托管 Agent Proxy 进入 beta",
+          "source": "Claude 更新日志",
+          "published": "2026-12-18",
+          "summary": "面向 Team/Enterprise，让自托管 runner 调内部 API 时不接触凭据。",
+          "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code"
+        },
+        {
+          "pick": false,
+          "title": "Claude auto mode 将于 2027-02-16 强制服务端安全检查",
+          "source": "Claude 更新日志",
+          "published": "2026-12-18",
+          "summary": "需在该日期前升级客户端并检查网关，否则脚本和 CI 可能无提示失败。",
+          "url": "https://claude.com/changelog/auto-mode-changes-february-16"
+        },
+        {
+          "pick": false,
+          "title": "Claude 浏览器任务新增：可安全输入 PIN/API Key、保存登录",
+          "source": "Claude 更新日志",
+          "published": "2026-12-18",
+          "summary": "敏感信息走独立安全表单而不是聊天框；Team 计划可自动找验证码。",
+          "url": "https://claude.com/changelog/secure-form-pins-and-api-keys"
+        },
+        {
+          "pick": false,
+          "title": "Databricks 开源 Unity Ontology，并获 40 亿美元融资",
+          "source": "Latent Space",
+          "published": "2026-12-18",
+          "summary": "给企业智能体用的『上下文层』开源；估值 2360 亿美元，年化收入超 80 亿美元。",
+          "url": "https://latent.space/p/databricks-unity-ontology/"
+        },
+        {
+          "pick": false,
+          "title": "Atlassian CEO：「暗工厂」是胡扯（访谈）",
+          "source": "Latent Space",
+          "published": "2026-12-18",
+          "summary": "聊 Jira 如何连接 Claude Code/Codex，以及 AI 代码占比 10 月达 70% 后留存多少。",
+          "url": "https://latent.space/p/atlassian/"
+        },
+        {
+          "pick": false,
+          "title": "Uber CTO 谈智能体用量激增后的交付改造",
+          "source": "BestBlogs 每日早报",
+          "published": "2026-12-18",
+          "summary": "用上下文图、分档模型预算和持续集成接住代码改动量增长。",
+          "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-19?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index"
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "Atlas 人形机器人在现代工厂完成 98% 零件排序任务，但仍慢 2 倍",
+          "source": "The Robot Report",
+          "published": "2026-12-18",
+          "readMinutes": 8,
+          "summary": "波士顿动力 Atlas 在现代美国佐治亚工厂做了一周试验，端到端完成汽车内饰件（中立柱饰板，4 个变体）排序任务的 98%，但速度约为量产要求的一半，大约每 20 分钟要人工干预一次。文章含对 Atlas 行为负责人的问答。原文英文。",
+          "takeaways": [
+            "98% 完成率 ≠ 可量产：速度差 2 倍、约 20 分钟一次人工干预",
+            "只测了一种零件，泛化能力未验证",
+            "这是人形机器人从演示走向多步工业流程的真实差距"
+          ],
+          "why": "人形机器人是物流自动化的热点，这篇给出少见的具体指标，帮你判断它与 AMR、料箱机器人的现实差距，面试聊趋势时能引用数据。",
+          "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+          "tags": [
+            "案例",
+            "数据"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": true,
+          "title": "海柔创新十周年：创始人复盘工程弯路与商业选择",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-18",
+          "readMinutes": 6,
+          "summary": "海柔（Hai Robotics）2016 年在深圳创立，创始人最初做康复和养老机器人，走访北京 30 家仓库后转向物流。公司称已完成 2000 多个项目，覆盖 40 多个国家和地区。早期选择地面二维码导航而非复杂方案，是因为客户要的是可靠。原文英文，内容含公司自述。",
+          "takeaways": [
+            "先选简单可靠的导航，再迭代，是仓储客户导向的体现",
+            "创始人原话：技术是工具，目的是为客户创造价值",
+            "可对照极智嘉、海康机器人了解国内料箱机器人赛道的玩法"
+          ],
+          "why": "你关注极智嘉、海康机器人，海柔是同赛道的重要对手，读完能了解该赛道公司的发展路径和客户逻辑，对找实习写求职动机有帮助。",
+          "url": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+          "tags": [
+            "案例"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "2027 会是供应链无人机的突破年吗？（含 MHI 报告数据）",
+          "source": "Supply Chain 24/7",
+          "published": "2026-12-18",
+          "readMinutes": 5,
+          "summary": "文章引用 2026 MHI 年度行业报告（与德勤合作）：只有 16% 的供应链领导者表示公司目前使用自动驾驶车辆和无人机。已用的场景主要是仓库盘点、园区巡检和末端配送；高成本和技能人才缺口是推迟的主因。原文英文。",
+          "takeaways": [
+            "采用率仅 16%（MHI/德勤 2026）",
+            "盘点无人机可减少丢失/错放库存和盘点工时",
+            "巡检无人机用于防货物盗窃"
+          ],
+          "why": "盘点无人机是仓储内部的自动化小方向，和你的专业直接相关，适合做课程或项目选题参考。",
+          "url": "https://www.supplychain247.com/article/why-2027-could-be-a-breakthrough-year-for-supply-chain-drones",
+          "tags": [
+            "数据"
+          ],
+          "vendorClaim": false
+        },
+        {
+          "pick": false,
+          "title": "亚马逊与 Zipline 合作，2027 年起用无人机配送",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-18",
+          "summary": "主要服务 30 分钟达的 Amazon Now，具体站点和金额未披露。",
+          "url": "https://roboticsandautomationnews.com/2026/12/18/amazon-partners-with-zipline-to-launch-drone-delivery-services-in-2027/108989/"
+        },
+        {
+          "pick": false,
+          "title": "Made4net WMS 新版加入自然语言问答与交互式仓库地图",
+          "source": "Supply Chain 24/7",
+          "published": "2026-12-18",
+          "summary": "SCExpert 26.2 支持用英语提问实时数据，并有免代码界面定制。",
+          "url": "https://www.supplychain247.com/article/made4net-warehouse-management-software-ai-search"
+        },
+        {
+          "pick": false,
+          "title": "ARC：工业 AI 先行者调研——仅 12.9% 为先进采用者",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-18",
+          "summary": "基于 2025 年 Q4 调研，55.3% 为主流、31.8% 落后；文章带活动推广性质。",
+          "url": "https://logisticsviewpoints.com/2026/12/18/what-four-days-in-orlando-can-teach-you-that-four-months-of-ai-research-cannot/"
+        },
+        {
+          "pick": false,
+          "title": "LJM 白皮书：2027 年五大包裹运输趋势",
+          "source": "DC Velocity",
+          "published": "2026-12-18",
+          "summary": "燃油附加费、包裹尺寸和送达地点等将影响货主成本；报告 25 页免费。",
+          "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/parcel-shipping-trends-2027"
+        },
+        {
+          "pick": false,
+          "title": "Kinaxis 称供应链软件要从计划走向「运营编排」",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-18",
+          "summary": "孟买活动上，塔塔消费品等客户展示了智能体自动执行决策的进展与老问题。",
+          "url": "https://logisticsviewpoints.com/2026/12/18/mind-the-gap-kinaxis-bets-on-closing-the-signal-to-action-lag/"
+        },
+        {
+          "pick": false,
+          "title": "施耐德：2027 年工业自动化四大趋势",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-18",
+          "summary": "包括物理 AI、能源与生产系统融合、资源生产率；偏厂商观点。",
+          "url": "https://roboticsandautomationnews.com/2026/12/18/schneider-electric-identifies-four-industrial-automation-trends-for-2027/108990/"
+        },
+        {
+          "pick": false,
+          "title": "移动工作站（面包车）如何提升拣选与收货效率",
+          "source": "Logistics Viewpoints",
+          "published": "2026-12-18",
+          "summary": "作者以 DHL 经历说明，简单的带屏推车也能减少员工走动。",
+          "url": "https://logisticsviewpoints.com/2026/12/18/the-warehouse-on-wheels-how-mobile-workstations-are-redefining-picking-receiving-and-inventory-management/"
+        },
+        {
+          "pick": false,
+          "title": "GUMA Robots 推出基于 CAD 和激光地图的巡检机器人编队软件",
+          "source": "Robotics & Automation News",
+          "published": "2026-12-18",
+          "summary": "配合宇树四足机器人，基于 ROS 2，偏工厂巡检，与仓储关系较弱。",
+          "url": "https://roboticsandautomationnews.com/2026/12/18/guma-robots-introduces-software-for-autonomous-industrial-robot-fleets/108954/"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "抓取失败：Epoch AI、Import AI、Symbotic IR（HTTP 403）；Locus Robotics（HTTP 410）。36氪快讯、Interact Analysis、Automated Warehouse 无近期条目。",
+    "AIHOT 精选接口（latest24h）返回 HTTP 522，只能借助 latest.json 中的 AIHOT 条目；Gemini Helium、GPT-6.3 Astra、Muse Glimmer、TinkerBench 均为 AIHOT 转录，未打开原站。",
+    "今天是周六，窗口按 24 小时；WebSearch 未发现额外重大新模型。Claude Conjectures 条目为 Latent Space 整理，精读标题中的数字描述以文中漏斗为准。"
+  ]
+}
