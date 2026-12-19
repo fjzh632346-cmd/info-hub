@@ -1,0 +1,105 @@
+{
+  "type": "x",
+  "date": "2026-12-19",
+  "items": [
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 85,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2134132627342868947",
+      "posted": "2026-12-19",
+      "metrics": "3.4 万查看",
+      "textZh": "宝玉整理 Anthropic 联合创始人 Sam McCandlish 12 月 18 日的公告：从下一代 Opus 开始，Claude 会拦截“大模型预训练”相关研究（预训练数据、分词器、模型架构、优化器、扩展规律五类），被拦的任务在 App 里自动转给旧模型，API 要开发者自己开启转交。普通编程、推荐系统/金融/反欺诈这类非大模型的机器学习不受影响。理由是算法改进是“算力倍增器”，一旦外传收不回来。另外从 Fable 5.2 起，Anthropic 已在训练时有意放慢新模型在大模型研发上的进步，目标是公开版不明显超过 Opus 5.5；Anthropic 内部模型不受限。宝玉也提醒：误拦程度、对比数字都来自 Anthropic 自己，没有第三方复现。对你的影响：平时写代码、做网站、做 Agent 基本不受影响。"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 88,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2134211770386407852",
+      "posted": "2026-12-19",
+      "metrics": "1.2 万查看",
+      "textZh": "Anthropic 官方更新了 Claude Code 的使用建议（来自负责 Claude Code 开发者关系的 Lydia Hallie 的演讲），宝玉做了中文梳理。核心变化：别再靠在提示词里写“必须/严禁”，而是把精力放在“开工前定好验收标准和边界、干完后按风险把关”。具体做法：CLAUDE.md 只留代码里看不出来的背景和测试命令；必须遵守的规则写进 settings.json、沙箱和 Hooks（自动脚本）里；日常开自动审批，删数据、推生产这类收不回来的操作放进黑名单；写代码前先让 AI 写验收测试，人审完再开工；写完另开新会话专门挑错。原文末尾附了一段配置提示词，发给 Claude Code 就能自动检查你的项目缺哪些护栏。你平时用 Claude 做网站和 Agent，这篇可以直接照着改自己的项目配置。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 80,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2133971856021434780",
+      "posted": "2026-12-19",
+      "metrics": "5.1 万查看",
+      "textZh": "Google 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydrogen，定位是 Gemini 家族里便宜、快、适合大量调用的那一档，对标 Claude Sonnet 5.5 和 GPT-6.1 Terra。API 价格不变（每百万 Token 输入 1.5 美元、输出 7.5 美元），但 Google 说默认档就能达到 Hydrogen 最高档的分数、输出 Token 少 40% 以上。Artificial Analysis 综合指数 v5.1 上 Helium 最高档 55 分，高于 Sonnet 5.5 的 52；进步最大的是超长材料里来回查找信息。Gemini App 免费用户在自动模式下也能用到。以上跑分多为 Google 自己公布。"
+    },
+    {
+      "kind": "opinion",
+      "category": "网页设计",
+      "score": 70,
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "url": "https://x.com/emollick/status/2133973655617150994",
+      "posted": "2026-12-19",
+      "metrics": "4.5 万查看",
+      "textZh": "沃顿商学院教授 Ethan Mollick 的初步体验：Gemini Helium 作为小模型表现很惊艳。他把几个月前自己做的一段假的“皮拉内西风格城市建造游戏”视频丢给它，它一次就做成了能玩的网页游戏（帖子里有视频和成品链接）。可以当作“小模型现在能做到什么程度”的一个直观例子。"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 72,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2134109507827511644",
+      "posted": "2026-12-19",
+      "metrics": "2.2 万查看",
+      "textZh": "宝玉推荐 Google Antigravity（谷歌的 AI 编程工具）新的“编排模式”Orchestrator：聪明的推理模型负责读代码、定计划和验收，轻量快速的模型负责搜文件、改代码、跑测试，遇到卡点再把控制权交回给大模型。官方数据是在 Terminal-Bench 4.1 上成功率接近大模型单干，配额消耗少 24%、速度快 19%。不想一直开这个模式，也可以在主对话里选 Gemini 4 Neon，并在提示词里要求它把子任务交给用 Helium 的子 Agent。这种“大模型规划、小模型干活”的分工，你自己做 Agent 时也可以借鉴。"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 66,
+      "author": "宝玉",
+      "handle": "@dotey",
+      "url": "https://x.com/dotey/status/2133981150892728435",
+      "posted": "2026-12-19",
+      "metrics": "2.1 万查看",
+      "textZh": "Anthropic 在 GitHub 开源了一门研究性质的编程语言 Rattle：写法像 Rust，每个函数可以写“承诺”（输入满足什么、输出保证什么），编译器会证明这些承诺对所有输入都成立，而且一路证明到最终生成的机器码——这叫“形式化验证”，就是像做数学证明一样保证程序正确，而不只是靠测试。仓库里有经过验证的 zlib 压缩库（解压速度约为最快的未验证库的 1.5 倍）和光线追踪渲染器等演示，还附了两个教 AI 写 Rattle 的 skill。官方明确说是研究预览，不维护、没做安全审计，别用于生产；构建门槛也高（只支持 x86-64 Linux，测试要 32GB 内存）。宝玉还核对了网上一些夸大的说法，比如“编译比 Rust 快 10 倍”在 README 里只是目标。了解趋势即可。"
+    },
+    {
+      "kind": "news",
+      "category": "编程",
+      "score": 74,
+      "author": "BuBBliK",
+      "handle": "@k1rallik",
+      "url": "https://x.com/k1rallik/status/2133991210545246212",
+      "posted": "2026-12-19",
+      "metrics": "11.4 万查看",
+      "textZh": "介绍 Lauren Tan（poteto）开源的一套 AI 编程 skill 合集 pstack（放在 Cursor 官方插件仓库 github.com/cursor/plugins 的 pstack 目录下，免费）。作者挑了 8 个：自动选择规划/构建/调试/验证流程的 poteto-mode、把模糊想法改写成精确指令的 reframe、让 AI 先用自己的话复述需求的 in-your-own-words、多个 Agent 并行再汇总的 swarm、教 AI 操作你的应用来复现和验证修复的 create-verification-skill、排查改动可能波及哪里的 blast-radius、把 AI 老忘的要求变成测试和硬规则的 no-prose、把你的习惯做成个人 skill 的 automate-me。帖子标题有点夸张（“一个月 3000 个 PR”），但这些 skill 的思路和上面 Claude Code 官方建议是一致的，可以挑几个装到自己的 Claude Code 里试。"
+    },
+    {
+      "kind": "opinion",
+      "category": "编程",
+      "score": 68,
+      "author": "Greg Isenberg",
+      "handle": "@gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134031580272238781",
+      "posted": "2026-12-19",
+      "metrics": "33 万查看",
+      "textZh": "一篇长文：怎么用 AI Agent 一个人做 iOS App 公司。最有参考价值的是“Agent 小队”的组织方式：一个文件夹里给每个角色（调研、开发、测试、增长等）写一份简短说明，写清它读哪些文件、写哪些文件、做什么之前必须问你；Agent 之间通过文件交接（比如调研员把用户差评整理成 complaints.md，开发、测试、写文案都围绕它）。还建议测试用和开发不同的模型，因为“模型对自己的作品手软”；花钱、发布、提交审核这类事必须由人批准。文中也列了接入 Xcode 的 MCP 和 SwiftUI 相关 skill。标题里的“8000 万美元”是营销口吻，看方法即可，这套分工对你做 Agent 项目也适用。"
+    },
+    {
+      "kind": "news",
+      "category": "其他",
+      "score": 55,
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2133993223169380440",
+      "posted": "2026-12-19",
+      "metrics": "50 万查看",
+      "textZh": "a16z 本周图表：美国只有 6% 的家庭在为 AI 付费；每 100 户家庭每月在 AI 上的花费是 178 美元，1 月时是 67 美元。它在后续帖子（https://x.com/a16z/status/2134051083584692444）里补充了“新增消费者 AI 花费”每个月主要流向谁：1 月 ChatGPT（38%），2–5 月 Claude（最高 79%），6 月 Gemini（55%），7–10 月 ChatGPT（最高 92%），11 月 Gemini（51%）；过去 12 个月 ChatGPT 拿走了略多于一半。说明付费用户还很少但增长快，而且各家的领先位置换得很频繁。"
+    }
+  ]
+}
