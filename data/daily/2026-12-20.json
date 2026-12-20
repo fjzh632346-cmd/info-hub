@@ -1,0 +1,270 @@
+{
+  "type": "daily",
+  "date": "2026-12-20",
+  "headline": "Google 发布低成本高并发的 Gemini Helium，Anthropic 宣布限制 Claude 参与预训练研究；仓储侧，Atlas 人形机器人工厂试点暴露速度与人工介入差距。",
+  "sections": [
+    {
+      "key": "ai",
+      "title": "AI",
+      "items": [
+        {
+          "pick": true,
+          "title": "Google 发布 Gemini Helium：主打高并发、低成本的新模型",
+          "source": "Google Blog",
+          "published": "2026-12-19",
+          "readMinutes": 8,
+          "summary": "Helium 是 Gemini 的新一档模型，面向高并发工作流和并行子智能体（同时跑多个小 Agent）。官方称默认思考档的智能分与上一代 Hydrogen 最高档持平，输出 token 少 40% 以上；Artificial Analysis 指数 xhigh 档 55 分（Hydrogen 为 50）。定价每百万输入 1.50 美元、输出 7.50 美元，上下文 100 万 token。",
+          "takeaways": [
+            "价格与上下文：输入 1.5 / 输出 7.5 美元每百万 token，1M 上下文",
+            "官方数据：AutomationBench v1.5 得 52.0%，实时编码取消/回退率降 40%",
+            "已进 Gemini API、AI Studio、Gemini 应用和搜索 AI Mode；国内直接使用需自行确认，暂无独立测评"
+          ],
+          "why": "你常用 Claude 做 Agent 和网站，这篇给出了同类「快而便宜」档模型的价格、基准和选型思路，可对照自己的成本预算。原文为官方中文化页面，数据主要是厂商自述。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "Anthropic 扩大 Claude 在 AI 研究上的防护：下一代 Opus 起屏蔽预训练研究",
+          "source": "Anthropic 新闻",
+          "published": "2026-12-18",
+          "readMinutes": 8,
+          "summary": "Anthropic 联创 Sam McCandlish 宣布：从下一个 Opus 模型起，屏蔽 Claude 参与大模型预训练相关研究；此前发布的模型训练方式也做了调整，以减缓每代模型在 LLM 研发能力上的提升，目标是不明显超过 Claude Opus 5.5 的水平。非 LLM 的机器学习和普通编码不受影响，被屏蔽的任务可回退到较早的 Claude 模型。",
+          "takeaways": [
+            "被屏蔽范围：预训练、tokenizer、架构、优化器、scaling 等 LLM 研发工作",
+            "不影响推荐系统、金融模型等非 LLM 的 ML 与普通编码",
+            "被拦截会显示给用户，可改用较早版本继续；内部研究模型不受限"
+          ],
+          "why": "你每天用 Claude 写代码，这决定了未来新模型哪些任务可能被拦、怎么回退。也是理解前沿实验室如何权衡安全与开放的一手材料（原文英文）。",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "tags": [
+            "观点"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "OpenAI：测量人类对智能体主导的 AI 研究的监督能力",
+          "source": "OpenAI",
+          "published": "2026-12-18",
+          "readMinutes": 12,
+          "summary": "OpenAI 分析内部研究中 Codex 的决策情况：4 月到 11 月，Codex 做出的研究设计决策增长 16 倍，同期流量只增长 8 倍；约 20% 的研究对话含至少一个由智能体驱动的设计决策。报告还用选择题测研究者对自己智能体所做决策的理解程度。原文英文。",
+          "takeaways": [
+            "Agent 不只执行实验，也在做「测什么、怎么解读」的设计决策",
+            "用 15 万个内部上下文窗口做量化，方法可借鉴",
+            "研究者对 Agent 所做细节的理解有缺口，监督需要专门度量"
+          ],
+          "why": "做 Agent 项目和想走 AI 产品/FDE 方向时，「人怎么监督 Agent」是核心问题，这篇给了一个可量化的思路。数据来自 OpenAI 自家内部。",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "tags": [
+            "报告"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "pick": true,
+          "title": "a16z 图表：美国家庭为 AI 付费的最新数据",
+          "source": "a16z",
+          "published": "2026-12-18",
+          "readMinutes": 5,
+          "summary": "基于 PNC 经济团队数据：截至 11 月底，6.1% 的美国家庭（样本内）为 AI 付费，比年初翻了一倍多；每户月均花费稳定在约 30 美元，增长来自付费人数而非单价。原文英文。",
+          "takeaways": [
+            "付费渗透率 6.1%，年内 2 倍以上",
+            "单户月均约 30 美元，已趋平",
+            "可用「每百户 AI 支出」作综合指标追踪"
+          ],
+          "why": "想做 AI 产品经理，需要对付费意愿和市场规模有真实数字感，这篇短小且有数据。",
+          "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+          "tags": [
+            "数据"
+          ]
+        },
+        {
+          "title": "Meta 开源 30B 多模态模型 Muse Glimmer 1.5",
+          "source": "AIHOT 整理",
+          "summary": "Apache 2.0 开源，官方称单张消费级 GPU/Mac 可跑，4 位量化加 KV 缓存量化下 32GB 内存可容纳 1M 上下文；评测主要为厂商数据，暂无独立测评。",
+          "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+          "source": "OpenAI",
+          "summary": "可同时听、说、看，成为 Plus/Pro/Business/Enterprise 的 ChatGPT 默认语音模型，支持手机实时视频和屏幕共享。",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "tags": [
+            "新模型"
+          ],
+          "vendorClaim": true
+        },
+        {
+          "title": "Thinking Machines 发布 TinkerBench：测 Agent 自动微调模型",
+          "source": "AIHOT 整理",
+          "summary": "20 个任务，最强 Agent 平均让模型性能提升约 30%，微调后推理成本仅前沿模型的 1%。",
+          "url": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
+          "tags": [
+            "报告"
+          ]
+        },
+        {
+          "title": "Interconnects：Anthropic 的研究防护会增加 AI 风险",
+          "source": "Interconnects",
+          "summary": "对 Anthropic 新防护的批评：认为这是「只有我们可信」的狭隘安全观，会阻碍开放科学（原文英文）。",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "tags": [
+            "观点"
+          ]
+        },
+        {
+          "title": "Claude Code 自托管 Agent Proxy 进入 beta",
+          "source": "Claude 更新日志",
+          "summary": "官方更新日志同日还有：技能可来自 MCP 服务器（GA）、项目标签 GA、浏览器任务可保存登录。",
+          "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code"
+        },
+        {
+          "title": "Claude 将于 2027 年 2 月 16 日调整 auto mode",
+          "source": "Claude 更新日志",
+          "summary": "官方预告 auto mode 的变更，使用该模式的用户需提前查看细节。",
+          "url": "https://claude.com/changelog/auto-mode-changes-february-16"
+        },
+        {
+          "title": "Atlassian CEO：「黑灯工厂」是胡扯",
+          "source": "Latent Space",
+          "summary": "访谈涉及 AI 生成代码占比 10 月达 70% 后有多少留存，以及哪些改动可跳过人工评审（原文英文，长播客）。",
+          "url": "https://latent.space/p/atlassian/",
+          "tags": [
+            "观点"
+          ]
+        },
+        {
+          "title": "Anthropic 总结六家团队评测新模型的四个做法",
+          "source": "AIHOT 整理",
+          "summary": "用真实工作建评测、每个新模型重测所有 effort 档位、评分不止通过率、持续检查评测本身。",
+          "url": "https://aihot.news/items/pvf38dd8yh9rcon0193snydvz",
+          "tags": [
+            "教程"
+          ]
+        },
+        {
+          "title": "Thinking Machines 发布实时交互模型 Inkling Interaction",
+          "source": "Latent Space",
+          "summary": "约 410B 总参数、11.6B 激活，可边对话边协调工具调用；目前美国试用，API 仅限合作伙伴。",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+          "tags": [
+            "新模型"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wh",
+      "title": "仓储物流自动化",
+      "items": [
+        {
+          "pick": true,
+          "title": "Boston Dynamics 的 Atlas 在现代工厂试点：完成 98%，但速度慢一半",
+          "source": "The Robot Report",
+          "published": "2026-12-18",
+          "readMinutes": 10,
+          "summary": "Atlas 人形机器人在现代汽车美国佐治亚工厂做了一周的零件排序试验，完成 98% 的任务，但速度约为量产要求的一半，大约每 20 分钟需人工介入一次。文章含对 Atlas 行为负责人的采访，讲了系统 1（机上执行动作）/系统 2（云端任务编排）的架构。原文英文。",
+          "takeaways": [
+            "98% 完成率、约 2 倍速度差、约每 20 分钟一次人工介入",
+            "试验对象是一种内饰立柱盖板，4 个车型变体",
+            "剩余 2% 例如零件掉到容器下无法取出，需人工处理"
+          ],
+          "why": "人形机器人进物流/制造场景的真实差距数据很难得，对判断仓储自动化方向和面试时谈物理 AI 很有用。",
+          "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+          "tags": [
+            "案例"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "供应链 AI 试点为何难以变成生产系统",
+          "source": "Logistics Viewpoints（ARC Advisory）",
+          "published": "2026-12-19",
+          "readMinutes": 8,
+          "summary": "ARC 顾问 Jim Frazer 认为，试点成功只证明技术可行，生产需要运营模式、可靠数据、可衡量的经济性和有预算的维护周期。他以货运异常助手为例：试点用清洗好的数据、专人逐条审核、不能改动实际运单；上线后要处理延迟事件、各承运商状态不一致等。原文英文。",
+          "takeaways": [
+            "试点结论的适用范围要说清，不能直接外推",
+            "生产要求：监控、故障恢复、责任人、避免重复动作",
+            "技术往往不是主要障碍（引用 2024 RAND 研究，非物流专项）"
+          ],
+          "why": "你想做 AI 交付工程师/供应链方向，这篇正好讲「从 demo 到落地」的断层，是面试和做项目都用得上的框架。",
+          "url": "https://logisticsviewpoints.com/2026/12/19/why-supply-chain-ai-pilots-struggle-to-become-production-systems/",
+          "tags": [
+            "观点"
+          ]
+        },
+        {
+          "pick": true,
+          "title": "2027 年可能是供应链无人机的突破之年",
+          "source": "Supply Chain 24/7",
+          "published": "2026-12-18",
+          "readMinutes": 6,
+          "summary": "引用 2026 MHI 年度报告（与德勤合作）：只有 16% 的供应链负责人称公司在用自主车辆和无人机。已用者主要做仓库盘点、场站巡检和末端配送；成本高、缺技能人才是推迟的原因，单用途无人机难以摊薄投资。原文英文。",
+          "takeaways": [
+            "采用率 16%（MHI 2026）",
+            "盘点无人机减少库存错放并省人工",
+            "多用途是回报的关键"
+          ],
+          "why": "盘点无人机属于仓储自动化的细分方向，可作为课程论文或实习面试的素材。",
+          "url": "https://www.supplychain247.com/article/why-2027-could-be-a-breakthrough-year-for-supply-chain-drones",
+          "tags": [
+            "报告"
+          ]
+        },
+        {
+          "title": "GXO 在荷兰为锐步部署 38 台 Locus 机器人",
+          "source": "Robotics & Automation News",
+          "summary": "罗尔蒙德仓 4800 平方米拣选区，30 台拣货、8 台负责上架补货。",
+          "url": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
+          "tags": [
+            "案例"
+          ]
+        },
+        {
+          "title": "Made4net 发布 WMS SCExpert 26.2：自然语言问答与交互地图",
+          "source": "Supply Chain 24/7",
+          "summary": "可用英语提问查实时数据，新增仓库交互地图和低代码改屏，称可缩短培训时间但未给数字。",
+          "url": "https://www.supplychain247.com/article/made4net-warehouse-management-software-ai-search"
+        },
+        {
+          "title": "Tasq CEO：2027 年机器人训练与物理 AI 的五个趋势",
+          "source": "Robotics & Automation News",
+          "summary": "强调标注与评估质量，运营中的机器人机群将成为最丰富的训练数据来源（厂商观点）。",
+          "url": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
+          "vendorClaim": true
+        },
+        {
+          "title": "Kinaxis 提出「运营编排」：缩短从信号到行动的延迟",
+          "source": "Logistics Viewpoints",
+          "summary": "在孟买活动上称供应链软件要从计划走向由 Agent 直接执行决策，并展示塔塔消费品等客户案例。",
+          "url": "https://logisticsviewpoints.com/2026/12/18/mind-the-gap-kinaxis-bets-on-closing-the-signal-to-action-lag/"
+        },
+        {
+          "title": "移动工作站（面包车）如何提升拣选和收货效率",
+          "source": "Logistics Viewpoints",
+          "summary": "作者回顾 DHL 经验：把电脑带到货物旁，减少往返固定终端的走动，是低成本提效。",
+          "url": "https://logisticsviewpoints.com/2026/12/18/the-warehouse-on-wheels-how-mobile-workstations-are-redefining-picking-receiving-and-inventory-management/"
+        },
+        {
+          "title": "LJM：2027 年包裹运输五大趋势",
+          "source": "DC Velocity",
+          "summary": "燃油附加费、包裹尺寸、派送地点等将影响托运人成本；另有 25 页白皮书。",
+          "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/parcel-shipping-trends-2027"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "抓取失败的信源：Epoch AI(403)、Import AI(403)、Symbotic IR(403)、Interact Analysis、Locus Robotics(410)、国家统计局(超时)。AIHOT 接口正常。",
+    "今天是周日，过去 24 小时内新内容较少，部分条目为 12-18 发布；仓储精读仅 3 条且多为英文行业媒体。",
+    "未额外做 WebSearch 交叉检查，新模型依据 feeds 和 AIHOT；Muse Glimmer、Inkling 等条目为速览，评测数据主要来自厂商。"
+  ]
+}
