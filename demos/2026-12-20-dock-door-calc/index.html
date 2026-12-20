@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>月台小算盘：一天能发走多少车</title>
+<style>
+  :root{
+    --canvas:#F7F7F8; --surface:#FFFFFF; --ink:#18181B; --steel:#63636B;
+    --line:rgba(24,24,27,.10); --accent:#1F8A6A; --accent-soft:rgba(31,138,106,.12);
+    --lost:rgba(24,24,27,.08);
+    --sans:"Geist","HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    --mono:"Geist Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+    --ease:cubic-bezier(.2,.8,.2,1);
+    --gap:clamp(3rem,8vw,6rem);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--canvas);color:var(--ink);font:400 1rem/1.7 var(--sans);overflow-x:hidden}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.5rem)}
+  .num,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  a{color:var(--accent);text-underline-offset:3px}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  /* 顶栏 */
+  header.top{border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:-.01em}
+  .brand svg{width:22px;height:22px}
+  .tag{font:500 .8125rem/1 var(--mono);color:var(--steel)}
+
+  /* Hero：左对齐、非对称 */
+  .hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:end;padding:clamp(2.5rem,7vw,5.5rem) 0 var(--gap)}
+  h1{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.15;letter-spacing:-.02em;margin:0;font-weight:800;max-width:16em}
+  .chip{display:inline-flex;vertical-align:-.08em;width:1.55em;height:.95em;border-radius:.3em;background:var(--surface);border:1px solid var(--line);align-items:center;justify-content:center;margin:0 .08em}
+  .chip svg{width:78%;height:78%}
+  .lead{color:var(--steel);max-width:34em;margin:0}
+  .lead strong{color:var(--ink);font-weight:600}
+
+  /* 计算器面板 */
+  .calc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:0;background:var(--surface);border:1px solid var(--line);border-radius:1.25rem;box-shadow:0 20px 40px -24px rgba(24,24,27,.12);overflow:hidden}
+  .controls{padding:clamp(1.25rem,3vw,2rem);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:1.25rem}
+  .field label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:.95rem}
+  .field label .num{font-weight:600;color:var(--accent)}
+  .field small{display:block;color:var(--steel);font-size:.8125rem;line-height:1.5;margin-top:.15rem}
+  input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--accent);cursor:pointer;background:transparent}
+  .presets{display:flex;flex-wrap:wrap;gap:.5rem}
+  .presets button{min-height:44px;padding:0 .9rem;border-radius:.7rem;border:1px solid var(--line);background:var(--canvas);color:var(--ink);font:500 .875rem var(--sans);cursor:pointer;transition:transform .15s var(--ease),background-color .2s var(--ease)}
+  .presets button:hover{background:#EFEFF1}
+  .presets button:active{transform:translateY(1px)}
+  .presets button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  .result{padding:clamp(1.25rem,3vw,2rem);display:flex;flex-direction:column;gap:1.1rem;min-width:0}
+  .big{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.2rem}
+  .big .val{font:700 clamp(2.6rem,7vw,4.2rem)/1 var(--mono);letter-spacing:-.03em;color:var(--accent);display:inline-block}
+  .big .unit{color:var(--steel)}
+  .bump{animation:bump .35s var(--ease)}
+  @keyframes bump{from{transform:translateY(4px);opacity:.4}to{transform:none;opacity:1}}
+  .formula{font:500 .875rem/1.6 var(--mono);color:var(--steel);background:var(--canvas);border-radius:.7rem;padding:.6rem .8rem;overflow-wrap:anywhere}
+  .compare{display:grid;grid-template-columns:auto 1fr auto;gap:.35rem .75rem;align-items:center;font-size:.875rem}
+  .bar{height:10px;border-radius:99px;background:var(--canvas);overflow:hidden}
+  .bar i{display:block;height:100%;border-radius:99px;background:var(--ink);transform-origin:left;transition:transform .5s var(--ease)}
+  .bar.eff i{background:var(--accent)}
+
+  .timeline{border-top:1px solid var(--line);padding-top:1rem;min-width:0}
+  .timeline h3{font-size:.95rem;margin:0 0 .25rem}
+  .timeline p{margin:0 0 .6rem;color:var(--steel);font-size:.8125rem;line-height:1.5}
+  .tl-svg{display:block;width:100%;height:auto}
+  .skeleton{height:180px;border-radius:.6rem;background:linear-gradient(90deg,#EEEEF0 25%,#F6F6F7 37%,#EEEEF0 63%);background-size:400% 100%;animation:shimmer 1.2s ease infinite}
+  @keyframes shimmer{from{background-position:100% 0}to{background-position:0 0}}
+  .legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.8125rem;color:var(--steel);margin-top:.5rem}
+  .legend span{display:inline-flex;align-items:center;gap:.35rem}
+  .legend i{width:14px;height:10px;border-radius:3px;display:inline-block}
+  .live{animation:breathe 2.4s ease-in-out infinite}
+  @keyframes breathe{0%,100%{opacity:1}50%{opacity:.72}}
+
+  /* 区块 */
+  section.block{padding-top:var(--gap)}
+  .block-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(1rem,4vw,4rem);border-top:1px solid var(--line);padding-top:1.5rem;margin-bottom:1.5rem}
+  .block-head h2{margin:0;font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.25;letter-spacing:-.015em}
+  .block-head p{margin:0;color:var(--steel);max-width:40em}
+
+  /* 时间戳：错位两栏 */
+  ol.stamps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(1rem,4vw,3rem)}
+  ol.stamps li{display:grid;grid-template-columns:2.6rem 1fr;gap:.75rem;padding:1rem 0;border-top:1px solid var(--line);opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  ol.stamps li:nth-child(even){transform:translateY(8px);margin-top:2.2rem}
+  ol.stamps li.in{opacity:1;transform:none}
+  ol.stamps .idx{font:600 .8125rem/1.9 var(--mono);color:var(--accent)}
+  ol.stamps b{display:block;font-weight:600}
+  ol.stamps span{color:var(--steel);font-size:.9rem}
+
+  /* 价值归属：非等宽两栏 */
+  .split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(1rem,4vw,3rem);align-items:start}
+  .ledger{background:var(--surface);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1.1rem,3vw,1.75rem)}
+  .ledger .row{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+  .ledger .row:last-child{border-bottom:0;font-weight:700}
+  .ledger .row .num{white-space:nowrap}
+  .note{color:var(--steel);font-size:.9rem}
+  .note ul{padding-left:1.1rem;margin:.4rem 0 0}
+
+  footer{margin-top:var(--gap);border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--steel);font-size:.8125rem;line-height:1.6}
+
+  @media (max-width:767px){
+    .hero,.calc,.block-head,.split{grid-template-columns:minmax(0,1fr)}
+    .controls{border-right:0;border-bottom:1px solid var(--line)}
+    ol.stamps{grid-template-columns:minmax(0,1fr)}
+    ol.stamps li:nth-child(even){margin-top:0}
+    .tag{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    ol.stamps li{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" stroke="#18181B" stroke-width="1.6"/><path d="M6 20V9h12v11" stroke="#18181B" stroke-width="1.6"/><path d="M6 12h12M6 15h12" stroke="#1F8A6A" stroke-width="1.6"/></svg>
+      月台小算盘
+    </div>
+    <span class="tag">课程练习 · 物流设施规划</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>仓库里面自动化了，
+      <span class="chip" aria-hidden="true"><svg viewBox="0 0 40 24"><rect x="4" y="3" width="32" height="18" rx="2" fill="none" stroke="#18181B" stroke-width="2"/><path d="M8 7h24M8 11h24M8 15h24" stroke="#1F8A6A" stroke-width="2"/></svg></span>
+      门口还靠打电话。一天能发走几车，常常是
+      <span class="chip" aria-hidden="true"><svg viewBox="0 0 40 24"><rect x="3" y="6" width="22" height="11" rx="1.5" fill="#18181B"/><path d="M25 9h6l4 4v4H25z" fill="#1F8A6A"/><circle cx="10" cy="19" r="2.4" fill="#fff" stroke="#18181B" stroke-width="1.6"/><circle cx="30" cy="19" r="2.4" fill="#fff" stroke="#18181B" stroke-width="1.6"/></svg></span>
+      月台说了算。</h1>
+    <p class="lead">把 ARC 分析师 Jim Frazer 文章里的<strong>月台产能算例</strong>做成可以拖动的小工具：门数、每天作业小时、每车周转时间、被浪费的门时比例，改一个数，看一天能完成多少车次。所有默认值都是文章里的<strong>假设数字</strong>，不代表任何真实仓库。</p>
+  </section>
+
+  <div class="calc" id="calc">
+    <div class="controls">
+      <div class="field">
+        <label for="doors">月台门数 <span class="num" id="doorsV">8</span></label>
+        <input type="range" id="doors" min="2" max="16" step="1" value="8">
+        <small>能同时装卸的门，不等于"空着的门"——货型、设备、人不匹配的门不算可用产能。</small>
+      </div>
+      <div class="field">
+        <label for="hours">每天作业小时 <span class="num" id="hoursV">16</span></label>
+        <input type="range" id="hours" min="8" max="24" step="1" value="16">
+      </div>
+      <div class="field">
+        <label for="cycle">每车周转（分钟） <span class="num" id="cycleV">120</span></label>
+        <input type="range" id="cycle" min="45" max="180" step="5" value="120">
+        <small>从车辆靠门到离门的整段时间，不只是装车那几分钟。</small>
+      </div>
+      <div class="field">
+        <label for="lost">浪费的门时 <span class="num" id="lostV">0%</span></label>
+        <input type="range" id="lost" min="0" max="40" step="1" value="0">
+        <small>预约空档、货没备好、短暂故障等造成门空着的比例。</small>
+      </div>
+      <div>
+        <div class="field"><div style="font-weight:600;font-size:.95rem">文章里的三个情景</div></div>
+        <div class="presets" role="group" aria-label="情景">
+          <button type="button" data-p="8,16,120,0" aria-pressed="true">名义上限</button>
+          <button type="button" data-p="8,16,120,20" aria-pressed="false">损失 20% 门时</button>
+          <button type="button" data-p="8,16,90,20" aria-pressed="false">周转缩到 90 分钟</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="result" aria-live="polite">
+      <div class="big"><span class="val num" id="eff">64</span><span class="unit">车次 / 天（可完成）</span></div>
+      <div class="formula" id="formula">8 门 × 16 小时 × 60 ÷ 120 分钟 × (1 − 0%) = 64</div>
+      <div class="compare">
+        <span>名义上限</span><div class="bar"><i id="barNom"></i></div><span class="num" id="nom">64</span>
+        <span>扣除浪费后</span><div class="bar eff"><i id="barEff"></i></div><span class="num" id="eff2">64</span>
+      </div>
+      <div class="timeline">
+        <h3>一天的月台排程（示意）</h3>
+        <p>每行一扇门，绿色块是一次车辆作业，斜纹是被浪费的门时。门多于 8 扇时只画前 8 扇。</p>
+        <div id="tl"><div class="skeleton"></div></div>
+        <div class="legend"><span><i style="background:#1F8A6A"></i>车辆作业</span><span><i style="background:repeating-linear-gradient(45deg,rgba(24,24,27,.18) 0 2px,transparent 2px 5px)"></i>浪费的门时</span><span><i style="background:#1F8A6A;opacity:.6"></i>"现在"正在作业（呼吸动效）</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="block-head">
+      <h2>先别急着买装车机器人：把这 7 个时间戳记下来</h2>
+      <p>文章的建议是先量清楚"在干活"和"在等待"各占多少，再决定投什么设备。一台省 15 分钟的装车设备，救不回一辆车干等货一小时。分析时看分布而不是平均值，并按货型、班次、承运商、进出向和门号拆开。</p>
+    </div>
+    <ol class="stamps" id="stamps">
+      <li><span class="idx">01</span><div><b>到达园区大门</b><span>排队从这一刻开始算。</span></div></li>
+      <li><span class="idx">02</span><div><b>登记签到</b><span>大门到签到之间常是第一段隐形等待。</span></div></li>
+      <li><span class="idx">03</span><div><b>分配月台门</b><span>按"能不能接这票货"分，而不是哪扇门空着。</span></div></li>
+      <li><span class="idx">04</span><div><b>车辆固定到位</b><span>防溜车等安全动作完成，才允许叉车进出。</span></div></li>
+      <li><span class="idx">05</span><div><b>第一件 / 最后一件货物动作</b><span>两者之差才是真正的装卸作业时间。</span></div></li>
+      <li><span class="idx">06</span><div><b>核验完成</b><span>单据、数量、封签核对完毕。</span></div></li>
+      <li><span class="idx">07</span><div><b>离开大门</b><span>一票货只有准时、装对、安全地离开，才算完成。</span></div></li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <div class="block-head">
+      <h2>省下来的等待时间，钱归谁？</h2>
+      <p>文章给了一个假设货主的算例，并提醒：释放出来的卡车工时不会自动变成仓库的利润，可能落到承运商那边、变成可用运力，或者需要重谈运价。</p>
+    </div>
+    <div class="split">
+      <div class="ledger" aria-label="假设算例">
+        <div class="row"><span>每年到访车次（假设）</span><span class="num">30,000</span></div>
+        <div class="row"><span>每车减少的可避免等待（假设）</span><span class="num">20 分钟</span></div>
+        <div class="row"><span>释放的卡车工时</span><span class="num">10,000 小时 / 年</span></div>
+        <div class="row"><span>按每小时 60 美元的增量价值（假设）</span><span class="num">60 万美元（理论值）</span></div>
+      </div>
+      <div class="note">
+        做课程设计时可以照着这个思路写"效益分析"：
+        <ul>
+          <li>先写清楚谁承担等待成本（司机、车队、仓库）</li>
+          <li>再写节省的时间由谁拿到，需要哪份协议来分配</li>
+          <li>最后才换算成金额，并标明是理论值</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    依据：Jim Frazer，《The Loading Dock Is an Unfinished Frontier of the Modern Warehouse》，Logistics Viewpoints，2026-12-17（<a href="https://logisticsviewpoints.com/2026/12/17/the-loading-dock-is-an-unfinished-frontier-of-the-modern-warehouse/">原文</a>）。页面中的所有数字均为该文的假设算例或你自己调整的参数，不代表任何真实企业。<br>
+    本页是用 google-labs-code/stitch-skills 的 taste-design Skill 做的示例：先写 DESIGN.md，再按规则实现；单文件、无外部字体和脚本。
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var ids = ['doors','hours','cycle','lost'];
+  var prevEff = null;
+
+  function fmt(n){ return n.toLocaleString('zh-CN'); }
+
+  function compute(){
+    var d = +$('doors').value, h = +$('hours').value, c = +$('cycle').value, l = +$('lost').value;
+    var nom = d * h * 60 / c;
+    var eff = nom * (1 - l / 100);
+    return {d:d,h:h,c:c,l:l,nom:nom,eff:eff};
+  }
+
+  function drawTimeline(s){
+    var lanes = Math.min(s.d, 8), W = 640, laneH = 20, gap = 6, left = 34, top = 18;
+    var H = top + lanes * (laneH + gap) + 6;
+    var pxPerMin = (W - left - 6) / (s.h * 60);
+    var out = [];
+    out.push('<svg class="tl-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="月台排程示意图">');
+    // 小时刻度
+    var step = s.h > 16 ? 4 : 2;
+    for (var t = 0; t <= s.h; t += step){
+      var x = left + t * 60 * pxPerMin;
+      out.push('<line x1="' + x + '" y1="' + (top - 4) + '" x2="' + x + '" y2="' + (H - 4) + '" stroke="rgba(24,24,27,.08)"/>');
+      out.push('<text x="' + x + '" y="11" font-size="9" text-anchor="middle" fill="#63636B" font-family="ui-monospace,Menlo,Consolas,monospace">' + t + 'h</text>');
+    }
+    var nowMin = s.h * 60 * 0.42; // 示意用的"现在"
+    for (var i = 0; i < lanes; i++){
+      var y = top + i * (laneH + gap);
+      out.push('<text x="0" y="' + (y + 14) + '" font-size="10" fill="#18181B" font-family="ui-monospace,Menlo,Consolas,monospace">D' + (i + 1) + '</text>');
+      out.push('<rect x="' + left + '" y="' + y + '" width="' + (W - left - 6) + '" height="' + laneH + '" rx="4" fill="#F7F7F8"/>');
+      // 确定性地分布浪费时段：每扇门按相位错开
+      var total = s.h * 60, lostMin = total * s.l / 100, m = 0, k = 0;
+      var lostChunks = s.l > 0 ? 2 : 0, chunk = lostChunks ? lostMin / lostChunks : 0;
+      var lostAt = lostChunks ? [((i * 37) % 100) / 100 * total * 0.45, total * 0.55 + ((i * 53) % 100) / 100 * total * 0.35] : [];
+      var li = 0;
+      while (m + 1 < total){
+        if (li < lostAt.length && m >= lostAt[li]){
+          var lw = Math.min(chunk, total - m);
+          out.push('<rect x="' + (left + m * pxPerMin) + '" y="' + y + '" width="' + Math.max(lw * pxPerMin, 0) + '" height="' + laneH + '" rx="4" fill="url(#hatch)"/>');
+          m += lw; li++; continue;
+        }
+        var cw = Math.min(s.c, total - m);
+        if (cw < s.c * 0.999) break;
+        var live = (nowMin >= m && nowMin < m + cw) ? ' class="live"' : '';
+        out.push('<rect' + live + ' x="' + (left + m * pxPerMin + 1) + '" y="' + (y + 2) + '" width="' + Math.max(cw * pxPerMin - 2, 1) + '" height="' + (laneH - 4) + '" rx="3" fill="#1F8A6A" fill-opacity="' + (k % 2 ? .78 : .95) + '"/>');
+        m += cw; k++;
+      }
+    }
+    out.splice(1, 0, '<defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="5" fill="rgba(24,24,27,.18)"/></pattern></defs>');
+    out.push('</svg>');
+    $('tl').innerHTML = out.join('');
+  }
+
+  function render(){
+    var s = compute();
+    $('doorsV').textContent = s.d; $('hoursV').textContent = s.h; $('cycleV').textContent = s.c; $('lostV').textContent = s.l + '%';
+    var e = Math.round(s.eff), n = Math.round(s.nom);
+    var el = $('eff');
+    if (prevEff !== null && prevEff !== e){ el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
+    prevEff = e;
+    el.textContent = fmt(e); $('eff2').textContent = fmt(e); $('nom').textContent = fmt(n);
+    $('formula').textContent = s.d + ' 门 × ' + s.h + ' 小时 × 60 ÷ ' + s.c + ' 分钟 × (1 − ' + s.l + '%) ≈ ' + fmt(e);
+    var max = Math.max(n, 1);
+    $('barNom').style.transform = 'scaleX(1)';
+    $('barEff').style.transform = 'scaleX(' + (s.eff / max).toFixed(3) + ')';
+    drawTimeline(s);
+  }
+
+  ids.forEach(function(id){
+    $(id).addEventListener('input', function(){
+      document.querySelectorAll('.presets button').forEach(function(b){ b.setAttribute('aria-pressed', 'false'); });
+      render();
+    });
+  });
+  document.querySelectorAll('.presets button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var v = b.getAttribute('data-p').split(',');
+      ids.forEach(function(id, i){ $(id).value = v[i]; });
+      document.querySelectorAll('.presets button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      render();
+    });
+  });
+
+  // 首屏：骨架条之后再画，时间戳错峰出现
+  setTimeout(render, 250);
+  var items = document.querySelectorAll('#stamps li');
+  function reveal(){ items.forEach(function(li, i){ setTimeout(function(){ li.classList.add('in'); }, i * 60); }); }
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ if (es.some(function(e){ return e.isIntersecting; })){ reveal(); io.disconnect(); } }, {threshold:.15});
+    io.observe($('stamps'));
+  } else { reveal(); }
+  setTimeout(reveal, 1500); // 兜底：观察器没触发时也显示
+})();
+</script>
+</body>
+</html>
