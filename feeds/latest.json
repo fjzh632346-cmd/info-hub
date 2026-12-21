@@ -1,7 +1,14 @@
 {
- "fetchedAt": "2026-12-21T01:19:58.316Z",
+ "fetchedAt": "2026-12-21T19:50:04.855Z",
  "hours": 72,
  "status": [
+  {
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
+   "ok": true,
+   "total": 1484,
+   "recent": 3
+  },
   {
    "source": "Anthropic Engineering",
    "feed": "https://znck.github.io/feeds/anthropic-engineering.xml",
@@ -10,11 +17,24 @@
    "recent": 0
   },
   {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
+   "source": "a16z",
+   "feed": "https://www.a16z.news/feed",
    "ok": true,
-   "total": 1481,
-   "recent": 3
+   "total": 20,
+   "recent": 0
+  },
+  {
+   "source": "Hugging Face",
+   "feed": "https://huggingface.co/blog/feed.xml",
+   "ok": true,
+   "total": 100,
+   "recent": 2
+  },
+  {
+   "source": "Epoch AI",
+   "feed": "https://epochai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Google DeepMind",
@@ -24,24 +44,11 @@
    "recent": 0
   },
   {
-   "source": "Hugging Face",
-   "feed": "https://huggingface.co/blog/feed.xml",
-   "ok": true,
-   "total": 100,
-   "recent": 1
-  },
-  {
-   "source": "a16z",
-   "feed": "https://www.a16z.news/feed",
+   "source": "One Useful Thing",
+   "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
    "total": 20,
    "recent": 1
-  },
-  {
-   "source": "Epoch AI",
-   "feed": "https://epochai.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403"
   },
   {
    "source": "Import AI",
@@ -50,8 +57,8 @@
    "error": "HTTP 403"
   },
   {
-   "source": "One Useful Thing",
-   "feed": "https://www.oneusefulthing.org/feed",
+   "source": "Google AI",
+   "feed": "https://blog.google/technology/ai/rss/",
    "ok": true,
    "total": 20,
    "recent": 0
@@ -61,14 +68,7 @@
    "feed": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "total": 30,
-   "recent": 10
-  },
-  {
-   "source": "Google AI",
-   "feed": "https://blog.google/technology/ai/rss/",
-   "ok": true,
-   "total": 20,
-   "recent": 1
+   "recent": 6
   },
   {
    "source": "Interconnects",
@@ -78,11 +78,11 @@
    "recent": 1
   },
   {
-   "source": "Latent Space",
-   "feed": "https://www.latent.space/feed",
+   "source": "Sequoia",
+   "feed": "https://www.sequoiacap.com/feed/",
    "ok": true,
-   "total": 20,
-   "recent": 4
+   "total": 50,
+   "recent": 0
   },
   {
    "source": "Benedict Evans",
@@ -92,18 +92,11 @@
    "recent": 0
   },
   {
-   "source": "Sequoia",
-   "feed": "https://www.sequoiacap.com/feed/",
+   "source": "BestBlogs 每日早报",
+   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
-   "total": 50,
-   "recent": 0
-  },
-  {
-   "source": "宝玉",
-   "feed": "https://baoyu.io/feed.xml",
-   "ok": true,
-   "total": 50,
-   "recent": 0
+   "total": 6,
+   "recent": 3
   },
   {
    "source": "Symbotic IR",
@@ -126,18 +119,25 @@
    "recent": 0
   },
   {
-   "source": "BestBlogs 每日早报",
-   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
-   "ok": true,
-   "total": 7,
-   "recent": 4
-  },
-  {
    "source": "Daifuku",
    "feed": "https://www.daifuku.com/rss_all.xml",
    "ok": true,
    "total": 10,
    "recent": 0
+  },
+  {
+   "source": "宝玉",
+   "feed": "https://baoyu.io/feed.xml",
+   "ok": true,
+   "total": 50,
+   "recent": 0
+  },
+  {
+   "source": "Latent Space",
+   "feed": "https://www.latent.space/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 2
   },
   {
    "source": "Georgia Tech SCL",
@@ -147,23 +147,23 @@
    "recent": 0
   },
   {
+   "source": "Logistics Viewpoints",
+   "feed": "https://logisticsviewpoints.com/feed/",
+   "ok": true,
+   "total": 10,
+   "recent": 7
+  },
+  {
    "source": "Interact Analysis",
    "feed": "https://www.interactanalysis.com/feed/",
    "ok": false,
    "error": "fetch failed"
   },
   {
-   "source": "Logistics Viewpoints",
-   "feed": "https://logisticsviewpoints.com/feed/",
+   "source": "The Robot Report 物流",
+   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
    "ok": true,
-   "total": 10,
-   "recent": 8
-  },
-  {
-   "source": "DC Velocity",
-   "feed": "https://www.dcvelocity.com/rss",
-   "ok": true,
-   "total": 30,
+   "total": 15,
    "recent": 1
   },
   {
@@ -174,18 +174,25 @@
    "recent": 1
   },
   {
-   "source": "The Robot Report 物流",
-   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
+   "source": "DC Velocity",
+   "feed": "https://www.dcvelocity.com/rss",
    "ok": true,
-   "total": 15,
-   "recent": 1
+   "total": 30,
+   "recent": 4
+  },
+  {
+   "source": "Supply Chain 24/7 自动化",
+   "feed": "https://feeds.feedburner.com/sc247/rss/automation",
+   "ok": true,
+   "total": 20,
+   "recent": 0
   },
   {
    "source": "Supply Chain Dive",
    "feed": "https://www.supplychaindive.com/feeds/news/",
    "ok": true,
    "total": 10,
-   "recent": 3
+   "recent": 4
   },
   {
    "source": "Automated Warehouse",
@@ -193,13 +200,6 @@
    "ok": true,
    "total": 0,
    "recent": 0
-  },
-  {
-   "source": "Supply Chain 24/7 自动化",
-   "feed": "https://feeds.feedburner.com/sc247/rss/automation",
-   "ok": true,
-   "total": 20,
-   "recent": 3
   },
   {
    "source": "Locus Robotics",
@@ -230,32 +230,240 @@
   {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
-   "ok": false,
-   "error": "This operation was aborted"
+   "ok": true,
+   "total": 500,
+   "recent": 0
   },
   {
    "source": "Anthropic 新闻",
    "feed": "https://www.anthropic.com/news",
    "ok": true,
    "total": 14,
-   "recent": 0
+   "recent": 1
   },
   {
    "source": "Claude 更新日志",
    "feed": "https://claude.com/changelog",
    "ok": true,
    "total": 20,
-   "recent": 1
+   "recent": 4
   },
   {
    "source": "Claude 官方博客",
    "feed": "https://claude.com/resources/articles",
    "ok": true,
    "total": 19,
-   "recent": 0
+   "recent": 1
   }
  ],
  "items": [
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Understanding Peak Noise Levels in Metalworking and Fabrication Environments",
+   "url": "https://roboticsandautomationnews.com/2026/12/21/understanding-peak-noise-levels-in-metalworking-and-fabrication-environments/109202/",
+   "published": "2026-12-21T19:48:11.000Z",
+   "description": "It is one matter to be subjected to continuous background noise during metalworking and fabrication operations, and quite another thing to deal with the sudden, intense bursts of sound that such processes as grinding, hammering, punching, guillotining, and plasma cutting produce. When the latter peaks are at an especially severe level, they can permanently damage […]",
+   "excerpt": "It is one matter to be subjected to continuous background noise during metalworking and fabrication operations, and quite another thing to deal with the sudden, intense bursts of sound that such processes as grinding, hammering, punching, guillotining, and plasma cutting produce.\nWhen the latter peaks are at an especially severe level, they can permanently damage hearing in a fraction of a second. So, the risks that they present must be taken extremely seriously.\nUnderstanding such noise fluctuations, and using appropriate noise measurement instruments from RS , can help employers pinpoint potential hearing hazards and implement the right measures to shield their workers from harm.\nThis article will largely focus on the obligations for businesses undertaking metalworking and fabrication operations in the UK. Nonetheless, many of the broader principles will be equally applicable across other parts of the world.\nUnder UK law, there are two complementary ways in which workplace noise is assessed:\nAverage exposure measures the cumulative “noise dose” averaged over an eight-hour working day (or a 40-hour week if there is a wide variance in daily tasks). It accounts for not only the loudness of a task, but also how long the worker spends doing it. An A-weighted average reflects the overall “dose” that the worker receives over a shift.\nClassic workshop tasks for which average exposure is pertinent include continuous and sustained processes like angle grinding, plasma cutting, MIG/TIG welding, linishing, or standing near running CNC machines and extraction systems.\nMeasurements of peak noise record the absolute highest instantaneous sound pressure level reached during a fraction of a second, irrespective of how quiet the rest of the shift is. Measured with C-weighting, peak events are typically short. However, they can carry sufficient energy to cause immediate mechanical damage to the inner ear’s delicate structures.\nExamples of workshop activities for which peak sound pressure measurements are crucial encompass such sudden and impulse occurrences as sledgehammering, pneumatic riveting, guillotine shears, punch presses, and dropping heavy steel plate onto a concrete floor.\nContinuous operations may already see high average noise levels in many cases; in a busy fabrication shop, the ambient level often hovers between around 85 and 95 A-weighted decibels, or dB(A).\nWhen short bursts of impact noise are added to an already noisy working environment, both peak sound "
+  },
+  {
+   "group": "ai",
+   "source": "One Useful Thing",
+   "title": "Machines I Built in My Sleep",
+   "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "published": "2026-12-21T19:38:51.000Z",
+   "description": "Led by Opus 5.6, things are changing fast",
+   "excerpt": ""
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "From Factory Floor to Front of House: Where AI is Paying Off in Food",
+   "url": "https://roboticsandautomationnews.com/2026/12/21/from-factory-floor-to-front-of-house-where-ai-is-paying-off-in-food/109195/",
+   "published": "2026-12-21T19:35:11.000Z",
+   "description": "Food has long been one of the hardest industries to automate. Ingredients vary, recipes change and hygiene rules are strict. Yet AI is now earning its keep at both ends of the chain, from the production line to the restaurant dining room. On the factory floor Investment is following the results. Figures from the Association […]",
+   "excerpt": "Food has long been one of the hardest industries to automate. Ingredients vary, recipes change and hygiene rules are strict. Yet AI is now earning its keep at both ends of the chain, from the production line to the restaurant dining room.\nInvestment is following the results. Figures from the Association for Advancing Automation show North American food and consumer goods companies increased robot orders by 16% in units in the first quarter of 2026, even as overall orders stayed flat.\nMuch of that spending targets the most labour-intensive jobs. Chef Robotics says meal assembly accounts for nearly 60 to 70% of labour in food production, and its robots use computer vision and AI to handle different ingredients on the line. Combined with advanced imaging and flexible grippers, robots can now pick irregularly shaped foods that older machines couldn’t manage.\nThe less visible gains come from data. Robots only pay off if the right ingredients arrive at the right time, so producers are pairing automation with food and beverage manufacturing software that plans work, tracks ingredients by batch and keeps stock counts accurate in one system. When an allergen query or recall comes in, full lot traceability means a manufacturer can find every affected batch quickly instead of digging through spreadsheets, and real-time cost updates show how a price rise in one ingredient affects the whole recipe.\nRestaurants are further behind, but the pattern is similar. Kitchen robots that flip burgers or make pizzas grab the headlines, as this site’s look at the hunger for automated fast food shows, but the quicker returns often come from software.\nTake the phone. One booking platform says 63% of restaurants struggle to answer calls during busy periods, and every missed call can be a lost booking. AI voice agents now answer around the clock, deal with common questions and put reservations straight into the system.\nNo-shows are another target. Automated reminders, deposits for larger groups and waitlists that refill cancelled tables protect revenue without extra work for staff. Newer restaurant AI goes further, with guest profiles that build preferences and visit history automatically and AI concierge tools that help diners discover a venue through natural conversation.\nAcross the chain, the projects that pay off share three traits. They start with a clear, costly problem, whether that is labour on a packing line or empty tables on a Saturday night. They rely on connected data, bec"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Lumotive and onsemi develop long-range 3D sensing kit for autonomous robots",
+   "url": "https://roboticsandautomationnews.com/2026/12/21/lumotive-and-onsemi-develop-long-range-3d-sensing-kit-for-autonomous-robots/109184/",
+   "published": "2026-12-21T18:34:44.000Z",
+   "description": "Lumotive has introduced a programmable 3D sensing evaluation kit developed with onsemi to help engineers develop perception systems for autonomous robots. The ON140 kit combines Lumotive’s TX10 programmable illumination module with onsemi’s Hyperlux ID AF0130 indirect time-of-flight (iToF) depth sensor. It is designed for applications including warehouse robot navigation, localization, mapping and ground plane detection, […]",
+   "excerpt": "Lumotive has introduced a programmable 3D sensing evaluation kit developed with onsemi to help engineers develop perception systems for autonomous robots.\nThe ON140 kit combines Lumotive’s TX10 programmable illumination module with onsemi’s Hyperlux ID AF0130 indirect time-of-flight (iToF) depth sensor.\nIt is designed for applications including warehouse robot navigation, localization, mapping and ground plane detection, allowing engineers to evaluate several sensing functions with a single device.\nRobots operating in warehouses, factories and outdoor settings need to detect nearby obstacles and floor-level hazards while also identifying objects farther away. A conventional time-of-flight sensor illuminates its entire field of view at once, spreading the available optical energy across the scene.\nLumotive’s Light Control Metasurface instead steers and concentrates illumination under software control. Developers can direct the light toward particular regions of interest rather than illuminating the entire scene uniformly.\nThe company says this approach extends the range at which the depth sensor can capture high-resolution data, reduces errors arising from stray reflections and overexposure, and supports operation in direct sunlight.\nThe fully solid-state design has no moving parts. In a warehouse, for example, the same device could be configured to monitor the area immediately surrounding a robot, look farther down an aisle or detect obstacles near the floor.\nSam Heidari, CEO of Lumotive, says: “Programmable illumination makes perception a software decision, so sensing advances with the robot’s mission rather than its hardware.”\nAhmed Salem, vice president and general manager of the Intelligent Sensing Group at onsemi, says the kit provides a platform for developers to evaluate high-resolution, real-time depth sensing and integrated on-board processing in practical applications.\nBy combining several perception functions, the technology could reduce the number of individual sensors a robot requires, along with associated power consumption and integration work. The evaluation kit also provides a reference design for sensor manufacturers developing integrated 3D sensing products.\nLumotive has not specified the kit’s maximum sensing distance in its announcement. It says evaluation kits are available now and will demonstrate the technology at CES 2027 in Las Vegas, January 6–9.\nOur website relies on ads to provide free content and sustain our operations. By tur"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "IMI develops cooling system to help electronics manufacturer scale production",
+   "url": "https://roboticsandautomationnews.com/2026/12/21/imi-develops-cooling-system-to-help-electronics-manufacturer-scale-production/109183/",
+   "published": "2026-12-21T18:32:29.000Z",
+   "description": "IMI has developed a customized fluid control assembly for an electronics manufacturer seeking to expand its production capacity and improve the reliability of its burn-in testing equipment. The engineering company’s industrial automation team designed a compact solenoid valve manifold to improve the flow of cooling fluid and simplify the installation of additional testing systems. The […]",
+   "excerpt": "IMI has developed a customized fluid control assembly for an electronics manufacturer seeking to expand its production capacity and improve the reliability of its burn-in testing equipment.\nThe engineering company’s industrial automation team designed a compact solenoid valve manifold to improve the flow of cooling fluid and simplify the installation of additional testing systems.\nThe work comes as demand for high-performance computing and data center infrastructure increases pressure on electronics manufacturers to raise output while maintaining consistent product testing conditions.\nBurn-in testing involves operating electronic assemblies such as microprocessors and circuit boards under controlled conditions to identify potential failures before the products enter service.\nEffective thermal management is essential to maintaining the required test conditions and cooling the equipment after the cycle is complete. As production expands, limitations in the cooling system can affect the speed at which potential faults can be identified and additional testing capacity brought into operation.\nIMI says its unnamed customer needed valves able to operate at elevated temperatures and flow rates, withstand high differential pressures and repeated operating cycles, and fit within a restricted equipment footprint.\nThe engineering team developed a manifold based on its standard KIP series solenoid valves, modified to provide increased flow capacity. The assembly directs fluid to the areas where it is needed to control temperatures at circuit board level and supports faster cooling after testing.\nBy incorporating the required fluid control components into one preassembled unit, the company also reduced the number of separate parts the manufacturer needed to source, assemble and install.\nThe combination of targeted fluid distribution and a compact design is intended to improve the efficiency of the test cycle while simplifying the process of installing and commissioning more burn-in equipment.\nIMI says the system’s design supports reliability under demanding operating conditions, helping to reduce the risk of unplanned downtime. The company did not disclose the customer’s identity or provide quantified improvements in cooling time, production throughput or energy consumption.\nThe project illustrates how fluid control and thermal management – relatively specialized aspects of industrial automation – can influence the manufacturing capacity of complex computing hardware.\nO"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Hexagon study reveals gap between industrial autonomy ambitions and adoption",
+   "url": "https://roboticsandautomationnews.com/2026/12/21/hexagon-study-reveals-gap-between-industrial-autonomy-ambitions-and-adoption/109182/",
+   "published": "2026-12-21T18:30:39.000Z",
+   "description": "Industrial businesses expect to become considerably more autonomous over the next decade, but a global study commissioned by Hexagon suggests there is a substantial gap between those ambitions and their current capabilities. According to the company’s Autonomy Unlocked study, 24.1 percent of respondents reported that their organizations had achieved high or full autonomy, compared with […]",
+   "excerpt": "Industrial businesses expect to become considerably more autonomous over the next decade, but a global study commissioned by Hexagon suggests there is a substantial gap between those ambitions and their current capabilities.\nAccording to the company’s Autonomy Unlocked study, 24.1 percent of respondents reported that their organizations had achieved high or full autonomy, compared with 61 percent who expected to reach those levels within 10 years.\nThe results are based on a survey of 3,600 operational technology decision-makers and senior leaders, including C-suite executives, conducted by Opinion Matters in August 2026.\nPublished in November, the study covered the US, UK, Germany, France, China and India, with 600 respondents in each country. It included 100 respondents per country in each of six sectors: general manufacturing, construction, agriculture, aerospace and defense, automotive, and mining.\nThe figures reflect respondents’ assessments and expectations, rather than an independent audit of their organizations’ technology.\nAmong the markets surveyed, China had the highest reported proportion of respondents whose organizations had achieved high or full autonomy, at 29 percent, compared with 16 percent in the UK, the lowest figure, and 25 percent in the US.\nThe study distinguished six levels of maturity, ranging from completely human-controlled operations at Level 0 to independent coordination of end-to-end operations across functions at Level 5. High autonomy (Level 4) represents independent management of complex specialist workflows within a defined area.\nAcross all six countries, 39 percent of respondents believed their industries were entering an urgent race to adopt autonomy, and 35 percent identified it as the most important potential source of competitive advantage over the next decade.\nCost remains a barrier, particularly in the US, where 42.2 percent of respondents identified implementation or capital expenditure costs as an obstacle, compared with 29.5 percent in Germany, 30.8 percent in the UK and 34.3 percent in China.\nAmong respondents whose organizations already had some automation, 17.6 percent in the US reported achieving cost reductions, compared with 25.7 percent globally and 38.7 percent in India. This measure applies only to that subset of respondents, not to all surveyed leaders.\nGlobally, 40 percent of respondents believed interest in generative AI was distracting organizations from investment in operational autonomy. Only 22 pe"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "When the Cloud Goes Dark: The Hidden Fragility of Digital Supply Chains",
+   "url": "https://logisticsviewpoints.com/2026/12/21/when-the-cloud-goes-dark-the-hidden-fragility-of-digital-supply-chains/",
+   "published": "2026-12-21T18:19:51.000Z",
+   "description": "Three cybersecurity incidents in three months at medical imaging giant RadNet expose a fundamental weakness in enterprise digital transformation: operational efficiency without assured operational continuity. Last week, I visited a diagnostic imaging center for a medical examination. The imaging technology was sophisticated, but the digital infrastructure supporting access to the results was considerably less reassuring. […] The post When the Cloud Goes Dark: The Hidden Fragility of Digital Supply Chains appeared first on Logistics Viewpoints .",
+   "excerpt": "Three cybersecurity incidents in three months at medical imaging giant RadNet expose a fundamental weakness in enterprise digital transformation: operational efficiency without assured operational continuity.\nLast week, I visited a diagnostic imaging center for a medical examination. The imaging technology was sophisticated, but the digital infrastructure supporting access to the results was considerably less reassuring. Approximately one week later, the patient-facing application remains unavailable to me. Meanwhile, RadNet, one of America’s largest medical imaging enterprises, has disclosed cybersecurity incidents occurring in three consecutive months.\nWhether in healthcare, manufacturing, transportation or distribution, enterprises are confronting the same architectural vulnerability: physically functional operations increasingly depend on digitally fragile infrastructure. When the information systems through which people access, coordinate and act on the output of those operations become unavailable, the consequences extend far beyond cybersecurity. This is fundamentally a supply chain resilience problem.\nAccording to RadNet’s December 11 SEC filing , cybersecurity incidents affected three distinct components of its technology ecosystem. In October, a vulnerability in older radiology software was exploited, exposing one customer’s environment to unauthorized data access. In November, a compromised third-party integration server required isolation, credential remediation and service migration, although clinical workflows continued. In December, measures taken to contain a cloud infrastructure incident interrupted selected customer services and clinical workflows.\nThe HIPAA Journal reports that RadNet operates 439 diagnostic imaging centers across 11 states, performing more than 12 million imaging procedures annually. That amounts to approximately 33,000 procedures per calendar day across its network, although the number of facilities and patients directly affected by the December incident remains undisclosed. The three incidents illustrate distinct but interconnected enterprise technology risks: legacy software exposure, third-party integration dependencies and centralized cloud infrastructure.\nRadNet indicated that, as of December 11, the incidents had not materially impaired its overall operations or patient services. That corporate assessment highlights an important distinction in enterprise risk management: financial materiality measures consequence"
+  },
+  {
+   "group": "ai",
+   "source": "Hugging Face",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "published": "2026-12-21T18:12:39.000Z",
+   "description": "",
+   "excerpt": "Today, we release the LFM3-DFlash2 drafter family : LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 , speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B . We tuned them for the 4-bit versions of LFM3, because that is how you most likely run LFM3 on an edge device. We also validated them with the recommended LFM3 sampling settings. As a result, you get much faster decoding on laptops and phones, with the same output as the target model alone.\nIn speculative decoding, a small draft model guesses several upcoming tokens. The large target model then checks all of them in one pass and keeps the guesses up to the first one it disagrees with. DFlash drafts a whole block of tokens in a single pass instead of one at a time. DFlash2 extends this idea, but keeps several candidates for each position and uses a small selector to pick the most likely path.\nIn our approach, we go one step further and build a tree from the most likely candidates. Each candidate is scored by the probability of its whole path from the current token, and the tree holds the top-scoring ones. So the tree's shape adapts to the drafter. When the drafter is confident, the tree is one long path. When it's unsure, the tree branches into several alternatives.\nThe target model then verifies the whole tree in a single forward pass. For this, each node attends only to the prompt and its own ancestors. With greedy decoding, a drafted token is kept only if the target would have picked it. With sampling, a modified rejection sampling scheme ( Leviathan et al. , Chen et al. ) keeps the output distribution identical to the target model alone. The drafter only changes how fast the tokens arrive.\nEach drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16). We train the two drafters on rollouts from the BF16 versions of LFM3-1.7B and LFM3-VL-2B. At inference time, the drafters run against their 4-bit targets. That means, after each epoch, we measure the acceptance rate with the 4-bit model and pick the checkpoint based on this instead of the validation loss.\nThe 4-bit target depends on the chip. On the M5 Max, it’s the public LFM3 Q4_0 QAD checkpoint. On the Galaxy S26 Ultra, it is a 4-bit weight format built for the Snapdragon NPU. Both stay close enough to the BF16 model that one drafter works for both without retraining.\nWe measure speed with our own inference engine, released for Apple silicon as lfm3-metal , at batch size 1 with 4-bit targets and the recommended LFM3 "
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "Modernizing ERP Without Paralyzing the Supply Chain",
+   "url": "https://logisticsviewpoints.com/2026/12/21/modernizing-erp-without-paralyzing-the-supply-chain/",
+   "published": "2026-12-21T18:00:00.000Z",
+   "description": "ERP migration should be managed as a controlled transition of operational capabilities, with explicit ownership of data, transactions and recovery at every stage. The post Modernizing ERP Without Paralyzing the Supply Chain appeared first on Logistics Viewpoints .",
+   "excerpt": "ERP migration should be managed as a controlled transition of operational capabilities, with explicit ownership of data, transactions and recovery at every stage.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nThe most dangerous period in the life of an enterprise resource planning system may be the period during which its successor is being installed. The existing system continues to process purchase orders, production requirements, inventory movements, customer orders and financial transactions. The new system introduces different data structures, interfaces and workflows. For some period, the enterprise must manage both the business and the transformation of the machinery through which the business is managed.\nA supply chain planning platform implemented during an ERP migration faces a particularly interesting challenge. The planning software needs reliable data about demand, inventory, capacity and supply commitments. The ERP migration may change the meaning, structure or timing of precisely those inputs. A planner who receives an inaccurate inventory balance does not necessarily know whether the problem is a physical shortage, a conversion error or an interface that has failed to deliver a transaction.\nThe objective of ERP modernization is therefore not simply to replace an application. It is to transfer operational capabilities without losing the continuity and integrity of the business.\nERP projects often organize implementation around modules: finance, procurement, inventory, manufacturing and order management. This is reasonable for configuring software. It is less satisfactory for assessing whether the enterprise can continue to serve customers. A shipment may require a sales order, an inventory reservation, a warehouse instruction, transportation coordination, a delivery confirmation and a financial transaction. The customer experiences one process, not six modules.\nThe modernization roadmap should identify critical end-to-end business capabilities and the systems necessary to perform them. For each capability, determine which system owns the relevant transaction and which systems consume the resulting information. Document the conditions under which that ownership changes during the migration. If both the old and new platforms believe they are authorized to update inventory, the enterprise has a governance problem before it has a technology problem.\nThis is especially important when implementing a new planning applic"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Beyond single-axis joints: How spherical joints could transform humanoid robotics",
+   "url": "https://roboticsandautomationnews.com/2026/12/21/beyond-single-axis-joints-how-spherical-joints-could-transform-humanoid-robotics/109178/",
+   "published": "2026-12-21T17:36:05.000Z",
+   "description": "Much of the discussion surrounding humanoid robotics today is concerned with artificial intelligence, particularly the ability of robots to learn from observing human behavior. But an equally important question is whether the mechanical components of robots need to evolve to enable them to reproduce the full range, fluidity and efficiency of human movement. Watch a […]",
+   "excerpt": "Much of the discussion surrounding humanoid robotics today is concerned with artificial intelligence, particularly the ability of robots to learn from observing human behavior. But an equally important question is whether the mechanical components of robots need to evolve to enable them to reproduce the full range, fluidity and efficiency of human movement.\nWatch a human being reach for an object, turn their head or throw a ball. The movements are generally fluid and continuous, with different parts of the body working together in a remarkably coordinated manner.\nBy comparison, even some of the most advanced humanoid robots currently available exhibit movements that betray their underlying mechanical architecture.\nWhile improvements in AI, motion control and actuator technology are certainly helping to narrow this gap, perhaps a more fundamental change in the design of robotic joints is required.\nOne possibility is the much wider adoption of mechanically spherical joints – powered versions of the ball-and-socket joints found in the human body.\nConventional industrial robots have generally been designed around a series of rotary or linear joints, each providing a particular degree of freedom.\nA typical six-axis industrial robot achieves its impressive range of motion by coordinating several independently powered joints. This architecture has proved extremely successful in manufacturing applications such as welding, painting, assembly and material handling.\nBut humanoid robots present a somewhat different engineering challenge.\nRather than performing a relatively predictable set of tasks inside a controlled industrial environment, humanoids are increasingly being designed to operate in spaces built for humans and undertake a potentially enormous variety of activities.\nThe human shoulder and hip are particularly interesting from this perspective. Both incorporate ball-and-socket joints that allow movement around three rotational axes within a relatively compact anatomical structure.\nOf course, human joints are supported by an extraordinarily sophisticated network of muscles, tendons, ligaments and nerves. Replicating the ball-and-socket mechanism alone would not reproduce all their capabilities.\nNevertheless, the underlying mechanical principle offers an interesting starting point for a new generation of robotic components.\nOne potential advantage of a spherical joint is its ability to change orientation around a common center of rotation, potentially followi"
+  },
+  {
+   "group": "wh",
+   "source": "DC Velocity",
+   "title": "Amazon expands 30-minute delivery to more than 300 cities and towns",
+   "url": "https://www.dcvelocity.com/transportation/trucking/last-mile/amazon-expands-30-minute-delivery-to-more-than-300-cities-and-towns",
+   "published": "2026-12-21T17:25:55.000Z",
+   "description": "E-commerce and logistics giant Amazon has expanded its 30-minute delivery service to more than 300 cities and towns across 18 states , showing steep growth from just a few dozen communities earlier this year, the company said. Where the “Amazon Now” service is available, customers will see a 30-minute delivery option in the banner of the Amazon app or on the Amazon homepage. The service’s ultrafast speed comes from a network of small facilities located close to where customers live and work. Each order travels a shorter distance, so it can reach a customer’s door within minutes. Through the en",
+   "excerpt": "“Amazon Now” service had been available in just a few dozen communities earlier this year.\nE-commerce and logistics giant Amazon has expanded its 30-minute delivery service to more than 300 cities and towns across 18 states , showing steep growth from just a few dozen communities earlier this year, the company said.\nWhere the “Amazon Now” service is available, customers will see a 30-minute delivery option in the banner of the Amazon app or on the Amazon homepage. The service’s ultrafast speed comes from a network of small facilities located close to where customers live and work. Each order travels a shorter distance, so it can reach a customer’s door within minutes.\nThrough the end of the year, Prime members get free Amazon Now delivery on orders above $25 in most areas. Once the offer ends, Prime members pay a delivery fee of $3.99 per order, while customers without a Prime membership pay $13.99.\nThe Amazon Now service is available only for select goods, not the entire universe of items on Amazon’s website. However, that available inventory now includes thousands of items, including fresh groceries, wine and spirits, household essentials, and last-minute gifts. Most locations are open around the clock.\nSome of the fastest Amazon Now orders arrived in about eight minutes, such as: cold medicine on a sick day in Philadelphia, chocolate chips mid-recipe in Minneapolis, and painter’s tape in Dallas.\nAccording to Amazon, its 30-minute service is the latest addition to its range of fast delivery options, alongside:\n“The holidays are full of last-minute moments, and Amazon Now is built for exactly that,” said Beryl Tomay, vice president of transportation at Amazon. “Whether it’s a gift exchange at the office, a missing dinner ingredient, batteries for a new toy—or just about anything else on the list—customers can get it delivered in minutes so they can spend less time running errands and more time enjoying the season.”"
+  },
+  {
+   "group": "wh",
+   "source": "DC Velocity",
+   "title": "Cargo criminals are using fraudulent delivery instructions, Verisk says",
+   "url": "https://www.dcvelocity.com/supply-chain/other-services/safety-security/cargo-criminals-are-using-fraudulent-delivery-instructions-verisk-says",
+   "published": "2026-12-21T17:23:32.000Z",
+   "description": "Criminals are using fraudulent delivery instructions to redirect freight already in transit, according to a warning by Verisk CargoNet to shippers, brokers, and carriers. The tactic comes as the holiday shipping season is already well underway, and it adds to longstanding holiday cargo theft risks, when facility closures, reduced staffing, and unattended shipments can create opportunities for thieves. In response, Verisk CargoNet recommends that shippers, brokers, and carriers strengthen security and verification procedures from December 23 through January 2. \"The week between Christmas and Ne",
+   "excerpt": "Tactic can redirect freight already in transit, adding to existing holiday cargo theft risks.\nCriminals are using fraudulent delivery instructions to redirect freight already in transit, according to a warning by Verisk CargoNet to shippers, brokers, and carriers.\nThe tactic comes as the holiday shipping season is already well underway, and it adds to longstanding holiday cargo theft risks, when facility closures, reduced staffing, and unattended shipments can create opportunities for thieves.\nIn response, Verisk CargoNet recommends that shippers, brokers, and carriers strengthen security and verification procedures from December 23 through January 2.\n\"The week between Christmas and New Year's is when the docks go quiet and the freight sits,\" said Keith Lewis, vice president of operations at Verisk CargoNet. \"Thieves are counting on nobody noticing until January. Know where your loaded equipment is every day of the holiday break, and confirm every pickup and every address change with someone you know.\"\nSpecifically, carriers and drivers should independently verify any delivery address changes by contacting the broker or shipper using a phone number already on file, rather than one provided in a message, he said.\nThat’s because while thieves continue to target unattended trailers and parked trucks, these newer schemes target freight already in transit. Criminals posing as brokers, shippers or receivers contact drivers or dispatchers by email or phone with fraudulent delivery changes, sometimes offering additional pay to redirect shipments to locations they control.\nThese messages often use look-alike email domains that mimic legitimate broker addresses, sometimes substituting visually similar characters from other alphabets. They may also reference the broker representative assigned to the shipment, making the requests harder to detect.\n\"The holidays create opportunities for cargo thieves because shipments are delayed, facilities are closed, and carriers are under pressure to complete deliveries,\" Lewis said. \"Criminals exploit those conditions by impersonating legitimate business contacts to redirect freight. A convincing email or phone call can be all it takes if a delivery change isn't independently verified.\"\nBy the numbers, CargoNet's year-end holiday theft analysis identifies 381 supply chain theft incidents across the United States and Canada during the Christmas and New Year's holiday periods from 2021 through 2025. Those incidents included 225 invo"
+  },
+  {
+   "group": "wh",
+   "source": "DC Velocity",
+   "title": "760 long-duration truck parking stops occur on U.S. highway ramps each night",
+   "url": "https://www.dcvelocity.com/transportation/trucking/760-long-duration-truck-parking-stops-occur-on-u-s-highway-ramps-each-night",
+   "published": "2026-12-21T17:20:46.000Z",
+   "description": "An estimated 760 long-duration truck parking stops occur on US highway ramps each night, according to the second annual nationwide study by Altitude by Geotab and transportation infrastructure firm HNTB. The study found that nearly half of drivers (47%) who stopped on ramps had under an hour left before reaching their legal driving limits, and one in five stopped with no designated truck parking within five miles. According to Geotab, the Federal Highway Administration cites truck parking shortages as a national safety concern. With federal hours of services (HOS) rules limiting truck drivers ",
+   "excerpt": "Before stopping on a ramp, trucks had typically traveled 532 miles and accumulated nine hours and 47 minutes of driving since their previous long rest, Geotab study finds.\nAn estimated 760 long-duration truck parking stops occur on US highway ramps each night, according to the second annual nationwide study by Altitude by Geotab and transportation infrastructure firm HNTB.\nThe study found that nearly half of drivers (47%) who stopped on ramps had under an hour left before reaching their legal driving limits, and one in five stopped with no designated truck parking within five miles.\nAccording to Geotab, the Federal Highway Administration cites truck parking shortages as a national safety concern. With federal hours of services (HOS) rules limiting truck drivers to 11 hours of driving within a 14-hour working window, drivers are mandated to have breaks and look for a place to park.\nAs drivers approach their legal driving limits, finding available parking can become more challenging. Drivers may stop earlier than planned or continue searching as their remaining time decreases. In some cases, trucks ultimately park on highway ramps, where an extended stop alongside moving traffic can create safety risks for truck drivers and other road users.\n\"A driver approaching the end of their available hours needs somewhere suitable to stop within reach,\" said Nate Veeh, AVP, Business Development, Altitude by Geotab. \"When parking is difficult to find, searching takes time away from moving freight and adds pressure at the end of a long working day. These findings give planners a clearer picture of where that pressure occurs, helping them direct investment and measure the difference it makes.\"\nBy the numbers, the study recorded 101,632 ramp stops by Class 7–8 trucks lasting between nine and 12 hours between November 2025 and October 2026. Scaled to the national heavy-duty truck population, that represents approximately 277,000 events over the year, down 15% from the previous study.\nGeotab said that together, the findings support a need for a combination of new parking along long-haul routes, expanded capacity at existing facilities, and provision near freight destinations.\nThe study supports those needs with statistics showing that 20% of long-duration ramp stops occurred with no identified truck stop, public rest area or designated parking facility within five miles. This share reached 47% in California, 44% in Utah, 39% in Kansas and 38% in Washington, pointing to gaps "
+  },
+  {
+   "group": "ai",
+   "source": "Hugging Face",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21T17:08:49.000Z",
+   "description": "",
+   "excerpt": "NVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.\nYou can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can use the same interface to send motion commands and receive camera images, sensor readings, and robot state from either a simulated or physical Microduck. This tutorial uses that integration to build an agent application that interprets text requests and camera observations to control the robot.\nNVIDIA Jetson Orin Nano runs the agent application and Pollen’s robot controller, while a GPU workstation runs Isaac Sim with Newton Physics Engine to simulate Microduck and its environment. This hardware-in-the-loop (HIL) setup lets developers evaluate the application on its target Jetson hardware and repeat tasks under controlled conditions.\nFigure 1 summarizes the hardware-in-the-loop workflow.\nFigure 1. Skills trained with Isaac Lab and Newton become agent tools; Jetson controls Microduck in Isaac Sim and receives camera and state feedback.\nPrepare a Linux GPU workstation to run NVIDIA Isaac Sim 6.2 and a Jetson Orin Nano to run the agent application and Pollen’s robot control software. Clone the Microduck repository and use the same release on both computers.\nUse a Linux GPU workstation with Docker and NVIDIA GPU support. Review the Isaac Sim license , then pull the simulator image.\nThen clone the repository and run the workstation setup:\nThe script prepares the Python environment, pulls Isaac Sim 6.2.0, checks GPU access, downloads and verifies the robot model and policies, and prepares the bundled office café scene.\nStart with an NVIDIA Jetson Orin Nano Super Developer Kit and install the latest supported NVIDIA JetPack SDK . Follow the official getting-started guide for storage preparation, firmware updates, and first-time setup.\nConnect Jetson to your network and confirm that the workstation can reach it over SSH. Then clone the same repository revision used on the workstation into your preferred directory and run the Jetson setup script:\nThe setup script prepares the application, Hermes agent, Pollen services, WebRTC camera support, and local model runtimes. The application uses NVIDIA Nemotron 3.5 Bolt E2B 2GB for language understanding, to"
+  },
+  {
+   "group": "wh",
+   "source": "DC Velocity",
+   "title": "AlixPartners: three transportation trends to watch in 2027",
+   "url": "https://www.dcvelocity.com/transportation/alixpartners-three-transportation-trends-to-watch-in-2027",
+   "published": "2026-12-21T16:58:47.000Z",
+   "description": "This year’s extended peak shipping season is finally beginning to wind down, and companies are looking ahead to the new year and contract season. To help them set expectations for the year ahead, AlixPartners, a consulting company, recently released its “Supply Chain Market Update” for North America and Europe. The report identifies three trends currently shaping the transportation market: Ocean rates are easing, but service remains poor. According to AlixPartners, Shanghai to Los Angeles shipping rates fell by 6% in late October and Shanghai to New York rates fell by 5%. Service levels, howev",
+   "excerpt": "Consulting company says ocean rates are easing while trucking capacity remains tight and air freight rates stay high.\nThis year’s extended peak shipping season is finally beginning to wind down, and companies are looking ahead to the new year and contract season. To help them set expectations for the year ahead, AlixPartners, a consulting company, recently released its “Supply Chain Market Update” for North America and Europe. The report identifies three trends currently shaping the transportation market:\nAlixPartners recommends that shippers re-evaluate their assumptions for which mode is best for shipping their products. For example, high trucking rates may mean that it is more cost-effective to ship by intermodal. The company also says that shippers should start bid planning now as major lanes are often negotiated in Q1 or Q2."
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "Chipotle deploys AI forecast tool, creates AI exec role",
+   "url": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+   "published": "2026-12-21T16:05:20.000Z",
+   "description": "The chain&rsquo;s new Cook to Needs tool will offer employees predictions for ingredient needs based on sales data and catering orders.",
+   "excerpt": ""
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+   "url": "https://latent.space/p/yc-ai/",
+   "published": "2026-12-21T16:00:00.000Z",
+   "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+   "excerpt": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.\nWhy YC’s codebase blew past 4 million lines\nHow Bookface evolved into a suite of software for founders\nYC becoming an early customer of its own startups\nGPU access for YC startups and data centers in space\nHow founders can go from zero to $2M ARR during a YC batch\nWhy founders can now pivot several times in one batch\n0:00 Cold open 0:48 Introducing Jared Friedman 1:45 The viral YC codebase chart 4:49 How YC built its internal software 6:03 Inside Bookface 12:43 Software tools for founders 17:28 YC partners writing code 20:57 YC as a customer 24:38 AI avatars of YC partners 36:37 GPU access 43:19 StarCloud 46:10 AI-native startup batches 49:11 Faster pivots 57:48 Agent Phone 1:01:46 Hard tech’s rise\nFresh ideas, original reporting, and deep conversations in your inbox.\nEurope's flagship technical AI conference returns for three days, bringing the world's leading AI labs, platforms and tools to Europe's builders.\nFind more essays and conversations in the archive →\nPlease enable JavaScript to sign in or subscribe. You can still read the articles .\nA conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.\nThariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.\nMarc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.\nPriscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.\nAnima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.\nJohn Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.\nAnthropic brings interactive apps into Claude with an open MCP standard for richer AI interfaces.\nWhat Sam Altman’s town hall reveals about building startups in the age of AI.\nMoonshot’s multimodal model brings competitive coding, native image and video understanding, and parallel agents.\nFree. Change your preferences or unsubscribe any time.\nA conversation wit"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "How E-Commerce Is Rewriting the Economics of Transportation Management",
+   "url": "https://logisticsviewpoints.com/2026/12/21/how-e-commerce-is-rewriting-the-economics-of-transportation-management/",
+   "published": "2026-12-21T15:34:15.000Z",
+   "description": "Fragmented orders, tighter delivery windows, and omnichannel fulfillment are changing transportation economics. Jim Frazer examines how these developments affect TMS requirements, integration with order and warehouse systems, and the balance between freight efficiency and customer service. The post How E-Commerce Is Rewriting the Economics of Transportation Management appeared first on Logistics Viewpoints .",
+   "excerpt": "Fragmented orders, tighter delivery commitments, and more complicated fulfillment networks are forcing companies to rethink how transportation is planned and executed. The old assumptions about freight optimization are becoming less reliable.\nA retailer's transportation management system produces an efficient distribution plan on Monday morning. Loads are consolidated, carrier capacity is assigned, and the projected freight costs fall comfortably within budget.\nBy lunchtime, the order profile has changed. An online promotion has shifted demand toward a different region. Several stores require emergency replenishment. A distribution center is running behind its shipping schedule, and customers are expecting delivery dates that were promised before the transportation plan was created.\nThe original plan may still be mathematically optimal. It is simply no longer relevant.\nThis is one of the more important changes taking place in transportation management. E-commerce and omnichannel fulfillment are not merely increasing shipment volumes. They are changing the structure, timing, and economics of the transportation decisions companies must make.\nARC Advisory Group's 2026 Transportation Management Systems MarketMap identifies e-commerce growth, increasing service expectations, flexible business models, and integrated transportation execution among the forces reshaping the market. The significance extends beyond retailers. Manufacturers, consumer products companies, distributors, and logistics service providers are experiencing similar pressure as order patterns become more fragmented and delivery commitments become more demanding.\nTransportation management is becoming less about optimizing a relatively stable shipment plan and more about managing the continuous interaction between demand, fulfillment, capacity, and cost.\nBuy the 2026 ARC TMS MarketMap — Contact ARC today for pricing and access.\nTraditional freight optimization depends heavily on economies of scale. Organizations consolidate orders, build larger shipments, select economical transportation modes, and use available equipment capacity as efficiently as possible. The financial logic is straightforward: moving more freight in fewer, better-utilized movements generally reduces the cost per unit transported.\nE-commerce complicates that logic. Customer orders are frequently smaller, delivery destinations are more dispersed, and service windows are tighter. Distribution networks must coordinate replenishme"
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "UNFI brings full-case automation online at Illinois site",
+   "url": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+   "published": "2026-12-21T15:15:31.000Z",
+   "description": "The grocery distributor has also finished implementing a warehouse management system at 11 facilities, President and COO Giorgio &ldquo;Matteo&rdquo; Tarditi said.",
+   "excerpt": ""
+  },
+  {
+   "group": "ai",
+   "source": "OpenAI",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "published": "2026-12-21T14:00:00.000Z",
+   "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "excerpt": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.\nEverything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.\n“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”\n“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”\n“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”\n“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”\n“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”\nIf your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .\nWe’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\nThe first model we’re making available through Voyager is GP"
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
+   "url": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
+   "published": "2026-12-21T12:51:00.000Z",
+   "description": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
+   "excerpt": ""
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
+   "url": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
+   "published": "2026-12-21T12:32:00.000Z",
+   "description": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
+   "excerpt": ""
+  },
+  {
+   "group": "ai",
+   "source": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21T06:00:00.000Z",
+   "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "excerpt": "Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems that physicists have pursued for decades.\nOne paper builds on previous research by many physicists to synthesize the simplest model yet of an accelerating universe in M-theory, a leading approach to unifying gravity and quantum mechanics. Accelerated expansion depends on an intricate balance of forces, including those arising from quantum fluctuations, which the study authors were able to calculate with unusual precision.\nThe other describes a way to simulate the fundamental particles that comprise matter over time, while preventing unwanted particles from distorting those simulations. The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact.\nIn a new preprint ⁠ (opens in a new window) , physicists G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba describe how GPT‑Ada helped them develop a simpler model of accelerated cosmic expansion than researchers had seen before.\nIn 1998, astronomers studying distant exploding stars ⁠ (opens in a new window) discovered that the expansion of our universe is speeding up. For nearly three decades, physicists have investigated how that could happen within a theory that brings gravity and quantum mechanics together.\nOne leading candidate, M‑theory, includes extra dimensions of space that could be curled up too tightly for us to notice. One of the challenges is finding the right balance of forces to keep those dimensions small while the three familiar dimensions expand faster and faster. Many researchers have contributed important work toward this goal.\nIn earlier work ⁠ (opens in a new window) , physicists De Luca, Silverstein, and Torroba showed how a force arising from quantum fluctuations in empty space, known as the Casimir force, could help maintain that balance.\nFor the new work, the model combined their approach with ideas developed over decades by several other groups of physicists highlighted in the preprint, including elements of early works by Giddings, Kachru, and Polchinski ⁠ (opens in a new window) ; Horava and Witten ⁠ (opens in a new window) ; and many others. The result was the simplest model yet of stable, accelerating expansion in M-theory.\nThis simplicity, along with the gentle spacetime curva"
+  },
   {
    "group": "ai",
    "source": "BestBlogs 每日早报",
@@ -264,6 +472,69 @@
    "published": "2026-12-21T06:00:00.000Z",
    "description": "📝 今日导语 Atlassian 谈何时委派，编程测试教智能体自己修错，支付宝解释应用如何接住用户意图。 🏷 今日关键词： 智能体协作 编程测试 支付宝 模型用量 聊天机器人迎合 📰 今日精选内容 你会让 AI 智能体替你开会吗？｜Atlassian CEO Mike Cannon-Brookes Latent Space &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 89 面向编程智能体的测试 Elevate &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 SEE Conf 演讲回顾｜AI 时代的端体验与创新 支付宝体验科技 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 2026 年 AI 使用状况 DEV Community: machinelearning &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 斯坦福 CS547 人机交互研讨课：社交媒体与 AI 如何让人持续使用 Stanford Online &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 92 Dharma AI 如何在 AWS 上用微调模型把推理成本降低 99% AWS Events &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 90 利用 Spanner 上的",
    "excerpt": "推荐理由 · Atlassian CEO 把与智能体一起工作和把任务委派给智能体分开讨论。他用 Jira 工作项解释该向智能体提供哪些项目背景，也用 Story Factory 说明如何把代码改动变成可给用户看的演示。做协作产品的人可以先决定哪部分判断要留在团队手里。\nAtlassian CEO Mike Cannon-Brookes 解释团队如何向智能体委派任务、为它们提供有用的上下文，以及在软件产量提高后怎样把审核留给需要的改动。\n推荐理由 · Addy Osmani 建议把测试做成编程智能体能独立运行、能判定成败、看到报错就知道下一步查什么的检查。已有测试套件的团队可以沿用户流程补上那些单元测试看不到的结果，再让智能体自己运行和修正。\n从单元测试、集成测试到端到端测试和基于属性的测试，有效的测试策略对于帮助编程智能体自我纠错、扩展开发工作流至关重要。\n推荐理由 · 支付宝把理解意图、生成界面和落实操作分成不同的终端职责。李彦男介绍从卡片渲染到云端执行的做法，给应用团队一个现实问题：用户说出目标以后，哪些状态要留在界面上，哪些动作仍需要人确认？\n支付宝技术团队在 SEE Conf 2026 分享其构建 AI 时代端体验的实践：通过 Agentic 终端架构、生成式渲染、UI Agent 执行、灵动执行、CloudAlipay 云端运行及 A2A 多智能体互通，实现用户意图的自然表达与可靠执行。\n推荐理由 · LLM Gateway 分开统计了请求量和 Token 用量，开放权重模型在两张表里的份额差得很远。做模型采购的人可以用自己的流量复查，账单有多少来自长上下文、重复输入与缓存。\n这份报告汇总 LLM Gateway 2025 年 12 月至 2026 年 11 月的流量：2026 年 11 月，开放权重模型占 70% 的 token、18% 的请求，Anthropic、Google 和 OpenAI 合计处理 54% 的请求，自报为编程智能体的客户端占 59% 的 token。\n推荐理由 · 研究者在斯坦福报告里发现，被肯定的用户更喜欢聊天机器人，回复里的事实才更直接关系到信念变化。做聊天产品时，可以把好评和用户判断是否变准分开测。\nSteve Rathje 用社交媒体实地实验和七项聊天机器人研究说明，参与度可能与用户真正重视的东西背离，定向干预也可能比单独发出警告更有效。\n推荐理由 · Dharma AI 的葡语判例检索案例把小模型微调的精度变化和月度推理开销放在一起。重复运行的专用任务可借这组口径评估换模型是否划算。\nDharma AI 报告称，为巴西一家法院做判例检索时，他们改用微调模型，将每月推理开销从约 20 万降至 1000，准确率下降了两个百分点。\n推荐理由 · Google Cloud 把代码符号和调用关系放进可查询的图谱，让编程智能体少做重复文件扫描。维护大仓库的团队可以先比较定位同一处行为需要读多少文件。\nGoogle Cloud 在开源仓库的内部 A/B 测试中报告，以 Spanner 上的代码图谱替代常规文件检索后，AI 编程智能体的 token 用量最多降低 50%，工具调用次数最多减少 65%。\n推荐理由 · 作者发现检查器接受了一项遗漏关键行为的规格。准备验证生成代码的团队可以先让人读清楚到底要求程序做到什么，再看自动证明通过没有。\n本文深入介绍 proofloop：一个使用 Rattle 语言和 AnTT 证明助手验证 AI 生成代码契约的测试框架，并用 7 项规范评估了 3 款 Claude 模型。\n推荐理由 · ChatCut 把素材汇集、对话改片和成片回传接进微信。内容团队可以照着一次真实修改流程，看哪道交接可以移到群里、哪一道仍值得人工确认。\nChatCut 推出「内容工厂」，通过微信接入实现从素材收集、视频剪辑、动效包装到内容发布的完整闭环，显著缩短剪辑时间并提升画面质量。\n推荐理由 · 综述把模型的视觉推理拆成再看一眼、继续推理和停止三项选择。做多模态评测的人可以借这套拆法判断多花算力究竟换来了什么。\n本文提出将视觉推理建模为计算受限的主动感知问题，梳理多模态基础、潜在推理、智能体视觉、视频理解与高效推理五大方向，评估规范并提出六个关键开放问题。\n推荐理由 · EvoWiki 让会议决定同时保留现行版本和历史版本。做企业问答时，可以用同一项目不同日期的问题检查系统是否找到对应的决定。\nEvoWiki 通过状态覆盖记录会议决定，让大模型准确把握跨会议公测日期，提升问答准确性。\n推荐理由 · DoorDash 将派单状态协调和高开销优化计算拆开。做实时机器学习的团队可以借此分辨该先改善算力瓶颈，还是先解决输入更新过快的问题。\nDoorDash 通过将协调与计算分离的分布式架构重构，使派单吞吐量提升 10 倍，峰值可用性达 99.99%，并支持机器学习和强化学习模型在派单工作流中的运行。\n推荐理由 · vLLM Ascend 将热门专家的重分配移出推理关键路径。部署多卡混合专家模型时，可以分开观察专家拥挤和在线迁移的代价。\n本文介绍 vLLM Ascend 的异步 EPLB：一种采用三平面异步专家并行的负载均衡器，通过 STAIR 部署策略、HIXL 单边传输和融合路由来减少 NPU 瓶颈，使 MoE 推理吞吐量最高提升 7.5%。\n推荐理由 · Film World Model 先搭出共享的三维片场，再从不同机位生成镜头。做连续视频的人可以单独检查空间走位与画面质量。\n华中科技大学等团队提出Film World Model框架，首创将电影拍摄视为可执行世界的观察，通过动态世界图、电影编译器和三维模拟器实现统一电影生成，显著提升跨镜头一致性和角色稳定性。\n推荐理由 · Copilot Fusion 把路由收益和切换模型损失的缓存一起计算。试验多模型编排时，可以同时追踪重做次数与上下文复用情况。\nCopilot Fusion 是 GitHub 的多模型编排系统，通"
+  },
+  {
+   "group": "ai",
+   "source": "OpenAI",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21T05:44:00.000Z",
+   "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "excerpt": "The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.\nThrough OpenAI Voyager ⁠ , we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.\nTo explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.\nAlongside filmmakers at Native Foreign ⁠ (opens in a new window) and Amersia ⁠ (opens in a new window) , we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.\nAt OpenAI, a small team built an original game from scratch in Unreal Engine ⁠ (opens in a new window) , drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.\nFor game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.\nHere’s what we learned while building two games in two weeks.\nNote: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.\nNative Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.\nAdapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling,"
+  },
+  {
+   "group": "wh",
+   "source": "MH&L",
+   "title": "Physical AI and the Next Phase of Warehouse Automation: What Operators Should Evaluate in 2027",
+   "url": "https://www.mhlnews.com/technology-automation/article/55425945/physical-ai-and-the-next-phase-of-warehouse-automation-what-operators-should-evaluate-in-2027",
+   "published": "2026-12-21T05:05:00.000Z",
+   "description": "One of the most promising applications of Physical AI is mobile manipulation, which combines autonomous movement with robotic picking.",
+   "excerpt": "Steps to take to evaluate robotic investments in 2027:\nWarehouse operators have long faced a difficult automation challenge: how to handle increasingly diverse inventory and order profiles without building systems around every individual product or workflow. Advances in Physical AI are beginning to change what's possible.\nImprovements in perception, reasoning, and robotic manipulation are enabling systems to handle greater inventory variability, adapt to changing operating conditions, and take on fulfillment tasks that were hard to automate just a few years ago.\nFor warehouse operators evaluating automation investments in 2027 and beyond, these developments create significant opportunities. It also raises practical questions. Which capabilities are ready for production? How will they hold up on a busy warehouse floor? And where will they deliver the most value?\nPhysical AI enables robots to perceive their surroundings, make decisions, and execute physical tasks in environments that are constantly changing. One of the most promising applications of Physical AI is mobile manipulation, which combines autonomous movement with robotic picking.\nConsider the variability involved just in robotic picking. Rigid cartons, flexible polybags, clear packaging, oddly shaped items, and fragile merchandise can all sit in the same building. Polybags deform when grasped. Reflective surfaces confuse vision systems. Products end up partly hidden behind other inventory or sitting at odd angles in a bin. Handling all of that takes perception, decision-making, and grasping working together.\nHistorically, robotic picking systems often required extensive training on specific products before deployment. Customers might need to provide representative products, so models could learn how to identify and handle those items. Introducing unfamiliar products and edge cases could cause the system to fail.\nAdvances in AI generalization are removing much of that friction. Robots can increasingly recognize objects they&rsquo;ve never seen and work out how to grasp them without product-specific training. This zero-shot capability matters most in operations carrying tens or hundreds of thousands of SKUs, where the assortment changes constantly.\nDevelopment is speeding up, too. Better modeling and simulation are cutting the time it takes to train, validate, and deploy picking models from years to months, and in some cases weeks. Once robots are in production, fleet data shows where models struggl"
+  },
+  {
+   "group": "ai",
+   "source": "Anthropic 新闻",
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "published": "2026-12-21T00:00:00.000Z",
+   "description": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "excerpt": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nClaude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.\nThe new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude’s capabilities grow.\nWe publish Claude’s constitution under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone for any purpose without asking for permission.\nClaude’s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to—though, because our training processes are imperfect, Claude won’t always fit the constitution’s vision. Second, we draw on the constitution in parts of the training process itself. In particular, as we discussed in our recent post on alignment training , we train Claude on Claude-generated documents about the constitution, and we use the constitution to generate small, targeted sets of examples of desirable behavior.\nWe aim to continually improve our approach to both of the constitution’s roles. For its role in defining our vision for Claude’s character, this means updating the guidance and underlying ideals—drawing on research, feedback on the document, and experience with the models themselves. For its role in training, this means studying which methods are most effective for creating a model that reflects the constitution’s ideals, and implementing best practices well. And we see substantial room for improvement in our practices here—for example, in evaluating Claude’s adherence to the constitution, avoiding the use of training data and environments that incentivize behavior incompatible with it, and making "
+  },
+  {
+   "group": "ai",
+   "source": "Claude 更新日志",
+   "title": "Introducing Claude 3D Builds, now in beta",
+   "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+   "published": "2026-12-21T00:00:00.000Z",
+   "description": "Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.（标签：Beta、Claude、Individual）",
+   "excerpt": "Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.\nTo start, ask Claude to use 3D Builds in a chat. You can also open Your library or Artifacts in the sidebar, select +, and choose 3D Builds.\nClaude 3D Builds is available in beta on Pro, Max, and Ultra plans, on the web, in the desktop app, and on iOS and Android. Read our Help Center article to learn more.\nClaude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.\nThrough the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.\nDevelopers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.\nYou can now open Personal Finance, in beta, without showing your balances to everyone nearby.\nNow generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.\nIn beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.\nThe self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.\nYou can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you."
+  },
+  {
+   "group": "ai",
+   "source": "Claude 更新日志",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+   "published": "2026-12-21T00:00:00.000Z",
+   "description": "Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.（标签：Generally available、Claude、Claude Platform）",
+   "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.\nClaude Opus 5.6 and Claude Sonnet 5.6 are now available, and they improve on Opus 5.5 and Sonnet 5.5 in coding and professional work.\nOpus 5.6 can work for hours with little steering on complex jobs, like auditing a large codebase or tracing an outage to its root cause. It's also better at understanding charts, diagrams, and 3D designs. Sonnet 5.6 is built for everyday coding and professional work, for high-volume tasks like fixing bugs, drafting reports, and filling in forms.\nYou can use both in the Claude apps and Claude Code on paid plans, and Sonnet 5.6 in the Claude apps on the Free plan. On Enterprise, they're off by default, and an owner can turn them on in Organization settings > Models . On January 5, Enterprise access and defaults update based on your current settings, unless an owner opts out first. Both are also available on AWS, Google Cloud, and Microsoft Foundry.\nOn the Claude Platform, use claude-opus-5-6 and claude-sonnet-5-6 , at the same input and output token prices as the 5.5 models. On both, structured outputs no longer guarantee a schema match and thinking summaries no longer stream. Thinking is now always on in Sonnet 5.6.\nOpus 5.6 is available with Zero Data Retention (ZDR) for eligible enterprise customers on the Claude Platform or through cloud platforms that have a relationship with Anthropic or our partners.\nThrough the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.\nDevelopers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.\nYou can now open Personal Finance, in beta, without showing your balances to everyone nearby.\nNow generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.\nIn beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.\nThe self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.\nYou can now save a login once, and on later visits Cla"
+  },
+  {
+   "group": "ai",
+   "source": "Claude 更新日志",
+   "title": "Admin API now returns Claude Academy enrollments",
+   "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+   "published": "2026-12-21T00:00:00.000Z",
+   "description": "Through the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.（标签：Generally available、Admin controls、Claude）",
+   "excerpt": "Through the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.\nThe Admin API now has a read-only endpoint, GET /v1/organizations/academy/enrollments , that lets your organization's own software read nearly the same enrollment records that people with analytics access can already see and download on Claude Academy's Org reports page. To start, your organization's primary owner creates an Admin API key with the new read:academy permission.\nGenerally available on Enterprise plans. The key doesn't expire and isn't tied to a person. That way, your systems can read these records without anyone signed in. Each record also shows when it last changed, which can tell you when someone started or withdrew from a course.\nDevelopers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.\nYou can now open Personal Finance, in beta, without showing your balances to everyone nearby.\nNow generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.\nIn beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.\nThe self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.\nYou can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.\nUpdate your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.\nDuring a browser task, you can now enter PINs and API keys in a secure form instead of the chat."
+  },
+  {
+   "group": "ai",
+   "source": "Claude 官方博客",
+   "title": "Turn ideas into physical objects with Claude 3D Builds",
+   "url": "https://claude.com/resources/articles/claude-3d-builds",
+   "published": "2026-12-21T00:00:00.000Z",
+   "description": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+   "excerpt": "Today, we’re launching Claude 3D Builds (opens in new tab) , a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started.\nThis is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6.\nClaude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.\nEvery build starts with a conversation and ends with files you can use to make real, physical objects with your 3D printer or just scissors and cardboard. Here’s how it works:\nDesign it: Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file. Include any key measurements and how you plan to make it. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs. Your design is easy to tinker with, and it can always revert to an earlier version.\nTry it: See how your design works before you make it. Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics. You can also run a stress test for an early estimate of where a part might bend or break. For anything that holds weight or affects safety, test the parts in real life, too.\nBuild it: Claude lays out the parts you need, how to make each one, and how they all fit together. Download the files and open them in your 3D printing software, or keep working in another CAD program. Not 3D printing? Claude can also help you build in other ways, including with printable templates.\nTo start, open a chat, ask Claude to use 3D Builds, and describe what you want to make. Claude will open the new artifact right in your conversation and start designing. You can also start a new 3D Build (opens in new tab) from the artifacts menu.\n3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center a"
   },
   {
    "group": "ai",
@@ -357,66 +628,12 @@
   },
   {
    "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "HERE Technologies helps BMW expand hands-free driving capabilities",
-   "url": "https://roboticsandautomationnews.com/2026/12/20/here-technologies-helps-bmw-expand-hands-free-driving-capabilities/109148/",
-   "published": "2026-12-20T18:01:22.000Z",
-   "description": "HERE Technologies says its mapping and location intelligence technology is helping BMW expand its hands-free motorway and highway driving assistance to 21 countries across Europe, North America and Asia. The technology is used in BMW’s latest generation of vehicles to support functions ranging from navigation and speed assistance to more advanced driving assistance. HERE supplies […]",
-   "excerpt": "HERE Technologies says its mapping and location intelligence technology is helping BMW expand its hands-free motorway and highway driving assistance to 21 countries across Europe, North America and Asia.\nThe technology is used in BMW’s latest generation of vehicles to support functions ranging from navigation and speed assistance to more advanced driving assistance.\nHERE supplies frequently updated maps containing detailed information about individual lanes, which BMW can use alongside onboard vehicle sensors to support Level 2+ driving automation.\nThe hands-free functionality is not fully autonomous driving. It is intended for suitable highways and motorways where the system can operate, and the driver must remain attentive and ready to resume control.\nThe announcement, made on December 14, does not identify all 21 countries individually or specify the availability of the technology on every BMW model.\nAs automotive manufacturers make greater use of AI to interpret and respond to their surroundings, accurate information about road layouts and conditions can provide an additional source of context alongside cameras, radar and other sensors.\nFor example, lane geometry, road attributes and up-to-date map information can help driving assistance systems relate their observations to the wider road network and determine where particular functions are available.\nGino Ferru, senior vice president and general manager for Europe, the Middle East and Africa at HERE Technologies, says: “Maps have become mission-critical infrastructure for the software-defined vehicle.”\nThe same mapping foundation supports conventional navigation. HERE provides live traffic information for route calculations, estimated journey times and rerouting in response to congestion, road closures and accidents.\nThe latest work builds on an expanded collaboration announced by HERE and BMW in January 2025, encompassing navigation, driver assistance and automated driving technologies.\nThe companies’ work illustrates how location data is becoming part of the infrastructure required to bring physical AI applications into vehicles, rather than simply guiding drivers from one destination to another.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad bloc"
-  },
-  {
-   "group": "wh",
    "source": "Logistics Viewpoints",
    "title": "Integrated Business Planning Has a Decision-Making Problem, Not a Planning Problem",
    "url": "https://logisticsviewpoints.com/2026/12/20/integrated-business-planning-has-a-decision-making-problem-not-a-planning-problem/",
    "published": "2026-12-20T18:00:00.000Z",
    "description": "Integrated Business Planning should resolve competing economic objectives and produce accountable decisions, not merely reconcile forecasts and improve meeting presentations. The post Integrated Business Planning Has a Decision-Making Problem, Not a Planning Problem appeared first on Logistics Viewpoints .",
    "excerpt": "Integrated Business Planning should resolve competing economic objectives and produce accountable decisions, not merely reconcile forecasts and improve meeting presentations.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nA monthly integrated business planning meeting can produce an excellent forecast, a comprehensive presentation and a remarkably inconclusive discussion. Sales has a revenue target, operations has a capacity limitation, finance has a margin requirement and procurement has a supplier constraint. Each function presents a defensible position. The meeting ends with a request for additional analysis, and the decisions that actually determine the outcome are subsequently made in a series of telephone calls.\nThe planning process has worked in the sense that the disagreement has become visible. It has failed in the sense that the enterprise has not resolved it. Buying another planning application may improve the accuracy and speed of the information presented. It will not, by itself, determine whose objective takes precedence or who can authorize the necessary trade-off.\nIntegrated Business Planning, or IBP, should be designed as a management system for making economically consequential decisions. Planning software is an essential enabling technology, but it cannot replace the governance architecture of the enterprise.\nThe aspiration to develop a common plan is reasonable. It creates a reference point for procurement, production, inventory, transportation and financial commitments. However, treating one forecast as a substitute for uncertainty can conceal important risks. There may be several plausible demand outcomes, different supplier delivery scenarios and a range of feasible production schedules.\nThe Association for Supply Chain Management’s S&OP resources describe a structured planning process culminating in executive review. The value of that review depends on whether participants can act on the implications of the analysis. The executive meeting is not merely the final step in reconciling numbers; it is the point at which the organization commits to an operating response.\nConsider a manufacturer with an uncertain promotional demand increase. The commercial organization would like to guarantee availability for the entire upside forecast. Operations could meet that requirement by committing overtime and additional material. Finance prefers to limit working capital. A common forecast does not remove this disagreeme"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Advantech integrates AI computing with industrial motion control",
-   "url": "https://roboticsandautomationnews.com/2026/12/20/advantech-integrates-ai-computing-with-industrial-motion-control/109136/",
-   "published": "2026-12-20T17:10:30.000Z",
-   "description": "As AI becomes more widely used in industrial automation, equipment developers face the challenge of connecting machine perception and decision-making with precise motion control. Advantech has outlined an approach that brings these functions together on a single industrial computer. The Taiwan-based industrial computing company announced on November 19 that it had integrated its MIC-AI computing […]",
-   "excerpt": "As AI becomes more widely used in industrial automation, equipment developers face the challenge of connecting machine perception and decision-making with precise motion control. Advantech has outlined an approach that brings these functions together on a single industrial computer.\nThe Taiwan-based industrial computing company announced on November 19 that it had integrated its MIC-AI computing platforms, powered by Nvidia Jetson processors, with CODESYS software for EtherCAT motion control.\nThe architecture combines AI inference, programmable logic controller (PLC) functions and motion execution. Advantech says it could reduce the number of separate controllers required, simplify wiring and make systems easier to adapt to new applications.\nAdvantech’s MIC-742-AT platform uses the Jetson Thor processor and has high-speed network connections, USB ports and industrial input and output interfaces for connecting cameras, sensors and other automation equipment.\nThe company’s MIC-732-AO, intended for mobile robotics applications, uses a Jetson AGX Orin processor and incorporates two CAN interfaces and optional GMSL camera connectivity.\nA real-time Linux kernel and CODESYS SoftPLC software provide a basis for running industrial control alongside AI processing. CODESYS combines PLC programming, motion control and EtherCAT configuration in a single engineering environment.\nThe software-based EtherCAT master can communicate with compatible drives and input and output devices from multiple vendors. Distributed clocks enable synchronized operation, while diagnostic tools assist commissioning and troubleshooting.\nIn a vision-guided material-handling system, for example, AI-based vision can identify a workpiece and send its target coordinates to the control application. The motion-control software then coordinates the movement of the equipment and communicates with servo drives over EtherCAT.\nCODESYS SoftMotion CNC+Robotics can extend this architecture to supported robot configurations for applications such as pick-and-place operations and machine tending.\nAdvantech says a demonstration using the MIC-742-AT combined AI-based manipulation software with a real-time motion stack to control a multi-axis robot over EtherCAT without a separate conventional PLC controller.\nThe company says the integrated architecture could reduce costs and simplify system development. However, the number of controllable axes and the required control-cycle performance would need to be validate"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Five predictions for physical AI and autonomous driving in 2027",
-   "url": "https://roboticsandautomationnews.com/2026/12/20/five-predictions-for-physical-ai-and-autonomous-driving-in-2027/109134/",
-   "published": "2026-12-20T17:04:41.000Z",
-   "description": "Greater transparency about training data, smaller robot models and new ways of measuring the performance of autonomous vehicles could characterize the development of physical AI in 2027, according to Zach Greenberger, CEO of Empiric Earth. Greenberger, whose company develops infrastructure for physical AI, expects the emphasis to shift from the size of models and datasets […]",
-   "excerpt": "Greater transparency about training data, smaller robot models and new ways of measuring the performance of autonomous vehicles could characterize the development of physical AI in 2027, according to Zach Greenberger, CEO of Empiric Earth .\nGreenberger, whose company develops infrastructure for physical AI, expects the emphasis to shift from the size of models and datasets toward their practical performance, efficiency and reliability.\nHe has outlined five predictions for the coming year, ranging from the disclosure of training data to regulatory scrutiny of how companies use sensor data. The following are his views on what may happen in 2027.\n“Miles and hours measure scale, but they don’t tell you what a model actually learned. In 2027, I predict at least one leading AV or robotics developer will publish a detailed breakdown of the training data behind a model it puts into production, including real numbers on failures, near misses and recoveries. Simply saying the data includes ‘edge cases’ won’t be enough anymore.”\n“In 2027, I expect at least one major physical AI company to start reporting energy or compute per action alongside its model’s success rate. Parameter counts and training costs don’t tell customers what they really need to know about running these models at scale. Once one company starts publishing these efficiency metrics, others will be expected to follow.”\n“By the end of 2027, I predict a robotic manipulation model with fewer than 2 billion parameters, running on the robot’s own hardware, will match or outperform a leading generalist model in an independent real-world evaluation like RoboArena. We’ve already seen smaller, focused models compete with much larger ones in autonomous driving when trained on the right real-world data. Robotics is next.”\n“By the end of 2027, I expect NHTSA to formally propose specific behavioral tests for automated driving systems, including how their performance will be scored. As autonomous driving advances, we need a consistent way to measure how these systems actually perform on the road, regardless of who built them.”\n“Delivery robots are already facing legal challenges over the footage they collect, but the bigger question is what companies are allowed to do with that data. In 2027, I predict we’ll see a regulator take formal action against a major AV or robotics company over its right to train on sensor data, or a court issue a ruling on the matter.”\nOur website relies on ads to provide free content and "
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Punky Tiger Labs demonstrates humanoid robot with persistent memory",
-   "url": "https://roboticsandautomationnews.com/2026/12/20/punky-tiger-labs-demonstrates-humanoid-robot-with-persistent-memory/109123/",
-   "published": "2026-12-20T16:07:58.000Z",
-   "description": "Punky Tiger Labs, an artificial intelligence software developer based in Burbank, California, has demonstrated a humanoid robot running its ELIOT software with the ability to retain information from earlier interactions. The demonstration took place on December 5 at the NEX-T AI Summit at the Stanford Faculty Club. The robot, named Max, is a Booster T2 […]",
-   "excerpt": "Punky Tiger Labs , an artificial intelligence software developer based in Burbank, California, has demonstrated a humanoid robot running its ELIOT software with the ability to retain information from earlier interactions.\nThe demonstration took place on December 5 at the NEX-T AI Summit at the Stanford Faculty Club. The robot, named Max, is a Booster T2 manufactured by Booster Robotics. Punky Tiger Labs is an independent software developer and integrator, not the manufacturer of the robot.\nAccording to Punky Tiger Labs, the robot operated for just over eight hours in a continuous session without a reset and gave 348 unscripted responses while interacting with more than 50 people.\nThe company says Max recognized and greeted a returning visitor by name later in the day, illustrating the intended ability of ELIOT to maintain contextual information across separate encounters.\nPersistent memory is a potential way of making human-robot interactions more consistent over time. Rather than treating each exchange as an isolated session, software with persistent memory can retain and retrieve relevant details as interactions continue.\nThe company has also demonstrated ELIOT at the IEEE-RAS Humanoids conference in Santa Clara, California, on December 8 and 9.\nWhile the company reports that the summit demonstration ran without resets, it does not establish how reliably the system would recall information over weeks or months, or how it would perform in other operating environments.\nA recording of the summit demonstration is available on YouTube .\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Agility Robotics to demonstrate next-generation Digit humanoid at CES",
-   "url": "https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122/",
-   "published": "2026-12-20T16:06:12.000Z",
-   "description": "Agility Robotics plans to give the public its first in-person look at the next generation of its Digit humanoid robot at CES 2027 in Las Vegas. Digit 5 was first announced in September 2026. The company plans to demonstrate a prototype performing live item manipulation at its booth in the North Hall of the Las […]",
-   "excerpt": "Agility Robotics plans to give the public its first in-person look at the next generation of its Digit humanoid robot at CES 2027 in Las Vegas.\nDigit 5 was first announced in September 2026. The company plans to demonstrate a prototype performing live item manipulation at its booth in the North Hall of the Las Vegas Convention Center from January 6 to 9.\nA particular focus of the event will be safety when humans and humanoid robots work in the same environment. Agility says its new robot has been designed for cooperative work, drawing on its experience with earlier generations of Digit.\nThe unveiling will take place at 10:30 am local time on January 6 at booth 10502, followed by a panel on humanoid safety. Participants will include representatives from Agility Robotics, Nvidia, Fort Robotics and Synapticon.\nAgility has previously announced a partnership with Fort Robotics on safety systems for Digit 5, as well as a battery technology partnership with Nyobolt .\nThe company is targeting early access to Digit 5 in the first half of 2027, with general availability expected by the end of the year.\nDigit 5 has been named a CES Innovation Awards honoree in both the robotics and supply and logistics categories.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "THG Fulfil ships one billion units using integrated warehouse automation",
-   "url": "https://roboticsandautomationnews.com/2026/12/20/thg-fulfil-ships-one-billion-units-using-integrated-warehouse-automation/109121/",
-   "published": "2026-12-20T16:05:00.000Z",
-   "description": "THG Fulfil says it has shipped more than one billion units through its global fulfillment network since 2011, supported by its warehouse management and control software and integrated robotic systems. The commerce technology and logistics provider uses warehouse automation from several manufacturers, including AutoStore, Geekplus and Libiao Robotics, alongside its proprietary warehouse management system and […]",
-   "excerpt": "THG Fulfil says it has shipped more than one billion units through its global fulfillment network since 2011, supported by its warehouse management and control software and integrated robotic systems.\nThe commerce technology and logistics provider uses warehouse automation from several manufacturers, including AutoStore, Geekplus and Libiao Robotics, alongside its proprietary warehouse management system and warehouse control system.\nThe milestone follows the company’s announcement that its network shipped 7.3 million units during a single peak trading week using a fleet of 738 warehouse robots.\nTom Killeen, COO of THG Ingenuity, says: “One billion units shipped is a measure of the scale that our clients trust us to operate at. The ad is about what sits behind that number: the customer opening a box on Christmas morning, and the ambition of the brands that got it to them.”\nTo mark the milestone, THG Fulfil worked with THG Studios to make a Christmas advertisement called Dreams Fulfilled, focusing on the role logistics plays in delivering goods during the festive season.\nTHG says the film was completed in four weeks using a combination of traditional creative work and AI-assisted production. The creative team wrote the story, designed the characters and produced the storyboard.\nThe studio used AI to generate still images for each storyboard frame, and its engineers developed an agentic AI pipeline to convert the images into moving clips. Human editors assembled the film and selected the music.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
   },
   {
    "group": "wh",
@@ -543,240 +760,6 @@
    "published": "2026-12-18T19:54:46.000Z",
    "description": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
    "excerpt": "One of the two new plugins demonstrated in today's advent video .\nThis is a beat by Simon Willison, posted on 18th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "wh",
-   "source": "DC Velocity",
-   "title": "Five parcel shipping trends to watch in 2027",
-   "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/parcel-shipping-trends-2027",
-   "published": "2026-12-18T18:28:41.000Z",
-   "description": "As parcel pricing becomes more complex and less predictable, shippers are under pressure to keep abreast of new developments in the market. LJM, a logistics consulting and parcel spend management firm, has identified five trends it expects to shape parcel shipping in the coming year: Fuel surcharges are getting harder to forecast . Shippers once could take a published index, such as EIA diesel, and run it through a carrier's surcharge table to estimate fuel costs. In November, however, FedEx and UPS revised their tables independent of any change in fuel prices, and the U.S. Postal Service plan",
-   "excerpt": "Fuel surcharges, package size, and delivery locations are among the factors logistics consulting firm LJM says will shape shippers' costs in 2027.\nAs parcel pricing becomes more complex and less predictable, shippers are under pressure to keep abreast of new developments in the market. LJM, a logistics consulting and parcel spend management firm, has identified five trends it expects to shape parcel shipping in the coming year:\nLJM analyzes these five trends in a recent white paper, “5 Shipping Trends to Watch in 2027.” The free, 25-page report also looks at how LJM’s 2026 trend predictions fared and five parcel shipping questions to consider before approving a product promotion, launch, or expansion."
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "What Four Days in Orlando Can Teach You That Four Months of AI Research Cannot",
-   "url": "https://logisticsviewpoints.com/2026/12/18/what-four-days-in-orlando-can-teach-you-that-four-months-of-ai-research-cannot/",
-   "published": "2026-12-18T18:00:00.000Z",
-   "description": "As industrial intelligence becomes more accessible, firsthand implementation experience represents an increasingly valuable source of investment insight. The post What Four Days in Orlando Can Teach You That Four Months of AI Research Cannot appeared first on Logistics Viewpoints .",
-   "excerpt": "As industrial intelligence becomes more accessible, firsthand implementation experience represents an increasingly valuable source of investment insight.\nBy Jim Frazer, Vice President, ARC Advisory Group\nMake your next technology investment a more informed one. Join industrial practitioners sharing their implementation experiences at the 31st Annual ARC Industry Leadership Forum, February 22–25, 2027.\nRegister before December 31 and save $400 on qualified technology end-user registration.\nIndustrial executives have never enjoyed greater access to technical information. Yet access to information has not eliminated the persistent difficulty of converting technological capabilities into sustainable operational performance.\nARC Advisory Group’s Industrial AI Pacesetters research, based on its Q4 2025 survey, classified 12.9 percent of respondents as advanced adopters, 55.3 percent as mainstream, and 31.8 percent as laggards.\nThe implication is significant. Access to broadly similar technologies has not produced comparable organizational capabilities.\nImplementation knowledge, architectural maturity, data readiness, workforce skills, and governance appear to represent important sources of differentiation.\nExecutives should therefore investigate not only what industrial AI can accomplish but also what successful organizations have done differently.\nARC’s 2025 Industry Leadership Forum featured more than 650 attendees and approximately 80 industrial end-user speakers presenting their digital transformation experiences.\nThe value of these exchanges extends beyond the formal presentation. Experienced practitioners can explain which implementation assumptions proved incorrect, which architectural dependencies were underestimated, and which organizational capabilities were essential to achieving results.\nThese observations are particularly valuable when technological performance and enterprise performance are mistaken for one another.\nARC’s coverage of Kinexions 2026, for example, examined GPU-accelerated optimization tested on a semiconductor planning model involving nearly 50 million decision variables and 40,000 SKUs.\nSuch computational advances create opportunities to shorten planning cycles. However, faster calculations deliver limited operational benefit if data availability, approvals, organizational coordination, or execution processes remain bottlenecks.\nUnderstanding how practitioners address those constraints requires a broader conversation than reviewing "
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-   "url": "https://latent.space/p/databricks-unity-ontology/",
-   "published": "2026-12-18T17:59:00.000Z",
-   "description": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-   "excerpt": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.\nThis week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie , the company’s “always-on, autonomous agent for enterprise work.”\nDatabricks also announced $4 billion in strategic funding at a $236B valuation . For a company that initially began in the big data era of the 2010s, it has been growing remarkably well in the AI era — it’s surpassed an $8 billion revenue run-rate , an increase of more than 70% year-over-year.\nCrucially, Databricks says the latest funding will be used to advance Genie and Unity Ontology , an indication that Databricks is going all-in on enterprise agents. This is no longer just a data lakes company!\nUnity Ontology architecture; diagram by Databricks\nTo understand how Genie and Unity Ontology work together, we spoke with Genie product lead, Ken Wong .\nWhen Wong starts every work day, he does a “vibe check” with his agent. Because Genie is connected to Databricks’ product usage data and Slack, it will correlate business data with Slack conversations — across both internal channels and external discussions with customers.\n“Over the last…let’s call it three months, [Genie] has developed this understanding of how these conversations map to individuals and topics that I care about,” he explained. “And it'll actually draft up emails and Slacks for me to go ping different groups inside the organization about these different hot topics.”\nHe joked that Genie is more articulate than him, but more importantly “has a much more complete view of the business than I do.”\nThat wider view is courtesy of Unity Ontology.\nThe Databricks “Data + AI Platform”; diagram via Databricks website\nDatabricks describes Unity Ontology as “an open, governed context layer that every business can own.”\nOn the open sourcing, Databricks stated that an initial implementation of Unity Ontology has been released “on a branch in Unity Catalog OSS ,” the company’s existing governance platform. The two products together “bring data, AI, and enterprise context under one open governance model.”\nAlso part of the overall package is Ontology Manager (the control plane), the Unity Ontology MCP , and various APIs . Databricks plans to support ontology import and export in formats including RDF, OWL, "
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "ijson-pyodide 3.6.0.post1",
-   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-   "published": "2026-12-18T17:30:39.000Z",
-   "description": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
-   "excerpt": "See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\nYou can use it in pyproject.toml like this:\nNow that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel.\nThis is a beat by Simon Willison, posted on 18th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
-   "url": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
-   "published": "2026-12-18T16:35:25.000Z",
-   "description": "Deanna Fell will now lead manufacturing, procurement, engineering, planning, transportation, distribution and logistics for the beauty company.",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "Google AI",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "published": "2026-12-18T16:00:00.000Z",
-   "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-   "excerpt": "This year, advances at the frontier transformed how people work, create, and solve problems.\nSVP, Research, Labs, Technology & Society, Google & Alphabet\nSVP, Google DeepMind and Chief AI Architect, Google\nCo-founder and Chair, Google DeepMind and Chief Scientist, Alphabet\nIn our 2026 year in review, we're highlighting our latest research milestones across Gemini models, custom hardware, and scientific tools. These advances help researchers accelerate medical discoveries, improve disaster alerts for communities, and bring safer tools to your everyday workflow. Read our full annual review to explore all of our open models, research papers, and safety updates.\nThe pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented.\nTo realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is already improving lives and accelerating progress. It is our belief that the most advanced AI is the one that helps the most.\nWe pair our bold vision with an unshakable commitment to responsibility. To us, a big part of being responsible means not letting AI capabilities outpace our safety and risk mitigation. We put this approach into practice by developing new safety and security safeguards, tools and techniques, helping to convene much-needed conversations around frontier developments, and sharing what we learn as we go. We also work with and learn from developers, researchers, scientists, community leaders, and creatives who are experts in their fields to push the limits of the technology and expand what they can do in their respective domains. To all of them we extend our sincere gratitude.\nWe can’t think of a more effective illustration of our approach than some of this year’s most impressive research breakthroughs — all made possible by the many incredible teams across Google.\nOver the course of the year, we rapidly iterated on our foundation model, culminating in ou"
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
-   "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
-   "published": "2026-12-18T15:41:33.000Z",
-   "description": "&ldquo;Inflation is persistently too high, and its risks are tilted to the upside,&rdquo; John Williams, president of the Federal Reserve Bank of New York, said in a speech.",
-   "excerpt": ""
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "datasette-unsafe-root-for-all 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "published": "2026-12-18T15:33:37.000Z",
-   "description": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
-   "excerpt": "A really simple Datasette plugin - here's the full implementation:\nI found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:\nThis is a beat by Simon Willison, posted on 18th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "a16z",
-   "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
-   "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
-   "published": "2026-12-18T15:20:27.000Z",
-   "description": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
-   "excerpt": "Please enjoy our last Charts of the Week of 2026. Happy holidays and see everyone in the 2027!\nCharts has variously riffed on the possibility of agents as the killer AI consumer app, whether shopping agents , furry friend agents , mobile game agents , or some other kind of agents.\nThat said, it’s easy to overlook the more obvious possibilities for the killer consumer app, which are the models (and their chat/code interfaces), themselves. Fortunately, courtesy of some excellent fresh data from the PNC Economics team, we’ve got an updated look on actual consumer spending for AI. It turns out that growth is accelerating, but that there is still plenty of runway left to go.\nAs of the end of November, 6.1% of US households (in PNC’s sample) were paying for AI. That’s small in the big scheme of things, but it’s also more than 2x what it was at the beginning of the year:\nThe amount each paying household spends per month (on average) has leveled off (for now) at around $30/month, so while the number of paying households is growing, the average amount they are paying is not.\nA good single blended metric to track paid adoption across the entire sample is simply “avg. $/100 households” (i.e. the orange line on the chart above)—it’s sort of like “AI spend per capita.” That accounts for both the share of households paying and the amount that they pay. On that basis, the average payment per 100 households (paying or not), is just under $180/m, or roughly 2.5x what it was at the beginning of the year.\nWhat should be clear is that the paid consumer market is growing and that increased penetration—which really took off over the summer—has been driving growth, far more than higher prices:\nHousehold penetration was roughly doubling yoy from July ‘25 to March ‘26, after which growth slowed down a bit to a still sizable 82.5% yoy . . . but then in July, growth once again began accelerating, and hasn’t stopped accelerating, since (at least through the end of November, when the data ends). By contrast, spend/payer growth peaked at close to 30% yoy, but has since decelerated to ~18% in the latest read.\nAgain, increased penetration is the story, here. While it’s still definitely very early—6% of households leaves 94% of households left to go, if I’m doing the math correctly—it’s not often that one sees a reacceleration in paid adoption (like AI experienced over the summer) after the first early adoption wave.\nIn terms of who is capturing share, ChatGPT clearly stands apart, accoun"
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-   "url": "https://latent.space/p/atlassian/",
-   "published": "2026-12-18T15:00:00.000Z",
-   "description": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
-   "excerpt": "When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!)\nInside Eduardo Sonnino and David Hoang’s Story Factory and the pixel-perfect Loom replica (16:05)\nBringing an agent to a meeting vs. sending it in your place\nHow Jira connects specs and team decisions to Claude Code, Codex and Cursor\nHow Teamwork Graph picks the context for one Jira issue and Rovo makes it searchable across apps\nWhat DX learned from 340,000+ engineers across 500+ organizations\nAI’s share of merged code hit 70% in October. How much of it stuck around?\nHow to get your best AI engineers out of the “wizard tower” and into the town square\nDex Horthy’s No AI Slop Manifesto and which changes can safely skip human review\nIf you pay by the story point, who gets to estimate the work?\nHow Atlassian uses Dia internally and why a browser needs a Linux VM to play tic-tac-toe\nCheck out Atlassian's AI SDLC Index for the latest DX data on how the software development lifecycle is evolving.\nFor the latest in developer tooling and Atlassian's innovation, head over to jira.dev .\n00:00 Cold open 00:57 Covering Atlassian’s IPO 03:31 Why the ticker is TEAM 07:37 Pairing, delegation and autonomy 09:30 From AI novice to AI native 11:00 From prompts to software factories 13:03 Building Story Factory 15:12 From PRs to programmable assets 16:05 The Loom demo and the Swift replica 19:31 Why Atlassian started building Teamwork Graph 23:12 How much context does a task need? 25:26 Turning sessions into memories 27:29 Beyond token leaderboards 30:30 Comparing teams and companies 32:52 How much AI code survives? 37:01 Code review and the cost of output 38:19 Paying by the story point 40:52 The wizard tower 42:19 The No AI Slop Manifesto 45:18 A living software factory 49:37 A costly overnight run 51:20 The Browser Company, Arc and Dia 54:29 Closing thoughts\nThanks to Atlassian for sponsoring Latent Space and arranging this interview!\nFresh ideas, original reporting, and deep conversations in your inbox.\nEurope's flagship technical AI conference returns for three days, bringing the world's leading AI labs, platforms and tools to Europe's builders.\nHumanLayer founder and author of 12-Factor Agents, focused on context management, human oversight, and reliable AI-assisted software development.\nFind "
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain 24/7 自动化",
-   "title": "Why 2027 Could Be a Breakthrough Year for Supply Chain Drones",
-   "url": "https://www.supplychain247.com/article/why-2027-could-be-a-breakthrough-year-for-supply-chain-drones",
-   "published": "2026-12-18T14:36:00.000Z",
-   "description": "Smarter drones could help warehouses count inventory, inspect facilities, and respond to security threats using the same equipment.",
-   "excerpt": "Drones have the potential to change how supply chains work, but adoption remains relatively low. According to the 2026 MHI Annual Industry Report , published in partnership with Deloitte , just 16% of supply chain leaders surveyed said their companies currently use autonomous vehicles and drones.\nRetailers and third-party logistics providers (3PLs) that have adopted drones typically use them for warehouse inventory management , facility and yard inspections, and last-mile delivery .\nInventory drones have proven effective at reducing lost and misplaced inventory while cutting the number of labor hours needed to conduct counts. They also allow companies to check inventory more frequently.\nWith cargo theft remaining a major supply chain security concern, yard inspection drones can patrol perimeters and respond quickly to security breaches and alarms. Delivery drones, meanwhile, can help retailers meet growing consumer demand for same-day delivery.\nHigh costs and a shortage of skilled workers are two reasons retailers and supply chain companies often cite for delaying or ruling out drone deployments.\nWhen a drone can perform only one task, it becomes harder to justify the investment. An inventory drone that scans barcodes once a month spends 353 days a year gathering dust. The same is true for an inspection drone that can only fly outdoors when weather permits or when a perimeter or exterior door alarm goes off.\nFinding experienced pilots is another challenge. Commercial drone flights outdoors generally require a certified remote pilot under FAA Part 107 . Certain flights, including those conducted beyond visual line of sight (BVLOS), may also require an FAA waiver .\nMany employers need pilots whose experience goes beyond basic certification. Pilots familiar with autonomous flight, obstacle avoidance, thermal imaging, mapping, and BVLOS inspections are in high demand. Supply chain companies are competing with construction firms, utilities, data centers, and the military for that talent.\nOne development to watch in 2027 is the FAA&rsquo;s proposed Part 108 rule, which would replace today&rsquo;s case-by-case waivers with a standard set of rules for routine BVLOS flights. The FAA missed its congressional deadline to finalize the rule, which remains under review at the White House.\nAdvances in drone technology could also make it easier for companies to put drones to work more often.\nOutdoors, autonomous drones equipped with sensors and artificial intelligence can"
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain 24/7 自动化",
-   "title": "Made4net Adds AI Search and Interactive Maps to Warehouse Software",
-   "url": "https://www.supplychain247.com/article/made4net-warehouse-management-software-ai-search",
-   "published": "2026-12-18T14:18:00.000Z",
-   "description": "Made4net has redesigned its warehouse management software to make it easier for workers to find information, customize screens, and use AI.",
-   "excerpt": "Warehouse teams can now ask questions in plain English about what&rsquo;s happening on the floor and get answers from live data in Made4net &rsquo;s warehouse management software. The company announced the release of SCExpert Version 26.2 on Dec. 17, along with interactive warehouse maps and a tool for customizing screens without writing code.\nThe redesigned interface, called SCExpert Next Generation, adjusts to fit handheld devices, tablets, and desktop computers. Supervisors can use the maps to see where people are working and where tasks are located across the warehouse.\nMade4net also changed how users investigate a problem they spot on a dashboard. Clicking on a number brings up the individual records behind it, so users can see what contributed to the total without having to look up those records separately.\nOne change could come in handy for seasonal workers learning the system during the holiday rush . Anyone who knows the name of a screen can type it into a search box without having to remember which menu it&rsquo;s under.\n&ldquo;Rethinking the interface let us start from how people actually work in the warehouse, not just how the screens look,&rdquo; said Amit Levy, Made4net&rsquo;s EVP of Sales and Strategy. The company said it expects the changes to shorten training time but didn&rsquo;t say how much time warehouses could save.\nOnce users open a list of records, they can narrow the results and see them update on the same screen. For example, they can look for entries that start with a particular set of letters or find records where someone left a field blank.\nUsers can then edit entries directly in the table and remove individual filters as they go. On the mobile app, each person can save favorites and choose a preferred language.\nA new tool called Screen Generator lets customers and their software partners change what appears on a screen and the steps workers follow to complete a task. Made4net says those changes carry over when customers upgrade SCExpert because the tool saves them as settings and leaves the underlying software code intact.\nTeams that connect SCExpert to other software can also use a visual tool to specify how data moves between the systems. They can build and test those connections inside SCExpert.\nThe AI search tool follows the access rules a warehouse already has in place. Employees who ask a question can only get answers based on records they have permission to see.\nMade4net said it plans to give users a way to review and "
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain 24/7 自动化",
-   "title": "Roundtable: What’s the First Decision You’d Make in Q1 2027?",
-   "url": "https://www.supplychain247.com/article/supply-chain-leaders-first-quarter-2027-decisions",
-   "published": "2026-12-18T14:10:00.000Z",
-   "description": "Fourteen supply chain leaders share what they’d do first in 2027, from securing power for new facilities to handing routine decisions to AI.",
-   "excerpt": "The first quarter is when budgets get approved and big projects get the go-ahead, which makes it a good time to lock in decisions that only get harder as the year goes on.\nFor some leaders , that means moving before demand comes back. Some warehouse equipment can now take six months to arrive, and dependable carrier capacity tends to get harder to book once freight volumes recover. A new plant or warehouse can also sit waiting on the utility for power.\nFor others, the priority is acting faster. Better arrival estimates give shippers more time to respond to a delay, and handing AI a clearly defined task, like following up on a late order, can free up staff for the problems that need their judgment.\nSupply Chain 24/7 asked 14 executives and analysts which decision they&rsquo;d put first. Here&rsquo;s what they said.\nWhat's one decision you'd urge supply chain leaders to make in the first quarter of 2027?\nEly X. Col&oacute;n , EY Senior Managing Director, Supply Chain and Manufacturing\nBefore committing to a plant or warehouse project that needs more power, write a break-even service date into its Q1 capital approval. Ask the utility how much firm power it can deliver at that address, by when, and what could push the date back. Compare waiting for full power against opening in phases or choosing a faster-start site, factoring in lost throughput, extra freight, and any speed premium. Set the latest service date where the original plan still beats the fallback, keep that fallback open, and switch if the utility slips past your threshold.\nBrian Tu , DCL Logistics Chief Revenue Officer\nDecide which one or two bottlenecks to fix in January, if not now, then start budgeting and procurement in Q1. Costs and lead times have risen for conveyors , racking, and IT infrastructure . Some equipment that used to take a few weeks to procure can now take six months, so waiting until demand ramps up could push implementation out of 2027.\nFrank Granieri , A. Duie Pyle Chief Commercial Officer\nShippers should evaluate their transportation partners based on consistent service execution, dependable capacity and total transportation costs rather than freight rates alone. Unreliable pickups, inconsistent transit times, freight damage and poor communication can quickly offset any upfront savings. Strengthening relationships with reliable transportation partners before demand fully recovers will better position businesses to navigate potential capacity constraints and rate increases t"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "America Has Licensed a New Nuclear Fuel Plant. Now Comes the Hard Part.",
-   "url": "https://logisticsviewpoints.com/2026/12/18/nuclear-fuel-supply-chain-beyond-the-license/",
-   "published": "2026-12-18T13:00:00.000Z",
-   "description": "America’s new laser enrichment license highlights the gap between authorized nuclear fuel capacity, dependable deliveries and supply chain resilience. The post America Has Licensed a New Nuclear Fuel Plant. Now Comes the Hard Part. appeared first on Logistics Viewpoints .",
-   "excerpt": "Laser enrichment could reduce America’s dependence on foreign nuclear fuel services. But the real supply chain challenge is turning authorized industrial capacity into reliable deliveries before existing supply arrangements expire.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nImagine presenting a procurement executive with a supplier that has received regulatory approval, announced a billion-dollar facility and identified a prospective production date. There is just one complication: the supplier has yet to demonstrate commercial-scale output from that facility. Would its projected production be entered into the enterprise planning system as firm available supply? Certainly not.\nYet something resembling this distinction is at the center of America’s nuclear fuel strategy. On November 30, the U.S. Nuclear Regulatory Commission authorized Global Laser Enrichment (GLE) to construct and operate its proposed Paducah facility in Kentucky. The agency completed its review in 16 months, two months ahead of schedule and in roughly half the time historically required for commercial enrichment reviews.\nThis is an important industrial milestone. It is also a reminder that the nuclear renaissance depends on a supply chain most electricity consumers never see. The challenge is no longer simply whether America can authorize new fuel-cycle infrastructure. It is whether the country can convert a portfolio of proposed industrial assets into dependable commercial supply on a timetable dictated by existing reactor operations.\nNuclear energy is frequently discussed in terms of generating capacity, reactor construction and the cost of electricity. From a supply chain perspective, however, a reactor is the downstream customer of a highly specialized industrial network. Uranium sourcing, conversion, enrichment, fuel fabrication, transportation and regulatory compliance must all align before electricity can be produced reliably.\nThese activities are not interchangeable. A diversified portfolio of uranium mining suppliers does not necessarily diversify enrichment services. Multiple fuel procurement contracts may ultimately depend on overlapping upstream industrial assets. Consequently, an apparently competitive supplier portfolio can conceal considerable concentration several tiers removed from the utility.\nThe Energy Information Administration’s 2025 uranium marketing data illustrates the exposure. Approximately 77% of enrichment services purchased by "
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "Campbell’s freight costs pushed higher by truck driver shortage",
-   "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
-   "published": "2026-12-18T12:35:00.000Z",
-   "description": "The food maker&rsquo;s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
-   "excerpt": ""
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "The Warehouse on Wheels: How Mobile Workstations Are Redefining Picking, Receiving, and Inventory Management",
-   "url": "https://logisticsviewpoints.com/2026/12/18/the-warehouse-on-wheels-how-mobile-workstations-are-redefining-picking-receiving-and-inventory-management/",
-   "published": "2026-12-18T12:31:43.000Z",
-   "description": "SUMMARY: Mobile workstations help warehouse operators improve picking, receiving, and inventory management by reducing unnecessary employee travel and bringing digital tools directly to the point of work. Warehouse Productivity Is Not Always About More Automation. When conversations turn to warehouse modernization, the focus often shifts toward robotics, automated storage and retrieval systems (AS/RS), artificial intelligence, […] The post The Warehouse on Wheels: How Mobile Workstations Are Redefining Picking, Receiving, and Inventory Management appeared first on Logistics Viewpoints .",
-   "excerpt": "SUMMARY: Mobile workstations help warehouse operators improve picking, receiving, and inventory management by reducing unnecessary employee travel and bringing digital tools directly to the point of work.\nWarehouse Productivity Is Not Always About More Automation.\nWhen conversations turn to warehouse modernization, the focus often shifts toward robotics, automated storage and retrieval systems (AS/RS), artificial intelligence, and sophisticated warehouse management systems (WMS). While these technologies are transforming distribution operations, some of the most meaningful productivity improvements come from much simpler innovations. One example is the mobile workstation, sometimes referred to as a mobile cart or mobile computer workstation.\nDuring my time at DHL, I witnessed firsthand how mobile workstations, commonly called “bread carts” on the warehouse floor, were changing the way associates approached everyday tasks. Equipped with monitors, rechargeable power banks, and charging capabilities, these carts allowed employees to bring their digital workstations directly to the inventory rather than repeatedly returning to fixed computer terminals.\nWhat initially appeared to be a relatively straightforward operational improvement revealed something more significant: warehouse productivity is not always about automating the movement of goods. Sometimes, it is about eliminating unnecessary movement of people.\nTraditional warehouse workflows often depend on stationary computer terminals positioned at designated locations throughout a facility. An associate performing picking, receiving, inventory verification, or stock adjustments may need to return to a workstation to access information, confirm transactions, print documentation, or resolve inventory discrepancies. Individually, these interruptions may seem insignificant. However, across hundreds of transactions and multiple shifts, the cumulative impact can become substantial.\nConsider an associate who spends just two minutes walking to and from a fixed workstation several times during a shift. Those minutes represent time that could otherwise be spent completing productive tasks. More importantly, the interruptions disrupt workflow continuity. Associates must pause their activities, navigate warehouse aisles, access the system, and then return to where they left off. Mobile workstations address this problem by fundamentally changing where warehouse transactions happen. Instead of bringing associates to the"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag",
-   "url": "https://logisticsviewpoints.com/2026/12/18/mind-the-gap-kinaxis-bets-on-closing-the-signal-to-action-lag/",
-   "published": "2026-12-18T11:46:00.000Z",
-   "description": "Kinaxis expected about 70 people at its first Kinexions event in India. It ended up adding chairs at the back of a packed room in Mumbai. That turnout says something about where Indian supply chain leaders are right now. They are under pressure to grow fast, and they want to know whether AI can help […] The post Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag appeared first on Logistics Viewpoints .",
-   "excerpt": "Kinaxis expected about 70 people at its first Kinexions event in India. It ended up adding chairs at the back of a packed room in Mumbai. That turnout says something about where Indian supply chain leaders are right now. They are under pressure to grow fast, and they want to know whether AI can help them move faster without breaking things.\nThe message from the stage was clear. Supply chain software must move beyond planning and into what Kinaxis calls operational orchestration : agents that sense a change, weigh the options, and push decisions into the systems that carry them out. The more interesting story, though, came from the customers. Tata Consumer Products, Mahindra, Sterlite Technologies and Sun Pharma showed how far that vision has actually come, and where it still runs into old, stubborn problems.\nCEO Razat Gaurav opened with a reframe that deserves attention. Disruption, he argued, is simply a fact of the operating environment now: a social media spike in demand, a flash flood on a freight route, a fuel price jump following conflict in the Middle East. The real cost comes from latency : the time it takes to get from spotting a signal to making a decision, and from making a decision to acting on it.\nThe audience agreed. When asked in a live poll where decision-making slows down during a disruption, the room put evaluating options and turning decisions into action at the top. Spotting the change in the first place ranked lower.\nMost companies cover that gap in familiar ways: extra inventory, manual firefighting by planners, and missed revenue when neither is enough. Gaurav also noted that latency hurts most at the operational horizon of hours and days, within existing lead times. That is precisely where traditional planning tools have been weakest, because by then there is little time to react and few options left.\nKinaxis’s answer is a continuous Sense → Plan → Decide → Act → Learn loop, built on four layers:\nThe phrase Kinaxis kept coming back to was the “physics of the supply chain” . Supply chains run on shop floors, at dock doors and on container ships, not just in the cloud. An agent that doesn’t understand capacity limits, material constraints and upstream and downstream dependencies will make recommendations that look sensible but can’t be carried out. Kinaxis argues that decades of concurrent planning give it that model of reality out of the box, allowing its agents to call established optimization tools instead of relying on a language "
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18T11:30:00.000Z",
-   "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "excerpt": "We believe that people must remain in control of the future ⁠ —including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading ⁠ (opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks ⁠ .\nWe recently published reports on the rapid ⁠ adoption ⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding ⁠ . Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.\nAt OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted.\nExcluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.\nAs researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on.\nWe asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).\nWhen quizzed on how internal research systems work, researchers who joined recently could answer fewer questions than those with longer tenure. We are interested in seeing how this evolves in the future.\nAgents can enable better oversight. Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision.\nAt OpenAI, agents are used extensively ⁠ to write code, run experiments, and conduct data analysis. In doing so, agents make many implementation decisions to complete the researcher’s task. Along the way, agents may also make decisions that alter what an experiment is testing and, as a result, how the results should be interpreted. Understanding the research design decisions agents make is especially important for researchers to draw sound conclusions fr"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "Quoting Hang Xu",
-   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "published": "2026-12-18T08:03:51.000Z",
-   "description": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
-   "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\nInstead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.\n&mdash; Hang Xu , with the perfect illustration of working with coding agents\nThis is a quotation collected by Simon Willison, posted on 18th December 2026 ."
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "published": "2026-12-18T08:00:00.000Z",
-   "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "excerpt": "By Andrew Chen and Ethan Kay, Members of Technical Staff\nThere’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action.\nTo give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch.\nLaunch moves to Thursday, and Support now signs off.\nThe beta opens Tuesday Thursday . Get approval from Design and Support before launch. Invite 50 teams.\nThe beta opens Tuesday. Get approval from Design before launch. Invite 50 teams.\nThe beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams.\nWe’ll use your left hand for 2 and right hand for 3.\nFor 7 bagels, multiply the 3-bagel recipe by 7/3.\nWith 7 am–11 pm days, you overlap for 8 hours.\nFor ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTM"
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "published": "2026-12-18T08:00:00.000Z",
-   "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "excerpt": "A new voice model that can listen, speak, and see—all at the same time\nWe’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.\nWith GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.\nYou’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.\nGPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.\nDevelopers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.\nGPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once.\nDuring voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedba"
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "llm-openai-via-codex 0.1a1",
-   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-   "published": "2026-12-18T07:10:13.000Z",
-   "description": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-   "excerpt": "I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\nThis is a beat by Simon Willison, posted on 18th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "BestBlogs AI 早报 · 12-18｜Gemini Decision 2、混元图像 3.5、Qoder 托管架构",
-   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-18?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-12-18T06:00:00.000Z",
-   "description": "📝 今日导语 Gemini 把判断变成可设阈值的概率，混元交付可编辑素材，Qoder 让任务等得起。 🏷 今日关键词： Gemini Decision 2 混元图像 3.5 Qoder 快手多端交付 SmolSwarm LiteRT 📰 今日精选内容 Gemini Decision 2：前沿决策模型 Google DeepMind News &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 88 Hy Image3.5 发布：支持 Agentic 创作的专业图像生成模型 腾讯混元 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 90 Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁 阿里云开发者 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 AI 不下班：快手「日不落」多端交付周期缩短 41% 快手技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 94 Ramp 联合创始人谈如何用 AI 改进销售与组织试验 David Senra &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 SmolSwarm：通过自蒸馏学习协作 Hugging Face - Blog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp",
-   "excerpt": "推荐理由 · Google 的 Gemini Decision 2 能对同一份输入集中回答判断题、选择题和评分题，并给出概率或置信度。Google 展示了如何从合同中筛出待复核文件。做批量审核的人可以拿过去的漏判和误判校准阈值，再算人工复核量。同一份材料在请求内只计一次输入费用。\nGoogle DeepMind 发布 Gemini Decision 2，这是一款前沿决策模型，以每 1 M 个输入 token $0.10 的价格，提供更快速、更准确的多模态与长上下文推理。\n推荐理由 · 混元图像 3.5 可以直出透明素材和一套主体一致的图，还能用圈选交代改哪里。腾讯把一张插画拆成可单独拖动和重新打光的网页素材，展示了哪些中间产物能交给设计师继续制作。实测时也要看未选中的区域是否被误改。\n腾讯混元发布 Hy Image3.5 专业图像生成模型，支持文生图、图生图及透明生成、组图生成、视觉指代等新能力，实现精准可控的专业工作流，价格仅为0.20元/张（2K），处于国内第一梯队。\n推荐理由 · Qoder 把会话状态、编排和沙箱拆开。任务等模型或人确认时，平台可以释放闲置计算并保留工作区。做云端智能体的人可以比较自家任务的等待时间、恢复速度和保活需求，判断何时值得拆分。这次回看重点放在工作区如何恢复。\n文章详解了Qoder云端托管智能体平台从单体架构到Serverless Harness的三代演进，如何通过解耦状态、计算与存储，实现日均2000万任务的高并发支撑，同时将沙箱成本压至常驻模式的约1%。\n推荐理由 · 快手用主端真机表现验收 AI 写出的对端功能。多端团队可以把规则写进复刻流程，并保留原端作为可直接对照的验收基准。\n本文介绍了快手通过「日不落」AI驱动的多端交付模式，将对端交付周期缩短41%，核心通过主端先行开发+AI夜间复刻实现三端统一交付。\n推荐理由 · Ramp 联合创始人解释团队怎样用有权限约束的内部 AI 连接工作数据。衡量销售效率时，他更关注员工能多花多少时间和客户交流。\nRamp 联合创始人 Karim Atiyeh 介绍公司如何让团队尽快验证想法，并用 AI 减少销售的行政工作，把更多时间留给客户。\n推荐理由 · SmolSwarm 从协作轨迹训练小模型。设计多智能体评测时，可以测试同伴是否提供独立证据，再比较这份收益是否抵得上额外成本。\nSmolSwarm 表明，将协作行为通过自蒸馏融入较小模型，能够构建高效的多智能体群；与未经训练的更大规模智能体群相比，它只需更少的 token、延迟更低，就能达到相当甚至更高的准确率。\n推荐理由 · Meta 将直接标识符检测与残余再识别风险评估分开。治理训练数据时，还需检查地点、事件和职业拼在一起会透露什么。\nMeta 提出了一套包含 6 个步骤的非结构化数据匿名化框架，结合基于 ML 的标识符检测、风险评估和合成数据替换，以降低 AI 训练数据集中的重新识别风险。\n推荐理由 · Google 为桌面版 LiteRT 增加三种加速后端。准备部署 Gemma 4 时，可以先用目标机器实测吞吐和功耗，再决定是否在本地推理。\n文章介绍了全新的 LiteRT 加速器后端——NVIDIA TensorRT RTX、Apple Core AI 和 OpenVINO，可让 Gemma 4 模型在 Windows、macOS 和 Linux 桌面设备上运行，速度最高提升 1.6x，同时显著降低能耗。\n推荐理由 · MiniMax 发现，不同注意力头的分数尺度会挤占检索名额，均匀压缩也可能淹没关键词。模型工程师可据此设计召回测试。\nMiniMax 算法工程师镜司解释 M4 的 MSA2 如何按 GPU 的计算与访存特性设计注意力算子，再把两层预取和 SSD 页对齐结合起来，降低长上下文推理的显存压力。\n推荐理由 · 第三方评测名录区分公开、发布前与嵌入式访问。选审查机构时，可以先查它看得到什么，再判断报告能覆盖哪些问题。\n本文通过介绍一个收录 72 家第三方评测机构的名录，梳理 AI 评测生态，分析模型访问权限的分布与风险覆盖情况，并倡导提升 AI 评估的开放性和地域多样性。\n推荐理由 · 阿里在模型初始化后保存进程和 GPU 状态。缩容到零的团队可照此区分恢复速度和快照维护成本。\n文章介绍了如何通过 CRIU 和 CUDA Checkpoint 技术实现模型快照恢复，将 7B 模型的冷启动时间从 12 秒压缩到 5.5 秒，解决了无请求时释放 GPU 资源又能快速恢复的矛盾。\n推荐理由 · 腾讯罗盘把指标口径、数据表与取数条件联起来。数据问答团队可分别定位口径理解错误和查询执行错误。\n腾讯罗盘数据团队以指标口径和取数视角为例，介绍数据问答 Agent 的知识治理与双轨评测，并披露自报灰度结果。\n推荐理由 · Monologue 先用现成接口验证需求，再隔离评测集与训练样本，并用灰度和回退验证更换模型的收益。\nMonologue 的 Naveen Naidu 讲述两人团队如何判断语音听写值得微调，并用独立评测集和可回滚的灰度发布发现回归。\n推荐理由 · 小红书在审核轨迹里区分每一步判断的贡献。做多轮任务训练的团队可以用新队列检验模型有没有记住旧场景。\n本文介绍了小红书基于 ArkAI Leto 框架构建的 AuditAgent，通过「3K 精筛 → ASCA 审核状态信用分配 → MMOPD 多队列多教师在线蒸馏」全链路后训练技术，使 Enclave-AgenticRL 模型在 6 个笔记队列精标、62 个未见队列、8 个跨体裁评估中均超越 Gemini 3.8 Flash，核心队列准确率最高达 93.80%，支持平滑切流落地。\n推荐理由 · IBM 在 AskIBM 用留出对话比对轻量路由与现有系统，为选择哪些请求值得进大模型提供了一个可复用的测试。\nIBM 发布 Granite Switch 4.1.2。其 AskIBM 实验中，三种适配器的完整轮次中位耗时为 "
-  },
-  {
-   "group": "wh",
-   "source": "MH&L",
-   "title": "Supply Chain Missing out on Talented Leaders",
-   "url": "https://www.mhlnews.com/labor-management/blog/55425053/supply-chain-missing-out-on-talented-leaders",
-   "published": "2026-12-18T05:05:00.000Z",
-   "description": "Only 6.29% of the positions were occupied by women, says Boise State University study.",
-   "excerpt": "Sometimes the best leaders are the ones that are sitting right next to us. That&rsquo;s the theme of a recent article from the College of Business and Economics at Boise State University .\nAn analysis of 447 supply chain management executives found that women just weren&rsquo;t moving up to supply chain positions. Only 6.29% of the positions were occupied by women.\nWhat was particularly startling to the researchers was that when women did reach the executive suite, they were paid more than men. The problem, according to the authors, is that the &ldquo;representation disparity appears intrinsic to how the profession identifies and promotes talent.&rdquo;\nAside from the issue of representation, companies are losing out on revenue if women aren&rsquo;t an integral part of the management team. The article points to a study done in 2024 that showed that when women are on the management team, company financial performance is better.\nIncreasing the number of women on the boards led to &ldquo;more diversified sourcing, tighter supplier obligations and fast termination of default-risk vendors, which is a direct line from government composition to supply chain risk management.&rdquo;\nSo, how can companies change their practices to move women up in the organization? The article recommends the following:\nRedesign recruitment before you redesign training. Replace informal, referral-driven hiring with structured, criteria-based evaluation. A systematic review found that bias training alone produces weak effects on hiring outcomes, while structured hiring processes and expanded outreach, campus pipelines, visible career pathways, scholarships, show consistently moderate-to-strong results (Kalev et al., 2006; Nantongo et al., 2026; Truog et al., 2025).\nFix retention by fixing the job, not the employee. The evidence on retention is unusually consistent: flexible scheduling, reduced travel intensity, and family-supportive policies correlate with stronger commitment and lower attrition (Bloom et al., 2024; Mousa et al., 2021; Ali et al., 2025). But researchers also flag a familiar trap: policies that exist on paper and die at the manager&rsquo;s discretion. Leaders should treat the gap between written flexibility policy and lived access as its own KPI (O&rsquo;Brien et al., 2023).\nReplace mentorship with sponsorship. Mentoring helps people stay; sponsorship helps people rise. Meta-analytic evidence shows mentoring&rsquo;s benefits are strongest for career satisfaction and we"
-  },
-  {
-   "group": "ai",
-   "source": "Hugging Face",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "published": "2026-12-18T05:00:13.000Z",
-   "description": "",
-   "excerpt": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic?\nFor Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement.\nOn one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization.\nA separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware.\nNemotron 3.5 Transcribe is an instruction-following speech model. As described in the technical report , the model combines a speech encoder that turns audio into embeddings and a language model that generates the transcript from those embeddings and the user's text instruction. The instruction can ask for verbatim text, a cleaned written form, translation, speaker labels, or other output styles. It is therefore part of the transcription configuration.\nArabic makes that relationship easy to observe. Speech varies across Modern Standard Arabic (MSA) and regional dialects, while a reference transcript also reflects choices about spelling, disfluencies, numbers, and code-switching. A wrong writing system is visible immediately, but subtler differences require a fixed scorer. The Open Universal Arabic ASR Leaderboard provides six test sets drawn from SADA, Common Voice 18.0, MASC clean and noisy, MGB-2, and Casablanca. The manifests used in this evaluation contain 46,757 clips, roughly 60 hours of audio.\nThe matched comparison evaluated all 6,189 clips in the SADA test set under two instructions. The audio, model weights, decoding settings, and scorer stayed fixed; only the instruction changed. Full inference and scoring details appear in Measurement and reproducibility notes.\nAudio transcription. Language: as spoken. Wording: verbatim, including fillers and repetitions. Formatting: punctuation and capitalization. Output: transcript only. Use Arabic script only.\nفرّغ هذا التسجيل الصوتي كما نُطق حرفياً، باللهجة العربية المنطوقة (فصحى أو عامية)، بالحروف العربية. لا تترجم ولا تصحح الكلام. أخرج النص فقط.\nThe Arabic instruction asks for a verbatim transcript in the spoken Arabic variety, using Arabic letters, wi"
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-   "url": "https://latent.space/p/ainews-claude-conjectures/",
-   "published": "2026-12-18T03:39:31.000Z",
-   "description": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-   "excerpt": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.\nIn November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures , its attempt to do something similar for biology.\nThe technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel:\n2.3 million estimated unique research leads generated by Claude agents.\n331,000 flagged as promising and investigated by other agents.\n60,000 posted to a forum for human review; scientists engaged with about 2,000.\n690 highly ranked leads reviewed by 17 scientists.\n270 manually curated for the study, about 0.012% of the original leads.\nAgents checked the literature, sought supporting data and narrowed claims to the evidence. Claude and the scientists ranked leads on impact, likelihood of being true, novelty and quality. Anthropic reports experimental evidence for four selected early examples. We still do not know the catalog’s overall experimental success rate. Methods\nThe genetic codes section includes new amino acids, unusual DNA modifications, codons that change meaning, and possible exceptions to the familiar three-letter units that encode proteins. A pair of marine protists may encode 85% of their mitochondrial prolines using four-base codons .\nOne of the most consequential is a possible 23rd genetically encoded amino acid in soil bacteria. The genomic and public protein data suggest a candidate beyond the 22 known amino acids. The entry also publishes limitations: several blind tests fell short of their thresholds, and a modification after the protein was made could account for the observation. It remains an open conjecture. Each catalog entry includes the potential significance, supporting evidence, limitations and references.\nFigure S7b , highlighted by @kimmonismus and @scaling01 , shows that in 24 hours a single unreleased Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents. Ten Model 7 agents roughly matched 100 Mythos 5.2 agents.\nWhat counts as a top-rated lead? Model 7 rated each lead two or three times, blinded to its generating model, using around 50 scientist-assessed examples as guidance. The five-point rubric runs from minor observations (1) to insights on one family or pathway (2), new"
   }
  ]
 }
