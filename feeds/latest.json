@@ -1,13 +1,20 @@
 {
- "fetchedAt": "2026-12-23T02:30:26.706Z",
+ "fetchedAt": "2026-12-23T17:20:48.822Z",
  "hours": 72,
  "status": [
+  {
+   "source": "a16z",
+   "feed": "https://www.a16z.news/feed",
+   "ok": true,
+   "total": 20,
+   "recent": 0
+  },
   {
    "source": "OpenAI",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "total": 1490,
-   "recent": 8
+   "total": 1491,
+   "recent": 9
   },
   {
    "source": "Anthropic Engineering",
@@ -17,11 +24,11 @@
    "recent": 0
   },
   {
-   "source": "a16z",
-   "feed": "https://www.a16z.news/feed",
+   "source": "Google DeepMind",
+   "feed": "https://deepmind.google/blog/rss.xml",
    "ok": true,
-   "total": 20,
-   "recent": 0
+   "total": 100,
+   "recent": 1
   },
   {
    "source": "Epoch AI",
@@ -43,20 +50,6 @@
    "error": "HTTP 403"
   },
   {
-   "source": "Google DeepMind",
-   "feed": "https://deepmind.google/blog/rss.xml",
-   "ok": true,
-   "total": 100,
-   "recent": 1
-  },
-  {
-   "source": "Google AI",
-   "feed": "https://blog.google/technology/ai/rss/",
-   "ok": true,
-   "total": 20,
-   "recent": 1
-  },
-  {
    "source": "One Useful Thing",
    "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
@@ -68,7 +61,7 @@
    "feed": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "total": 30,
-   "recent": 8
+   "recent": 10
   },
   {
    "source": "Interconnects",
@@ -78,11 +71,18 @@
    "recent": 0
   },
   {
+   "source": "Google AI",
+   "feed": "https://blog.google/technology/ai/rss/",
+   "ok": true,
+   "total": 20,
+   "recent": 1
+  },
+  {
    "source": "Latent Space",
    "feed": "https://www.latent.space/feed",
    "ok": true,
    "total": 20,
-   "recent": 3
+   "recent": 5
   },
   {
    "source": "Sequoia",
@@ -92,11 +92,18 @@
    "recent": 0
   },
   {
+   "source": "Benedict Evans",
+   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "ok": true,
+   "total": 20,
+   "recent": 0
+  },
+  {
    "source": "BestBlogs 每日早报",
    "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
-   "total": 7,
-   "recent": 4
+   "total": 6,
+   "recent": 3
   },
   {
    "source": "宝玉",
@@ -112,20 +119,6 @@
    "error": "HTTP 403"
   },
   {
-   "source": "Benedict Evans",
-   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
-   "ok": true,
-   "total": 20,
-   "recent": 0
-  },
-  {
-   "source": "Daifuku",
-   "feed": "https://www.daifuku.com/rss_all.xml",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
    "source": "Symbotic",
    "feed": "https://www.symbotic.com/feed/",
    "ok": true,
@@ -133,8 +126,8 @@
    "recent": 0
   },
   {
-   "source": "大福（日文）",
-   "feed": "https://www.daifuku.com/jp/rss_all.xml",
+   "source": "Daifuku",
+   "feed": "https://www.daifuku.com/rss_all.xml",
    "ok": true,
    "total": 10,
    "recent": 0
@@ -146,8 +139,28 @@
    "error": "fetch failed"
   },
   {
+   "source": "大福（日文）",
+   "feed": "https://www.daifuku.com/jp/rss_all.xml",
+   "ok": true,
+   "total": 10,
+   "recent": 0
+  },
+  {
+   "source": "Georgia Tech SCL",
+   "feed": "https://www.scl.gatech.edu/rss.xml",
+   "ok": true,
+   "total": 10,
+   "recent": 0
+  },
+  {
    "source": "The Robot Report 物流",
    "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Automated Warehouse",
+   "feed": "https://www.automatedwarehouseonline.com/feed/",
    "ok": false,
    "error": "HTTP 403"
   },
@@ -159,31 +172,18 @@
    "recent": 9
   },
   {
-   "source": "Georgia Tech SCL",
-   "feed": "https://www.scl.gatech.edu/rss.xml",
+   "source": "MH&L",
+   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
    "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
-   "source": "Automated Warehouse",
-   "feed": "https://www.automatedwarehouseonline.com/feed/",
-   "ok": false,
-   "error": "HTTP 403"
+   "total": 25,
+   "recent": 3
   },
   {
    "source": "DC Velocity",
    "feed": "https://www.dcvelocity.com/rss",
    "ok": true,
    "total": 30,
-   "recent": 10
-  },
-  {
-   "source": "MH&L",
-   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
-   "ok": true,
-   "total": 25,
-   "recent": 2
+   "recent": 11
   },
   {
    "source": "Supply Chain Dive",
@@ -256,6 +256,123 @@
  ],
  "items": [
   {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Who Holds Negligent Parties Fully Accountable for Your Injuries?",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/who-holds-negligent-parties-fully-accountable-for-your-injuries/109386/",
+   "published": "2026-12-23T17:16:28.000Z",
+   "description": "For many families, an injury changes far more than one day. It can disrupt paychecks, school runs, sleep, and the simple comfort of feeling safe. Harm can follow a car crash, a fall, a medical error, a dog bite, or a dangerous job. In New York, 217 workers suffered fatal injuries in 2024, and transportation […]",
+   "excerpt": "For many families, an injury changes far more than one day. It can disrupt paychecks, school runs, sleep, and the simple comfort of feeling safe. Harm can follow a car crash, a fall, a medical error, a dog bite, or a dangerous job. In New York, 217 workers suffered fatal injuries in 2024, and transportation incidents accounted for 33% of those deaths. Whatever the cause, holding negligent parties accountable in Hempstead means finding every person or business that failed to act with reasonable care.\nThe roads tell an important story, too. New York recorded an estimated 1,011 traffic deaths in 2025, an encouraging 8.2% drop from 2024. Still, preliminary 2025 data shows 231 fatal crashes and 16,644 injury crashes statewide tied to speeding. Closer to home, the Town of Hempstead reported 4,865 injury crashes and 34 fatal crashes in 2024.\nState law gives injured people a path forward, even when they were partly at fault, although their share reduces any award. Most negligence lawsuits allow three years, but claims against public bodies often require notice within 90 days. So, who can make every responsible party answer for the damage done?\nAn initial account can identify the person nearby, but only records show who controlled the hazard. In a premises incident, inspection routines and prior complaints can clarify responsibility. To hold negligent parties accountable, lawyers follow evidence to determine whose conduct caused the injury. This avoids assuming the nearest person bears the claim. Responsibility follows control and conduct.\nResponsibility can also lie with more than one party. A property operator, contractor, or equipment maker can control separate parts of a risk. The claim should distinguish each party’s conduct and the evidence connecting it to the injury.\nNegligence requires more than an accident or an undesirable outcome. Evidence must show that a party had a duty to act with reasonable care, failed to do so, and caused injury through that failure. The exact test depends on local law, so an allegation alone does not establish liability.\nPhotographs, maintenance records, witness accounts, and professional assessments can explain what a careful person or organization would have done in similar circumstances. The central question is whether an unsafe act or omission caused the injury.\nPhysical conditions can change quickly after an incident. A spill is cleaned, a damaged item repaired, or a hazard removed. Photographs taken soon after the event ca"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "The Hidden Costs of Picking the Wrong Forklift Rental Service",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/the-hidden-costs-of-picking-the-wrong-forklift-rental-service/109385/",
+   "published": "2026-12-23T17:13:21.000Z",
+   "description": "A forklift rental can look affordable on paper, yet the wrong machine or contract can disrupt a shift and increase expenses well beyond the quoted rate. Capacity, operating conditions, delivery timing, and maintenance arrangements all affect what a rental actually costs. A careful comparison helps a business avoid paying for downtime, unsuitable equipment, or unclear […]",
+   "excerpt": "A forklift rental can look affordable on paper, yet the wrong machine or contract can disrupt a shift and increase expenses well beyond the quoted rate. Capacity, operating conditions, delivery timing, and maintenance arrangements all affect what a rental actually costs.\nA careful comparison helps a business avoid paying for downtime, unsuitable equipment, or unclear terms. Before signing, managers should examine how each provider handles the practical details that determine whether a rental is suitable for the job.\nFor a St. Louis project, a St. Louis forklift rental search should lead to more than a rate comparison. Managers need to match the truck to the loads, aisle widths, surfaces and working hours on site. They should also confirm how delivery, breakdown reporting and replacement equipment are handled. A low quote loses its appeal if the forklift arrives late or the rental team cannot respond when a breakdown occurs.\nA forklift must handle the heaviest planned load at the required lift height, with suitable attachments and a stable load position. Choosing by average pallet weight can leave no room for unusually heavy goods or changes in how loads are packed.\nAn undersized truck forces staff to split loads, make extra trips or postpone tasks. An oversized model can cost more to rent and prove awkward in tight aisles. Share load details, lift height and site layout before requesting a quote, then ask the provider to confirm that the proposed capacity suits those conditions.\nA truck suitable for a smooth warehouse floor may not suit an uneven loading area. Tires, ground clearance, turning space and indoor ventilation all affect whether equipment can operate safely on site.\nIf the provider learns about a ramp, narrow doorway or rough surface only after delivery, a replacement or delay can disrupt the schedule. Describe the route from the unloading point to the work area, including floor changes and restricted access. A site walk-through or clear photographs can help identify problems before dispatch.\nProject dates shift when goods arrive late, crews change priorities, or another stage takes longer than planned. Rental terms determine whether unused days still incur charges and how the business can extend or end the agreement.\nCompare the billing period, minimum rental term, extension process and return conditions in writing. Confirm who arranges the collection and whether notice is required. A flexible arrangement can cost less than a lower daily rate i"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Beyond the Factory Floor: The Growing Role of Enterprise Software in Industrial Automation",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/beyond-the-factory-floor-the-growing-role-of-enterprise-software-in-industrial-automation/109384/",
+   "published": "2026-12-23T17:10:17.000Z",
+   "description": "Enterprise software shapes industrial automation through production data, updates and integrations, making software change a factory-floor reliability concern.",
+   "excerpt": "A packaging line sits idle on Monday morning. The robots are ready, the conveyors are clear, and the maintenance team finds no mechanical fault. The problem turns out to be a changed field in the business system: work orders have stopped reaching the floor.\nIt’s a recognizable failure scenario for plants connecting production equipment to enterprise software. Hardware still attracts attention, but the instructions behind a production run increasingly come from systems that change between equipment upgrades. Understanding the growing role of enterprise software in industrial automation starts at that boundary, where a business order becomes an instruction for a machine.\nA production line’s instructions start in enterprise resource planning (ERP), the business system holding orders and inventory, pass through a manufacturing execution system (MES), software that coordinates factory production, and reach machine controls.\nA customer order becomes a work order supported by a bill of materials, the list of required components, and a production recipe. The MES coordinates those instructions across production cells. A programmable logic controller (PLC), the industrial computer controlling a machine, handles equipment actions.\nMaterial master data, the shared records describing production materials, connects those layers. Part numbers identify what a robot should pick, while tolerances and units of measure define acceptable dimensions and quantities. A filler receiving the wrong unit needs no mechanical defect to produce the wrong dose.\nMissing data creates another failure path: the equipment waits because its next instruction is incomplete. During fault diagnosis, operators need to distinguish an unavailable component from an unavailable work order. Following the order from business entry to machine receipt gives maintenance staff somewhere specific to begin their investigation.\nRegular cloud releases introduce changes between equipment upgrades. ERP updates can alter a field, an interface, or a user interface element, meaning an onscreen control or field. Scripted tests that reproduce clicks break when controls move, leaving teams repairing test instructions rather than checking additional production processes.\nThe provider lists automated testing for SAP as automatically updating affected test modules when updates change a user interface element, reducing maintenance time by up to 80% compared with script-based automation. A passing ERP transaction can still f"
+  },
+  {
+   "group": "wh",
+   "source": "DC Velocity",
+   "title": "Container rates could fall 25% in 2027",
+   "url": "https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027",
+   "published": "2026-12-23T16:45:23.000Z",
+   "description": "Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower freight rates but no less uncertainty,” according to a report from Tradlinx. That trend will occur due to new ship deliveries and to the return of Asia-Europe services to the Suez Canal, Seoul, South Korea-based supply chain data platform provider Tradlinx said in its “2027 Global Supply Chain Outlook.” Switching from the longer route around the Cape of Good Hope to Suez shortens voyages , allowing carriers to run th",
+   "excerpt": "But Tradlix report says port congestion could increase as ships return to the Suez Canal.\nContainer spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower freight rates but no less uncertainty,” according to a report from Tradlinx.\nThat trend will occur due to new ship deliveries and to the return of Asia-Europe services to the Suez Canal, Seoul, South Korea-based supply chain data platform provider Tradlinx said in its “2027 Global Supply Chain Outlook.” Switching from the longer route around the Cape of Good Hope to Suez shortens voyages , allowing carriers to run the same service with fewer ships, and redeploy the rest to other trade lanes.\nTradlinx expects rates to start falling in February or March, after the Lunar New Year holiday on February 6, with the steepest drop in the second quarter. The annual decline could approach 35% if carriers return to Suez quickly, but a slower return could limit it to about 10%.\nHowever, as more ships return to the Suez route, they could reach European hubs in quick succession, leading to worse congestion in the first half of 2027. That could mean even longer waits for berths at ports already experiencing delays, including Felixstowe in the UK and Valencia in Spain. If attacks in the Red Sea resume and more ships divert around the Cape of Good Hope, the share of congested ports could stay at or above 26% throughout 2027.\nOverall, Tradlinx expects the share of ports worldwide rated BUSY or CONGESTED to fall from 27.7% in November 2026 to about 25% in the first quarter of 2027, then to between 21% and 23% in the second half.\n“More capacity should bring freight costs down in 2027,” said Park Min Kyu, CEO of Tradlinx. “But the shift back to Suez, combined with port congestion and blank sailings, will still make it hard to predict when cargo will arrive. Companies that spot changes in port conditions and vessel schedules early and factor them into contracts and inventory plans will be able to respond more quickly to market swings.”"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+   "published": "2026-12-23T15:51:04.000Z",
+   "description": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the European Union’s new Machinery Regulation. The decision was adopted on December 16, with its publication in the Official Journal of the European Union scheduled for December 31, 2026. The Commission has made a […]",
+   "excerpt": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the European Union’s new Machinery Regulation.\nThe decision was adopted on December 16, with its publication in the Official Journal of the European Union scheduled for December 31, 2026. The Commission has made a preliminary list available ahead of publication.\nRegulation (EU) 2023/1230 is due to replace the existing Machinery Directive on January 20, 2027. It establishes common health and safety requirements for machinery and related products entering the EU market, including industrial robots, automated production equipment and agricultural machinery.\nHarmonized standards provide manufacturers with agreed technical approaches to demonstrating that their products meet the regulation’s requirements. The Commission expects the list to reduce the time, cost and uncertainty involved in establishing conformity, particularly for smaller manufacturers.\nUsing the standards is voluntary. Under Article 20 of the regulation, conformity with a harmonized standard whose reference has been published in the Official Journal establishes a presumption of conformity only for the applicable essential health and safety requirements covered by that standard.\nFor a robotics manufacturer or systems integrator, this distinction is significant. Compliance with a mechanical safety standard does not, on its own, demonstrate that every software-related or network-related risk has been addressed. Manufacturers remain responsible for identifying the requirements applicable to their equipment and demonstrating compliance with them.\nThe regulation also addresses machinery incorporating AI-powered safety functions and updates requirements relating to conformity assessment for certain higher-risk equipment.\nOne addition highlighted by the Commission is a new cybersecurity-related machinery standard, EN 50742:2026, developed by CENELEC , the European Committee for Electrotechnical Standardization. It addresses accidental or deliberate interference with safety-relevant hardware, software, data and interfaces.\nFor example, remote maintenance or a software update on a connected production line could affect the settings on which a machine’s safety functions depend. Protecting those settings and verifying the integrity of relevant software are therefore safety considerations as well as cybersecurity concerns.\nThe implications of the regulat"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Munters to sell foodtech business to farm automation specialist Big Dutchman for SEK 2.7 billion",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/munters-to-sell-foodtech-business-to-farm-automation-specialist-big-dutchman-for-sek-2-7-billion/109370/",
+   "published": "2026-12-23T15:48:00.000Z",
+   "description": "Swedish climate control technology company Munters has signed a binding agreement to sell its foodtech business, operating under the Speria brand, to German farm automation specialist Big Dutchman at an enterprise value of SEK 2.7 billion (approximately $256.83 million), on a cash- and debt-free basis. The acquisition would bring Speria’s digital technology for agricultural production […]",
+   "excerpt": "Swedish climate control technology company Munters has signed a binding agreement to sell its foodtech business, operating under the Speria brand, to German farm automation specialist Big Dutchman at an enterprise value of SEK 2.7 billion (approximately $256.83 million), on a cash- and debt-free basis.\nThe acquisition would bring Speria’s digital technology for agricultural production and food supply chains under the ownership of a supplier of livestock housing, feeding equipment and automated farm systems.\nMunters expects the transaction to close in the first half of 2027, subject to regulatory approvals and other customary closing conditions. The companies have not yet completed the sale.\nSperia connects farm controllers, sensors and gateways with software for planning and managing food production. Its portfolio includes systems for monitoring livestock, controlling feeding and ventilation, and coordinating operations from feed production to processing.\nBig Dutchman specializes in equipment for pig and poultry farms. The combination would bring together physical automation and the software used to manage operations across multiple sites, potentially allowing producers to make more effective use of data from their installed equipment.\nAccording to the announcement, Speria will join Big Dutchman Group’s portfolio of investment businesses and will remain independently managed, retaining its existing brands.\nSteffen Bersch, CEO of Big Dutchman, says: “Our customers need solutions that help them manage increasingly complex operations and create more value from their equipment and data. Speria is a strong strategic fit for us.”\nSperia has approximately 900 employees across eight principal locations. In the nine months to September 30, 2026, the FoodTech business reported SEK 1.38 billion in net sales – 12 percent of Munters’ group total – and SEK 221 million in adjusted earnings before interest, taxes and amortization (EBITA), accounting for 16 percent of the group’s adjusted EBITA under its previous definition.\nMunters announced in June that it was exploring a sale of FoodTech. The company says the proposed disposal will allow it to concentrate investment on its precision climate control business, including thermal management for data centers and selected segments of the market for heating, ventilation and air conditioning.\nPayment is due in cash at completion. Munters expects the disposal to produce a capital gain of approximately SEK 700 million and reduce "
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+   "published": "2026-12-23T15:44:23.000Z",
+   "description": "What was once a distant dream of fully automated operations through lights-out manufacturing is fast becoming a viable option. But connected systems, autonomous decision-making and trusted data are pivotal to turning out the factory lights, argues Toby Mankertz, manufacturing industry director at Columbus UK. UK manufacturers are facing rising raw material costs, higher customer expectations, […]",
+   "excerpt": "What was once a distant dream of fully automated operations through lights-out manufacturing is fast becoming a viable option. But connected systems, autonomous decision-making and trusted data are pivotal to turning out the factory lights, argues Toby Mankertz , manufacturing industry director at Columbus UK .\nUK manufacturers are facing rising raw material costs, higher customer expectations, tightening regulations and skills shortages. In 2022, Make UK estimated that unfilled manufacturing vacancies were costing the UK economy approximately £21 million a day in lost output.\nMcKinsey’s research on Industry 4.0 suggests that advanced technologies can deliver improvements in labor productivity of 15 to 30 percent and increases in throughput of 10 to 30 percent. But are UK manufacturers ready for the next chapter of digital maturity in the shape of lights-out manufacturing?\nLights-out manufacturing is no longer reserved for blue-chip giants or brand-new facilities. But for manufacturing companies looking to go dark, there is more to it than simply switching the facility’s lights off and turning the robots on.\nManufacturers must first build a strong digital foundation – one that connects business systems and data in real time to enable autonomous operations – before dark factories with minimal human oversight become a long-term option.\nAnd in an environment where everything manufacturers do is put under the regulatory microscope, often forcing them to do more with less, success in lights-out manufacturing demands a low-waste, energy-efficient, cost-effective and scalable solution.\nWith the challenges facing UK manufacturers not easing, the industry is being propelled toward a digital shift that is seeing more facilities explore how to operate autonomously around the clock, with automated machines, robots and connected systems handling everything from production and inspection to, in some instances, decision-making.\nThis reality is an ambitious goal for many, but by starting to build a strong digital foundation today, UK manufacturers are one step closer to reaping the benefits of autonomous operations – from improved productivity with 24/7 autonomous operations and systems, to eased labor pressures and reduced energy usage, emissions and waste.\nThis is the next chapter of digital maturity, and it is set to reshape the manufacturing industry as we know it. A global survey by PwC found that the proportion of manufacturers expecting to have highly automated pro"
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "Court paves path for $30B of additional tariff refunds",
+   "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "published": "2026-12-23T15:29:00.000Z",
+   "description": "The Court of International Trade tasked Customs and Border Protection with instituting capabilities to return funds paid for unlawful tariffs to importers covered under a class-action lawsuit.&nbsp;",
+   "excerpt": ""
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "Walmart touts last-minute holiday delivery options",
+   "url": "https://www.supplychaindive.com/news/walmart-touts-last-minute-holiday-delivery-options/886548/",
+   "published": "2026-12-23T15:05:41.000Z",
+   "description": "The retailer has beefed up its delivery options for shoppers with items left on their holiday shopping lists as Christmas fast approaches.",
+   "excerpt": ""
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "published": "2026-12-23T15:00:00.000Z",
+   "description": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "excerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.\nIt’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive , and the global spread of dots (its personal agents). In all these products, OpenAI has provided more ways for developers to change their workflows.\nSo we thought who better to talk to than Vaibhav “VB” Srivastav , OpenAI’s Developer Experience and Community Lead for EMEA . We discuss best practices for long-running agentic workloads in GPT-6.3, how Skydive might change how developers create apps in 2027, and how VB uses his dot every day.\nSponsored by Union.ai 2027 will be the year of sovereign AI. Are you ready? Build a sovereign AI factory in your own cloud, where you control your agents, models and data. Process data, train models and evaluate performance on infrastructure you own Union.ai ’s infrastructure-aware runtime adapts to available compute resources and enables workflows to recover from failures without re-running completed work. Try Union.ai free for 30 days through Google Cloud or AWS Marketplace.\nThe most interesting feature in GPT-6.3 Astra was the new ‘persistent mode’ in Codex (also available in the Responses API). It allows developers to spin up a single task that can “work independently for hours, sometimes for more than a day,” reasoning about the task’s progress while it works.\nSrivastav argued that ‘persistent mode’ represents a substantial evolution in how agentic coding has been done up till now.\n“A year back, models had this issue wherein they would — no matter what task you give to them — they would at best spend like half an hour, or 45 minutes, on a particular task, and then just give up…or just sort of early stop,” he said.\nThe “bandaid solution,” he continued, had been goal mode in agentic coding, which involved an agent working towards a pre-defined outcome through turns .\nBut as Srivastav explained, this approach “is quite lossy,” because you lose context between turns. Persistent mode aims to solve that by removing the need to do regular small turns.\n“What persistent mode essentially does is it spans the entire task into one singular gigantic turn,” he explained.\nIn terms of use cases, we’re all familiar with the 3D video generation examples that AI influencers on X trot out with each new model release.\nSrivastav also mentio"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "When Experienced Supply Chain Professionals Retire, Where Does Their Knowledge Go?",
+   "url": "https://logisticsviewpoints.com/2026/12/23/when-experienced-supply-chain-professionals-retire-where-does-their-knowledge-go/",
+   "published": "2026-12-23T13:00:00.000Z",
+   "description": "Institutional knowledge is an operational asset. Preserving it requires supervised practice, contextual decision records and disciplined knowledge management, not simply a repository of documents. The post When Experienced Supply Chain Professionals Retire, Where Does Their Knowledge Go? appeared first on Logistics Viewpoints .",
+   "excerpt": "Institutional knowledge is an operational asset. Preserving it requires supervised practice, contextual decision records and disciplined knowledge management, not simply a repository of documents.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nA veteran transportation manager retires on a Friday. On Monday the company still has its transportation management system, carrier contracts, operating procedures and historical shipment data. It also discovers that no one knows quite why a particular lane has historically been routed through a more expensive terminal during a particular period of the year.\nThe decision was not arbitrary. The manager understood a set of operational conditions, commercial relationships and service requirements that had accumulated over many years. Some of those conditions are documented. Others are implicit in historical decisions. Still others were never recorded because everyone working with the manager assumed the knowledge would remain available.\nThe company has not lost its data. It has lost part of its ability to interpret the data. That is a materially different problem, and it deserves a place in the enterprise risk register.\nA standard operating procedure explains what should occur when a process behaves as expected. Expertise becomes especially valuable when the process departs from those expectations. A skilled demand planner may recognize that a sudden increase in orders reflects a customer’s temporary purchasing behavior rather than a durable change in consumption. A warehouse engineer may understand why a particular layout performs poorly during a change in product mix. A sourcing specialist may recognize that several nominally independent suppliers rely on the same upstream capability.\nThese judgments involve pattern recognition, understanding of physical and economic constraints, and knowledge of which uncertainties require further investigation. The experienced professional also knows when not to act. An unnecessary response to a routine variation can create more disruption than the variation itself.\nMuch of this knowledge is difficult to preserve through a conventional document collection because it emerges in context. Asking a retiring specialist to write down everything they know is analogous to asking a pilot to document every decision that might occur during a flight. A more productive approach is to identify consequential situations, observe how the specialist evaluates them and capt"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "published": "2026-12-23T10:29:47.000Z",
+   "description": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build nex",
+   "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.\n&mdash; Boris Cherny , We are entering the software singularity\nThis is a quotation collected by Simon Willison, posted on 23rd December 2026 ."
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "[AINews] The $100M market for your company's data",
+   "url": "https://latent.space/p/ainews-openhands-micro1/",
+   "published": "2026-12-23T07:44:11.000Z",
+   "description": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+   "excerpt": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.\nDuring Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open . However the GTM never quite matched up to Devin/Factory/other agent labs , and so an acquisition was always on the radar as a possible outcome.\nYesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages . By our back-of-the-envelope math , that’s over $1,000 per GitHub star and ~$4M per engineer ( 28 people including the founders).\nmicro1 said that they were already one of OpenHands’ largest customers, using real agent runs from OpenHands to build training environments and evals for the labs. But why buy the company?\nLast month, in Inside the exploding Coding Data Market , we asked G2i’s Gabe Greenberg “if I have a YC startup that is dying, should I just, like, sell my data?” The answer was “probably”, specifically startups with more than 10 people, a few terabytes of data and, crucially, the same project across multiple tools (eg correlated trajectory from Slack to email to HubSpot).\nWhole-company data purchases are also an interesting environment for RL in that they are human data made without the express intent of being observed - in other words, realistic, messy, yet genuine. While it may seem alarming for those new to the concept, the history of using whole-company data in AI goes back to the Enron emails dataset and is more alive than ever today.\nIn other words, live data happens to be immune to the “Heisenberg principle” that creation of RL tasks is changed by the knowledge that this work is done specifically for creating RL tasks… which of course no real user does.\nOther similar recent datapoints on startup data:\n~$25K for Keelan Miskell’s startup codebase . Another ~$15K for its Google, Notion, Figma and Slack records.\nUp to $300K. Eight days after Warmly agreed to sell to HubSpot, it was revealed that Mercor was one of four companies to offer to buy its code and work records .\n$10M approved. Last month a bankruptcy judge cleared Google’s purchase of Spirit Airlines’ internal business data after Google agreed to additional privacy protections.\nmicro1 also gets an interesting kicker on AllHands customer data - similar to Muse"
+  },
+  {
    "group": "ai",
    "source": "BestBlogs 每日早报",
    "title": "BestBlogs AI 早报 · 12-23｜Kimi Flash、Anthropic 谈研发、Levine 谈具身",
@@ -263,6 +380,33 @@
    "published": "2026-12-23T06:00:00.000Z",
    "description": "📝 今日导语 Kimi 给高频任务上新，Anthropic 公布研究分工，Levine 解释机器人为何卡在小意外。 🏷 今日关键词： Kimi K3.2 Flash AI 研究自动化 具身智能长任务 Claude 产品试验 淘宝闪购语义层 📰 今日精选内容 Kimi K3.2 Flash：我们第一个 Flash 模型 月之暗面 Kimi &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 AI 正在如何改变 AI 研究 Anthropic Research &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 大模型公司会主导机器人赛道吗？与 Sergey Levine 对谈 Dwarkesh Patel &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 Jared Kaplan 与 Dianne Penn：如何为下一代模型开发产品 Claude &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 89 淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石 阿里技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 当 Agent 成为研发主体，淘宝如何重构企业级生产体系？ InfoQ 中文 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 ",
    "excerpt": "推荐理由 · 月之暗面开始在 Kimi 产品端推出更适合高频任务的 K3.2 Flash，模型 API 和权重计划在未来几周开放。发布页给出了图片和视频输入能力，以及让 Flash 并行执行、由 Pro 负责规划的演示。团队可以先挑自己的长文档提取和批量验证任务，在用得上的产品入口比较速度与结果，再决定怎样分配工作。\nKimi K3.2 Flash 是一个拥有 100 万 token 上下文、兼顾速度与成本的轻量 Flash 模型，适合文档处理、信息抽取及自动化等高频任务。\n推荐理由 · Anthropic 的内部统计显示，十月约四分之三的分析和构建任务主要由 AI 执行，同一自动化门槛下，决策任务只占约七分之一。报告还把工具用量、代码产出和训练活动分开统计。做研究管理的人可借这个拆法看清哪些工作已经能委派，哪些决定还要由人作出，以及任务做得更多能否带来看得见的进展。\nAnthropic 的 AI 研究正因智能体使用量、自动化程度和研究产出的激增而发生转变，人类则逐渐转向管理角色。\n推荐理由 · Physical Intelligence 联合创始人 Sergey Levine 用限定款家具组装和开放的民宿清洁说明，机器人在越开放的环境里越需要从小意外中恢复。团队的实际评估中，蘑菇盒封膜的拉片也会突然断掉。要评估机器人能否独立把活干完，可以把这些小偏差放进整段任务，看它能否接着做下去。\nSergey Levine 认为，可靠的机器人需要从真实的物理交互中学习，还要能在日常任务偏离计划时恢复。\n推荐理由 · Anthropic 把电脑操作先交给 API 开发者试用，等能力更可靠再放进完整应用。准备推出 AI 功能的团队可以依不同用户的任务设上线门槛。\nAnthropic 的 Jared Kaplan 和 Dianne Penn 以电脑操作、Skills 和 Cowork 的开发历程为例，说明如何提前做原型，以及如何为不同用户设定上线门槛。\n推荐理由 · 淘宝闪购把商户、订单等业务主体和指标口径单独定义，让 AI 取数能沿同一套规则组合查询。做问数产品时，可先盘点哪些同名字段其实有不同含义。\n本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。\n推荐理由 · 四位淘天员工的实践横跨研发、设计和运维。读者可以顺着需求流转，看既有团队在哪些交接点需要沉淀业务知识或新增结果核验。\n文章通过采访淘宝的四位团队成员，详述了 AI Agent 在研发、运维和设计领域的实践探索，展示了企业级生产体系如何在 Agent 成为研发主体的背景下进行重构。\n推荐理由 · 腾讯的 WeClaw 恢复长任务时先检查远端执行结果，再决定是否重试。做智能体的团队可据此区分恢复进度与重复触发外部动作两种风险。\nWeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。\n推荐理由 · GitHub 让数据代理在两次请求之间筛选成功查询并归纳失败会话。做问数产品时，可以先把可验证的经验入库，再用离线题库检验准确度。\nGitHub 构建了一个能够自我学习的 Copilot 数据分析智能体 Qubot，通过在请求之间自动整理查询历史并复盘会话日志来提高准确性。\n推荐理由 · Stripe 扩大反欺诈训练集时发现，部分尚未收到投诉的交易后来会被确认为欺诈。做风控训练前，可以先按标签成熟度分层检查新增样本。\nStripe 扩大 Radar 欺诈检测模型的训练规模时发现了标签延迟带来的偏差，随后加快训练迭代，并探索让智能体在工程师复核下开展小规模试验。\n推荐理由 · Comfy 团队把游戏逻辑和素材生成串进同一流程，直播记录了原型迭代中反复失手的环节。小团队可据此估计制作和整合素材各要花多少工夫。\n团队使用 Comfy 和 Claude Code，在 5 场直播中打造了一款多人 3D 游戏，全程没有打开节点图。\n推荐理由 · Google 测了预填充与解码分开部署时的吞吐量和交互速度。做长上下文推理时，可按自己的缓存命中率与响应目标复测容量。\n本文详述了使用 SGLang-TorchTPU 在 Ironwood TPU 上部署 GLM-5.3-Flash 的端到端工程实践，单芯片吞吐量最高达到每秒 45,481 tokens；在保持准确率的同时，相较于共置 TP8/EP1，吞吐量提升了 15-62%。\n推荐理由 · Tessl 先用便宜的小用例比较技能版本，再重放真实工单。团队可以借这两层评测找出哪些指导足以帮小模型可靠地产出代码变更。\nTessl 展示了怎样用快速用例和真实工单重放，判断一份有针对性的指令何时胜过更大的模型，又能否在不降低 PR 质量的情况下节省成本。\n推荐理由 · 快手用交叉试验拆开比较任务编排、领域后训练与二者联用。要生成保留商品细节的视频，可以先核对编排要求是否匹配模型能力。\n快手提出Tianmu-Video框架，通过Agent任务规划与模型协同优化，显著提升电商视频生成的可用率并降低算力成本。\n推荐理由 · 小红书和浙大把译文是否保留文化含义和交际意图纳入评分。做社媒翻译的人可以把看似顺口却译偏的表达专门加入测试。\n本文提出 RednoteMT 框架，结合动态检索与智能体后训练，实现社媒翻译的文化有效性评估与提升。\n推荐理由 · RUABench 在机器人思考时让仿真继续运行。按不同时间窗口评测，可区分机器人不会完成任务和有能力却赶不上现场节奏。\n清华等20余家机构开源RUABench，首个面向具身操作智能体的全实时动态操作评测基准，覆盖73项动态任务与四类机器人本体，推动行业评测贴近真实作业需求。\n推荐理由 · OFBiz 案例先让 AI 写可复跑的扫描器，再由工程师判断业务数据归属。做遗留系统迁移时，可以用这个分工把技术事实先固定下来。\nAI 辅助发现能够梳理遗留 ERP 系统的内部结构，指导低风险的渐进式现代化改造，"
+  },
+  {
+   "group": "wh",
+   "source": "MH&L",
+   "title": "ISM Predicts Economic Improvement Will Continue in 2027",
+   "url": "https://www.mhlnews.com/global-supply-chain/news/55426292/ism-predicts-economic-improvement-will-continue-in-2027",
+   "published": "2026-12-23T05:05:00.000Z",
+   "description": "Supply executives predict that capital expenditures will increase year over year by 4.7% in 2027, compared to a 3.9% increase reported for 2026.",
+   "excerpt": "The economy will continue to improve in 2027, according to the 2026 ISM Supply Chain Planning Forecast.\nRevenues are expected to increase in 15 of 18 manufacturing industries and 15 of 18 services-sector industries. After projected growth in manufacturing and services in the first half of the year, growth in the second half is projected to be positive, but slightly less compared to the first half.\nCapital expenditure s are expected to increase by 4.7% in the manufacturing sector (after a 3.9% increase in 2026) and increase by 2.7% in the services sector (after a 2.3% increase in 2026).\nEmployment is expected to grow by 1.3 percentage points in manufacturing but fall by 0.8% in services.\n( The following is an excerpt from the repo rt.)\nManufacturing Summary Expectations for 2027 are positive, as 56% of survey respondents expect revenues to be greater in 2027 than in 2026. The panel of purchasing and supply executives expects a 4.7% net increase in overall revenues for 2027, compared to a 7.1 percentage point increase reported for 2026.\nFifteen of the 18 manufacturing industries expect revenue improvement in 2027, listed in order of largest to smallest projected increase: Primary Metals; Miscellaneous Manufacturing; Plastics & Rubber Products; Furniture & Related Products; Computer & Electronic Products; Wood Products; Fabricated Metal Products; Electrical Equipment, Appliances & Components; Transportation Equipment; Machinery; Food, Beverage & Tobacco Products; Chemical Products; Nonmetallic Mineral Products; Textile Mills; and Paper Products.\nPurchasing and supply executives predict that capital expenditures will increase year over year by 4.7% in 2027, compared to a 3.9% increase reported for 2026.\nThe Business Survey Panel predicts that prices paid for raw materials will increase 5% during the first five months of the year, with an overall increase of 5.2% for 2027. This compares favorably to a reported 8.3% increase in raw materials prices in 2026.\nServices Summary Fifty-two percent of services supply management executives expect their 2027 revenues to be higher than in 2026. They expect a 3.8% net increase in overall revenues for 2027, compared to a 4.5%increase reported for 2026.\nThe 15 industries expecting revenue increases in 2027 &mdash; listed in order of largest to smallest projected increase &mdash; are: Transportation & Warehousing; Accommodation & Food Services; Real Estate, Rental & Leasing; Wholesale Trade; Information; Professional, Scienti"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Interview: How Ras Al Khaimah is preparing for autonomous transport",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-how-ras-al-khaimah-is-preparing-for-autonomous-transport/109312/",
+   "published": "2026-12-23T02:48:27.000Z",
+   "description": "Ras Al Khaimah, one of the seven emirates of the United Arab Emirates, is exploring how autonomous vehicles could become part of its public transport network, beginning with controlled operations in waterfront communities. In October 2025, the Ras Al Khaimah Transport Authority (RAKTA), working with autonomous driving technology company WeRide, began a pilot autonomous bus […]",
+   "excerpt": "Ras Al Khaimah, one of the seven emirates of the United Arab Emirates, is exploring how autonomous vehicles could become part of its public transport network, beginning with controlled operations in waterfront communities.\nIn October 2025, the Ras Al Khaimah Transport Authority (RAKTA), working with autonomous driving technology company WeRide, began a pilot autonomous bus service on Al Marjan Island. The emirate subsequently introduced legislation to regulate autonomous vehicles in 2026.\nIn an interview with Robotics & Automation News , Dr Vimal Rau Aparow , director of autonomous mobility at RAKTA, explains how the authority is evaluating autonomous vehicles, working with technology and infrastructure partners, and assessing the safety of proposed services before potentially extending them across the wider transport network.\nRobotics & Automation News : Introducing autonomous vehicles: Ras Al Khaimah has announced plans to test autonomous vehicles in its waterfront communities. What will these trials involve, which types of vehicles will be used, and when do you expect residents and visitors to be able to use the services?\nDr Vimal Rau Aparow: Yes, RAK Transport Authority announced the plan to extend the trial activities at one of waterfront communities in Ras Al Khaimah. Once we have completed the testing phase for the AV solutions in terms of their functionality and capability to adapt with the Ras Al Khaimah road environment, the authority authorizes AV solution to initiate with trial phase at the dedicated routes as per the approved Operational Design Domain (ODD).\nDuring the trial phase, the AV Solution will be evaluated in terms of the adaptability of the solution for the dedicated ODD. This will be measured in terms of Safety Operator Takeover responses during the trial period.\nDuring the trial phase, the residents and visitors are allowed to use the solutions once the solution reached the required minimum takeover response, as decided by the authority to ensure the solution able to adapt the proposed environment and traffic conditions.\nBesides, a dedicated Safety Operator will be assigned for each AV solutions starting from testing phase up to commercial deployment phase to handle the solution if faces any unexpected hazard situation.\nR&AN : Technology and operating conditions: What level of autonomy are you aiming to achieve, and will the vehicles operate without safety drivers? How will they handle the particular challenges of the local environ"
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "Interview: NODAL founder on bringing markerless motion capture into the workplace for robot training",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-nodal-founder-on-bringing-markerless-motion-capture-into-the-workplace-for-robot-training/109346/",
+   "published": "2026-12-23T02:30:29.000Z",
+   "description": "Training a humanoid robot to carry out practical work requires more than teaching it to recognize objects or understand spoken instructions. Developers also need data on how people move their bodies and hands when they perform tasks in real working environments. As Robotics & Automation News reported in November, Figure AI has patented a wearable […]",
+   "excerpt": "Training a humanoid robot to carry out practical work requires more than teaching it to recognize objects or understand spoken instructions. Developers also need data on how people move their bodies and hands when they perform tasks in real working environments.\nAs Robotics & Automation News reported in November , Figure AI has patented a wearable approach to capturing human movement for robot training. Singapore-based NODAL Vision Systems is approaching that challenge from another direction: using synchronized cameras to capture three-dimensional human movement without requiring workers to wear a suit or markers.\nThe company’s founder, Hansen Lu , previously worked on markerless motion tracking at Hawk-Eye. NODAL says its portable camera system is already being used by a robotics AI company to collect training data. Its first formal accuracy validation study with an academic partner is still under way.\nWe asked Lu about the underlying technology, the difficulty of tracking hands and tools in industrial environments, and the work still needed to turn human demonstrations into useful and reusable robot training data. His answers follow in full.\nRobotics & Automation News : How do your cameras reconstruct a worker’s three-dimensional joint positions and hand movements without markers, and how do you establish a reliable coordinate frame when the system is moved between workplaces?\nHansen Lu: 2D pose estimation has advanced rapidly in the last few years, and you see 2D skeleton tracking everywhere in sports, ergonomics, and visual effects. However, 2D pose estimation only tells you where a joint is on a 2D plane; it doesn’t give you depth.\nMathematically, you can’t solve for true 3D spatial data from a single 2D view, so we built a multi-camera system to solve for 3D. Multi-camera 3D motion capture itself isn’t new. It’s been around for decades.\nMost people know the marker-based version where actors wear mocap suits: each camera detects the markers, and the system triangulates them across views to produce 3D coordinates. We take that same triangulation approach, but with markerless pose estimation.\nSo we stand several cameras around the worker and have them all record the same moment. Software finds the body’s landmarks in each view, and the views that see a joint are triangulated into one 3D position in real units. NODAL Motion, our software, tracks 26 body keypoints from three or more views, and it tracks hands as well.\nThe coordinate frame has to be solved"
   },
   {
    "group": "wh",
@@ -328,13 +472,22 @@
    "excerpt": "The Vitamin Shoppe has selected collaborative mobile robots from Robust.AI to help expand order fulfillment capacity at the health and wellness retailer’s distribution center in Arizona.\nThe Carter robots will support two distinct operations within the same warehouse: picking products for online consumer orders and preparing stock for replenishing physical stores.\nAccording to the December 22 announcement from Robust.AI , a single robot fleet will serve both business-to-business and business-to-consumer fulfillment, giving the retailer scope to accommodate changes in demand across its sales channels.\nThe two types of order can place quite different demands on a warehouse. Individual customers typically require relatively small shipments, whereas stores need larger quantities of inventory. Sharing robotic equipment across the two workflows could help the distribution center make better use of its available capacity when the balance of demand changes.\nCarter is essentially a self-driving cart designed to work with human pickers. Rather than attempting to replace the manual handling of individual products with a robotic arm, it assists workers with the movement and consolidation of goods.\nSoftware directs the robots along picking routes, while onboard cameras help check that a worker has selected the intended item and placed it in the correct part of the cart, according to Robust.AI.\nWorkers can also take manual control of Carter using a force-sensitive handlebar, adjusting its movement when needed, and then allowing it to continue operating autonomously.\nRobust.AI says the robots are intended to help the retailer increase picking productivity, limit errors and respond to sudden increases in demand without relying as heavily on additional temporary labor.\nTim Metzgar, vice president of supply chain at The Vitamin Shoppe, says the partnership forms part of a broader effort to make the retailer’s supply chain more responsive to changing customer requirements.\nThe retailer, which sells vitamins, nutritional supplements and other health-related products, operates more than 635 US stores in addition to its online business.\nNeither company disclosed the number of robots ordered, the value of the contract or a timetable for bringing the entire fleet into operation. Actual productivity gains at the Arizona facility have yet to be reported.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us"
   },
   {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Interview: Punky Tiger Labs founder on developing robots with continuous intelligence",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-punky-tiger-labs-founder-on-developing-robots-with-continuous-intelligence/109315/",
-   "published": "2026-12-23T00:01:47.000Z",
-   "description": "Punky Tiger Labs is developing AI software for robots that is intended to maintain a consistent identity across interactions with people, rather than treating each conversation or task as an isolated event. As Robotics & Automation News previously reported, the company demonstrated its ELIOT software on a Booster Robotics T2 humanoid at the NEX-T AI […]",
-   "excerpt": "Punky Tiger Labs is developing AI software for robots that is intended to maintain a consistent identity across interactions with people, rather than treating each conversation or task as an isolated event.\nAs Robotics & Automation News previously reported , the company demonstrated its ELIOT software on a Booster Robotics T2 humanoid at the NEX-T AI Summit on December 5. It says the robot operated for eight hours without a restart, interacting with more than 50 people and making 348 interventions – 318 answers and 30 initiated by the system itself.\nIn this written interview, Álvaro López Zúñiga , founder and CEO of Punky Tiger Labs, explains the company’s approach to maintaining continuity, its tests in physical and simulated environments, and the challenges of developing robots that can operate reliably for long periods.\nThe underlying architecture is proprietary. The results described below are company-reported, and the kitchen performance figures refer to simulation rather than a physical installation. Extended operation, recognition of returning visitors and consistent behavior do not in themselves establish consciousness. Claims about the model’s architecture, superiority to other AI systems and privacy safeguards have not been independently verified.\nRobotics & Automation News : How does ELIOT’s persistent memory work at a system level?\nÁlvaro López Zúñiga: ELIOT is not a memory system. ELIOT is a model that creates social behavior. To behave socially, you have to be someone: to know who you are, who is in front of you, and what you have lived through together. So ELIOT creates an identity, and with it a digital consciousness. Continuity is not something we added on top. It is what the model is.\nGenerative models were the first phase of AI. They work in turns: a question comes in, an answer goes out, and between turns there is no one there. ELIOT is the second phase: a continuous-phase model. To our knowledge, Punky Tiger Labs is the first company in the world to build one. How it works inside is our core IP, and we keep it private.\nR&AN : What distinguishes it from conversational AI with chat histories or retrieval?\nÁLZ: A chatbot like ChatGPT is a one-turn generative model that simulates being someone by using memory systems. Every turn, the past has to be re-injected into it: chat history, retrieved documents, summaries, all as tokens in a context window. When the window fills up, it has to cut, summarize or start over.\nELIOT is a completely diff"
+   "group": "ai",
+   "source": "OpenAI",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00.000Z",
+   "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "excerpt": "What you are about to see was created by humans using one of our Voyager models.\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWe’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.\nThrough OpenAI Voyager ⁠ , we’re giving select companies and research organizations earlier access to these most advanced AI capabilities.\nOne of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep.\nThe opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement.\nTurn on JavaScript to explore the film gallery.\nBuilding an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions.\nThe same underlying 3D world can be adapted for other creative projects. In game development ⁠ , for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story.\nCarry a red scarf from a market stall to a mountain goat’s horns.\nCarry a red scarf from a market stall to a mountain goat’s horns.\nGPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation.\nFollow a h"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "published": "2026-12-22T23:58:27.000Z",
+   "description": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , ",
+   "excerpt": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) . Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.\nThe video features these plugins, all created by Alex:\nThis is a link post by Simon Willison, posted on 22nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
   },
   {
    "group": "ai",
@@ -344,15 +497,6 @@
    "published": "2026-12-22T23:57:20.000Z",
    "description": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
    "excerpt": "Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.\nThis is a beat by Simon Willison, posted on 22nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "SynapX to showcase dexterous robotic hand and robot learning technologies at CES 2027",
-   "url": "https://roboticsandautomationnews.com/2026/12/22/synapx-to-showcase-dexterous-robotic-hand-and-robot-learning-technologies-at-ces-2027/109310/",
-   "published": "2026-12-22T23:53:23.000Z",
-   "description": "SynapX, a Beijing-based physical AI company, is to make its CES debut in Las Vegas in January with three technologies designed to help robots learn and perform complex manipulation tasks. The company will demonstrate OctoHand, a robotic hand with tendon-driven fingers and tactile sensing; OctoBand, a wristband that detects muscle activity; and OctoSense, a system […]",
-   "excerpt": "SynapX , a Beijing-based physical AI company, is to make its CES debut in Las Vegas in January with three technologies designed to help robots learn and perform complex manipulation tasks.\nThe company will demonstrate OctoHand, a robotic hand with tendon-driven fingers and tactile sensing; OctoBand, a wristband that detects muscle activity; and OctoSense, a system for collecting human movement data for robot learning.\nFounded in January 2026, SynapX is concentrating on the hardware, sensing and learning technologies that could enable a range of robots to manipulate objects, rather than developing a complete humanoid robot.\nPicking up a fragile object or fitting an electrical connector requires more than simply opening and closing a gripper. A robot must coordinate its fingers, detect contact and adjust the forces it applies as the object moves.\nOctoHand is designed to imitate some of the mechanical characteristics of the human hand. Its finger joints are moved by tendons connected to actuators housed in the forearm, rather than motors mounted directly at the joints.\nSynapX says this arrangement makes the hand lighter and easier to protect against water and dust. The company reports 23 degrees of freedom – 20 in the hand and three in the forearm – and a hand weight of less than 500 grams, excluding the forearm-mounted motors.\nThe hand incorporates more than 1,900 tactile sensing units and, according to SynapX, can resolve force changes of 0.1 newtons or less. It uses a combination of force and position control to adjust its grip.\nThe company rates the hand for grasping and lifting loads of at least 8 kg. Its tungsten-alloy tendons and calibration system are intended to compensate for changes in tendon length and maintain consistent operation over time.\nPotential applications range from handling fragile items to industrial assembly and picking operations, although the company has yet to disclose details of sustained performance in commercial installations in its CES announcement.\nOctoBand uses electromyography, or EMG, to detect electrical activity associated with muscle movement. Algorithms then interpret these signals to estimate hand gestures and changes in muscular effort, even when a camera cannot see the hand.\nSuch a system could offer a way to control machines or record human demonstrations without relying on visual tracking alone.\nSynapX says its technology is designed to recognize gestures from previously unseen users without requiring individual ca"
   },
   {
    "group": "ai",
@@ -374,33 +518,6 @@
   },
   {
    "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "4 Best Consulting Firms for Technology-Driven Retail Growth",
-   "url": "https://roboticsandautomationnews.com/2026/12/22/4-best-consulting-firms-for-technology-driven-retail-growth/109306/",
-   "published": "2026-12-22T21:39:47.000Z",
-   "description": "Retailers are investing in AI, customer analytics, and digital commerce to keep pace with changing shopping habits. Yet technology alone does not guarantee growth. Businesses also need to connect these investments with customer needs, operational processes, and clear commercial objectives. Consulting firms can help retailers identify valuable technology opportunities and develop strategies that improve customer […]",
-   "excerpt": "Retailers are investing in AI, customer analytics, and digital commerce to keep pace with changing shopping habits. Yet technology alone does not guarantee growth. Businesses also need to connect these investments with customer needs, operational processes, and clear commercial objectives.\nConsulting firms can help retailers identify valuable technology opportunities and develop strategies that improve customer engagement, efficiency, and profitability.\nFour consulting firms worth considering include:\nEach brings different capabilities, from commercial analytics to digital implementation and business transformation.\nZS combines management consulting, advanced analytics, AI, and technology to help consumer goods and retail companies improve commercial performance.\nIts capabilities are relevant for retailers seeking to understand customer behavior, personalize engagement, and connect data across different shopping channels.\nRetail businesses often collect information through e-commerce platforms, loyalty programs, point-of-sale systems, and marketing applications. However, disconnected data can make it difficult to understand how customers interact with a brand.\nZS helps organizations use analytics to develop more informed commercial strategies.\nFor example, a retailer may want to identify which customer segments respond to personalized promotions or how online browsing behavior relates to in-store purchases.\nThese insights can help marketing and commercial teams refine customer engagement and allocate resources more effectively.\nBusinesses evaluating retail consulting firms may consider ZS when they need to connect AI, customer analytics, and digital technology with growth strategy.\nBest for : Retailers seeking data-driven customer engagement, personalization, and commercial transformation.\nBCG works with retail and consumer products companies on business strategy, digital transformation, AI, and operational improvement.\nIts capabilities are relevant for retailers exploring how technology can improve customer experiences and business performance.\nFor example, a retailer may want to use AI to forecast product demand, personalize recommendations, or improve inventory planning.\nBCG can help organizations evaluate these opportunities and develop strategies that connect technology investments with broader business objectives.\nIts experience with enterprise transformation is particularly useful when AI adoption requires changes to operating models and organizatio"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "The Role of Automation in Transforming Pharmaceutical Facilities",
-   "url": "https://roboticsandautomationnews.com/2026/12/22/the-role-of-automation-in-transforming-pharmaceutical-facilities/109298/",
-   "published": "2026-12-22T21:30:45.000Z",
-   "description": "The pharmaceutical industry is enormous. Current estimates suggest it generates more than 1.7 trillion US dollars in revenue every year, making it comparable to the GDP of established countries like Spain and South Korea. Such is the size of this industry that it will inevitably be at the forefront of emerging technological innovations. Step into […]",
-   "excerpt": "The pharmaceutical industry is enormous. Current estimates suggest it generates more than 1.7 trillion US dollars in revenue every year, making it comparable to the GDP of established countries like Spain and South Korea.\nSuch is the size of this industry that it will inevitably be at the forefront of emerging technological innovations. Step into any pharmaceutical facility around the world today, and you will see a race to become as efficient as possible.\nIt’s no longer a simple case of keeping lots of medical drugs in big warehouses; there is so much technology at play, and automation is playing a massive role in shaping what these facilities currently look like.\nAs with any facility that manufactures anything these days, robotics will be center stage. This is no different in the pharmaceutical industry, which now calls upon robotic arms to handle many of the historical manufacturing challenges. Primarily, there were two concerns:\nRobotic arms can be programmed to automatically repeat the same tasks over and over, ensuring there’s more consistency when it comes to dosing different pharmaceutical products. In an industry where dosages matter a great deal, this can prevent one vial of medicine from containing more than another, potentially pushing it over the recommended dose allowance. It also speeds up the whole process, allowing companies to meet order requirements with relative ease.\nBut the biggest change comes in the form of contamination – or a lack thereof. Sterile robot arms can handle the products instead of needing human workers on a factory floor. Fewer human interactions throughout the production process mean there’s a lower chance of particles entering sterile environments and contaminating any products. It also has the opposite effect of protecting humans from any of the drugs being worked on.\nWhen the robotic arms have completed the manufacturing tasks, what happens to the products? They either have to be transported to another part of the facility for the next stage in production, or they’re ready to be stored for shipping. Either way, you’re looking at mass quantities of pharmaceuticals that need to be handled with care. In the past, humans would do this by pushing trolleys full of goods or driving forklifts that carried multiple crates.\nAs you can imagine, this was fairly slow, and there were handling errors that could mean certain products were either contaminated or accidentally destroyed. The emergence of autonomous mobile robots make"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Floor Access Covers for Foot Traffic vs. Vehicle Traffic: How the Loads Differ",
-   "url": "https://roboticsandautomationnews.com/2026/12/22/floor-access-covers-for-foot-traffic-vs-vehicle-traffic-how-the-loads-differ/109299/",
-   "published": "2026-12-22T21:21:30.000Z",
-   "description": "Specify a floor access cover by starting with the heaviest traffic that will ever cross the opening, then checking the cover leaf and its supporting frame before installation. First decide whether the route is pedestrian-only or exposed to carts, pallet jacks, forklifts, or maintenance vehicles, because those loads act differently. A headline weight figure alone […]",
-   "excerpt": "Specify a floor access cover by starting with the heaviest traffic that will ever cross the opening, then checking the cover leaf and its supporting frame before installation.\nFirst decide whether the route is pedestrian-only or exposed to carts, pallet jacks, forklifts, or maintenance vehicles, because those loads act differently. A headline weight figure alone won’t settle the choice; wheel contact, movement, support conditions, and possible future use all shape the real demand.\nWalk the route and mark every opening on a current floor plan before reviewing cover specifications. Record who crosses it during normal work, then add annual maintenance, equipment replacement, deep cleaning, and temporary diversions around other work. A covered opening beside a plant room may see only shoes for years until a replacement pump arrives on a hard-wheeled skid.\nInclude the full operating weight of each vehicle with its load, battery, attachments, and any carried equipment. Note the wheel material and axle arrangement, along with the travel direction and likely wheel path across corners or seams. A lightly used maintenance route and a busy dispatch aisle place different repeated demands on the assembly, so frequency belongs in the record too.\nSlow travel doesn’t turn a vehicle load into a pedestrian load. Braking adds horizontal shear, while tight turns can scrub tires or casters across the surface even at low speed. Where the layout allows, keep turning zones and sudden braking away from the cover, and show the intended wheel path on the traffic plan.\nA uniformly distributed load, often shortened to UDL, describes total weight spread evenly across the cover area. It can describe an area load in a pedestrian zone, but it does not account for individual point loads.\nA rolling wheel creates a concentrated load on one small contact patch, so dividing a vehicle’s total weight by the whole cover area gives the wrong design picture. This distinction is why the traffic schedule needs wheel-level detail rather than just a gross weight.\nFinish with a traffic schedule that separates normal use from credible occasional use. Bring operations and workplace safety into that review, since route controls and maintenance plans can change exposure. If vehicles could enter a pedestrian-only area, use physical route controls or specify for the higher demand after coordination with the structural team. A painted line or current work practice is not a reliable barrier.\nA shoe spreads a mo"
-  },
-  {
-   "group": "wh",
    "source": "Supply Chain Dive",
    "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
    "url": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
@@ -410,39 +527,12 @@
   },
   {
    "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Maximo says solar installation robots have exceeded 600 modules a day",
-   "url": "https://roboticsandautomationnews.com/2026/12/22/maximo-says-solar-installation-robots-have-exceeded-600-modules-a-day/109262/",
-   "published": "2026-12-22T19:13:37.000Z",
-   "description": "Maximo Robotics says its solar construction robots have placed more than 600 photovoltaic modules per robot in a day, working alongside human construction crews. The figure was disclosed by Chris Shelton, CEO and co-founder of Maximo, in a December 21 interview with Ars Technica. It represents performance achieved on some days, rather than an average […]",
-   "excerpt": "Maximo Robotics says its solar construction robots have placed more than 600 photovoltaic modules per robot in a day, working alongside human construction crews.\nThe figure was disclosed by Chris Shelton, CEO and co-founder of Maximo, in a December 21 interview with Ars Technica . It represents performance achieved on some days, rather than an average installation rate across the company’s projects.\nThe robots use industrial arms mounted on tracked mobile platforms to lift and position solar panels. A crew member works with the machine to secure the modules in place.\nThe latest figure provides an update to the performance reported by Robotics & Automation News in August , when Maximo said its machines had exceeded 500 module installations per day.\nIn that interview, chief commercial officer Nick Hegeman explained that the company had developed its technology to fit existing construction practices, rather than requiring contractors to redesign their projects around robots.\nIn October, Maximo announced that its machines had carried out more than 300,000 construction tasks and that teams using its Max 4.0 system had achieved labor productivity 2.5 times their manual installation rate, measured per person per shift hour.\nThe company, which originated within the US energy group AES, charges customers according to the construction tasks performed under its robotics-as-a-service contracts.\nFor contractors, the question is whether high daily output can be sustained across projects with different terrain, weather and equipment. The 600-module figure offers an indication of the technology’s capabilities, but independently verified average production rates and details of the working day were not provided in the interview.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
-  },
-  {
-   "group": "wh",
    "source": "Logistics Viewpoints",
    "title": "Made4net Rethinks the Warehouse Management System: Can Better UX and AI Unlock the Next Wave of Warehouse Productivity?",
    "url": "https://logisticsviewpoints.com/2026/12/22/made4net-rethinks-the-warehouse-management-system-can-better-ux-and-ai-unlock-the-next-wave-of-warehouse-productivity/",
    "published": "2026-12-22T19:13:09.000Z",
    "description": "As warehouses become more automated and operationally complex, Made4net’s latest SCExpert release raises an important question: Could the next major improvement in warehouse productivity come not from more automation but from making existing technology easier to use? The Warehouse Technology Problem Nobody Talks About Enough Walk into a modern distribution center, and the technology transformation […] The post Made4net Rethinks the Warehouse Management System: Can Better UX and AI Unlock the Next Wave of Warehouse Productivity? appeared first on Logistics Viewpoints .",
    "excerpt": "As warehouses become more automated and operationally complex, Made4net’s latest SCExpert release raises an important question: Could the next major improvement in warehouse productivity come not from more automation but from making existing technology easier to use?\nThe Warehouse Technology Problem Nobody Talks About Enough\nWalk into a modern distribution center, and the technology transformation is difficult to miss. Autonomous mobile robots move inventory, automated storage and retrieval systems accelerate fulfillment, and sophisticated warehouse management systems (WMS) coordinate increasingly complex operations. Yet behind this technological progress lies a surprisingly persistent challenge: warehouse software can still be difficult to use.\nSupervisors navigate multiple screens to understand operational performance. New employees require extensive training before becoming productive. IT teams spend valuable resources modifying interfaces and maintaining customizations. Meanwhile, critical operational information may be available within the WMS but difficult to access when decisions need to be made. For warehouse operators already dealing with labor shortages, seasonal demand fluctuations, and rising fulfillment expectations, these inefficiencies matter.\nMade4net is addressing this challenge with the December 17, 2026, announcement of SCExpert Next Generation , a redesigned warehouse management system experience built around usability, configurability, and artificial intelligence (AI). The announcement reflects a broader shift in warehouse technology: the user experience (UX) is becoming an operational capability, not simply a software design consideration.\nMade4net’s SCExpert Next Generation: More Than a New Interface\nAt the center of Made4net’s announcement is a redesigned, React-based interface intended to simplify how warehouse employees interact with operational systems. The new interface adapts across desktops, tablets, and handheld devices, an important consideration in facilities where employees move between workstations, warehouse aisles, and operational zones. But the more interesting development is how Made4net is attempting to reduce the distance between information and action.\nFor example, a warehouse supervisor reviewing a performance dashboard may identify an unexpected increase in picking delays. Traditionally, investigating the issue could require navigating several screens, running reports, or requesting additional information. SCExpe"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Human brain rapidly adapts to sensory feedback from an extra robotic thumb",
-   "url": "https://roboticsandautomationnews.com/2026/12/22/human-brain-rapidly-adapts-to-sensory-feedback-from-an-extra-robotic-thumb/109261/",
-   "published": "2026-12-22T19:11:55.000Z",
-   "description": "Researchers at the University of Cambridge have found that people can quickly learn to interpret physical sensations transmitted through an extra robotic digit, even when the device has no touch sensors of its own. The study involved more than 100 participants using a wearable, 3D-printed robotic thumb. The researchers found that people could use sensory […]",
-   "excerpt": "Researchers at the University of Cambridge have found that people can quickly learn to interpret physical sensations transmitted through an extra robotic digit, even when the device has no touch sensors of its own.\nThe study involved more than 100 participants using a wearable, 3D-printed robotic thumb. The researchers found that people could use sensory information passed through the device’s contact with their skin to distinguish properties of objects.\nThe findings, published in Nature Communications on December 21, could inform the design of future wearable robots and prosthetic limbs.\nThe device, known as the Third Thumb, was developed by designer Dani Clode in collaboration with the laboratory of Professor Tamar Makin. It is fitted to the side of the hand opposite the natural thumb and operated using pressure sensors beneath the wearer’s feet.\nResearchers led by Makin investigated how the nervous system processes the sensations produced by this unfamiliar mechanical appendage. Among the experiments were tests in which blindfolded participants compared the softness or roughness of materials using the robotic digit.\nOther participants practiced manipulating objects with their augmented hands over seven days. A comparison group spent the same period practicing the piano.\nFunctional magnetic resonance imaging showed that, with practice, the pattern of sensory representation associated with the artificial digit became more closely related to that of the natural fingers.\nThe distinction is important: the device did not acquire biological sensory receptors or establish a new neural connection. Instead, the brain learned to interpret signals originating in the wearer’s own skin.\nThe research , whose first author is Lucy Dowdall, suggests that useful sensory feedback in a wearable robotic system need not necessarily depend on adding electronic tactile sensors.\nFurther research will be needed before conclusions can be drawn about clinical applications or long-term use of such devices.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Gausium rolls out cleaning robots across 1,300 more Tesco Express stores",
-   "url": "https://roboticsandautomationnews.com/2026/12/22/gausium-rolls-out-cleaning-robots-across-1300-more-tesco-express-stores/109260/",
-   "published": "2026-12-22T19:09:35.000Z",
-   "description": "Gausium is introducing its Mira autonomous floor-cleaning robots at 1,300 Tesco Express stores in the UK, in partnership with its British distributor ICE. The robot manufacturer confirmed the scale of the program on December 21, describing it as the largest rollout in its history. The new installations follow an earlier program covering 600 Tesco Express […]",
-   "excerpt": "Gausium is introducing its Mira autonomous floor-cleaning robots at 1,300 Tesco Express stores in the UK, in partnership with its British distributor ICE.\nThe robot manufacturer confirmed the scale of the program on December 21, describing it as the largest rollout in its history.\nThe new installations follow an earlier program covering 600 Tesco Express locations. According to The Grocer , the expansion will bring the total number of Express stores using robotic cleaning equipment to 1,900.\nFor convenience stores, a particular challenge is keeping floors clean in relatively small spaces where customers and staff are frequently moving around and merchandise displays may change.\nMira combines three-dimensional lidar navigation with software that establishes cleaning areas from an initial tour of the premises guided by an employee. Gausium says the system can distinguish transient obstacles from the permanent layout and adjust its maps when fixtures are moved.\nThe robot collects loose material using a roller at its front and washes the floor using disc-shaped brushes behind it. Combining these operations is intended to reduce the need for employees to sweep the floor before washing it.\nICE is providing equipment, training and ongoing service support for the expanded program, which began in November.\nThe scale of the rollout illustrates how autonomous service robots can become part of the everyday operations of a large retail chain, rather than being limited to trials in individual stores. The companies have not disclosed the financial terms of the latest program.\nOur website relies on ads to provide free content and sustain our operations. By turning off your ad blocker, you help support us and ensure we can continue offering valuable content without any cost to you.\nWe truly appreciate your understanding and support. Thank you for considering disabling your ad blocker for this website"
   },
   {
    "group": "wh",
@@ -832,24 +922,6 @@
    "excerpt": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.\nEverything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.\n“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”\n“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”\n“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”\n“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”\n“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”\nIf your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ (opens in a new window) .\nWe’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\nThe first model we’re making availab"
   },
   {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
-   "url": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
-   "published": "2026-12-21T12:51:00.000Z",
-   "description": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
-   "excerpt": ""
-  },
-  {
-   "group": "wh",
-   "source": "Supply Chain Dive",
-   "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
-   "url": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
-   "published": "2026-12-21T12:32:00.000Z",
-   "description": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
-   "excerpt": ""
-  },
-  {
    "group": "ai",
    "source": "OpenAI",
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -897,20 +969,20 @@
   {
    "group": "ai",
    "source": "OpenAI",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "published": "2026-12-21T00:00:00.000Z",
-   "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "excerpt": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nHebbia ⁠ (opens in a new window) builds AI agents for mergers and acquisitions. Bankers, investors, consultants and lawyers use Hebbia to analyze financial statements, review contracts, and trace each answer back to sourced citations.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant headroom is left?” The investor wanted to know how close a borrower had come to a limit in its loan agreement. The challenge was figuring out how later amendments changed the calculation.\nHebbia read the agreement, its amendments, and the latest quarterly compliance package and cited the passages that defined leverage and interest coverage. GPT‑6.3 Astra then recalculated the borrower’s leverage ratios under the amended terms, showing how its debt compared with its earnings.\nGPT‑6.3 Astra pinpointed “the exact quarter where the cushion got thin,” Andoni says. The investor could go straight to that quarter and check the math against the terms of the loan.\nWith GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.\nProduct updates, practical guides, upcoming events, and more.\nBy subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ ."
-  },
-  {
-   "group": "ai",
-   "source": "OpenAI",
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "published": "2026-12-21T00:00:00.000Z",
    "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "excerpt": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.\nWe are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches . We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.\nFor Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks.\nFor Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models.\nGPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus ⁠ (opens in a new window) , GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model.\nExploitBench Plus ⁠ (opens in a new window) tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer.\nGPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to “ scan what you ship.” We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself.\nAside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective. In just a few weeks of internal testing, we observed many results far beyond what we could achieve with past models:\nGreg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilitie"
+  },
+  {
+   "group": "ai",
+   "source": "OpenAI",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published": "2026-12-21T00:00:00.000Z",
+   "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "excerpt": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nHebbia ⁠ (opens in a new window) builds AI agents for mergers and acquisitions. Bankers, investors, consultants and lawyers use Hebbia to analyze financial statements, review contracts, and trace each answer back to sourced citations.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant headroom is left?” The investor wanted to know how close a borrower had come to a limit in its loan agreement. The challenge was figuring out how later amendments changed the calculation.\nHebbia read the agreement, its amendments, and the latest quarterly compliance package and cited the passages that defined leverage and interest coverage. GPT‑6.3 Astra then recalculated the borrower’s leverage ratios under the amended terms, showing how its debt compared with its earnings.\nGPT‑6.3 Astra pinpointed “the exact quarter where the cushion got thin,” Andoni says. The investor could go straight to that quarter and check the math against the terms of the loan.\nWith GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.\nProduct updates, practical guides, upcoming events, and more.\nBy subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ ."
   },
   {
    "group": "ai",
@@ -1046,24 +1118,6 @@
    "published": "2026-12-20T18:00:00.000Z",
    "description": "Integrated Business Planning should resolve competing economic objectives and produce accountable decisions, not merely reconcile forecasts and improve meeting presentations. The post Integrated Business Planning Has a Decision-Making Problem, Not a Planning Problem appeared first on Logistics Viewpoints .",
    "excerpt": "Integrated Business Planning should resolve competing economic objectives and produce accountable decisions, not merely reconcile forecasts and improve meeting presentations.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nA monthly integrated business planning meeting can produce an excellent forecast, a comprehensive presentation and a remarkably inconclusive discussion. Sales has a revenue target, operations has a capacity limitation, finance has a margin requirement and procurement has a supplier constraint. Each function presents a defensible position. The meeting ends with a request for additional analysis, and the decisions that actually determine the outcome are subsequently made in a series of telephone calls.\nThe planning process has worked in the sense that the disagreement has become visible. It has failed in the sense that the enterprise has not resolved it. Buying another planning application may improve the accuracy and speed of the information presented. It will not, by itself, determine whose objective takes precedence or who can authorize the necessary trade-off.\nIntegrated Business Planning, or IBP, should be designed as a management system for making economically consequential decisions. Planning software is an essential enabling technology, but it cannot replace the governance architecture of the enterprise.\nThe aspiration to develop a common plan is reasonable. It creates a reference point for procurement, production, inventory, transportation and financial commitments. However, treating one forecast as a substitute for uncertainty can conceal important risks. There may be several plausible demand outcomes, different supplier delivery scenarios and a range of feasible production schedules.\nThe Association for Supply Chain Management’s S&OP resources describe a structured planning process culminating in executive review. The value of that review depends on whether participants can act on the implications of the analysis. The executive meeting is not merely the final step in reconciling numbers; it is the point at which the organization commits to an operating response.\nConsider a manufacturer with an uncertain promotional demand increase. The commercial organization would like to guarantee availability for the entire upside forecast. Operations could meet that requirement by committing overtime and additional material. Finance prefers to limit working capital. A common forecast does not remove this disagreeme"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "Your Warehouse Is Automated. Is It Secure?",
-   "url": "https://logisticsviewpoints.com/2026/12/20/your-warehouse-is-automated-is-it-secure/",
-   "published": "2026-12-20T13:00:00.000Z",
-   "description": "Warehouse cybersecurity is an operational reliability and safety discipline, not just an extension of the corporate IT security program. The post Your Warehouse Is Automated. Is It Secure? appeared first on Logistics Viewpoints .",
-   "excerpt": "Warehouse cybersecurity is an operational reliability and safety discipline, not just an extension of the corporate IT security program.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nAn automated warehouse has a curious characteristic: the technology that makes it productive can also make it unusually dependent on systems that are largely invisible during normal operation. A conveyor stops because a control component fails. A group of robots becomes unavailable because its fleet manager cannot communicate. An automated storage system cannot retrieve inventory because an interface has lost synchronization with the warehouse management system. The customer sees an unshipped order. The cause may be mechanical, electrical, software-related or malicious.\nCybersecurity discussions frequently begin with threats to information. Warehouse operational technology introduces a complementary concern: the ability to move goods safely, accurately and on schedule. A facility can retain every customer record and still lose its ability to fulfill orders. A perfectly protected enterprise database does not make an unavailable warehouse any more useful.\nAn automated distribution center is rarely a single system. Its control environment may contain programmable logic controllers, industrial networks, machine interfaces, scanners, sensors, robotic fleet managers, maintenance workstations, remote support connections and warehouse execution software. The enterprise may also rely on cloud-based services for specific applications. Different equipment manufacturers and integrators may have installed these systems over many years.\nThe first question is whether the organization possesses a current inventory of those assets, their software versions, communication dependencies and owners. A warehouse manager may have an excellent list of material handling equipment for maintenance purposes while the information security department maintains a different list of network-connected devices. Neither inventory necessarily describes how the operational process functions when a dependency becomes unavailable.\nNIST Special Publication 800-82 Revision 3 addresses the security of operational technology, emphasizing the distinctive reliability, performance and safety considerations of systems that interact with physical processes. It is a useful foundation for warehouse technology teams because the design objectives differ from those of a conventional office computing en"
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "BestBlogs AI 早报 · 12-20｜ChatGPT 插件、代码验收、Mistral 5 架构",
-   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-20?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-12-20T06:00:00.000Z",
-   "description": "📝 今日导语 OpenAI 给插件加分析，Huston 复核智能体代码，Raschka 实测 Mistral 5 Nano。 🏷 今日关键词： ChatGPT 插件 代码验收 Mistral 5 IndexTTS 快手 UniRec 星巴克问数 📰 今日精选内容 ChatGPT 插件如何提审、更新和查看使用数据 OpenAI &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 91 如何从零搭建软件工厂，又如何改造现有团队？Cate Huston 谈实践经验 Aviator &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 92 Mistral 5 架构笔记 Sebastian Raschka, PhD &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 B 站 X 昇腾：为多语言情感语音模型 IndexTTS 2.5 训练提效 哔哩哔哩技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 从局部最优到跨阶段协同：快手 UniRec 重构级联排序优化 快手技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 93 从取数工具到分析伙伴：星巴克中国如何用语义层与 Harness 构建智能问数 Agent InfoQ 中文 &nbsp;·&nbsp; 文章 &nbsp;·&nbs",
-   "excerpt": "推荐理由 · OpenAI 演示了 ChatGPT 插件如何在提交前查错、让已托管的工具在通过检查后自动更新，以及如何在上线后分析首次成功使用与留存。开发者可以先弄清每类改动该走哪条发布路径，再用漏斗定位用户是卡在安装、账号连接，还是连上后没能完成第一件事。\nOpenAI 演示了 ChatGPT 插件开发者如何通过 WebMCP 开放前端控件、准备提审材料，并用插件分析找出用户在哪一步遇到阻碍。\n推荐理由 · Cate Huston 用两人团队的合并流程解释了代码审查的两份工作：确认改动符合预期，以及让代码真正由团队共同负责。她让独立的合并队列重新验证测试证据，也提醒现有团队改造前先处理责任和激励问题。对于已经能用智能体批量写代码的团队，这份访谈给出了下一步该投资的地方。\nCate Huston 分享了两人软件工厂如何区分团队对代码的责任与自动化质量验证，以及为什么现有团队更难照搬这套做法。\n推荐理由 · Sebastian Raschka 对比 Mistral 5 两档开放权重预览的普通注意力、固定大小的循环状态和专家路由，并实测 Nano 在个人设备上的表现。准备在本地运行长材料的人，可以借这篇文章分清标称上下文、实际装入的文字和预留内存这三种口径。\nSebastian Raschka 评析了 Mistral 5 Flash（422B）和 Nano（95B）模型，详细介绍其混合注意力、混合专家、门控 DeltaProduct，以及在 DGX Spark 上的延迟和吞吐量基准测试。\n推荐理由 · 哔哩哔哩团队把多语言文本转成统一语音表示，并复盘在昇腾上怎样调训练。有语音项目的团队可以对照自己的数据、发音和硬件瓶颈。\nIndexTTS 2.5 在昇腾 NPU 上通过语义 codec、Zipformer S2M 多语言建模和 GRPO 后训练，实现高效多语言情感语音模型训练提效。\n推荐理由 · 快手解释了候选视频在哪一轮被提前滤掉，以及怎样让前后阶段协同。维护多级排序的人可以先比较各阶段想留住的内容是否一致。\n快手团队提出 UniRec 框架，通过跨阶段多任务融合与偏好优化，将级联推荐系统从独立优化走向协同，显著提升排序一致性和推荐效果。\n推荐理由 · 星巴克中国把门店的共享指标定义留在语义层，把追问与查询约束交给分析流程。做内部问数的人可以据此安排指标负责人和系统验收。\n星巴克中国通过语义层与 Harness 构建智能问数 Agent，实现从加速取数到帮助业务思考、答案可信且跨会话持续协作的全链条分析能力。\n推荐理由 · Ai2 复盘了指向和分割所需的信息如何穿过文本推理流水线。部署视觉语言模型时，可以沿着数据进出路线核对哪些现成优化能继续使用。\n本文介绍如何通过自定义 token 扩展和旁路变通方案，将 Molmo 3 基于注意力的指向与分割头集成到 vLLM 中，实现无需文本的定位。\n推荐理由 · NVIDIA 把请求管理层与引擎放到不同容器。需要频繁升级推理服务的团队，可以按自己的版本节奏和端到端延迟评估这层接口。\nNVIDIA Dynamo 1.8.0 推出基于 Rust 的 Sidecar 部署方式，让 vLLM、SGLang 和 TensorRT-LLM 等推理引擎无需修改即可在独立容器中运行，并通过版本化 gRPC 通信，实现独立升级；在高并发场景下，吞吐量可提升 20%。\n推荐理由 · Nancy Wang 讨论代理代表谁行动，以及委托结束后权限如何收回。准备上线长任务的团队可以逐项核对身份、权限范围和有效期。\n主题演讲探讨了如何为生产环境中的 AI 智能体设计身份与授权系统，并指出传统身份模型假设用户是人类，而智能体会自主运行、生成子智能体，因此需要细粒度、有时效限制且可审计的权限。\n推荐理由 · 杨硕解释用小型跟拍机器人先验证商品交付的选择。做硬件的人可以对照现有控制、供应链和付费场景，确定第一款产品承诺到哪里。\n妙动科技创始人杨硕在离开特斯拉 Optimus 后选择回国创业，推出双轮足跟拍机器人 Beni，并阐述了软硬件全栈、商业闭环与具身智能的发展脉络。\n推荐理由 · 吴桐雨讲数据标注现场积累的技能如何影响工作机会。采购训练数据的团队可据此判断交付量之外还有哪些人员经验值得积累。\n社会学者吴桐雨以贵州等地的田野观察说明，AI 数据标注给一些人提供了工作机会，但项目技能的积累未必能转化为涨薪和晋升。\n推荐理由 · Diffio 把扩散计算放进 CUDA 图，并对照实际音频输出。准备给现有服务提速的人可以借用这套延迟和一致性回归的组合。\nDiffio AI 在单张 NVIDIA RTX PRO 6000 Blackwell GPU 上捕获语音扩散轨迹，令一分钟输入的本地处理耗时中位数下降约 21%，232 条评估音频的解码采样与基线一致。\n推荐理由 · Google 按任务设计与数据结构考察自动原型的失误。考虑让业务专家自助试验的组织，可以先列出哪些验证仍需要专人负责。\nModel Specializer 可自动完成 AI 模型原型开发，让领域专家快速定制基础模型，同时妥善处理数据，并在多种基准测试中显著提升性能。\n推荐理由 · 多天模拟任务将机器人的运动控制与辅助导航分开计分。评估具身模型的人可以参考这种方法拆开持续执行和单次完成。\nRobot Daily Exam 在 6 类受控场景中用模拟用户与连续 10 天的任务评估 9 个模型，并区分电机级和导航辅助控制。GPT-6.3 Astra 在电机级主榜获得 60.21 分。\n推荐理由 · 开源项目用保留的业务问题检查上下文修改前后的查询结果。建设问数助手的团队可以借此提前发现语义层变更带来的回归。\nContext-lift 是一款 CI 工具，可透视数据库以发现 SQL 陷阱、检查语义层、通过盲测配对比较和统计结论验证上下文变更的效果，并通过 MCP 向 SQL 智能体提供认证上下文。\n推荐理由 · Memnos 披露查询阶段不调用大"
   }
  ]
 }
