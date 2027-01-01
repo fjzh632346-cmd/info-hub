@@ -1,14 +1,7 @@
 {
- "fetchedAt": "2026-12-31T17:55:37.557Z",
+ "fetchedAt": "2027-01-01T02:48:20.841Z",
  "hours": 72,
  "status": [
-  {
-   "source": "OpenAI",
-   "feed": "https://openai.com/news/rss.xml",
-   "ok": true,
-   "total": 1492,
-   "recent": 0
-  },
   {
    "source": "Anthropic Engineering",
    "feed": "https://znck.github.io/feeds/anthropic-engineering.xml",
@@ -17,10 +10,10 @@
    "recent": 0
   },
   {
-   "source": "a16z",
-   "feed": "https://www.a16z.news/feed",
+   "source": "OpenAI",
+   "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "total": 20,
+   "total": 1492,
    "recent": 0
   },
   {
@@ -33,20 +26,32 @@
   {
    "source": "Epoch AI",
    "feed": "https://epochai.substack.com/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 0
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Hugging Face",
    "feed": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "total": 100,
+   "recent": 1
+  },
+  {
+   "source": "a16z",
+   "feed": "https://www.a16z.news/feed",
+   "ok": true,
+   "total": 20,
    "recent": 0
   },
   {
    "source": "Import AI",
    "feed": "https://importai.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "One Useful Thing",
+   "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
    "total": 20,
    "recent": 0
@@ -56,14 +61,7 @@
    "feed": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "total": 30,
-   "recent": 4
-  },
-  {
-   "source": "One Useful Thing",
-   "feed": "https://www.oneusefulthing.org/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 0
+   "recent": 7
   },
   {
    "source": "Interconnects",
@@ -91,35 +89,7 @@
    "feed": "https://www.latent.space/feed",
    "ok": true,
    "total": 20,
-   "recent": 5
-  },
-  {
-   "source": "宝玉",
-   "feed": "https://baoyu.io/feed.xml",
-   "ok": true,
-   "total": 50,
-   "recent": 0
-  },
-  {
-   "source": "BestBlogs 每日早报",
-   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
-   "ok": true,
-   "total": 6,
-   "recent": 3
-  },
-  {
-   "source": "Symbotic",
-   "feed": "https://www.symbotic.com/feed/",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
-   "source": "Symbotic IR",
-   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
-   "ok": true,
-   "total": 10,
-   "recent": 0
+   "recent": 7
   },
   {
    "source": "Benedict Evans",
@@ -129,6 +99,33 @@
    "recent": 0
   },
   {
+   "source": "宝玉",
+   "feed": "https://baoyu.io/feed.xml",
+   "ok": true,
+   "total": 50,
+   "recent": 0
+  },
+  {
+   "source": "Symbotic IR",
+   "feed": "https://ir.symbotic.com/rss/news-releases.xml",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Symbotic",
+   "feed": "https://www.symbotic.com/feed/",
+   "ok": true,
+   "total": 10,
+   "recent": 0
+  },
+  {
+   "source": "BestBlogs 每日早报",
+   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
+   "ok": true,
+   "total": 7,
+   "recent": 4
+  },
+  {
    "source": "Daifuku",
    "feed": "https://www.daifuku.com/rss_all.xml",
    "ok": true,
@@ -136,11 +133,17 @@
    "recent": 0
   },
   {
+   "source": "大福（日文）",
+   "feed": "https://www.daifuku.com/jp/rss_all.xml",
+   "ok": true,
+   "total": 10,
+   "recent": 0
+  },
+  {
    "source": "Interact Analysis",
    "feed": "https://www.interactanalysis.com/feed/",
-   "ok": true,
-   "total": 0,
-   "recent": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "Georgia Tech SCL",
@@ -154,7 +157,14 @@
    "feed": "https://logisticsviewpoints.com/feed/",
    "ok": true,
    "total": 10,
-   "recent": 4
+   "recent": 3
+  },
+  {
+   "source": "Automated Warehouse",
+   "feed": "https://www.automatedwarehouseonline.com/feed/",
+   "ok": true,
+   "total": 0,
+   "recent": 0
   },
   {
    "source": "DC Velocity",
@@ -171,18 +181,11 @@
    "recent": 2
   },
   {
-   "source": "Automated Warehouse",
-   "feed": "https://www.automatedwarehouseonline.com/feed/",
+   "source": "Supply Chain Dive",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
    "ok": true,
-   "total": 0,
-   "recent": 0
-  },
-  {
-   "source": "The Robot Report 物流",
-   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
-   "ok": true,
-   "total": 15,
-   "recent": 1
+   "total": 10,
+   "recent": 3
   },
   {
    "source": "Supply Chain 24/7 自动化",
@@ -192,24 +195,17 @@
    "recent": 0
   },
   {
-   "source": "Supply Chain Dive",
-   "feed": "https://www.supplychaindive.com/feeds/news/",
-   "ok": true,
-   "total": 10,
-   "recent": 1
-  },
-  {
-   "source": "大福（日文）",
-   "feed": "https://www.daifuku.com/jp/rss_all.xml",
-   "ok": true,
-   "total": 10,
-   "recent": 0
-  },
-  {
    "source": "Locus Robotics",
    "feed": "https://locusrobotics.com/feed/",
    "ok": false,
    "error": "HTTP 410"
+  },
+  {
+   "source": "The Robot Report 物流",
+   "feed": "https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/feed/",
+   "ok": true,
+   "total": 15,
+   "recent": 1
   },
   {
    "source": "36氪快讯",
@@ -235,9 +231,8 @@
   {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
-   "ok": true,
-   "total": 500,
-   "recent": 8
+   "ok": false,
+   "error": "This operation was aborted"
   },
   {
    "source": "Anthropic 新闻",
@@ -263,6 +258,114 @@
  ],
  "items": [
   {
+   "group": "ai",
+   "source": "BestBlogs 每日早报",
+   "title": "BestBlogs 早报 · 01-01｜千问语音边聊边办、腾讯缓存随推理机扩容、MiniMax 把并发交给协调层",
+   "url": "https://dujian.net/columns/ai-daily-brief/issues/2027-01-01?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
+   "published": "2027-01-01T06:00:00.000Z",
+   "description": "📝 今日导语 千问让语音助手边聊边办事，腾讯让缓存随推理机扩缩，MiniMax 量化多任务协调占用的注意力。 🏷 今日关键词： 全双工语音 KV 缓存 多智能体协调 国产算力 开放权重模型 📰 今日精选内容 千问 Qwen-Audio-4 API 上线，支持双向打断与后台异步办事 千问AI平台开发者 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 89 UltraCache：高性能 KV Cache 架构实践 腾讯技术工程 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 面向人类注意力的 Harness 应该如何设计？｜MiniMax Code 技术解读 MiniMax_稀宇极智 &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 88 专访美团蔡勋梁：用 5 万张国产卡训练大模型，换来了什么 智能涌现 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 89 Jakob Nielsen 复盘 2026 年的 18 项预测：看对了机器，看错了人 UX Tigers &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 Thoughtworks 实测开放权重模型：Token 便宜了，软件交付成本呢？ Thoughtworks Insights &nbsp;·&nbsp; 文章 &n",
+   "excerpt": "推荐理由 · 千问的实时语音模型能在后台查资料或调用工具时继续和用户交流。前台负责接话和简单请求，后台处理需要多步推理的任务；模型还结合语气与停顿区分附和和打断。做语音客服或助手的团队，可以用用户追问、改主意和任务尚未完成的真实对话，分别验收接话与办事。\nQwen-Audio-4系列发布三款模型：Live实现全双工实时交互与工具调用，TTS支持138语言音色韵律解耦细粒度控制，ASR覆盖153语言并引入视觉上下文增强与可控润色，全面推进语音AI从被动响应向主动协作演进。\n推荐理由 · 腾讯让推理机在扩容时同时带来缓存容量与带宽，也让接手节点有机会读回已备份的前缀缓存。值得拿这篇架构实践对照自己的换机流程：先检查接手节点能否访问同一共享目录，再确认缓存布局兼容、旧副本仍有效。这样才能判断节点更替时哪些前缀可沿用，哪些需要重算。\nUltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求吞吐达到无缓存复用基线的 4.45 倍。\n推荐理由 · MiniMax 在同一组并发任务中发现，把所有进度塞进一个没有结构的会话，反而增加了阅读负担。团队让 Bunny 统一拆任务和汇报，把用户的时间分成做判断与协调两部分。做编码工具的团队可以据此分别计时：人花了多久给方向，又花了多久切窗口、找上下文和追进度。\nMiniMax 的星筑用内部对照实验解释 Bunny 如何把任务拆分、调度和汇报交给协调层，以减少多智能体并发时的人为切换和沟通。\n推荐理由 · 一次试训占满了集群，故障拖得越久，留给其他实验的时间就越少。蔡勋梁讲了如何用同批数据的确定性结果定位偶发算错的卡。\n美团LongCat团队通过5万张国产卡训练出1.6T参数的LongCat-2.0模型，系统化解决了大规模国产算力集群的稳定性、精度和成本问题，展示了国产AI算力在大模型训练中的可行性。\n推荐理由 · Jakob Nielsen 回头给年度预测打分，有可跟踪技术曲线的预测更准，涉及人和组织的预测误差更大。做年度计划时可以把这两类预期分开。\n本文评估了针对 2026 年的 18 项预测，总体准确率为 75%：其中与机器相关的预测准确率为 94%，而涉及人类或组织的预测准确率为 57%；同时识别出六项此前未预料到的重大发展，包括政府管控和公众反对。\n推荐理由 · 有团队把整个迭代切到开放权重模型，交付节奏仍接近此前的辅助开发水平。做试点时可以一起记录模型账单、返工和合并周期。\n文章表明，开放权重 AI 模型能够维持媲美闭源模型的企业级交付表现，并具备显著的成本优势；通过真实的冲刺迭代切换与基准测试分析，验证了其实际可行性。\n推荐理由 · 资源目录能先告诉智能体数据集有什么字段、怎样查询，让它再按需取用。做数据助手时可以分别检验资源可发现和数据实际可访问。\nAgentic Resource Discovery 1.0 与 Banyan 为智能体提供一套标准协议，使其能通过开放知识格式发现并访问实时开放数据，大幅缩短搜索时间并降低推理成本。\n推荐理由 · 白皮书拆解游戏资产生产、研发和运营中的 AI 用法。工程团队可对照其中的分层路由与容错，估算玩法上线后的持续成本。\n本文阐述了 AI 在游戏产业的智能化转型路径，围绕推理成本可预期、原生全模态协同、Agent 编排标准化三大变量，系统梳理了从内容生产、玩法、研发到运营与安全的 8 大环节实践。\n推荐理由 · 得物给多步骤任务设检查点以便续跑，简单查询走更轻的路径。做交易助手时，可用同题对比决定何时值得引入编排。\n本文详解了得物技术构建的交易 Multi-Agent 系统，包括知识库、记忆、DAG 规划、自进化和评测等核心能力，以及 Data Agent 的数据获取到交付全链路，展示了从“会回答”向“会分工、会规划、会进化”演进的完整实践。\n推荐理由 · 腾讯研究院把进入前沿模型市场的门槛与长期定价权分开讨论，观察指标具体到产品代差、推理毛利和资本投入能否回收。\n本文从进入门槛、护城河薄弱、溢价稀释、RSI突破三个维度分析，指出基础模型层的高进入门槛不等于丰厚回报，2027年是否迎来新拐点取决于技术代差、效率资本耐力及递归自我改进能否跨越临界点。\n推荐理由 · 同一种缓存方案在桌面单流与数据中心并发压测中遇到不同瓶颈，适合用来安排存储、首字延迟和冷恢复的实机核查。\n本文通过实测验证 HorizonKV 在 Apple M4 Max、NVIDIA L40S 和 A40 上的性能表现，展示其在压制显存、提升解码速度方面的效果，并指出在数据中心高并发场景下的局限性。\n推荐理由 · PayPal 用旧页面和新页面的行为一致性来把关智能体改写，给需要换前端但保留产品规则的团队一套拆分思路。\nPayPal 利用协同多智能体工作流，在一周内重建了 Chargehound 拒付争议产品的前端，通过并行智能体开发、行为一致性验证和分阶段上线，把原本预计 18 个月的改写压缩为一个可用的预发布版本。\n推荐理由 · 两台机器人在同一工厂工位接受长时间连续作业测试，便于对照演示成功、工位稳定性与后续适配的要求。\n小米发布全新一代通用机器人基座模型 Xiaomi-Robotics-2，实现开放指令下 200+ 任务开箱即用、仅需 20% 微调数据达到前代水平，并在真实工厂和家庭环境中完成 20 小时连续作业与 25 分钟衣物送洗收纳，展示跨本体、跨任务的组合泛化能力。\n推荐理由 · 外置求解器可以留下可检查的证明，读者可借这组任务区分事实录入出错、问题绑定失败和求解失败。\n一条神经符号流水线让 Claude 把文本编码为 Prolog 事实，再由 SWI-Prolog 对其进行推理，在 multi-hop QA 上取得 0.968 的 F1，超过 RAG@3（0.861）与闭卷（0.791），其方式是将知识与推理从 LLM 中外部化。\n推荐理由 · 给自动评审加一组"
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "url": "https://latent.space/p/ainews-grok-5/",
+   "published": "2027-01-01T02:03:22.000Z",
+   "description": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+   "excerpt": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?\nIt’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12 , and because benchmarks came in far better, the major version bumped:\nSpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up.\nThe 1.8T-parameter looped model jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index , putting it in Gemini 4 Neon territory. Other notable evals:\n#3 on SemiAnalysis GDPx . Grok went from 3.9% to 29.9%, just ahead of GPT-6.3 Astra (29.3%) at $51 vs. $118 a task at list prices. Claude Opus 5.6 won at 33.7% for $48, followed by GPT-Ada at 33.6%.\n#2 on Mercor APEX-Agents 1.1 . Grok scored 84% on the first try, a hair behind Gemini 4 Carbon’s 84.2%.\n#1 on FrontierRSI . On 24 AI research tasks, Grok 5 scored 83.44 out of 150, Astra 80.41, Opus 5.6 63.45 and Gemini 4 Neon 53.76. Astra won 3 of 4 categories! Grok beat Astra by 36 points on GPU kernels, which account for 9 of the 24 tasks.\nHow much of that last result is #DeClaude?\nWhen we wrote about #DeClaude on Monday , it was the Claude Desktop privacy story that got Gergely Orosz to uninstall . For people training LLMs, the issue came a week earlier. Anthropic said it would block pretraining research on the new Opus and route those requests to an older model in its apps. This is something\nHere’s what that looks like on FrontierRSI v1.2 (a previously not well known benchmark, but suddently relevant due to current events).\nAs Puck put it , “After the Anthropic fiasco, ‘not nerfed for AI work’ is now a launch feature.”\nAnother key debate resolved by this launch is the degree to which SpaceX distilled from Anthropic for data, which was a (disputed) story run in the New York Times . Now you have the model you can see the disparities in capabilities:\nSpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.\nOfficial beta launch : SpaceXSI announced Grok 5 in request-only early beta ( spacexsi.com/news/grok-5 ), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering bench"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "Quoting Ben Collins",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "published": "2027-01-01T01:39:12.000Z",
+   "description": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. &mdash; Ben Collins Tags: ben-collins",
+   "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.\nA lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.\nThis is a quotation collected by Simon Willison, posted on 1st January 2027 ."
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "US to install 15% tariff on refined copper starting Jan. 1",
+   "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+   "published": "2027-01-01T00:43:00.000Z",
+   "description": "The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, per a proclamation signed Wednesday.&nbsp;",
+   "excerpt": ""
+  },
+  {
+   "group": "wh",
+   "source": "Robotics & Automation News",
+   "title": "All3 launches ambitious bid to industrialise construction through robotics",
+   "url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
+   "published": "2027-01-01T00:01:34.000Z",
+   "description": "If it were not for the downturn in property development in several major economies over the past couple of years, I would be tempted to suggest that 2027 could be the year of the robot in the construction industry. Then again, perhaps it is precisely because of the downturn that construction robots will finally get […]",
+   "excerpt": "If it were not for the downturn in property development in several major economies over the past couple of years, I would be tempted to suggest that 2027 could be the year of the robot in the construction industry.\nThen again, perhaps it is precisely because of the downturn that construction robots will finally get their opportunity to shine.\nWith developers under increasing pressure to reduce costs and improve margins, technologies that enable buildings to be constructed more quickly and economically may find a more receptive market than they would have done during the boom years.\nOne company betting on this possibility is All3 , a European robotics and artificial intelligence company that is preparing to put its autonomous construction robots to work on commercial building sites in Germany in 2027.\nThe company is attempting something considerably more ambitious than simply replacing a construction worker with a robot. It wants to rethink almost the entire process of constructing a building.\nAfter several years of technology development, All3 introduced its Mantis construction robot to a select audience of engineers, investors and journalists at a rather stylish evening reception at the Building Centre in central London on December 2.\nThe invitation had been somewhat mysterious, and I had little idea what I was letting myself in for when I accepted it.\nBut an evening in central London, with the prospect of some food and drink and the opportunity to see a new robot, is rarely something I turn down.\nThe venue could hardly have been more appropriate.\nLocated on Store Street, not far from Tottenham Court Road, the Building Centre was established in 1931, originally growing out of an initiative to introduce architects and students to new construction materials and products.\nToday, it remains a centre for exhibitions, education and discussion about the built environment.\nAlmost a century after its establishment, here was a company demonstrating a machine that could conceivably change the way buildings themselves are made.\nAmong the guests was Mike Wilson , chief automation officer at the Manufacturing Technology Centre (MTC) in Coventry, and one of Britain’s most experienced advocates of industrial robotics.\nWilson, whom I interviewed earlier in the year about the importance of automation to the future of British manufacturing, told me he had made the journey to London because he wanted to lend his support to the emerging construction robotics industry.\n“I thou"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "published": "2026-12-31T23:47:39.000Z",
+   "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its po",
+   "excerpt": "unkernel . unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS .\nI've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.\nThe project launched in November but is already attracting a flurry of activity.\nIt works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.\nunkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.\nLinux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux\nI came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\nThis is a link post by Simon Willison, posted on 31st December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "published": "2026-12-31T23:33:36.000Z",
+   "description": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, G",
+   "excerpt": "It’s the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th ) just announced Grok 5 .\nTheir internal benchmarks rank it highly:\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\nArtificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic’s best models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7.\nThe SpaceXSI announcement has more details than we usually get from a closed frontier lab:\nGrok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]\nGrok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]\nThey even talked about their power usage during training:\nWe also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.\nThe model is currently in a closed beta, and I’ve not been able to access it myself.\nIn related news, also releasing today is River-1-Base from newcomer River. River’s CEO and co-founder is Igor Babuschkin , who previously co-founded xAI.\nRiver-1-Base is a “2.66T-parameter open-weight model (52.8B active, 1M context)”:\nBuilt end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]\nthe entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)\n2.66T parameters works out as 5.32 TB on Hugging Face, where it’s released under an open weight license that requires that any downstream model clearly carry “River” in its name.\nI haven’t tried River-1 yet either—I’m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.\nIt’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.\nThis is Grok 5 and River-1-Base by Simon Willison, posted on 31st December 2026 .\nPrevious: Datasette video advent calendar retrospective\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
+  {
+   "group": "wh",
+   "source": "Supply Chain Dive",
+   "title": "Trump hikes tariffs on cars, auto parts from Canada",
+   "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+   "published": "2026-12-31T23:24:49.000Z",
+   "description": "The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.&rsquo; northern neighbor in a proclamation signed Thursday.&nbsp;",
+   "excerpt": ""
+  },
+  {
+   "group": "ai",
+   "source": "Latent Space",
+   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+   "url": "https://latent.space/p/2026-recap/",
+   "published": "2026-12-31T21:37:40.000Z",
+   "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+   "excerpt": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets.\nThen I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck?\nGergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain?\nWatch the full episode or jump to the 2026 recap .\n00:00 Our 2026 finale 01:47 Thanks to our sponsor GiveDirectly . Juliano and the $116 he set aside for his father’s tombstone 02:51 The full Pragmatic Engineer interview 03:05 The Coding Career Handbook , The Tech Resume Inside Out and a rubber duck 03:33 Learn in Public and the React TypeScript Cheatsheets 04:15 How to Create Luck 05:03 Four kinds of luck, from blind to magnetic 06:44 My React Suspense write-up and Pick Up What They Put Down\nWe planned a demo night for 15–20 people. Two hundred signed up. What would they put on their résumés?\n07:54 Betting $40K on ai.engineer 09:27 The hackathon and our call for demos 10:45 The Rise of the AI Engineer with input from Sarah Guo and Alessio 13:24 I borrowed the title from Maxime Beauchemin’s The Rise of the Data Engineer 15:11 Can you make a field happen? Our first Summit 16:06 What we stole from game developers at GDC 17:31 Looking outside tech\n50 episodes in 2023, 57 in 2024, 82 in 2025 and 134 in 2026 . If you listened to all 153 hours, you spent over six days with us. I’m sorry and you’re welcome.\n18:53 Back in the studio 19:22 One of you watched 168 videos ! 20:50 YouTube, audio and 251 editions of AINews 21:38 How many brain cells does this podcast take?\n22:23 Sean Lie on Cerebras and Diogo Almeida on Jev’s System One models 23:47 Richard Socher , Periodic Labs , OpenRouter with Anjney Midha and Mark Chen flambéing shrimp . Plus Claude Code and Grok Bot in a meeting . 24:19 From Smallville to Simile with Joon Sung Park 25:25 How we pick guests and disclose investments 26:31 The YouTube advice we ignored. Veritasium on clickbait\n28:16 Your top downloads included Marc Andreessen on browsers , drones with Noah Smith , harness engineering at OpenAI , Claude Cowork , Shopify , Jeff Dean , Notion and vibe physics .\n30:02 Our most-read essay was How to Kill the Code Review . By December we were asking Atlassian and Greptile what humans still review.\nThe rest of the top five • Why OpenAI Should Build Slack • Experts Have World Models. LLMs Have Word Models. • The Claude Code Source Leak • Anthropic’s Agent Autonomy study\n32:23 Thank you, Alessio. Ou"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+   "url": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3",
+   "published": "2026-12-31T20:55:58.000Z",
+   "description": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3",
+   "excerpt": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。\n评测方给出 Grok 5 的 Index 得分、各基准成绩与定价细节，读者可据此与同级模型做成本和能力比较。\nGrok 5 在 Artificial Analysis Intelligence Index 上得分 60，与 Gemini 4 Neon (xhigh) 持平，仅落后于 Anthropic 和 OpenAI 的模型\nGrok 5 在 Intelligence Index 上较 Grok 4.7 提升 25 分，在智能体知识工作、编程和科学推理方面表现强劲\n评测方给出 Grok 5 的 Index 得分、各基准成绩与定价细节，读者可据此与同级模型做成本和能力比较。"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+   "url": "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu",
+   "published": "2026-12-31T20:00:02.000Z",
+   "description": "Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu",
+   "excerpt": "Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。\n作者是 Anthropic 员工，直接说明 Chat 与 Cowork 合并后的使用方式，可帮助读者了解 Claude 如何自动选用工具。\nChat 和 Cowork 现在合为一个对话。你描述想要的结果，Claude 会挑选工具：Gmail、Calendar、Drive、网页、代码。\n云端工作可在合上笔记本电脑后继续进行。本地文件和电脑操作需要 Claude Desktop 保持打开。\n作者是 Anthropic 员工，直接说明 Chat 与 Cowork 合并后的使用方式，可帮助读者了解 Claude 如何自动选用工具。"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生",
+   "url": "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m",
+   "published": "2026-12-31T19:27:58.000Z",
+   "description": "据 TechCrunch 转述《纽约时报》报道，OpenAI 今年秋天用 AI 智能体以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ot07l3yqmflocabrdoflooa3m",
+   "excerpt": "AI is coming up with math that even experts find strange\n据 TechCrunch 转述《纽约时报》报道， OpenAI 今年秋天用 AI 智能体 以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。\n原文梳理了 AI 在数学证明上的新进展和数学家的反应，为评估 AI 产生新想法的能力提供了背景。\n据《纽约时报》的一篇新报道，OpenAI 今年秋天让旗下 AI 智能体放手去数学和计算机科学领域寻找突破。它们把这两门学科结合起来，形成了一种如今被称为“张量几何”的方法，并借此破解了黎曼猜想——这通常被认为是数学界最大的未解难题。该方法源于 AI 对计算机芯片内部逻辑电路相关问题的研究，随后它把几乎相同的技术用于一个重要的代数问题，最后又用到了黎曼猜想上。\n（他们并非首创；一位 Anthropic 研究员 三周前 就宣布了一项证明，采用了截然不同的路线，借助该公司的 Claude 软件，而关于谁该为哪些成果记功，双方已有过一些口头交锋。更具戏剧性的是，就在那次宣布的同一天，斯坦福大学研究员 Alessandro Masullo 的一项证明也出现了，该校一位教授称其完全不含 AI 成分。）\n《纽约时报》着重强调的是，就连顶尖数学家也表示，他们 尚未完全理解这种新方法 。牛津大学数论学家、曾经的怀疑者 James Maynard 说，这些系统正开始构建真正的理论，而其中的数学在他看来完全陌生。\n这一切都凸显出形势变化有多快。就在今年 1 月，加州大学洛杉矶分校的著名数学家陶哲轩（Terence Tao）还把最新的 AI 模型比作一个为了考试背下所有内容、却并未真正理解概念的学生；而两年前，他曾提出 AI 可能永远无法 超越自己的老师。\n不过，该给的功劳还是要给：重大问题仍然是由人类提出的。而且，如果这能让人稍感宽慰的话，物理和生物对 AI 来说会更难，因为这两个领域的新想法必须在现实世界中接受检验。\n至于 AI 是否真的在提出新想法，如今在谷歌 AI 研究工具 Gemini Notebook（原名 NotebookLM）工作的作家 Steven Johnson 向《纽约时报》指出，大多数想法都是对旧想法的重新组合。他举例说：“古腾堡发明印刷机，是借用了葡萄园和酿酒业使用的螺旋压榨机，把这项技术从完全不相干的领域移植了过来。”\n他的意思是，即便是重新组合的想法也可以是新的；如果这种组合有用，“那你就得把它看作一个新想法。”\n当你通过我们文章中的链接购买时， 我们可能会赚取少量佣金 。这不会影响我们的编辑独立性。\n原文梳理了 AI 在数学证明上的新进展和数学家的反应，为评估 AI 产生新想法的能力提供了背景。"
+  },
+  {
    "group": "wh",
    "source": "Logistics Viewpoints",
    "title": "Ten Predictions for Supply Chain Management in 2027",
@@ -279,33 +382,6 @@
    "published": "2026-12-31T12:15:18.000Z",
    "description": "《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm",
    "excerpt": "曝 Grok 偷偷蒸馏 Claude！SpaceX 员工账号被封禁，马斯克怒怼后放狠话\n《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。\n原文把《纽约时报》报道与马斯克回应拼在一起，还点出两家每月数十亿美元算力生意的商业关系。\n好家伙，2026 年临近年关，科技圈突然砸下来一个大瓜， IT之家 读者老爷们都吃上了吗？\n是这么回事：《纽约时报》12 月 30 日甩出一篇报道，说马斯克家的 SpaceX 有工程师一直在“偷偷”拿 Anthropic 的 Claude 给自家 Grok 当老师，而且这课一上就是一年多。\n注意，还不是偶尔“参考参考”那种，而是有组织、有目标地“上课”：把 Grok 和 Claude 的答案摆一起对比，再把 Claude 的回答直接喂给 Grok。说白了，就是大家常说的“蒸馏”—— 让更强的模型当老师，把知识提炼出来，再塞给体量更小的学生模型，照着老师的输出抄作业、复刻能力。\n蒸馏本身不稀奇，稀奇的是巨头之间这么干，多少有点掉价。而且大家防得跟防贼似的，Anthropic 的服务条款白纸黑字写得明明白白：未经授权，禁止训练竞品。\n事情到这儿，网友们都搬好小板凳，坐等马斯克回应，想看看首富先生这回又咋说。结果马斯克果然回得很快，而且回得很马斯克。更关键的是，回应一出，剧情还来了个意想不到的拐弯。\n按《纽约时报》的说法，他们从多名知情人士那儿拿到消息：过去一年多，SpaceX 的工程师和负责 AI 训练的数据标注人员，一直在干一件事 —— 把 Grok 和 Anthropic 模型给出的答案摆一块儿对比。\n知情人士里不乏 SpaceX 现任、前员工，还有人透露，工程师有时候干脆不装了，直接把 Claude 的回答上传给 Grok。\n但这事儿没逃过 Anthropic 的火眼金睛。报道称，今年 1 月，SpaceX 旗下 AI 部门联合创始人吴宇怀告知工程师，Anthropic 已经切断了 SpaceX 使用其工具的权限。据悉，Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭了相关员工的模型访问权限，并叫停利用 Anthropic 模型训练 Grok 的项目。\nSpaceX 员工开始另辟蹊径：公司账号被封了，就用个人账号；个人账号被封了，又转向 Blackbox AI 等第三方服务。主打一个打地鼠，封一个换一个。\n报道还提到，SpaceX 工程师专门启动了一个项目，利用 Claude 来训练 Grok 的编程模型。原计划是收集 100 万个示例，完整记录 Anthropic 的 AI 一步步完成编程任务的过程，数据量约合 5000 亿个 Token。结果呢，最终收集到约 10 万个示例后停了。\n此外，《纽约时报》还称，在今年 10 月，马斯克官宣推出 Grok Bot，并且可以将部分任务交给第三方 AI 处理，其中就包括 Claude。结果 Anthropic 又发觉不对劲：这么搞，不还是变相提升 Grok 吗？于是提出抗议。\n后来，SpaceX 和特斯拉下令禁用 Anthropic；再后来虽然恢复了权限，但之前直接参与训练 Grok 的那批人员仍旧受限。\n《纽约时报》这篇报道一出来，吃瓜群众的热情直接拉满，马斯克那边也坐不住了，火速进入怒怼模式。\n这还没完，随后他又甩出一篇长文，直接火力全开，具体长文说了啥，IT 之家小编带大家接着往下看。\n长文一开头，马斯克先给《纽约时报》定了性：这报纸满篇半真半假，外加彻头彻尾的谎言，妥妥的垃圾媒体。\n定性完还不忘顺手翻旧账：2013 年《纽约时报》发过一篇报道，说特斯拉汽车电量耗尽、得叫拖车，结果车辆日志一摆出来，证明这报道纯属捏造。\n接着，马斯克把矛头对准了数据量：训练 Grok 模型的数据量大约有 130 万亿个 Token，Anthropic 那点编程示例扔进去，根本不值一提。\n随后他还专门澄清了一嘴：SpaceX 和特斯拉确实短暂停用过 Anthropic 的数据，原因是双方就他所说的“受污染数据”存在争议，并且是马斯克自己先喊的停，不是 Anthropic 先动的手。\n最后，他还补了一句收尾：跟 Anthropic 的纠纷已经谈妥了，访问权限几天内就恢复了。更是透露特斯拉上周刚和 Anthropic 签了长期使用协议，双方关系融洽得很。\n不过，不知道大家注意到没有：马斯克这通怼天怼地怼空气，但有个关键问题他愣是没正面接 —— 到底有没有蒸馏过 Claude？\n通篇看下来，骂报纸垃圾、翻十几年前的旧账、晒 130 万亿 Token 的数据量、澄清停用原因、宣布签约和解，唯独“蒸馏”这俩字绕得干干净净，愣是没给一句明确否认。\n说起来，马斯克和 Anthropic 这俩的关系，用四个字形容就是 —— 相爱相杀。\n印象里马斯克没少喷 Anthropic。比如 2026 年年初，他先给人家扣了顶“仇视人类，邪恶”的帽子，转头又抨击其大规模盗用训练数据。\n前段时间网上搞抵制 Anthropic 的“DeClaude”退订 Claude 活动，马斯克也没闲着，旗帜鲜明地表示了支持。\n可你要说马斯克对 Anthropic 全是黑吧，也不尽然。夸起来他同样不吝啬，直接盛赞人家是 AI 领域的领导者，还响应阿莫迪呼吁放缓前沿 AI 模型的言论，更点赞认同杰克 · 克拉克明年 AI 进化速度将暴涨 10 倍的观点。\n可能不少IT之家家友不晓得：Anthropic 是 SpaceX 算力业务最大的单一客户。2026 年第三季度，Anthropic 一家就给 SpaceX 贡献了超过三分之一的营收 ——SpaceX 每入账 3 美元，差不多就有 1 美元是 Anthropic 掏的。\n据悉，按双方签的算力租赁协议，从 2026 年 12 月开始，An"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国专利密集型产业增加值数据公告",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
-   "published": "2026-12-31T09:30:03.000Z",
-   "description": "国家统计局 国家知识产权局2026年12月31日 经核算，2025年全国专利密集型产业增加值为193613亿元，占国内生产总值（GDP）的比重为13.82%，比上年提高0.44个百分点。 从内部构成看，新装备制造业规模最大，增加值为55232亿元，占专利密集型产业增加值的比重为28.5%；其次是信息通信技术服务业，增加值为48008...",
-   "excerpt": "经核算， 2025 年全国专利密集型产业增加值为 193613 亿元，占国内生产总值（ GDP ）的比重为 13.82% ，比上年提高 0.44 个百分点。\n从内部构成看，新装备制造业规模最大，增加值为 55232 亿元，占专利密集型产业增加值的比重为 28.5% ；其次是信息通信技术服务业，增加值为 48008 亿元，所占比重为 24.8% ；再次是信息通信技术制造业，增加值为 39308 亿元，所占比重为 20.3% 。\n专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。\n专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（ 2019 ）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为 188 个国民经济行业小类。\n专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。\n经核算， 2025 年全国专利密集型产业增加值为 193613 亿元，占国内生产总值（ GDP ）的比重为 13.82% ，比上年提高 0.44 个百分点。\n从内部构成看，新装备制造业规模最大，增加值为 55232 亿元，占专利密集型产业增加值的比重为 28.5% ；其次是信息通信技术服务业，增加值为 48008 亿元，所占比重为 24.8% ；再次是信息通信技术制造业，增加值为 39308 亿元，所占比重为 20.3% 。\n专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。\n专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（ 2019 ）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为 188 个国民经济行业小类。\n专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国体育产业总规模与增加值数据公告",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
-   "published": "2026-12-31T09:30:02.000Z",
-   "description": "国家统计局 国家体育总局2026年12月31日 经核算，2025年全国体育产业总规模（总产出）为41891亿元，增加值为17509亿元，占国内生产总值（GDP）的比重为1.25%，比上年提高0.06个百分点。 从内部构成看，2025年体育服务业增加值为12728亿元，占体育产业增加值的比重为72.7%，比上年提高0.7个百分点。体育用品及...",
-   "excerpt": "经核算， 2025 年全国体育产业总规模（总产出）为 41891 亿元，增加值为 17509 亿元，占国内生产总值（ GDP ）的比重为 1.25% ，比上年提高 0.06 个百分点。\n从内部构成看， 2025 年体育服务业增加值为 12728 亿元，占体育产业增加值的比重为 72.7% ，比上年提高 0.7 个百分点。体育用品及相关产品制造增加值为 4545 亿元，占体育产业增加值的比重为 26.0% ，比上年下降 0.5 个百分点。体育场地设施建设增加值为 236 亿元，占体育产业增加值的比重为 1.3% ，比上年下降 0.2 个百分点。\n体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。\n体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n体育产业核算分类采用《体育产业统计分类（ 2019 ）》。《体育产业统计分类（ 2019 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合体育产业特征的有关活动的再分类。\n体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为 178 个国民经济行业小类。\n核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。\n经核算， 2025 年全国体育产业总规模（总产出）为 41891 亿元，增加值为 17509 亿元，占国内生产总值（ GDP ）的比重为 1.25% ，比上年提高 0.06 个百分点。\n从内部构成看， 2025 年体育服务业增加值为 12728 亿元，占体育产业增加值的比重为 72.7% ，比上年提高 0.7 个百分点。体育用品及相关产品制造增加值为 4545 亿元，占体育产业增加值的比重为 26.0% ，比上年下降 0.5 个百分点。体育场地设施建设增加值为 236 亿元，占体育产业增加值的比重为 1.3% ，比上年下降 0.2 个百分点。\n体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。\n体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n体育产业核算分类采用《体育产业统计分类（ 2019 ）》。《体育产业统计分类（ 2019 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合体育产业特征的有关活动的再分类。\n体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为 178 个国民经济行业小类。\n核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2026年12月中国采购经理指数运行情况",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
-   "published": "2026-12-31T09:30:01.000Z",
-   "description": "国家统计局服务业调查中心中国物流与采购联合会 一、中国制造业采购经理指数运行情况 12月份，制造业采购经理指数（PMI）为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。 从企业规模看，大型企业PMI为50.8%，比上月上升1.2个百分点，高于临界点；中、小型企业PMI分别为48.1%和47.0%，比上月...",
-   "excerpt": "12 月份，制造业采购经理指数（ PMI ）为 49.5% ，比上月上升 0.1 个百分点，制造业景气水平略有回升。\n从企业规模看，大型企业 PMI 为 50.8% ，比上月上升 1.2 个百分点，高于临界点；中、小型企业 PMI 分别为 48.1% 和 47.0% ，比上月下降 1.7 个和 0.8 个百分点，低于临界点。\n从分类指数看，构成制造业 PMI 的 5 个分类指数中，生产指数和供应商配送时间指数高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。\n新订单指数为 49.3% ，比上月下降 0.1 个百分点，表明制造业市场需求景气水平有所回落。\n原材料库存指数为 47.6% ，比上月下降 0.2 个百分点，表明制造业企业主要原材料库存量继续减少。\n从业人员指数为 48.2% ，比上月下降 0.1 个百分点，表明制造业企业用工景气度略有下降。\n供应商配送时间指数为 50.2% ，比上月上升 0.1 个百分点，表明制造业原材料供应商交货时间继续加快。\n12 月份，非制造业商务活动指数为 50.0% ，比上月上升 0.3 个百分点，升至临界点。\n分行业看，建筑业商务活动指数为 48.8% ，比上月下降 0.7 个百分点；服务业商务活动指数为 50.2% ，比上月上升 0.5 个百分点。从服务业行业看，电信广播电视及卫星传输服务、货币金融服务、保险等行业商务活动指数均位于 55.0% 以上较高景气区间；零售、餐饮、房地产等行业商务活动指数均低于临界点。\n新订单指数为 45.6% ，比上月下降 0.1 个百分点，表明非制造业市场需求景气度略有回落。分行业看，建筑业新订单指数为 41.9% ，比上月下降 3.6 个百分点；服务业新订单指数为 46.3% ，比上月上升 0.5 个百分点。\n投入品价格指数为 48.3% ，比上月下降 0.8 个百分点，表明非制造业企业用于经营活动的投入品价格总体水平继续下降。分行业看，建筑业投入品价格指数为 43.0% ，比上月下降 5.5 个百分点；服务业投入品价格指数为 49.2% ，与上月持平。\n销售价格指数为 48.0% ，比上月上升 0.3 个百分点，表明非制造业企业销售价格总体水平降幅收窄。分行业看，建筑业销售价格指数为 48.2% ，比上月下降 0.2 个百分点；服务业销售价格指数为 48.0% ，比上月上升 0.4 个百分点。\n从业人员指数为 45.7% ，比上月下降 0.1 个百分点，表明非制造业企业用工景气水平略有下降。分行业看，建筑业从业人员指数为 42.7% ，比上月上升 0.9 个百分点；服务业从业人员指数为 46.3% ，比上月下降 0.2 个百分点。\n业务活动预期指数为 54.7% ，比上月下降 0.1 个百分点，仍高于临界点，表明非制造业企业对市场发展预期总体稳定。分行业看，建筑业业务活动预期指数为 53.5% ，比上月下降 0.7 个百分点；服务业业务活动预期指数为 54.9% ，与上月持平。\n12 月份，综合 PMI 产出指数为 50.4% ，比上月上升 0.4 个百分点，表明我国企业生产经营活动总体较上月扩张。\n采购经理指数（ PMI ），是通过对企业采购经理的月度调查结果统计汇总、编制而成的指数，它涵盖了企业采购、生产、流通等各个环节，包括制造业和非制造业领域，是国际上通用的监测宏观经济走势的先行性指数之一，具有较强的预测、预警作用。综合 PMI 产出指数是 PMI 指标体系中反映当期全行业（制造业和非制造业）产出变化情况的综合指数。 PMI 高于 50% 时，反映经济总体较上月扩张；低于 50% ，则反映经济总体较上月收缩。\n涉及《国民经济行业分类》（ GB/T 4754-2017 ）中制造业的 31 个行业大类， 3200 家调查样本；非制造业的 43 个行业大类， 4300 家调查样本。\n采购经理调查采用 PPS （ Probability Proportional to Size ）抽样方法，以制造业或非制造业行业大类为层，行业样本量按其增加值占全部制造业或非制造业增加值的比重分配，层内样本使用与企业主营业务收入成比例的概率抽取。\n本调查由国家统计局直属调查队具体组织实施，利用国家统计联网直报系统对企业采购经理进行月度问卷调查。\n（ 1 ）分类指数的计算方法。制造业采购经理调查指标体系包括生产、新订单、新出口订单、在手订单、产成品库存、采购量、进口、主要原材料购进价格、出厂价格、原材料库存、从业人员、供应商配送时间、生产经营活动预期等 13 个分类指数。非制造业采购经理调查指标体系包括商务活动、新订单、新出口订单、在手订单、存货、投入品价格、销售价格、从业人员、供应商配送时间、业务活动预期等 10 个分类指数。分类指数采用扩散指数计算方法，即正向回答的企业个数百分比加上回答不变的百分比的一半。由于非制造业没有合成指数，国际上通常用商务活动指数反映非制造业经济发展的总体变化情况。\n（ 2 ）制造业 PMI 指数的计算方法。制造业 PMI 是由 5 个扩散指数（分类指数）加权计算而成。 5 个分类指数及其权数是依据其对经济的先行影响程度确定的。具体包括：新订单指数，权数为 30% ；生产指数，权数为 25% ；从业人员指数，权数为 20% ；供应商配送时间指数，权数为 15% ；原材料库存指数，权数为 10% 。其中，供应商配送时间指数为逆指数，在合成制造业 PMI 指数时进行反向运算。\n（ 3 ）综合 PMI 产出指数的计算方法。综合 PMI 产出指数由制造业生产指数与非制造业商务活动指数加权求和而成，权数分别为制造业和非制造业占 GDP 的比重。\n采购经理调查是一项月度调查，受季节因素影响，数据波动较大。现发布的指数均为季节调整后的数据。\n12 月份，制造业采购经理指数（ PMI ）为 49.5% ，比上月上升 0.1 个百分点，制造业景气水平略有回升。\n从企业规模看，大型企业 PMI 为 50.8% ，比上月上升 1"
   },
   {
    "group": "ai",
@@ -333,6 +409,15 @@
    "published": "2026-12-31T03:12:24.000Z",
    "description": "通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
    "excerpt": "通义实验室 发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。\n官方发布详列三款模型的能力与多项评测数字，读者可据此评估其在语音交互工作流中的可用性。\n官方发布详列三款模型的能力与多项评测数字，读者可据此评估其在语音交互工作流中的可用性。"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+   "url": "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc",
+   "published": "2026-12-31T00:00:00.000Z",
+   "description": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。 🔗 阅读原文 via AIHOT · https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc",
+   "excerpt": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。\n原文发布自家新模型并给出基准、成本和训练细节，读者可以据此比较它在工程与知识工作场景的定位。\n我们推出 Grok 5 测试版，这是我们面向编程、工程和知识工作的新一代前沿模型。\n在 SpaceX 和 Tesla 的真实工程基准测试中，Grok 5 超越了所有公开可用的模型。Artificial Analysis 等基准测试也将 Grok 5 列为最强模型之一。\nGrok 5 专为工程、数学和科学领域的难题而打造，涵盖芯片设计、飞控软件、车辆仿真，乃至开放性的研究问题。它在不牺牲安全性的前提下提供帮助：面对严重危害时立场坚定，同时不会拒绝网络安全、机器学习和游戏开发领域的正当工作。\n测试期间，API 价格五折优惠，使用限额也大幅提高。如果你愿意分享反馈、帮助我们改进模型，欢迎申请 加入测试 。\nGrok 5 为赛车游戏构建了整座旧金山，路线沿着伦巴底街的弯道蜿蜒而下，途经叮当车。它调度了 350 多个智能体，并利用了城市蓝图、NOAA 的海底与潮汐数据，以及 11,000 家商户的位置信息。\n我们打造了一款高性能终端，支持 macOS、Windows 和 Linux。在 Linux 测试中，它仅用 24.5 ms 就打开了一个可用的 shell，在 121 ms 内搜索了 20 万行历史记录，并在八种贴近实际的工作负载下实现了 159 MiB/s 的输出处理速度。\nGrok Bot 采用了一套独特的运行框架。主智能体负责统筹众多“助手”的工作，其中一些助手专门处理知识工作或计算机操作的不同环节。\n用户大部分时间都在与主调度模型对话。当 Bot 把工作分派给助手时，它可以根据不同任务动态调整投入程度和所用模型。这为我们提供了多种场景，用来评估 Grok 5 在真实知识工作任务中的表现。\n早期结果显示，Grok 5 在 Bot 中每轮响应速度提升约 25-40%。用户发送消息后，Bot 的首次响应速度提升约 60%。用户更青睐该模型的写作风格，以及它坚持完成长时间任务的韧性。\n除了离线评估，我们还通过在线信号衡量 Bot 中的用户满意度。这是我们了解不同模型在真实任务中表现的主要方式。Grok 5 的用户满意度与其他前沿模型相当。这一提升源于我们训练 Grok 5 更好地理解 Bot 的运行框架，并从用户过去对 Bot 结果不满意的场景中学习。\nGrok 5 接受了导航与控制基础知识的训练，这些知识有助于推动航空航天、安全关键控制系统和机器人技术的发展。我们针对 SpaceX 制导、导航与控制（GNC）工程师在设计可重复使用火箭时必须解决的真实问题，对 Grok 5 进行了评估。\n在我们测试的前沿模型中，Grok 5 得分最高，在完成 GNC 测试套件时达到满分，同时完成任务的速度更快。它对细节的关注在压力大、不确定性高的物理环境中帮助显著。\nGrok 5 在 TeslaBench 上创下新纪录：该基准测试考察模型能否胜任 Tesla 工程师在车载嵌入式软件和 Optimus 软件方面的工作。\n智能体在一个大型生产代码库中工作，所做的改动必须与现有代码和规范无缝衔接。这些任务直接检验智能体对物理学的理解，以及对机械工程和电气工程的掌握。智能体编写的代码必须能在多个通过 CAN、UDS 和以太网等协议通信的微控制器上运行，并通过实时车辆仿真测试的验证。\nGrok 5 处于成本效率的帕累托前沿。在某些基准测试中，它的成本不到其他前沿模型的一半。在衡量分析与财务报告等专业知识工作的 AA Briefcase 上，Grok 5 领先 GPT-6.3 Astra，成本低 55%。在测试企业文档问答的 Databricks OfficeQA Pro V2 上，Grok 5 每任务成本比 Gemini 4 Neon 低约 40%，比 Claude Fable 5.2 低 60%。\nGrok 5 是一个 1.8 万亿参数的循环 Transformer 模型，训练数据量达 100 万亿 token。\n衡量基础模型能力的核心指标之一是困惑度，它反映模型预测和压缩未见数据的能力。Grok 5 在困惑度上实现了重大进步，这得益于更多训练算力，以及数据和算法上的创新。\n2026 年 4 月 5 月 6 月 7 月 8 月 9 月 10 月 11 月 12 月 2027 年 1 月 训练完成日期\n基础模型每字节比特数随训练完成日期的变化，从 2026 年 4 月到 2027 年 1 月，越低越好。数值从 225B 模型开始稳步下降，经过 Grok 4.5（1.5T）、Grok 4.7（2.1T）、一个 1.6T 模型和一个 1.7T 模型，随后在 Grok 5（1.8T）处大幅下降。\n我们在内部代码库上评估基础模型。这些数字无法跨公司比较，也不反映强化学习带来的能力提升。\nGrok 5 是首个采用我们全新 C++ 技术栈的模型，使用 220,000 块 NVIDIA GPU 训练了 11 天。包括并行策略以及自定义计算与通信内核在内的每一个关键路径组件都由我们内部构建，使我们能够直接针对自家硬件进行优化。我们针对 NVIDIA GB300 NVL72 设计模型架构，在每个 72 GPU 机架内精心调度运算和批次，以充分利用可用内存和带宽（C2C / NVLink / RoCE）。\n训练速度随时间的变化。FLOPs / 天（对数刻度），从 2026 年 4 月到 2027 年 1 月。速度从 Grok 4.5 的 1× 缓慢上升，在旧基础设施上的 Grok 4.7 处略高于此；随着新基础设施投入使用，速度陡升至 2× 到 5× 之间，并"
   },
   {
    "group": "ai",
@@ -497,15 +582,6 @@
    "excerpt": "推荐理由 · Jina 一度从提示词应用赚到钱，肖涵后来还是停掉整条产品线，把团队集中到向量模型和重排器。品玩这篇旧访谈回看了他如何权衡两类信号：有人付费，团队自己却很少复用应用；开源模型的社区反馈则让搜索底座方向更具体。适合正在决定该继续验证哪条产品线的团队。\n创始人肖涵复盘 Jina AI 为何砍掉已有收入的应用，将团队从 60 多人缩到 30 多人并押注搜索模型，以及做到 200 万美元 ARR、被 Elastic 收购后，仍未解决的团队扩张难题。\n推荐理由 · 腾讯混元把机器人规格、感知、动作和任务结束判断做成工具，复用现有编程智能体的执行框架。评测不向模型提供物体的真实位姿或成功标签，要求它自己观察、行动并判断何时完成。比较结果来自仿真，做机器人评测的读者可以先看相机标定消融和跨本体实验。\n腾讯混元复用编程智能体控制机器人，用合成任务和具身交互轨迹训练 Hy4-Hypa，将两项仿真基准的平均成功率从 34.0% 提至 64.7%。\n推荐理由 · 淘宝主搜改用 SKU 分发后，同一商品的不同规格可能挤掉其他商品。团队先给靠前的商品保留一个规格，再让剩下的规格竞争名额。工程读者可以看双分支打分怎样分开衡量商品与规格价值，以及团队为何选择重排和配额，把强化学习留在实验阶段。\n淘宝主搜让生成模型先找商品，再用曝光预估分挑选具体规格，配合名额保底维持商品覆盖，1% 流量试验中整桶金额增长 0.54%。\n推荐理由 · UltraCache 随推理机启停并按网络域自动组池，让不同推理实例共享缓存，再由客户端定位对象。值得读的是内存、原机 SSD 和跨节点冷备的恢复分工。\nUltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求吞吐达到无缓存复用基线的 4.45 倍。\n推荐理由 · Netflix 把模型计算和端到端等待分别计时，发现旧流程的大部分时间耗在等待。排查异步任务时，可以借鉴它的计时拆法和变更测试方式。\nNetflix 重建了机器学习平台，通过缓存、GPU 优化和重新设计工作流程来消除等待，将处理时间从 9 小时缩短至 1 小时。\n推荐理由 · Little Plains 把设计原则拆成带适用场景的文件。如果生成结果只会模仿样例，设计师就回头补使用条件，这比只收集好看的示例更便于团队调试。\nLittle Plains 的 Emmett Shine 展示了如何让 AI 智能体理解品牌规则的适用条件，并回顾了把品牌系统纳入常规客户项目后发生的变化。\n推荐理由 · 制片人用保守分账倒推整组预算，独立导演则常先看到算力充值。把这两种账放一起看，能帮你识别报价时遗漏的剪辑、美术与个人工时。\n张茹雅对谈制片人曲直圆和导演小文、晓丹，说明 AI 剧的人力与创作成本花在哪、怎样从预估分账倒推预算，以及个人制作和工业化制作的差别。\n推荐理由 · 旧页面的链接和复杂表格容易在导出时失真。作者把抓取、索引和工具接口拆开，也保留了回到原页的路径，可拿来审查团队的知识库流程。\n本文详解了由 confluence2md、confluence2md-indexer 和 confluence2md-mcp 组成的三层处理流程，介绍了如何将 Confluence 内容转换为相互链接的 Markdown 文件，兼顾阅读体验与 RAG 质量，并解决 ADF 转换、不同版本 API 混用、增量更新和混合检索等难题。\n推荐理由 · 最值得看的是候选光点如何复核：沿可能轨迹对齐旧图像后，再用未参与搜索的照片检查预测位置。报道讲的是一颗矮行星候选体。\nNolan Koblischke 与 Claude 在公开望远镜图像中搜索了不到五小时，找到一颗矮行星候选体，MIT 的独立搜索也发现了同一天体。\n推荐理由 · LangChain 建议先给编程智能体的任务分账，再看合并 PR 成本。代码探索不会留下 PR，单列此类工作后，才有条件识别返工和空转。\nLangChain 用每项已完成任务和每个已合并 PR 的成本追踪编程智能体的支出，再细分没有产生 PR 的工作，区分有价值的调查与看不到明确成果的开销。\n推荐理由 · 可以借它设计一次更公平的不平衡分类试验：每种方法都调阈值，过采样只在训练集内进行，同时看概率质量和分类分数。\n在 40 组对照中，SMOTE 仅在 12 组里提高了经验证集调参后的 F1。在一项正例率为 2.5% 的合成任务中，它还把逻辑回归的平均预测概率推高到 33.2%。\n推荐理由 · 给正在合并多套智能体的团队一个评测思路：检查环境里的交付结果，允许不同操作顺序，再用挑战集捕捉边缘退化。\nBox 分享了将 4 位工程师专职投入评测底座建设后，Agent 架构重构从 6 个月缩至 2 个月的实践经验，核心在于三类评测集分工、成本异常监控和隐私合规的闭环反馈。\n推荐理由 · 如果发布演示常被拖到最后，这份复盘可供参考。录屏养成习惯后，团队用带时间戳的字幕支持剪辑，并把视频素材转成文档。\nSimon Willison 发现，连续发布 25 个 Datasette 演示视频填补了文档空白，也让录屏变得更容易，但密集的日程让 10 项重大更新难以脱颖而出。\n推荐理由 · Max Levchin 用亲手做原型来判断模型能走多远。他关心原型是否足以让人接着测，也在意团队能否补上分发和延迟等约束。\nMax Levchin 用亲手做原型的方式测试前沿 AI 模型，并解释为什么理解创始人的意图只是第一步，产品和工程团队还要发现设计中的约束。\n推荐理由 · 看主动助理怎样决定何时打扰用户。这个案例把端侧核验、逐个适配应用的代价和用户确认放进了同一个设计讨论。\n本惟无界在内测中发现，AI 会操作电脑之后，用户仍可能嫌开口麻烦，因此把 Violoop 的研发重点转向从工作上下文识别意图、在合适时机提出建议。\n推荐理由 · 上美影把负责单位从单镜头改为整场戏，再回总剪辑线。对"
   },
   {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261230_1966208.html",
-   "published": "2026-12-30T03:00:00.000Z",
-   "description": "京津冀协同发展统计监测办公室 2025年，京津冀三地深入贯彻习近平总书记对京津冀协同发展重要讲话精神，持续凝聚发展合力，协同成效显著提升。今年，京津冀协同发展统计监测办公室对京津冀区域协同发展指数评价指标体系进行了优化调整，并根据优化调整后的指标体系测算了2014—2025年京津冀区域协同发展指数。测算...",
-   "excerpt": "2025 年，京津冀三地深入贯彻习近平总书记对京津冀协同发展重要讲话精神，持续凝聚发展合力，协同成效显著提升。今年，京津冀协同发展统计监测办公室对京津冀区域协同发展指数评价指标体系进行了优化调整，并根据优化调整后的指标体系测算了 2014 — 2025 年京津冀区域协同发展指数。测算结果显示， 2025 年京津冀区域协同发展指数为 156.5 （以 2014 年为基期），比 2024 年提高 5.2 。五大领域分指数均有提升：创新发展和绿色发展指数高于总指数，分别为 191.7 和 174.7 ，比 2024 年分别提高 8.8 和 5.1 ，持续发挥带动作用；共享发展和协调发展指数分别为 156.0 和 153.5 ，比 2024 年分别提高 4.9 和 6.7 ；开放发展有所好转，指数值为 106.7 ，比 2024 年提高 0.4 。\n2025 年，京津冀持续加大创新投入，创新成果不断涌现，协同创新步伐更加坚实。创新发展指数为 191.7 ，比 2024 年提高 8.8 ，指数水平及提升幅度居各分指数首位。\n京津冀区域研究与试验发展（ R&D ）经费共计 5368.2 亿元，比上年增长 10.3% ； R&D 经费投入强度达 4.48% ，比上年提高 0.25 个百分点，高于全国 1.68 个百分点，其中北京突破 7% ，稳居全国各省（区、市）首位，天津、河北分别为 3.47% 和 2.09% ，比上年均有提升。创新产出与效率稳步提高，区域万人拥有有效发明专利量 84.1 件，比上年增长 13.2% ，其中北京 343.1 件，保持全国领先水平。科技创新促进区域劳动生产率逐年提高， 2025 年为 22.4 万元 / 人，比上年增长 4.8% 。\n创新合作不断深化，截至 2025 年底，三地共同设立的自然科学基金已累计投入 1.5 亿元，布局 270 个项目。京津冀国家技术创新中心在区域内孵化 179 家科技型企业，广泛分布于医药健康、智能装备、新材料、集成电路等前沿领域。\n2025 年，京津冀着力推动产业协作提质向新，城乡融合发展稳步推进，京津雄等重点区域联系更加紧密。区域协调发展指数为 153.5 ，比 2024 年提高 6.7 。\n持续推动城乡协调发展，区域城镇化率达到 72.0% ，比上年提高 0.8 个百分点，城乡居民收入比降低至 2.47 。加强产业对接协作，三地共同修订更新氢能、智能网联汽车等 6 条产业链图谱，截至 2025 年底，京津冀各地规模以上法人单位在另外两地设立分支机构近 1.1 万家，比上年增长 5.3% 。三地规模以上高技术制造业增加值分别比上年增长 7.5% 、 5.3% 和 9.1% 。\n作为首都都市圈实体空间的功能圈空间联系强度 [1] 比上年增长 22.6% 。重点区域建设取得积极进展，雄安新区积极承接北京非首都功能疏解，截至 2025 年底，央企在雄安设立各类机构超 400 家，空天信息、人工智能、数字科技等领域已集聚 200 余家重点企业。京津同城化发展深入推进，天津滨海—中关村科技园累计注册企业超 6500 家；京津实现离境退税“即买即退”互认办理。\n2025 年，京津冀坚持生态环境联防联治，区域水环境质量持续向好，绿色低碳转型步伐加快。绿色发展指数为 174.7 ，比 2024 年提高 5.1 。\n京津冀区域国家地表水考核断面水质达到或好于Ⅲ类的断面比例为 84.1% ，比上年提高 1.5 个百分点，永定河、潮白河等北京五大河流连续 5 年贯通入海，河道生态继续改善。加快建设美丽宜居京津冀，印发《京津冀美丽中国先行区建设行动方案》，每万人平均绿地面积 24.3 公顷，比上年增加 0.5 公顷。绿色发展城市典范建设初见成效，雄安新区坚守“先植绿、后建城”理念，“千年秀林”累计造林 48.3 万亩，森林覆盖率跃升至 35.1% ；北京城市副中心气候适应型城市建设项目荣获“ 2025 年城市气候领导联盟（ C40 ）地方气候领袖奖”。\n2025 年，京津冀稳步推进制度型开放，世界级港口加快建设，国际贸易市场不断拓展。开放发展指数为 106.7 ，比 2024 年提高 0.4 。\n京津冀港口国际货物吞吐量为 8.5 亿吨，比上年增长 3.3% ；天津港集装箱航线增至 150 条，能够通达全球 180 多个国家和地区的 500 多个港口。区域国际航班旅客吞吐量超 2 千万人次，比上年增长 18.6% ，其中大兴国际机场起飞正常率在全国 26 个旅客吞吐量 2 千万人次（含）以上机场中排名第一。开行中欧、中亚班列运量 13.6 万标准箱，比上年增长 29.5% 。出口贸易结构持续优化，区域货物出口值 1.5 万亿元，比上年增长 6.0% ，其中机电产品占比近 6 成。外贸“朋友圈”越来越大，对共建“一带一路”国家进出口值 2.8 万亿元，占区域进出口比重超过 5 成。\n2025 年，京津冀加快推进交通互联互通，便捷跨区域公共服务，完善社会保障，居民生活品质持续提升。共享发展指数为 156.0 ，比 2024 年提高 4.9 。\n截至 2025 年底，京津冀铁路和高速公路运营里程均超过 1.1 万公里，北京通州站正式运营，京唐城际铁路全线贯通，京津城际增加武清站停靠车次。 38 条跨省公交线路，覆盖环京 17 个县市， 2025 年京津冀定制快巴累计服务超 480 万人次，人均节省通勤时间 30 — 40 分钟。\n京津冀区域人均教育、社会保障、就业及医疗卫生支出 8526.5 元，比上年增长 4.5% 。区域基本养老保险参保人数 8648.5 万人，比上年增加 12.3 万人；截至 2025 年底，京津冀医联体增至 150 个，医疗机构检查检验结果互认共享达 224 项；已成立京津冀高校联盟 25 个，河北省属骨干高校采取“ 1+N ”方式对接京津高校，有序实施 164 个合作项目。居民收入稳步增加，三地居民人均可支配收入分别为 89090 元、 55918 元和 36"
-  },
-  {
    "group": "ai",
    "source": "AIHOT",
    "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
@@ -549,6 +625,15 @@
    "published": "2026-12-30T00:05:39.000Z",
    "description": "Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of vibration. Your lidar stack has no opinion about that. Your perception model has no opinion about […]",
    "excerpt": "Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of vibration.\nYour lidar stack has no opinion about that. Your perception model has no opinion about that either. Somewhere downstream of all that autonomy, a mechanical system is deciding how much fuel enters a cylinder, and if it drifts, your elegant mission plan becomes a tow truck ride.\nThat’s why I keep telling engineers on drone and hybrid vehicle teams to spend a weekend with an analog metering system. It’s the cheapest education in real-world control theory you can buy, and the clearest illustration of why a motorcycle carburetor manufacturer still earns its keep in an era of closed-loop electronic fuel injection.\nThe concept these makers have spent decades refining is a single metering rod that compensates for altitude and temperature internally, with no circuit board, no sensor calibration, and nothing to reflash. Mechanically self-regulating fuel delivery. It’s the analog ancestor of the control loop you’re writing in Python.\nI want to walk you through why that matters for autonomous platforms, where the physics actually bites, and where analog metering loses to digital control so you know when to stop being nostalgic.\nThe case for analog metering on platforms that can’t afford to be fragile\nHere’s a concrete scenario. Picture a long-endurance inspection drone running a pipeline corridor at 1,200 feet above sea level in the morning and 6,500 feet by afternoon. The air is thinner, the oxygen per cubic meter is lower, and your fuel system has to compensate or the engine runs rich, loses power, and starts fouling plugs.\nWith a traditional multi-circuit carburetor, you’re swapping jets by hand at a field station. With a metering rod system that uses internal venting and a shaped needle, the compensation happens as the air pressure drops, because the float bowl vent references ambient pressure and the rod’s contour meters fuel proportionally.\nNo sensor, no firmware, no calibration table. That’s what makes it attractive on autonomous or semi-autonomous platforms where a single point of electronic failure can ground a $40,000 asset.\nThe broader regulatory context matters here too. According to the National Highway Traffic Safety Administration , vehicles operating on public roads must meet federal safety standards regardless of "
+  },
+  {
+   "group": "ai",
+   "source": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published": "2026-12-30T00:00:00.000Z",
+   "description": "",
+   "excerpt": "TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan , a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher. The same protocol works across public and private catalogs.\nTry it now: Point your MCP client at https://huggingface-banyan-search.hf.space/mcp to search the Hugging Face-hosted catalog. No API key required.\nBack in June, we introduced Agentic Resource Discovery alongside hf discover , giving agents a standard way to search for MCP servers, Agent Skills, and Spaces at runtime rather than hardcoding every capability in a config file or crowding thousands of tool descriptions into the context window.\nARD reaches 1.0 , stabilizing the protocol around three core pieces:\nBecause ARD envelopes are keyed by media type, the exact same discovery layer that surfaces an MCP server or an Agent Skill can also surface a dataset . That's where OKF (the Open Knowledge Format ) comes in: if MCP describes tools and Skills describe instructions, OKF describes data —what a variable measures, its units and caveats, where it comes from, and how to query it—in plain Markdown and frontmatter that language models read naturally.\nTo put ARD 1.0 and OKF to work together, we're making Banyan , which was first published at banyan.neuralweb.dev available on Hugging Face, and federating Hugging Face's existing Discover endpoint with it so agents can search across tools, skills, and open data in one place.\nWith Banyan connected, ask your agent a question—without giving it any SEC or World Bank connectors, custom prompts, or pre-configured API docs:\nDid Apple spend more on R&D in 2023 than the whole of Spain?\nUsing Banyan's search_datasets tool (backed by ARD 1.0 search), the agent looks up Apple's research and development expense, R&D expenditure as a share of GDP, and GDP in current US dollars. Instead of returning a scraped web page or a pre-chunked passage, Banyan returns the matching OKF data records —concise variable cards paired with source-level access templates and caveats:\nWith the exact concept name, URL template, and filing caveats in hand—plus the corresponding OKF cards for the World Bank's GB.XPD.RSDV.GD.ZS and NY.GDP.MKT"
   },
   {
    "group": "wh",
@@ -651,15 +736,6 @@
   },
   {
    "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Doosan Robotics develops AI-powered autonomous sanding system",
-   "url": "https://roboticsandautomationnews.com/2026/12/29/doosan-robotics-develops-ai-powered-autonomous-sanding-system/109491/",
-   "published": "2026-12-29T19:44:22.000Z",
-   "description": "Doosan Robotics has developed an AI-powered robotic sanding system designed to identify workpieces, calculate appropriate finishing parameters and inspect the results of the operation, performing additional sanding where necessary. The company will demonstrate the system, called Agentic Sanding, at CES 2027 in Las Vegas using its M0617 collaborative robot to finish marked areas of an […]",
-   "excerpt": "Doosan Robotics has developed an AI-powered robotic sanding system designed to identify workpieces, calculate appropriate finishing parameters and inspect the results of the operation, performing additional sanding where necessary.\nThe company will demonstrate the system, called Agentic Sanding, at CES 2027 in Las Vegas using its M0617 collaborative robot to finish marked areas of an automotive door panel.\nSanding is among the more difficult tasks to automate because the process involves more than following a predefined robot trajectory. The pressure exerted by the abrasive pad, travel speed, geometry of the surface and required finish all affect the result.\nDoosan says conventional robotic sanding requires skilled engineers to manually configure these parameters for different workpieces. Its new system uses 3D vision to identify the surface geometry and defects and simulates different process settings to recommend parameters suited to an operator’s requirements.\nOnce the operator selects the parameters, the robot carries out the sanding operation. The system then assesses camera images and process records to verify whether the surface meets the required quality standard.\nIf it does not, the system reviews the settings, recommends an alternative tool path and explains its reasoning. It can repeat the operation and inspection cycle until the target standard is reached.\nDoosan developed the system with Nvidia, using edge computing hardware to run the recognition, simulation and decision-making processes locally rather than relying on a cloud connection. The company says it designed a dedicated control architecture that prevents the AI agent from bypassing the designated route for robot motion commands.\nIn its own development work, Doosan reports that it reduced the simulation time for 53 sets of sanding parameters by approximately 84 percent. It also says adjustments to its simulation model reduced the error relative to high-fidelity finite element analysis by 42.5 percent.\nA further pressure-prediction model can estimate pressure distribution at a point on a sanding path in milliseconds, according to the company, instead of the approximately one hour previously required for each finite element analysis case.\nDoosan will exhibit at the Nvidia showcase at the Fontainebleau Las Vegas, Level 4, from January 6 to 9. The demonstration forms part of the company’s broader work on task intelligence for industrial robots.\nOur website relies on ads to provide free con"
-  },
-  {
-   "group": "wh",
    "source": "Supply Chain Dive",
    "title": "UniUni winding down business, owes Gofo over $34M",
    "url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
@@ -747,87 +823,6 @@
    "published": "2026-12-29T05:05:00.000Z",
    "description": "A recent survey from The Conference Board found that the majority of employees believe that a diverse workforce helps their company be more competitive.",
    "excerpt": "For the past few years, employees have chosen companies based on their values. A new report from The Conference Board reinforces that practice. The report found that 78% of surveyed US workers prefer or would only want to work for an organization that prioritizes inclusion and diversity.\nDrawing on a survey of more than 1,300 US workers, all of whom reported having basic knowledge of their organization&rsquo;s inclusion and diversity efforts, the report finds that individual contributors are less likely than managers to report inclusion and diversity efforts improve workplace outcomes.\nMoreover, workers who personally experience these practices report more positive workplace experiences than those who simply know the practices exist.\n&ldquo;Workers judge inclusion and diversity efforts not just by what their employers say, but by what they experience,&rdquo; said Diana Scott , US Human Capital Center Leader, The Conference Board, in a statement. &ldquo;Business leaders must look beyond participation rates and organizational averages to understand what is working, for whom, and where improvements are needed.&rdquo;\nInclusion and diversity matter to workers when evaluating employer s.\nWorkers associate inclusion and diversity with positive workplace outcomes.\nIndividual contributors are less likely than managers to see benefit s.\nWorkers value inclusion and diversity training, particularly when managers reinforce it.\nFirsthand experience with inclusion and diversity practices is associated with better workplace experiences.\n&ldquo;Offering an inclusion and diversity program is not the same as ensuring employees benefit from it,&rdquo; said Matthew Maloof , Ph.D., researcher, The Conference Board, in a statement. &ldquo;Organizations should examine whether existing efforts are reaching their intended audiences, whether managers are reinforcing them, and whether employees can see meaningful changes in their daily work.&rdquo;\nNearly three-quarters (74%) identify at least one barrier to effectiveness.\nRecommendations for CHROs and Chief Diversity Officers :"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
-   "published": "2026-12-29T03:00:03.000Z",
-   "description": "经核算，2025年全国农业及相关产业增加值为209870亿元，占国内生产总值（GDP）的比重为14.98%。 分三次产业看，农业及相关产业增加值中，第一产业、第二产业、第三产业增加值占比分别为44.6%、25.7%、29.7%。第一产业增加值规模最大、占比最高。 从农业及相关产业大类看，农林牧渔业、食用农林牧渔产品加...",
-   "excerpt": "经核算， 2025 年全国农业及相关产业增加值为 209870 亿元，占国内生产总值（ GDP ）的比重为 14.98% 。\n分三次产业看，农业及相关产业增加值中，第一产业、第二产业、第三产业增加值占比分别为 44.6% 、 25.7% 、 29.7% 。第一产业增加值规模最大、占比最高。\n从农业及相关产业大类看，农林牧渔业、食用农林牧渔产品加工与制造、农林牧渔业及相关产品流通服务增加值规模居前三，占农业及相关产业增加值的比重分别为 47.4% 、 18.5% 、 15.9% 。\n农业及相关产业，指农林牧渔业，以及产品为农林牧渔业所用、直接使用农林牧渔业产品和依托农林牧渔业资源所衍生出来的二三产业，包括农林牧渔业生产、加工、制造、流通、服务等环节形成的全部经济活动。\n农业及相关产业增加值，指我国所有常住单位一定时期内进行农业及相关产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n农业及相关产业核算分类采用《农业及相关产业统计分类（ 2020 ）》。《农业及相关产业统计分类（ 2020 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合农业及相关产业特征的有关活动的再分类。\n核算所需的数据主要来源于三大部分。一是全国经济普查资料；二是国家统计局常规统计资料，包括国民经济核算年度行业资料、有关专业统计年报资料等；三是行政管理资料，如农业农村部的部门统计资料、行业协会的统计资料。\n经核算， 2025 年全国农业及相关产业增加值为 209870 亿元，占国内生产总值（ GDP ）的比重为 14.98% 。\n分三次产业看，农业及相关产业增加值中，第一产业、第二产业、第三产业增加值占比分别为 44.6% 、 25.7% 、 29.7% 。第一产业增加值规模最大、占比最高。\n从农业及相关产业大类看，农林牧渔业、食用农林牧渔产品加工与制造、农林牧渔业及相关产品流通服务增加值规模居前三，占农业及相关产业增加值的比重分别为 47.4% 、 18.5% 、 15.9% 。\n农业及相关产业，指农林牧渔业，以及产品为农林牧渔业所用、直接使用农林牧渔业产品和依托农林牧渔业资源所衍生出来的二三产业，包括农林牧渔业生产、加工、制造、流通、服务等环节形成的全部经济活动。\n农业及相关产业增加值，指我国所有常住单位一定时期内进行农业及相关产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n农业及相关产业核算分类采用《农业及相关产业统计分类（ 2020 ）》。《农业及相关产业统计分类（ 2020 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合农业及相关产业特征的有关活动的再分类。\n核算所需的数据主要来源于三大部分。一是全国经济普查资料；二是国家统计局常规统计资料，包括国民经济核算年度行业资料、有关专业统计年报资料等；三是行政管理资料，如农业农村部的部门统计资料、行业协会的统计资料。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国旅游及相关产业增加值占GDP比重为4.48%",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html",
-   "published": "2026-12-29T03:00:02.000Z",
-   "description": "经核算，2025年全国旅游及相关产业增加值为62714亿元，占国内生产总值（GDP）的比重为4.48%，比上年提高0.13个百分点。 从内部构成看，旅游业增加值为57428亿元，占旅游及相关产业增加值比重为91.6%，比上年提高0.3个百分点。旅游相关产业增加值为5285亿元，占旅游及相关产业增加值比重为8.4%，比上年下降0.3个...",
-   "excerpt": "经核算， 2025 年全国旅游及相关产业增加值为 62714 亿元，占国内生产总值（ GDP ）的比重为 4.48% ，比上年提高 0.13 个百分点。\n从内部构成看，旅游业增加值为 57428 亿元，占旅游及相关产业增加值比重为 91.6% ，比上年提高 0.3 个百分点。旅游相关产业增加值为 5285 亿元，占旅游及相关产业增加值比重为 8.4% ，比上年下降 0.3 个百分点。\n旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。\n旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（ 2018 ）》为基础制定。《国家旅游及相关产业统计分类（ 2018 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合旅游及相关产业特征有关活动的再分类。\n旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为 65 个国民经济行业小类（中类）。\n旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。\n经核算， 2025 年全国旅游及相关产业增加值为 62714 亿元，占国内生产总值（ GDP ）的比重为 4.48% ，比上年提高 0.13 个百分点。\n从内部构成看，旅游业增加值为 57428 亿元，占旅游及相关产业增加值比重为 91.6% ，比上年提高 0.3 个百分点。旅游相关产业增加值为 5285 亿元，占旅游及相关产业增加值比重为 8.4% ，比上年下降 0.3 个百分点。\n旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。\n旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（ 2018 ）》为基础制定。《国家旅游及相关产业统计分类（ 2018 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合旅游及相关产业特征有关活动的再分类。\n旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为 65 个国民经济行业小类（中类）。\n旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国文化及相关产业增加值占GDP比重为4.75%",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html",
-   "published": "2026-12-29T03:00:01.000Z",
-   "description": "经核算，2025年全国文化及相关产业增加值为66494亿元，占国内生产总值（GDP）的比重为4.75%，比上年提高0.14个百分点。 分行业看，2025年，文化服务业增加值为46604亿元，占文化及相关产业增加值的比重为70.1%，比上年提高0.4个百分点；文化制造业增加值为12992亿元，占比为19.5%，比上年下降0.8个百分点；文化...",
-   "excerpt": "经核算， 2025 年全国文化及相关产业增加值为 66494 亿元，占国内生产总值（ GDP ）的比重为 4.75% ，比上年提高 0.14 个百分点。\n分行业看， 2025 年，文化服务业增加值为 46604 亿元，占文化及相关产业增加值的比重为 70.1% ，比上年提高 0.4 个百分点；文化制造业增加值为 12992 亿元，占比为 19.5% ，比上年下降 0.8 个百分点；文化批发和零售业增加值为 6898 亿元，占比为 10.4% ，比上年提高 0.4 个百分点。\n分领域看， 2025 年，文化核心领域增加值为 47486 亿元，占文化及相关产业增加值的比重为 71.4% ；文化相关领域增加值为 19008 亿元，占比为 28.6% 。\n文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。\n生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。\n文化及相关产业增加值的核算范围包括《文化及相关产业分类（ 2018 ）》中规定的全部文化及相关活动。\n按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。\n文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。\n经核算， 2025 年全国文化及相关产业增加值为 66494 亿元，占国内生产总值（ GDP ）的比重为 4.75% ，比上年提高 0.14 个百分点。\n分行业看， 2025 年，文化服务业增加值为 46604 亿元，占文化及相关产业增加值的比重为 70.1% ，比上年提高 0.4 个百分点；文化制造业增加值为 12992 亿元，占比为 19.5% ，比上年下降 0.8 个百分点；文化批发和零售业增加值为 6898 亿元，占比为 10.4% ，比上年提高 0.4 个百分点。\n分领域看， 2025 年，文化核心领域增加值为 47486 亿元，占文化及相关产业增加值的比重为 71.4% ；文化相关领域增加值为 19008 亿元，占比为 28.6% 。\n文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。\n生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。\n文化及相关产业增加值的核算范围包括《文化及相关产业分类（ 2018 ）》中规定的全部文化及相关活动。\n按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。\n文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国数字经济核心产业增加值占GDP比重为11.0%",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html",
-   "published": "2026-12-29T03:00:00.000Z",
-   "description": "经核算，2025年全国数字经济核心产业增加值为153423亿元，占国内生产总值（GDP）的比重为11.0%。 从数字经济核心产业内部构成看，数字技术应用业增加值为68942亿元，占数字经济核心产业的比重最高，为44.9%；数字产品制造业增加值为51497亿元，所占比重为33.6%；数字要素驱动业增加值为28443亿元，所占比重为18...",
-   "excerpt": "经核算， 2025 年全国数字经济核心产业增加值为 153423 亿元，占国内生产总值（ GDP ）的比重为 11.0% 。\n从数字经济核心产业内部构成看，数字技术应用业增加值为 68942 亿元，占数字经济核心产业的比重最高，为 44.9% ；数字产品制造业增加值为 51497 亿元，所占比重为 33.6% ；数字要素驱动业增加值为 28443 亿元，所占比重为 18.5% ；数字产品服务业增加值为 4541 亿元，所占比重为 3.0% 。\n数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。\n数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。\n生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。\n数字经济核心产业核算分类以《数字经济及其核心产业统计分类（ 2021 ）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应 126 个国民经济行业小类。\n核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。\n经核算， 2025 年全国数字经济核心产业增加值为 153423 亿元，占国内生产总值（ GDP ）的比重为 11.0% 。\n从数字经济核心产业内部构成看，数字技术应用业增加值为 68942 亿元，占数字经济核心产业的比重最高，为 44.9% ；数字产品制造业增加值为 51497 亿元，所占比重为 33.6% ；数字要素驱动业增加值为 28443 亿元，所占比重为 18.5% ；数字产品服务业增加值为 4541 亿元，所占比重为 3.0% 。\n数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。\n数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。\n生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。\n数字经济核心产业核算分类以《数字经济及其核心产业统计分类（ 2021 ）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应 126 个国民经济行业小类。\n核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "数字生命卡兹克分享折腾一年的 AI 短视频制作全套工作流",
-   "url": "https://aihot.news/items/f9bqpycre6kmwidi69uyb7nb5",
-   "published": "2026-12-28T23:56:00.000Z",
-   "description": "数字生命卡兹克完整分享团队用 AI 辅助制作短视频的全流程，涵盖脚本设计、粗剪、AI 视频素材、代码动效和精剪成片。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f9bqpycre6kmwidi69uyb7nb5",
-   "excerpt": "数字生命卡兹克完整分享团队用 AI 辅助制作短视频的全流程，涵盖脚本设计、粗剪、AI 视频素材、代码动效和精剪成片。\n作者把自己一年的 AI 短视频全流程和真实提示词、成本数据都摆出来，读者可以直接照着搭建或裁剪这套工作流。\n作者把自己一年的 AI 短视频全流程和真实提示词、成本数据都摆出来，读者可以直接照着搭建或裁剪这套工作流。"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
-   "url": "https://aihot.news/items/j7zmonp7sv3zdrb3jxmiisst2",
-   "published": "2026-12-28T23:39:56.000Z",
-   "description": "据《金融时报》报道，OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值于 2027 年上半年上市。OpenAI 今年夏季年化营收达 500 亿美元后增速放缓，第四季度未达内部预期；仅上季度就烧掉 135 亿美元现金。 🔗 阅读原文 via AIHOT · https://aihot.news/items/j7zmonp7sv3zdrb3jxmiisst2",
-   "excerpt": "据《金融时报》报道， OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值于 2027 年上半年上市。OpenAI 今年夏季年化营收达 500 亿美元后增速放缓，第四季度未达内部预期；仅上季度就烧掉 135 亿美元现金。\n原文汇总投资者和知情人士说法，交代了 OpenAI 上市估值、营收现状与增长计划等多层事实。\nIT之家 12 月 29 日消息，当地时间 28 日，据英国《金融时报》报道，在 OpenAI 投资者看来，公司若想明年以 超过 1 万亿美元 （IT之家注：现汇率约合 6.69 万亿元人民币） 的估值 成功上市，就必须削减成本，同时证明自己有能力靠庞大的用户群赚钱。\n今年，OpenAI 不仅在业务表现上落后于劲敌 Anthropic，上市也让对手抢了先。增长乏力本就令投资者忧心，Anthropic 率先上市又让人对 OpenAI 能否顺利完成 IPO 多了一层顾虑。\n2027 年初将是 OpenAI 的关键时期，公司必须证明自己能够 超越对手、大幅压缩开支并提高回报 。\n据知情人士透露，今年夏季年化营收达到 500 亿美元 （现汇率约合 3,342.85 亿元人民币） 后，OpenAI 的营收增速开始放缓， 第四季度的表现也未达内部预期 。\n要兑现到 2030 年投入约 6,000 亿美元 （现汇率约合 4.01 万亿元人民币） 购买算力、建设基础设施的承诺，OpenAI 的营收还得大幅增长。\n据知情人士透露，OpenAI 今年 6 月以保密方式提交了 IPO 申请，目标是在 2027 年上半年 上市。\n本月早些时候，OpenAI 总裁格雷格 · 布罗克曼告诉员工：“我们即将成为一家上市公司，外界对各项经营指标的审视会越来越严格。为了让公司经营得更有章法，该承受的压力我们应该主动承担，但如果有些压力妨碍我们实现使命，就应该顶回去。”\n布罗克曼要求员工把工作重心 从扩大用户规模转向增加营收 。“营收将是我们最重要的经营指标，提高效率也能带动营收增长。算力用得越高效，就有越多算力可以拿来赚钱。”\nOpenAI 高层正试图打消投资者的顾虑。在本轮融资中，OpenAI 开出 1.25 万亿美元 （现汇率约合 8.36 万亿元人民币） 的估值，让大多数投资者望而却步。投资者也坦白，自己对 OpenAI 明年能否上市心存疑虑。\n今年多名高管离职后，公司的业务重心和领导层也令他们担忧。联合创始人布罗克曼在管理层中的分量进一步加重，与奥尔特曼共同执掌公司日常运营。\nOpenAI 超过 12 亿名个人用户 贡献了公司约一半营收。另一半来自企业订阅业务，这也是 OpenAI 与 Anthropic 正面交锋的市场。\n据知情人士透露，OpenAI 明年计划通过开发定制模型、扩大广告业务和向第三方出售定制芯片来增加营收，同时设法从现有业务中获得更多回报。\n按照 OpenAI 高管的说法，公司的使命是让全世界每个人都能 免费或以低廉的价格 用上 AI。但在商业模式上，OpenAI 靠的是针对特定用途开发前沿模型，再以更高的价格出售。一名了解公司计划的人士透露，OpenAI 把网络安全、量化交易和生命科学列为 2027 年重点开拓的增长领域。\nOpenAI 还打算效仿 Anthropic，借助微软、亚马逊云科技、甲骨文和谷歌等云服务合作伙伴拓宽销售渠道。Anthropic 约有一半营收来自合作伙伴。\nOpenAI 庞大的个人用户群中， 绝大多数人并不付费 。今年以来，公司一直在探索如何从这些用户身上获得收入。上述知情人士透露，OpenAI 的广告业务也在快速增长，公司预计 2027 年有望实现一项目标，单靠广告收入就能覆盖全球所有免费用户的使用成本。\nOpenAI 最大胆的一笔押注是自研芯片 Jalapeño。一年多来，OpenAI 与博通合作开发专门用于运行自家模型的芯片。自研芯片有望降低成本，若取得成功，OpenAI 最终还有机会开辟一项新业务，向合作伙伴出售芯片。\n仅上个季度，OpenAI 就烧掉了 135 亿美元 （现汇率约合 902.57 亿元人民币） 现金，比 Anthropic 自 2021 年成立以来的累计经营亏损还多。训练和运行模型占据 OpenAI 开支的大头，公司希望进一步提高算力利用效率。\n原文汇总投资者和知情人士说法，交代了 OpenAI 上市估值、营收现状与增长计划等多层事实。"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Waymo 获宾州批准开展完全自动驾驶，费城数周内启动",
-   "url": "https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom",
-   "published": "2026-12-28T21:41:30.000Z",
-   "description": "Waymo 宣布正式获准在宾夕法尼亚州开展完全自动驾驶。未来数周费城将出现无安全员的 Waymo 车辆，匹兹堡计划 2027 年跟进；公司预计在新的一年面向公众提供乘车服务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom",
-   "excerpt": "Waymo 宣布正式获准在宾夕法尼亚州开展完全自动驾驶。未来数周费城将出现无安全员的 Waymo 车辆，匹兹堡计划 2027 年跟进；公司预计在新的一年面向公众提供乘车服务。\n原文给出宾州获批完全自动驾驶的安排和费城、匹兹堡两地时间线，读者可以了解扩张进度。\n🦅首先，费城将实现完全自动驾驶：未来几周，你可能会看到我们的车辆在没有人类驾驶员的情况下行驶。 🐧接下来是匹兹堡：我们正在为2027年的完全自动驾驶运营做准备。\n我们距离服务公众乘客又近了一步，预计将在新一年实现。请访问 waymo.com/updates 关注我们的进展，并下载 Waymo 应用，成为我们上线后首批乘坐的乘客之一。\n原文给出宾州获批完全自动驾驶的安排和费城、匹兹堡两地时间线，读者可以了解扩张进度。"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用",
-   "url": "https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n",
-   "published": "2026-12-28T19:41:18.000Z",
-   "description": "Greg Brockman 分享自己编程近 20 年但从没写过 iOS 应用，当天直接用手机在 Codex Cloud 上建成了第一个 iOS 应用，感叹构建从未如此低门槛。此前 OpenAI 开发者账号介绍，用户在桌面或移动端用 Codex Cloud 描述想要的 iOS 应用，可在聊天旁实时预览并迭代，无需 Xcode 环境。 🔗 阅读原文 via AIHOT · https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n",
-   "excerpt": "Greg Brockman 分享自己编程近 20 年但从没写过 iOS 应用，当天直接用手机在 Codex Cloud 上建成了第一个 iOS 应用，感叹构建从未如此低门槛。此前 OpenAI 开发者账号介绍，用户在桌面或移动端用 Codex Cloud 描述想要的 iOS 应用，可在聊天旁实时预览并迭代，无需 Xcode 环境。\nOpenAI 官方宣布 Codex Cloud 支持从手机直接构建并预览 iOS 应用，作者以近 20 年程序员身份亲测，可据此判断门槛变化。\n我已经编程将近20年了，但从未真正做过一个iOS应用。今天我刚用手机做出了我的第一个。开发从未如此触手可及。\n无论在桌面端还是移动端，都可以在 Codex Cloud 中描述你想构建的 iOS 应用，在聊天旁实时交互预览，并边做边迭代。\nYou can now build and preview iPhone apps from your iPhone 📱\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\nOpenAI 官方宣布 Codex Cloud 支持从手机直接构建并预览 iOS 应用，作者以近 20 年程序员身份亲测，可据此判断门槛变化。"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026",
-   "url": "https://logisticsviewpoints.com/2026/12/28/ai-supply-chain-2026-measurable-economic-value/",
-   "published": "2026-12-28T18:00:00.000Z",
-   "description": "AI adoption is advancing, but operational improvement and realized financial returns are different measures. A five-gate framework connects intelligence to economic value. The post Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026 appeared first on Logistics Viewpoints .",
-   "excerpt": "A transportation manager receives a hundred exception alerts before breakfast. An artificial intelligence system summarizes them in thirty seconds, identifies the five most consequential shipments and recommends corrective actions. The presentation is impressive. But if the organization cannot obtain additional carrier capacity, authorize premium freight or renegotiate a customer delivery commitment, the economic benefit of that intelligence is considerably less impressive.\nThis distinction may be the most important lesson of artificial intelligence in supply chain management during 2026. The industry has made genuine progress in applying intelligence to operational work. It has made considerably less progress in establishing the organizational and economic mechanisms through which intelligence becomes measurable enterprise performance. We should distinguish the two before approving another year of technology investment.\nThe 2026 MIT Center for Transportation and Logistics and Mecalux study , based on 1,967 responses across 21 countries, reported at least moderate improvement in 87 percent of generative AI use cases surveyed. Many deployments were less than a year old. The findings are encouraging evidence of operational potential, but reported improvement in a use case is not equivalent to audited improvement in consolidated operating income.\nA separate BCG and Alpega logistics study , based on a January 2026 survey involving more than 180 industry participants, found that only 10 percent reported measurable financial impact. These studies address different populations, questions and measures. Subtracting one percentage from the other would produce a statistic without analytical meaning. Taken together, however, they illustrate why the distinction between successful applications and realized business returns deserves executive attention.\nPwC's 2026 operations survey provides another perspective: 89 percent of respondents indicated that technology investments had not completely met their expectations. This finding concerns technology investment more broadly, not exclusively artificial intelligence. Integration, data and adoption difficulties remain consequential. Similarly, Gartner's May 2026 supply chain analysis identified obstacles to operating-model transformation despite advances in orchestration technology.\nThese findings should not discourage investment. They should improve the precision with which investment objectives are defined. An enterprise th"
   }
  ]
 }
