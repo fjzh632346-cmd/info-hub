@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T02:43:45.138Z",
+ "fetchedAt": "2027-01-02T16:55:37.587Z",
  "hours": 72,
  "status": [
   {
@@ -30,6 +30,13 @@
    "error": "HTTP 403"
   },
   {
+   "source": "Google DeepMind",
+   "feed": "https://deepmind.google/blog/rss.xml",
+   "ok": true,
+   "total": 100,
+   "recent": 0
+  },
+  {
    "source": "Hugging Face",
    "feed": "https://huggingface.co/blog/feed.xml",
    "ok": true,
@@ -43,10 +50,10 @@
    "error": "HTTP 403"
   },
   {
-   "source": "Google DeepMind",
-   "feed": "https://deepmind.google/blog/rss.xml",
+   "source": "One Useful Thing",
+   "feed": "https://www.oneusefulthing.org/feed",
    "ok": true,
-   "total": 100,
+   "total": 20,
    "recent": 0
   },
   {
@@ -64,13 +71,6 @@
    "recent": 0
   },
   {
-   "source": "One Useful Thing",
-   "feed": "https://www.oneusefulthing.org/feed",
-   "ok": true,
-   "total": 20,
-   "recent": 0
-  },
-  {
    "source": "Interconnects",
    "feed": "https://www.interconnects.ai/feed",
    "ok": true,
@@ -82,28 +82,7 @@
    "feed": "https://www.latent.space/feed",
    "ok": true,
    "total": 20,
-   "recent": 5
-  },
-  {
-   "source": "Sequoia",
-   "feed": "https://www.sequoiacap.com/feed/",
-   "ok": true,
-   "total": 50,
-   "recent": 0
-  },
-  {
-   "source": "BestBlogs 每日早报",
-   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
-   "ok": true,
-   "total": 7,
    "recent": 4
-  },
-  {
-   "source": "Benedict Evans",
-   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
-   "ok": true,
-   "total": 20,
-   "recent": 0
   },
   {
    "source": "宝玉",
@@ -113,10 +92,24 @@
    "recent": 0
   },
   {
-   "source": "大福（日文）",
-   "feed": "https://www.daifuku.com/jp/rss_all.xml",
+   "source": "BestBlogs 每日早报",
+   "feed": "https://www.bestblogs.dev/zh/feeds/rss/daily-brief",
    "ok": true,
-   "total": 10,
+   "total": 6,
+   "recent": 3
+  },
+  {
+   "source": "Sequoia",
+   "feed": "https://www.sequoiacap.com/feed/",
+   "ok": true,
+   "total": 50,
+   "recent": 0
+  },
+  {
+   "source": "Benedict Evans",
+   "feed": "https://www.ben-evans.com/benedictevans/?format=rss",
+   "ok": true,
+   "total": 20,
    "recent": 0
   },
   {
@@ -140,18 +133,17 @@
    "recent": 0
   },
   {
-   "source": "Interact Analysis",
-   "feed": "https://www.interactanalysis.com/feed/",
-   "ok": true,
-   "total": 0,
-   "recent": 0
-  },
-  {
-   "source": "Georgia Tech SCL",
-   "feed": "https://www.scl.gatech.edu/rss.xml",
+   "source": "大福（日文）",
+   "feed": "https://www.daifuku.com/jp/rss_all.xml",
    "ok": true,
    "total": 10,
    "recent": 0
+  },
+  {
+   "source": "Interact Analysis",
+   "feed": "https://www.interactanalysis.com/feed/",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "Logistics Viewpoints",
@@ -161,44 +153,10 @@
    "recent": 3
   },
   {
-   "source": "DC Velocity",
-   "feed": "https://www.dcvelocity.com/rss",
-   "ok": true,
-   "total": 30,
-   "recent": 0
-  },
-  {
-   "source": "Automated Warehouse",
-   "feed": "https://www.automatedwarehouseonline.com/feed/",
-   "ok": true,
-   "total": 0,
-   "recent": 0
-  },
-  {
-   "source": "MH&L",
-   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
-   "ok": true,
-   "total": 25,
-   "recent": 0
-  },
-  {
-   "source": "Supply Chain Dive",
-   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "source": "Georgia Tech SCL",
+   "feed": "https://www.scl.gatech.edu/rss.xml",
    "ok": true,
    "total": 10,
-   "recent": 2
-  },
-  {
-   "source": "Locus Robotics",
-   "feed": "https://locusrobotics.com/feed/",
-   "ok": false,
-   "error": "HTTP 410"
-  },
-  {
-   "source": "Supply Chain 24/7 自动化",
-   "feed": "https://feeds.feedburner.com/sc247/rss/automation",
-   "ok": true,
-   "total": 20,
    "recent": 0
   },
   {
@@ -209,6 +167,54 @@
    "recent": 1
   },
   {
+   "source": "DC Velocity",
+   "feed": "https://www.dcvelocity.com/rss",
+   "ok": true,
+   "total": 30,
+   "recent": 0
+  },
+  {
+   "source": "MH&L",
+   "feed": "https://www.mhlnews.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+   "ok": true,
+   "total": 25,
+   "recent": 0
+  },
+  {
+   "source": "Automated Warehouse",
+   "feed": "https://www.automatedwarehouseonline.com/feed/",
+   "ok": true,
+   "total": 0,
+   "recent": 0
+  },
+  {
+   "source": "Supply Chain Dive",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "ok": true,
+   "total": 10,
+   "recent": 2
+  },
+  {
+   "source": "Supply Chain 24/7 自动化",
+   "feed": "https://feeds.feedburner.com/sc247/rss/automation",
+   "ok": true,
+   "total": 20,
+   "recent": 0
+  },
+  {
+   "source": "Locus Robotics",
+   "feed": "https://locusrobotics.com/feed/",
+   "ok": false,
+   "error": "HTTP 410"
+  },
+  {
+   "source": "Robotics & Automation News",
+   "feed": "https://roboticsandautomationnews.com/feed/",
+   "ok": true,
+   "total": 15,
+   "recent": 2
+  },
+  {
    "source": "36氪快讯",
    "feed": "https://36kr.com/feed-newsflash",
    "ok": true,
@@ -216,25 +222,17 @@
    "recent": 0
   },
   {
-   "source": "Robotics & Automation News",
-   "feed": "https://roboticsandautomationnews.com/feed/",
-   "ok": true,
-   "total": 15,
-   "recent": 6
-  },
-  {
    "source": "AIHOT",
    "feed": "https://aihot.news/rss",
    "ok": true,
    "total": 50,
-   "recent": 17
+   "recent": 15
   },
   {
    "source": "国家统计局",
    "feed": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
-   "ok": true,
-   "total": 500,
-   "recent": 4
+   "ok": false,
+   "error": "This operation was aborted"
   },
   {
    "source": "Anthropic 新闻",
@@ -259,6 +257,60 @@
   }
  ],
  "items": [
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "Dario Amodei 欢迎三项 AI 芯片出口管制法案正式生效",
+   "url": "https://aihot.news/items/w0wsz14d0pvlc50h452lk0v4w",
+   "published": "2027-01-02T16:35:37.000Z",
+   "description": "Dario Amodei 表示，AI OVERWATCH Act、Chip Security Act 和 MATCH Act 三项法案已正式成为法律。三项法案分别限制向中国出售最先进 AI 芯片、要求出口芯片加装保障机制以显示是否被非法转用，并推动盟友在半导体制造设备销售与维护方面采取与美国相匹配的管制措施。他援引 Epoch AI 的估算称，截至 2025 年底，约相当于 66 万枚高端芯片被走私进入中国，约占其 AI 算力的三分之一。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w0wsz14d0pvlc50h452lk0v4w",
+   "excerpt": "Dario Amodei 表示，AI OVERWATCH Act、Chip Security Act 和 MATCH Act 三项法案已正式成为法律。三项法案分别限制向中国出售最先进 AI 芯片、要求出口芯片加装保障机制以显示是否被非法转用，并推动盟友在半导体制造设备销售与维护方面采取与美国相匹配的管制措施。他援引 Epoch AI 的估算称，截至 2025 年底，约相当于 66 万枚高端芯片被走私进入中国，约占其 AI 算力的三分之一。\n作者作为出口管制长期倡导者逐条解读三项法案的作用，并给出 Epoch AI 约 66 万枚芯片走私估算，可了解美国 AI 芯片出口管制立法背景。\n作者作为出口管制长期倡导者逐条解读三项法案的作用，并给出 Epoch AI 约 66 万枚芯片走私估算，可了解美国 AI 芯片出口管制立法背景。"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "OpenAI 不再给 AI 智能体指定题目，允许其自主探索数学和计算机科学",
+   "url": "https://aihot.news/items/mtf8rkoldwfurnjxv27kr3ro9",
+   "published": "2027-01-02T15:54:00.000Z",
+   "description": "据《纽约时报》报道，OpenAI 在 2026 年秋季改变 AI 智能体的科研方式，不再指定具体数学或计算机科学难题，而是让其在不同领域自由探索、自行寻找突破机会。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mtf8rkoldwfurnjxv27kr3ro9",
+   "excerpt": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学\n据《纽约时报》报道， OpenAI 在 2026 年秋季改变 AI 智能体 的科研方式，不再指定具体数学或计算机科学难题，而是让其在不同领域自由探索、自行寻找突破机会。\n原文汇集《纽约时报》报道与多位数学家表态，可帮助读者了解 AI 自主科研的最新进展与学界态度转变。\nIT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决”纳维-斯托克斯千禧年难题之后，研究人员不再给 AI 智能体指定具体的数学或计算机科学难题，而是让其在不同领域自主“漫游”、自由探索、自行寻找取得突破的机会。\n长期以来，学术界一直在争论 AI 究竟能否产生自己的想法。2026 年 1 月，著名数学家陶哲轩曾将当时先进 AI 模型的数学能力比作“一名非常聪明的学生，为了考试把所有东西都背了下来，却没有深入理解其中的概念”。\n如今，一些长期持怀疑态度的学者已经改变了看法，其中就包括长期研究黎曼猜想的牛津大学数论学家詹姆斯・梅纳德（James Maynard）。\n据《纽约时报》，Anthropic 的一名研究人员率先宣布借助该公司的 AI 技术证明了黎曼猜想，随后 OpenAI 又独立给出了一套截然不同的证明方法。此时，梅纳德和同事们已经想不出新的研究思路。\n克雷数学研究所于 2026 年 12 月 23 日发布声明，称莱文特・阿尔珀格（Levent Alpöge）在 11 月 20 日宣布找到黎曼猜想的证明并完成形式化验证，具有重大历史意义。不过，该研究所也指出，要让人类真正严谨地理解这些成果，仍有一段艰难的路要走。\n梅纳德表示：“AI 模型开始真正构建理论了，它们正在创造一些陌生的全新数学理论，并且证明这些理论能够解答我们此前就关心的问题。”\n不过，梅纳德等学者也指出，AI 虽然找到了证明黎曼猜想的新方法，但黎曼猜想本身依然是人类提出的。提出纳维-斯托克斯方程难题、VP 与 VNP 问题或黎曼猜想这样的重大问题，目前仍需要人类的创造力。\nOpenAI 和 Anthropic 也在尝试让 AI 以类似方式探索物理学和生物学。与数学证明可以借助计算机程序快速验证不同，物理学和生物学领域的新假说仍需要科学家通过现实世界中的实验加以验证。\n眼下，即便是一些世界顶尖数学家也坦言，自己尚未完全理解张量几何。他们可能需要花费数月甚至数年时间，逐步梳理 AI 给出的证明。\n梅纳德认为，AI 模型确实正在产生与以往截然不同的全新想法。不过，谈及 AI 创造的这些新数学理论，他坦言：“在我看来，它们完全是陌生的。”\n《 挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿 》\n原文汇集《纽约时报》报道与多位数学家表态，可帮助读者了解 AI 自主科研的最新进展与学界态度转变。"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "美国限制中国获取先进 AI 芯片技术的《2026 年出口管制现代化法案》正式生效",
+   "url": "https://aihot.news/items/ae6ac8jv7fk6ryc6t93apujq3",
+   "published": "2027-01-02T14:26:49.000Z",
+   "description": "美国限制中国获取先进 AI 芯片技术的新规于周六生效。特朗普未签署也未否决，让国会 12 月通过的《2026 年出口管制现代化法案》自动成为法律。该法案要求企业追踪芯片以防走私，并收紧对盟友出口芯片制造设备的限制，可能影响 AMD、Broadcom、ASML 等公司销售。据路透社报道，中方已宣布计划报复，称该法案将严重损害两国关系；中国 AI 法草案中的一项条款允许政府对其他国家、地区或国际组织对 AI 实施的歧视性禁令或限制采取行动，路透社此前报道称中方正考虑包括稀土出口禁令在内的新出口限制措施。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ae6ac8jv7fk6ryc6t93apujq3",
+   "excerpt": "美国限制中国获取先进 AI 芯片技术的新规于周六生效。特朗普未签署也未否决，让国会 12 月通过的《2026 年出口管制现代化法案》自动成为法律。该法案要求企业追踪芯片以防走私，并收紧对盟友出口芯片制造设备的限制，可能影响 AMD 、Broadcom、ASML 等公司销售。据路透社报道，中方已宣布计划报复，称该法案将严重损害两国关系；中国 AI 法草案中的一项条款允许政府对其他国家、地区或国际组织对 AI 实施的歧视性禁令或限制采取行动，路透社此前报道称中方正考虑包括稀土出口禁令在内的新出口限制措施。\n文章梳理了新出口管制法案的关键条款、对芯片企业的影响以及中方可能的反制措施，读者可据此评估对芯片产业链的影响。\n来源： The Decoder：AI News · the-decoder.com\n文章梳理了新出口管制法案的关键条款、对芯片企业的影响以及中方可能的反制措施，读者可据此评估对芯片产业链的影响。"
+  },
+  {
+   "group": "ai",
+   "source": "AIHOT",
+   "title": "报道称 OpenAI 让 AI 智能体自主研究数学与计算机科学",
+   "url": "https://aihot.news/items/l5hq6j7udx3cqh3g2088q7134",
+   "published": "2027-01-02T14:12:20.000Z",
+   "description": "据 The New York Times 报道，OpenAI 在智能体似乎解决 Navier-Stokes 问题后，不再给智能体指定具体课题，让它们自主探索数学和计算机科学。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l5hq6j7udx3cqh3g2088q7134",
+   "excerpt": "OpenAI reportedly lets AI agents research math and computer science without fixed goals\n据 The New York Times 报道， OpenAI 在 智能体 似乎解决 Navier-Stokes 问题后，不再给智能体指定具体课题，让它们自主探索数学和计算机科学。\n材料转述了 OpenAI 让智能体自主探索数学研究的报道，读者可以了解 AI 自主提出理论与人类角色的讨论。\n去年秋天，OpenAI 给了旗下 AI 智能体更多自由，让它们自行开展研究 ，此前 其系统似乎已经解决了纳维-斯托克斯问题 。据 《纽约时报》 报道，研究人员不再给这些智能体指派具体问题，而是让它们自行探索数学和计算机科学。\n据报道，这些智能体借助一种名为“ 张量几何 ”的方法（该方法将这两个领域连接起来），解决了芯片逻辑中的一个问题、被称为“ VP 与 VNP ”的代数问题，以及 黎曼猜想 。\nAI 能否提出原创想法仍有争议，不过《纽约时报》报道称，许多曾经的怀疑者如今已相信它可以。牛津大学数学家 James Maynard 就是其中之一，他是在 Anthropic 和 OpenAI 的 AI 系统各自独立 解决了黎曼猜想 之后改变看法的。到那时， Maynard 和他的同事们已经用尽了新方法 。\n“AI 模型开始进行真正的理论构建，它们正在创造奇特的新数学理论，”Maynard 博士说。其中一些 理论超出了人类的理解范围 。不过，Maynard 和其他研究人员强调，提出这些理论所要回答的重大问题，仍然需要人类的创造力。\n来源： The Decoder：AI News · the-decoder.com\n材料转述了 OpenAI 让智能体自主探索数学研究的报道，读者可以了解 AI 自主提出理论与人类角色的讨论。"
+  },
+  {
+   "group": "wh",
+   "source": "Logistics Viewpoints",
+   "title": "The Five Supply Chain Technology Markets to Watch in 2027",
+   "url": "https://logisticsviewpoints.com/2027/01/02/the-five-supply-chain-technology-markets-to-watch-in-2027/",
+   "published": "2027-01-02T13:00:00.000Z",
+   "description": "Five emerging technology markets deserve attention in 2027 because they address increasingly expensive operational constraints. The post The Five Supply Chain Technology Markets to Watch in 2027 appeared first on Logistics Viewpoints .",
+   "excerpt": "Five emerging technology markets deserve attention in 2027, not because they are necessarily the largest, but because they address increasingly expensive operational constraints.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nA distribution center can install an impressive fleet of autonomous mobile robots, implement a sophisticated inventory management application and still miss its afternoon shipping cutoff. The robots are available. The inventory is in the building. The labor plan has been approved. Unfortunately, nobody designed the complete system to coordinate these resources when an unexpected concentration of orders arrives.\nThat distinction provides a useful starting point for evaluating the supply chain technology markets of 2027. The most interesting investment opportunities may not be the technologies that perform individual tasks most impressively. They may be the technologies that resolve the increasingly consequential problems occurring between established applications, physical assets and organizational responsibilities.\nFive markets deserve particular attention: operational decision intelligence, warehouse orchestration, supply chain knowledge infrastructure, verifiable traceability and operational technology resilience. These are analytical market groupings, not estimates of market size or rankings of suppliers. Their attractiveness will vary with the customer’s operating environment, maturity and investment horizon.\nSupply chain planning applications have historically helped enterprises determine what they should do. Execution applications have helped them carry out approved instructions. Between these functions lies a considerable amount of economic friction: decisions wait for approvals, operational conditions change, and commitments made by one department become constraints for another.\nThe emerging opportunity is software that coordinates this intermediate layer. A decision intelligence platform should be capable of identifying a material exception, establishing which alternatives are feasible, estimating their economic consequences and initiating an authorized response. It should also determine whether the intervention produced the anticipated outcome. Merely adding a conversational interface to an existing planning application does not establish this capability.\nConsider an illustrative manufacturer experiencing 400 consequential planning exceptions monthly. If 30 percent can be resolved through a bounde"
+  },
+  {
+   "group": "ai",
+   "source": "Simon Willison",
+   "title": "No more trivial problems",
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "published": "2027-01-02T09:01:52.000Z",
+   "description": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+   "excerpt": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it.\nSadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition.\nThis is a note by Simon Willison, posted on 2nd January 2027 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments."
+  },
   {
    "group": "ai",
    "source": "BestBlogs 每日早报",
@@ -440,33 +492,6 @@
    "excerpt": "曝 Grok 偷偷蒸馏 Claude！SpaceX 员工账号被封禁，马斯克怒怼后放狠话\n《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。\n原文把《纽约时报》报道与马斯克回应拼在一起，还点出两家每月数十亿美元算力生意的商业关系。\n好家伙，2026 年临近年关，科技圈突然砸下来一个大瓜， IT之家 读者老爷们都吃上了吗？\n是这么回事：《纽约时报》12 月 30 日甩出一篇报道，说马斯克家的 SpaceX 有工程师一直在“偷偷”拿 Anthropic 的 Claude 给自家 Grok 当老师，而且这课一上就是一年多。\n注意，还不是偶尔“参考参考”那种，而是有组织、有目标地“上课”：把 Grok 和 Claude 的答案摆一起对比，再把 Claude 的回答直接喂给 Grok。说白了，就是大家常说的“蒸馏”—— 让更强的模型当老师，把知识提炼出来，再塞给体量更小的学生模型，照着老师的输出抄作业、复刻能力。\n蒸馏本身不稀奇，稀奇的是巨头之间这么干，多少有点掉价。而且大家防得跟防贼似的，Anthropic 的服务条款白纸黑字写得明明白白：未经授权，禁止训练竞品。\n事情到这儿，网友们都搬好小板凳，坐等马斯克回应，想看看首富先生这回又咋说。结果马斯克果然回得很快，而且回得很马斯克。更关键的是，回应一出，剧情还来了个意想不到的拐弯。\n按《纽约时报》的说法，他们从多名知情人士那儿拿到消息：过去一年多，SpaceX 的工程师和负责 AI 训练的数据标注人员，一直在干一件事 —— 把 Grok 和 Anthropic 模型给出的答案摆一块儿对比。\n知情人士里不乏 SpaceX 现任、前员工，还有人透露，工程师有时候干脆不装了，直接把 Claude 的回答上传给 Grok。\n但这事儿没逃过 Anthropic 的火眼金睛。报道称，今年 1 月，SpaceX 旗下 AI 部门联合创始人吴宇怀告知工程师，Anthropic 已经切断了 SpaceX 使用其工具的权限。据悉，Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭了相关员工的模型访问权限，并叫停利用 Anthropic 模型训练 Grok 的项目。\nSpaceX 员工开始另辟蹊径：公司账号被封了，就用个人账号；个人账号被封了，又转向 Blackbox AI 等第三方服务。主打一个打地鼠，封一个换一个。\n报道还提到，SpaceX 工程师专门启动了一个项目，利用 Claude 来训练 Grok 的编程模型。原计划是收集 100 万个示例，完整记录 Anthropic 的 AI 一步步完成编程任务的过程，数据量约合 5000 亿个 Token。结果呢，最终收集到约 10 万个示例后停了。\n此外，《纽约时报》还称，在今年 10 月，马斯克官宣推出 Grok Bot，并且可以将部分任务交给第三方 AI 处理，其中就包括 Claude。结果 Anthropic 又发觉不对劲：这么搞，不还是变相提升 Grok 吗？于是提出抗议。\n后来，SpaceX 和特斯拉下令禁用 Anthropic；再后来虽然恢复了权限，但之前直接参与训练 Grok 的那批人员仍旧受限。\n《纽约时报》这篇报道一出来，吃瓜群众的热情直接拉满，马斯克那边也坐不住了，火速进入怒怼模式。\n这还没完，随后他又甩出一篇长文，直接火力全开，具体长文说了啥，IT 之家小编带大家接着往下看。\n长文一开头，马斯克先给《纽约时报》定了性：这报纸满篇半真半假，外加彻头彻尾的谎言，妥妥的垃圾媒体。\n定性完还不忘顺手翻旧账：2013 年《纽约时报》发过一篇报道，说特斯拉汽车电量耗尽、得叫拖车，结果车辆日志一摆出来，证明这报道纯属捏造。\n接着，马斯克把矛头对准了数据量：训练 Grok 模型的数据量大约有 130 万亿个 Token，Anthropic 那点编程示例扔进去，根本不值一提。\n随后他还专门澄清了一嘴：SpaceX 和特斯拉确实短暂停用过 Anthropic 的数据，原因是双方就他所说的“受污染数据”存在争议，并且是马斯克自己先喊的停，不是 Anthropic 先动的手。\n最后，他还补了一句收尾：跟 Anthropic 的纠纷已经谈妥了，访问权限几天内就恢复了。更是透露特斯拉上周刚和 Anthropic 签了长期使用协议，双方关系融洽得很。\n不过，不知道大家注意到没有：马斯克这通怼天怼地怼空气，但有个关键问题他愣是没正面接 —— 到底有没有蒸馏过 Claude？\n通篇看下来，骂报纸垃圾、翻十几年前的旧账、晒 130 万亿 Token 的数据量、澄清停用原因、宣布签约和解，唯独“蒸馏”这俩字绕得干干净净，愣是没给一句明确否认。\n说起来，马斯克和 Anthropic 这俩的关系，用四个字形容就是 —— 相爱相杀。\n印象里马斯克没少喷 Anthropic。比如 2026 年年初，他先给人家扣了顶“仇视人类，邪恶”的帽子，转头又抨击其大规模盗用训练数据。\n前段时间网上搞抵制 Anthropic 的“DeClaude”退订 Claude 活动，马斯克也没闲着，旗帜鲜明地表示了支持。\n可你要说马斯克对 Anthropic 全是黑吧，也不尽然。夸起来他同样不吝啬，直接盛赞人家是 AI 领域的领导者，还响应阿莫迪呼吁放缓前沿 AI 模型的言论，更点赞认同杰克 · 克拉克明年 AI 进化速度将暴涨 10 倍的观点。\n可能不少IT之家家友不晓得：Anthropic 是 SpaceX 算力业务最大的单一客户。2026 年第三季度，Anthropic 一家就给 SpaceX 贡献了超过三分之一的营收 ——SpaceX 每入账 3 美元，差不多就有 1 美元是 Anthropic 掏的。\n据悉，按双方签的算力租赁协议，从 2026 年 12 月开始，An"
   },
   {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国专利密集型产业增加值数据公告",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
-   "published": "2026-12-31T09:30:03.000Z",
-   "description": "国家统计局 国家知识产权局2026年12月31日 经核算，2025年全国专利密集型产业增加值为193613亿元，占国内生产总值（GDP）的比重为13.82%，比上年提高0.44个百分点。 从内部构成看，新装备制造业规模最大，增加值为55232亿元，占专利密集型产业增加值的比重为28.5%；其次是信息通信技术服务业，增加值为48008...",
-   "excerpt": "经核算， 2025 年全国专利密集型产业增加值为 193613 亿元，占国内生产总值（ GDP ）的比重为 13.82% ，比上年提高 0.44 个百分点。\n从内部构成看，新装备制造业规模最大，增加值为 55232 亿元，占专利密集型产业增加值的比重为 28.5% ；其次是信息通信技术服务业，增加值为 48008 亿元，所占比重为 24.8% ；再次是信息通信技术制造业，增加值为 39308 亿元，所占比重为 20.3% 。\n专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。\n专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（ 2019 ）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为 188 个国民经济行业小类。\n专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。\n经核算， 2025 年全国专利密集型产业增加值为 193613 亿元，占国内生产总值（ GDP ）的比重为 13.82% ，比上年提高 0.44 个百分点。\n从内部构成看，新装备制造业规模最大，增加值为 55232 亿元，占专利密集型产业增加值的比重为 28.5% ；其次是信息通信技术服务业，增加值为 48008 亿元，所占比重为 24.8% ；再次是信息通信技术制造业，增加值为 39308 亿元，所占比重为 20.3% 。\n专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。\n专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（ 2019 ）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为 188 个国民经济行业小类。\n专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2025年全国体育产业总规模与增加值数据公告",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
-   "published": "2026-12-31T09:30:02.000Z",
-   "description": "国家统计局 国家体育总局2026年12月31日 经核算，2025年全国体育产业总规模（总产出）为41891亿元，增加值为17509亿元，占国内生产总值（GDP）的比重为1.25%，比上年提高0.06个百分点。 从内部构成看，2025年体育服务业增加值为12728亿元，占体育产业增加值的比重为72.7%，比上年提高0.7个百分点。体育用品及...",
-   "excerpt": "经核算， 2025 年全国体育产业总规模（总产出）为 41891 亿元，增加值为 17509 亿元，占国内生产总值（ GDP ）的比重为 1.25% ，比上年提高 0.06 个百分点。\n从内部构成看， 2025 年体育服务业增加值为 12728 亿元，占体育产业增加值的比重为 72.7% ，比上年提高 0.7 个百分点。体育用品及相关产品制造增加值为 4545 亿元，占体育产业增加值的比重为 26.0% ，比上年下降 0.5 个百分点。体育场地设施建设增加值为 236 亿元，占体育产业增加值的比重为 1.3% ，比上年下降 0.2 个百分点。\n体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。\n体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n体育产业核算分类采用《体育产业统计分类（ 2019 ）》。《体育产业统计分类（ 2019 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合体育产业特征的有关活动的再分类。\n体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为 178 个国民经济行业小类。\n核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。\n经核算， 2025 年全国体育产业总规模（总产出）为 41891 亿元，增加值为 17509 亿元，占国内生产总值（ GDP ）的比重为 1.25% ，比上年提高 0.06 个百分点。\n从内部构成看， 2025 年体育服务业增加值为 12728 亿元，占体育产业增加值的比重为 72.7% ，比上年提高 0.7 个百分点。体育用品及相关产品制造增加值为 4545 亿元，占体育产业增加值的比重为 26.0% ，比上年下降 0.5 个百分点。体育场地设施建设增加值为 236 亿元，占体育产业增加值的比重为 1.3% ，比上年下降 0.2 个百分点。\n体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。\n体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。\n生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。\n体育产业核算分类采用《体育产业统计分类（ 2019 ）》。《体育产业统计分类（ 2019 ）》是《国民经济行业分类》（ GB/T 4754-2017 ）的派生分类，是对《国民经济行业分类》（ GB/T 4754-2017 ）中符合体育产业特征的有关活动的再分类。\n体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为 178 个国民经济行业小类。\n核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。\n版权所有: 国家统计局&emsp;&emsp; 联系我们 &emsp;&emsp; 服务条款 &emsp;&emsp; 网站地图"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "2026年12月中国采购经理指数运行情况",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
-   "published": "2026-12-31T09:30:01.000Z",
-   "description": "国家统计局服务业调查中心中国物流与采购联合会 一、中国制造业采购经理指数运行情况 12月份，制造业采购经理指数（PMI）为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。 从企业规模看，大型企业PMI为50.8%，比上月上升1.2个百分点，高于临界点；中、小型企业PMI分别为48.1%和47.0%，比上月...",
-   "excerpt": "12 月份，制造业采购经理指数（ PMI ）为 49.5% ，比上月上升 0.1 个百分点，制造业景气水平略有回升。\n从企业规模看，大型企业 PMI 为 50.8% ，比上月上升 1.2 个百分点，高于临界点；中、小型企业 PMI 分别为 48.1% 和 47.0% ，比上月下降 1.7 个和 0.8 个百分点，低于临界点。\n从分类指数看，构成制造业 PMI 的 5 个分类指数中，生产指数和供应商配送时间指数高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。\n新订单指数为 49.3% ，比上月下降 0.1 个百分点，表明制造业市场需求景气水平有所回落。\n原材料库存指数为 47.6% ，比上月下降 0.2 个百分点，表明制造业企业主要原材料库存量继续减少。\n从业人员指数为 48.2% ，比上月下降 0.1 个百分点，表明制造业企业用工景气度略有下降。\n供应商配送时间指数为 50.2% ，比上月上升 0.1 个百分点，表明制造业原材料供应商交货时间继续加快。\n12 月份，非制造业商务活动指数为 50.0% ，比上月上升 0.3 个百分点，升至临界点。\n分行业看，建筑业商务活动指数为 48.8% ，比上月下降 0.7 个百分点；服务业商务活动指数为 50.2% ，比上月上升 0.5 个百分点。从服务业行业看，电信广播电视及卫星传输服务、货币金融服务、保险等行业商务活动指数均位于 55.0% 以上较高景气区间；零售、餐饮、房地产等行业商务活动指数均低于临界点。\n新订单指数为 45.6% ，比上月下降 0.1 个百分点，表明非制造业市场需求景气度略有回落。分行业看，建筑业新订单指数为 41.9% ，比上月下降 3.6 个百分点；服务业新订单指数为 46.3% ，比上月上升 0.5 个百分点。\n投入品价格指数为 48.3% ，比上月下降 0.8 个百分点，表明非制造业企业用于经营活动的投入品价格总体水平继续下降。分行业看，建筑业投入品价格指数为 43.0% ，比上月下降 5.5 个百分点；服务业投入品价格指数为 49.2% ，与上月持平。\n销售价格指数为 48.0% ，比上月上升 0.3 个百分点，表明非制造业企业销售价格总体水平降幅收窄。分行业看，建筑业销售价格指数为 48.2% ，比上月下降 0.2 个百分点；服务业销售价格指数为 48.0% ，比上月上升 0.4 个百分点。\n从业人员指数为 45.7% ，比上月下降 0.1 个百分点，表明非制造业企业用工景气水平略有下降。分行业看，建筑业从业人员指数为 42.7% ，比上月上升 0.9 个百分点；服务业从业人员指数为 46.3% ，比上月下降 0.2 个百分点。\n业务活动预期指数为 54.7% ，比上月下降 0.1 个百分点，仍高于临界点，表明非制造业企业对市场发展预期总体稳定。分行业看，建筑业业务活动预期指数为 53.5% ，比上月下降 0.7 个百分点；服务业业务活动预期指数为 54.9% ，与上月持平。\n12 月份，综合 PMI 产出指数为 50.4% ，比上月上升 0.4 个百分点，表明我国企业生产经营活动总体较上月扩张。\n采购经理指数（ PMI ），是通过对企业采购经理的月度调查结果统计汇总、编制而成的指数，它涵盖了企业采购、生产、流通等各个环节，包括制造业和非制造业领域，是国际上通用的监测宏观经济走势的先行性指数之一，具有较强的预测、预警作用。综合 PMI 产出指数是 PMI 指标体系中反映当期全行业（制造业和非制造业）产出变化情况的综合指数。 PMI 高于 50% 时，反映经济总体较上月扩张；低于 50% ，则反映经济总体较上月收缩。\n涉及《国民经济行业分类》（ GB/T 4754-2017 ）中制造业的 31 个行业大类， 3200 家调查样本；非制造业的 43 个行业大类， 4300 家调查样本。\n采购经理调查采用 PPS （ Probability Proportional to Size ）抽样方法，以制造业或非制造业行业大类为层，行业样本量按其增加值占全部制造业或非制造业增加值的比重分配，层内样本使用与企业主营业务收入成比例的概率抽取。\n本调查由国家统计局直属调查队具体组织实施，利用国家统计联网直报系统对企业采购经理进行月度问卷调查。\n（ 1 ）分类指数的计算方法。制造业采购经理调查指标体系包括生产、新订单、新出口订单、在手订单、产成品库存、采购量、进口、主要原材料购进价格、出厂价格、原材料库存、从业人员、供应商配送时间、生产经营活动预期等 13 个分类指数。非制造业采购经理调查指标体系包括商务活动、新订单、新出口订单、在手订单、存货、投入品价格、销售价格、从业人员、供应商配送时间、业务活动预期等 10 个分类指数。分类指数采用扩散指数计算方法，即正向回答的企业个数百分比加上回答不变的百分比的一半。由于非制造业没有合成指数，国际上通常用商务活动指数反映非制造业经济发展的总体变化情况。\n（ 2 ）制造业 PMI 指数的计算方法。制造业 PMI 是由 5 个扩散指数（分类指数）加权计算而成。 5 个分类指数及其权数是依据其对经济的先行影响程度确定的。具体包括：新订单指数，权数为 30% ；生产指数，权数为 25% ；从业人员指数，权数为 20% ；供应商配送时间指数，权数为 15% ；原材料库存指数，权数为 10% 。其中，供应商配送时间指数为逆指数，在合成制造业 PMI 指数时进行反向运算。\n（ 3 ）综合 PMI 产出指数的计算方法。综合 PMI 产出指数由制造业生产指数与非制造业商务活动指数加权求和而成，权数分别为制造业和非制造业占 GDP 的比重。\n采购经理调查是一项月度调查，受季节因素影响，数据波动较大。现发布的指数均为季节调整后的数据。\n12 月份，制造业采购经理指数（ PMI ）为 49.5% ，比上月上升 0.1 个百分点，制造业景气水平略有回升。\n从企业规模看，大型企业 PMI 为 50.8% ，比上月上升 1"
-  },
-  {
    "group": "ai",
    "source": "AIHOT",
    "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
@@ -555,141 +580,6 @@
    "published": "2026-12-30T17:35:15.000Z",
    "description": "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
    "excerpt": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers\n据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。\n报道引用纽约时报对多名员工的采访和内部备忘录，梳理了 SpaceX 用 Claude 输出训练 Grok 的经过及 Anthropic 的应对。\n据《纽约时报》报道，SpaceX 曾秘密使用 Anthropic 的 AI 模型来训练自家聊天机器人 Grok。该报道采访了十多名 SpaceX 现任和前任员工，并查阅了内部备忘录。\nOpenAI 与 SpaceX 之间的法律纠纷此前已经暴露出， 马斯克的 AI 公司热衷于蒸馏 ，也就是用其他公司系统的输出来训练自己的 AI 模型。西方公司经常 指责中国实验室干同样的事，并称之为数据窃取 。与 Anthropic 的关联 最早在今年夏天浮出水面 。\n《纽约时报》 现在报道称，SpaceX 的团队花了一年多时间，将 Grok 的回答与 Anthropic 模型的回答进行对比。有时他们更进一步，把 Claude 的回答当作 Grok 的训练数据。Anthropic 的服务条款禁止这类训练。当 Anthropic 封禁访问权限后，SpaceX 的工程师转而使用个人账号和第三方服务商。\n在 Anthropic 高管提出投诉后，SpaceX 切断了对其模型的访问，并关停了涉及数百人的训练项目。几天后，特斯拉员工和部分 SpaceX 工程师恢复了访问权限，但训练 Grok 的团队被永久封禁。Anthropic 现在还可以审查 SpaceX 如何使用其模型。\n这场纠纷之所以没有演变成公开骂战，一个可能的原因是：Anthropic 预计每月要向 SpaceX 支付 30 亿美元，租用马斯克数据中心的算力。马斯克的 AI 公司大概更想自己用掉这些闲置算力，但它既缺乏专业技术，也缺少客户。\nAnthropic 最近表示，其防护措施已将 Claude 内部推理步骤的提取量 削减了 90% 至 99% 。该公司首先限制对这类推理内容的访问，然后用一套分类器系统检测提取企图。系统会自动封禁账号，目前已封禁了数万个账号。\nOpenAI 也采取了类似做法。在内部测试中， 从早先的查询中提取受保护推理内容的尝试，在 GPT-6 Astra 上的成功率为 54.0%，而在 GPT-6.2 Astra 上仅为 0.2% 。对于仍在进行中的查询，成功率从 22.9% 降至 0.9%。但这些防护措施并未阻止蒸馏尝试：随着 Claude 和 GPT-6 Astra 的防护加强， 中国 AI 开发者正越来越多地转向谷歌的 Gemini 4 Carbon 和 Gemini 4 Neon 模型 。\n来源： The Decoder：AI News · the-decoder.com\n报道引用纽约时报对多名员工的采访和内部备忘录，梳理了 SpaceX 用 Claude 输出训练 Grok 的经过及 Anthropic 的应对。"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "How police reports and witness statements can shape a car accident claim",
-   "url": "https://roboticsandautomationnews.com/2026/12/30/how-police-reports-and-witness-statements-can-shape-a-car-accident-claim/109575/",
-   "published": "2026-12-30T14:35:41.000Z",
-   "description": "Drivers in Rutherfordton, North Carolina, may face uncertainty after a car accident, especially when those involved give conflicting accounts of how the collision happened. On local roads and at busy intersections, even a brief disagreement about a traffic signal, vehicle position, or driver action can complicate an insurance claim. For someone dealing with injuries and […]",
-   "excerpt": "Drivers in Rutherfordton, North Carolina, may face uncertainty after a car accident, especially when those involved give conflicting accounts of how the collision happened.\nOn local roads and at busy intersections, even a brief disagreement about a traffic signal, vehicle position, or driver action can complicate an insurance claim. For someone dealing with injuries and unexpected expenses, getting a clear picture of the incident is an important step toward understanding their options.\nWhen questions arise about fault or the available evidence, Farmer & Morris Law Rutherfordton car accident attorneys can help injured drivers review the records and determine what information may support their claim.\nPolice reports and witness accounts can offer valuable insight, but you should consider their details alongside other available evidence. Looking at how these sources fit together can help clarify what happened and where further investigation may be needed.\nAn officer’s report can identify the drivers, describe the scene, and record an initial account of the collision. When a report conflicts with photographs or a driver’s recollection, car accident attorneys can review the discrepancy and identify records that warrant closer inspection. A copy also gives a claimant a starting point for checking witness names and the officer’s observations.\nThe report can also contain a diagram or descriptions of vehicle damage. Those details give the parties a common reference when discussing how the vehicles came together.\nA report is an early record, not a complete reconstruction. An officer who arrived after the crash usually relies on physical evidence and accounts from people at the scene. A conclusion about what happened can depend on information that was incomplete when the report was written.\nA claimant should distinguish the officer’s direct observations from statements attributed to others. For example, a note about debris on the road describes something different from a driver’s explanation of who entered an intersection first.\nA witness can provide an independent account of events that the drivers dispute. For example, someone waiting at an intersection might have seen which vehicle entered on a red light. Another person might have heard braking without seeing the impact.\nThe distinction matters. A statement is more useful when it separates what the witness saw or heard from assumptions about the cause. Someone who arrived afterward can describe the vehicles’ positi"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "Still Walking the Rickhouse Just to Find a Single Aging Barrel?",
-   "url": "https://roboticsandautomationnews.com/2026/12/30/still-walking-the-rickhouse-just-to-find-a-single-aging-barrel/109576/",
-   "published": "2026-12-30T14:33:51.000Z",
-   "description": "Finding a specific aging barrel should take a quick record lookup, not a walk through rows of racks. Yet many distilleries still depend on handwritten maps, spreadsheet notes, or staff memory to match a barrel’s identity with its location and history. Every move creates another chance for records to no longer reflect the actual floor […]",
-   "excerpt": "Finding a specific aging barrel should take a quick record lookup, not a walk through rows of racks. Yet many distilleries still depend on handwritten maps, spreadsheet notes, or staff memory to match a barrel’s identity with its location and history.\nEvery move creates another chance for records to no longer reflect the actual floor layout. Better inventory practices begin with a clear record for each barrel and a consistent method for keeping it up to date.\nA barrel inventory management software record should connect a barrel identifier to its rackhouse, rick, and position, with ownership and movement details recorded in the same system. Staff can search by a known identifier instead of piecing together a route from handwritten notes. For the search to work, floor labels must match the records, and staff needs a consistent way to record location details.\nAccurate location records also reduce interruptions during sampling, inspections, and transfers. When a barrel moves, the employee handling it should update the record as part of the move, rather than leaving it for later. Consistent updates keep searches useful as the floor changes.\nA barrel’s history includes more than its current location. Its record should capture fill details, transfers, sampling notes, and status changes. Staff should be able to review its history without comparing several files.\nUse the same format for every movement: date, barrel identifier, previous location, new location, and the employee who made the change. Record routine moves and exceptions alike. Missing dates or vague notes, such as “moved to the west side,” make later reviews more difficult.\nBefore a shift ends, check for open movements and complete missing details while they are fresh. A quick review can prevent a temporary mismatch from creating a search problem for the next shift.\nA distillery may own some barrels and store others for clients. Records need to separate ownership from physical custody so a barrel held for a client is not incorrectly counted as distillery-owned inventory.\nEnter the owner and the barrel’s location in separate fields, then update either one when circumstances change. Staff should be able to answer two questions: who owns the barrel, and who currently holds it? Clear records also help employees respond to client questions without relying on a coworker’s memory.\nA barrel’s age matters when it informs a practical decision. Distilleries can group batches by planned aging windows and review whi"
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "What a mobile robot platform has to survive before it reaches an inspection site",
-   "url": "https://roboticsandautomationnews.com/2026/12/30/what-a-mobile-robot-platform-has-to-survive-before-it-reaches-an-inspection-site/109572/",
-   "published": "2026-12-30T14:18:15.000Z",
-   "description": "In 2024 an inspection robot went to work on a normally unmanned Shell platform 175 km offshore. Over six months it recorded 1,997 inspection points, covered 9.33 km and needed no physical servicing on site, according to a case study published by Offshore magazine. Around 80% of its missions ran without any intervention. The rest […]",
-   "excerpt": "In 2024 an inspection robot went to work on a normally unmanned Shell platform 175 km offshore. Over six months it recorded 1,997 inspection points, covered 9.33 km and needed no physical servicing on site, according to a case study published by Offshore magazine. Around 80% of its missions ran without any intervention. The rest needed small remote adjustments.\nThe part worth copying happened on land. Before deployment, the team rebuilt the platform’s steel grid flooring onshore to see how the robot moved on it, simulated the routes in a digital twin, and checked both the wireless coverage and the position of the charging dock.\nFew inspection sites are that remote. The order of work still applies to a food plant, a substation or a service tunnel: find out what the site will do to the machine, then choose the machine.\nRobot selection often begins with a datasheet. It goes faster when it begins with a walk along the inspection route, a tape measure and a phone camera. Someone who does the rounds today should come along, because they know which door sticks and which corner floods.\nBy the end of that walk, the team should be able to describe:\nThis list removes more candidates than any comparison table. A robot that cannot cross a 6 cm threshold on the only route to the pump room is out, however good its software is.\nAn IP rating is usually the first number people ask about, and it is useful. Under IEC 60529 the first digit describes protection against solid particles and the second against water. A first digit of 6 means dust-tight. A second digit of 5 means the enclosure withstood water jets, and 7 means temporary immersion under defined conditions.\nThe same standard is clear about what it does not cover. Mechanical impacts, corrosion, corrosive solvents, icing, solar radiation, moisture from condensation and explosive atmospheres are all left to other product standards. A robot with a strong IP code can still fail after a week of oil mist, or fog up from the inside when it moves from a cold yard into a warm hall.\nSo the IP code should open the conversation with a supplier. Good follow-up questions include:\nThe second question is easy to overlook. The base may be well sealed, while the camera bracket, adapter box and extra connector added during integration are not.\nMobility problems rarely look dramatic. The robot does not tip over. It slips a little on wet grating, arrives 20 cm off its stopping point, and takes a thermal image that cannot be compared with "
-  },
-  {
-   "group": "wh",
-   "source": "Robotics & Automation News",
-   "title": "From Vibration Monitoring System Alerts to Clear Action",
-   "url": "https://roboticsandautomationnews.com/2026/12/30/from-vibration-monitoring-system-alerts-to-clear-action/109565/",
-   "published": "2026-12-30T13:55:57.000Z",
-   "description": "An elevated vibration reading creates a question before it creates an answer. The machine may be developing a mechanical problem, operating under a different load, or reporting a measurement affected by its installation. Responding well requires more than acknowledging the alarm. Reliability engineers and maintenance supervisors need enough context to decide whether to investigate, adjust […]",
-   "excerpt": "An elevated vibration reading creates a question before it creates an answer. The machine may be developing a mechanical problem, operating under a different load, or reporting a measurement affected by its installation.\nResponding well requires more than acknowledging the alarm. Reliability engineers and maintenance supervisors need enough context to decide whether to investigate, adjust the operating plan, or follow an established protective response.\nA vibration monitoring system becomes valuable when its measurements connect to a repeatable decision process. Sensors, signal paths, operating records, and maintenance findings all contribute to that connection.\nWithout it, a plant can collect large amounts of data while still debating what each alert means. The practical objective is to make the next decision clearer and more defensible.\nThat begins with understanding the asset and continues through measurement quality, baseline development, alarm review, and confirmation after maintenance. Each stage should produce information that the next person in the process can use, including the operator who first sees the alert.\nStart by defining the operational question. A maintenance team may need early warning of changing machine condition, a consistent way to prioritize inspections, or evidence to evaluate a completed repair. Different objectives affect the measurement approach and review process. Identify the asset, its operating modes, and the consequences of a missed or misunderstood change before deciding what information should be collected.\nWhen assessing a vibration monitoring system , separate condition monitoring from machinery protection. A monitoring arrangement does not automatically provide an approved shutdown function. Protection decisions depend on the actual equipment, documented design, and applicable site requirements. Make that distinction explicit so that staff know which indications support investigation and which actions belong to a separately engineered protective system.\nAssign responsibility for reviewing data and responding to alerts. Define what operations should record when an event occurs and who evaluates the evidence. An alarm with no agreed owner can persist without investigation, while an unclear escalation path can lead to inconsistent responses between shifts.\nThe signal begins at the machine, but it passes through several elements before appearing on a display. Sensor mounting, cable condition, connections, channel configur"
-  },
-  {
-   "group": "wh",
-   "source": "Logistics Viewpoints",
-   "title": "The Questions Every Supply Chain Executive Should Be Asking in 2027",
-   "url": "https://logisticsviewpoints.com/2026/12/30/the-questions-every-supply-chain-executive-should-be-asking-in-2027/",
-   "published": "2026-12-30T13:00:00.000Z",
-   "description": "Five questions can help supply chain leaders connect customer economics, decision latency, operational resilience and strategic accountability in 2027. The post The Questions Every Supply Chain Executive Should Be Asking in 2027 appeared first on Logistics Viewpoints .",
-   "excerpt": "Five questions can help supply chain leaders connect customer economics, decision latency, operational resilience and strategic accountability in 2027.\nBy Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group\nA chief supply chain officer enters a January board meeting with an apparently encouraging set of results. Inventory turns have improved, transportation costs are down and the organization has introduced artificial intelligence into several planning workflows. Yet customer service has deteriorated in two strategically important markets, a critical supplier is operating near capacity and the warehouse network depends on a software service for which no practical recovery procedure exists. The board receives a favorable performance dashboard. It should be asking considerably more difficult questions.\nThe challenge for 2027 is not simply establishing a more ambitious set of performance targets. It is determining whether the enterprise possesses the information, decision authority and operational flexibility necessary to achieve those targets under changing conditions. An executive agenda organized around technology projects can easily obscure these requirements. Installing a new planning platform is an activity. Establishing the ability to respond economically to an unexpected change in demand is an operating capability.\nI would organize the executive discussion around five questions. Each addresses a different dimension of enterprise readiness, and each should produce evidence rather than reassurance.\nSupply chain performance measures frequently aggregate activities that have fundamentally different economic characteristics. A distribution network serving predictable replenishment orders operates under different constraints from one serving urgent, highly variable orders. Applying a common service policy to both may create unnecessary inventory in one segment and insufficient responsiveness in another.\nThe publicly available ASCM SCOR Digital Standard distinguishes customer-facing performance dimensions from economic and sustainability dimensions. This provides a useful starting point for examining trade-offs. A reduction in cost is not necessarily an improvement if it produces a disproportionately adverse change in customer outcomes or asset productivity.\nConsider an illustrative distributor with two product segments, each generating $40 million in annual revenue. The first earns a gross margin of 25 percent and requires $3 million in "
-  },
-  {
-   "group": "ai",
-   "source": "Simon Willison",
-   "title": "Quoting Helen Toner",
-   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-   "published": "2026-12-30T12:44:22.000Z",
-   "description": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
-   "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n&mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\nThis is a quotation collected by Simon Willison, posted on 30th December 2026 ."
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Qwen-Image-3.5 在 Artificial Analysis 图像编辑榜单升至第 5",
-   "url": "https://aihot.news/items/dmub2pe8xi0jtxy9uv42oj3ko",
-   "published": "2026-12-30T11:05:51.000Z",
-   "description": "Qwen 官方转发 Artificial Analysis 榜单结果：Qwen-Image-3.5 在图像编辑榜排名第 5，较 Qwen-Image-3.0-Pro 的第 31 大幅上升，添加、移除或替换对象分项升至第 1。文生图排名第 8，较第 28 上升，物理分项从第 30 升至第 3；价格为 $12 每 1k 输出图像，低于上代的 $40，编辑输入图像额外 $8 每 1k，支持最多 10 张参考图和透明背景生成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dmub2pe8xi0jtxy9uv42oj3ko",
-   "excerpt": "Qwen 官方转发 Artificial Analysis 榜单结果：Qwen-Image-3.5 在图像编辑榜排名第 5，较 Qwen-Image-3.0-Pro 的第 31 大幅上升，添加、移除或替换对象分项升至第 1。文生图排名第 8，较第 28 上升，物理分项从第 30 升至第 3；价格为 $12 每 1k 输出图像，低于上代的 $40，编辑输入图像额外 $8 每 1k，支持最多 10 张参考图和透明背景生成。\n原文给出 Artificial Analysis 榜单排名、分项提升和价格数据，读者可据此比较 Qwen-Image-3.5 相对上一代的变化。\nQwen-Image-3.5 在 Artificial Analysis 的图像编辑榜单中排名第 5。感谢 @ArtificialAnlys！快来试试，并向我们展示你的作品！👀\n阿里巴巴的 Qwen-Image-3.5 在 Artificial Analysis 排行榜的图像编辑类别中位列第 5，仅次于微软 AI 和 OpenAI 的模型\nQwen-Image-3.5 是阿里巴巴最新的图像生成与编辑模型。它最多可接受 10 张参考图像，并能生成透明背景的图像。\n请见下方我们在 Artificial Analysis Image Arena 中对 Qwen-Image-3.5 的分析和示例输出 🧵\nAlibaba’s Qwen-Image-3.5 launches at #5 in Image Editing on the Artificial Analysis leaderboards, behind only models from Microsoft AI and OpenAI\nQwen-Image-3.5 is Alibaba’s latest model for image generation and editing. It accepts up to 10 reference images and can generate images with transparent backgrounds.\nCongratulations to @Alibaba_Qwen on the release!\nSee below for our analysis and example outputs from Qwen-Image-3.5 in the Artificial Analysis Image Arena 🧵\n原文给出 Artificial Analysis 榜单排名、分项提升和价格数据，读者可据此比较 Qwen-Image-3.5 相对上一代的变化。"
-  },
-  {
-   "group": "ai",
-   "source": "Latent Space",
-   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
-   "url": "https://latent.space/p/ainews-gemini-4-breach/",
-   "published": "2026-12-30T10:40:07.000Z",
-   "description": "December 29, 2026 — CFP closes tomorrow!",
-   "excerpt": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless.\nWith the full 2027 slate announced , the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes:\nOutcome Engines: after AIE CODE thoroughly explored Software Factories this year, it is clear that the next phase of agents is bots/projects / workstreams / engines that own outcomes, rather than tasks.\nVerifiable Systems: by contrast, software verification and Lean for Engineers only started getting their first talks this year. AI is solving Millennium Prize problems on a monthly basis now ( BSD just fell yesterday and it WASN’T a title story!!) but even now we are seeing tremendous energy around verifiable systems like Blood-lang for AI rewrites.\nFor EU and enterprise audiences, we are creating new tracks around Sovereign AI as the appeal and feasibility of “owning your own intelligence” becomes increasingly economical\nWe’ve been supporters of MCP , System One models , Security (we are still NOT over Black October ), Graphs , Evals , Product Engineering and Technical Leadership for multiple years, and are inviting new conversations and community to update these evergreen themes in 2027.\nAIE EU 2026 was extremely well received , and we will be doubling down on making the best AI conference in London in 2027. CFP closes tomorrow, and Regular tix are on sale now (take our usual subscriber discount if that helps you decide to commit by EOY, no refunds pls). Sponsorships are doing fine; this is mostly just a notice for people who were dillydallying on applications/tickets to get in before the year ends. Please tell a friend; we won’t ask twice!\nGoogle DeepMind Security Breach and Frontier Lab Cyber Risk\nChristmas intrusion at Google DeepMind : Google disclosed an intrusion into an isolated Gemini cloud hosting test environment on December 24–25 after an attacker exploited a vulnerability involving an employee credential ( report , details ).\nExfiltrated assets : Google stated the attacker obtained \"copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon\" and noted additional exfiltration attempts targeting other AI companies ( disclosure , summary ).\nMateriality filing : Alphabet filed a Form 8"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
-   "url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
-   "published": "2026-12-30T08:43:41.000Z",
-   "description": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
-   "excerpt": "感知世界，行动其中：首个原生全双工全模态智能体模型 MiniCPM-o 5.5 发布并开源\n面壁智能 发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态 智能体 模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。\n原文给出多项基准对比分数与技术架构细节，读者可据此判断该模型在全双工全模态方向上的实际水平。\n原文给出多项基准对比分数与技术架构细节，读者可据此判断该模型在全双工全模态方向上的实际水平。"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室",
-   "url": "https://aihot.news/items/uk6bgx24nuibafixkwffpw1jp",
-   "published": "2026-12-30T08:32:23.000Z",
-   "description": "Qwen 官方宣布 Qwen-Image-3.5 在 Image Edit Arena 拿到 1481 分，按模型并列第 3，使 Alibaba 成为总榜第 2 实验室。据引用的 Arena 内容，该模型较前代 Qwen-Image-2.1（1363 分、第 26）提升 118 分，各分类均有进步，其中文本渲染 +167 分列第 3，卡通动漫奇幻 +126 分列第 2，Multi Image Edit 以 1476 分列第 4，单次编辑中位成本 $0.01。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uk6bgx24nuibafixkwffpw1jp",
-   "excerpt": "Qwen 官方宣布 Qwen-Image-3.5 在 Image Edit Arena 拿到 1481 分，按模型并列第 3，使 Alibaba 成为总榜第 2 实验室。据引用的 Arena 内容，该模型较前代 Qwen-Image-2.1（1363 分、第 26）提升 118 分，各分类均有进步，其中文本渲染 +167 分列第 3，卡通动漫奇幻 +126 分列第 2，Multi Image Edit 以 1476 分列第 4，单次编辑中位成本 $0.01。\n原文给出 Qwen-Image-3.5 在 Image Edit Arena 的具体分数、排名与各分类提升幅度，便于读者评估其在图像编辑领域的位置。\nQwen-Image-3.5 获得 1481 分，使阿里巴巴成为整体排名第 2 的实验室。🎉 感谢 @arena。快来试试吧！\n激动人心的消息！Qwen-Image-3.5 刚刚以 1481 分登陆 Image Edit Arena。此次发布使 @Alibaba_Qwen 成为整体排名第 2 的实验室。\nQwen-Image-3.5 在 Image Edit Arena 的模型排名中并列第 3（1481 分），每次编辑的中位成本为 $0.01，并在 Multi Image Edit 中以 1476 分排名第 4。在这两个竞技场中，它都重塑了帕累托前沿！请查看推文串中的排名和更多详情。\n在 Image Edit Arena 中，Qwen-Image-3.5 相比其前代 Qwen-Image-2.1（以 1363 分排名第 26）提升了 +118 分。它在所有类别中均有提升：\nExciting news! Qwen-Image-3.5 just landed in the Image Edit Arena with 1481 pts. This release makes @Alibaba_Qwen the #2 lab overall.\nQwen-Image-3.5 is tied for #3 (1481 pts) by model in the Image Edit Arena with a median cost of $0.01 per edit, and #4 in Multi Image Edit with 1476 pts. In both arenas, it reshaped the Pareto frontier! See placement and more details in thread.\nIn the Image Edit Arena, Qwen-Image-3.5 marks a +118 pt improvement over its predecessor, Qwen-Image-2.1, which ranks #26 with 1363 pts. It improved across all categories:\nCongrats to the @Alibaba_Qwen team on this release!\n原文给出 Qwen-Image-3.5 在 Image Edit Arena 的具体分数、排名与各分类提升幅度，便于读者评估其在图像编辑领域的位置。"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
-   "url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
-   "published": "2026-12-30T08:16:34.000Z",
-   "description": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
-   "excerpt": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。\n官方模型卡给出完整的架构说明、19 项基准分数和 Self-Spec 加速数据，便于评估该扩散加自回归混合解码的实际收益。\nLLaDA3.0-Air-Preview 是一款参数量超过 1000 亿的视觉语言模型。它的 自投机解码（Self-Spec） 用块扩散（BD）并行起草 token，再用一次自回归（AR）前向验证这些 token，无需单独的草稿模型。\nLLaDA3.0-Air-Preview 基于 Ling-3.2-Air 构建，后者是一个 124B-A5.5B 的 MoE 模型，采用混合注意力（KDA + Gated MLA） 。我们通过联合优化下一 token 预测和掩码块重建，对该模型进行了继续训练。\n我们在推理、编程、工具使用和视觉四大类的 19 个基准上评测了 Air Preview。\nSciCode 采用步级评分，SWE-bench Pro 使用 Claude Code 评测框架，AutomationBench v1.0.6 采用 AA-partial 评分。GDPval-AA v2.1 使用其自有量表。各模型的设置有所不同。\n我们在同一 BF16 模型（1×）上，用来自 16 个基准的样本对比了 Self-Spec 与 AR 解码。智能体类结果取各模型步加速比的平均值。工具延迟也会影响总任务耗时。\n计时使用 AutomationBench v1.5，质量评测使用 v1.0.6。在另外一项针对六个数学与编程基准的单请求测试中，端到端加速比从 2.29×（LiveCodeBench v6）到 4.05×（MATH-500）不等。\n在 Linux 上使用 SGLang 的 asahi/llada3_moe 分支 ，需要四块支持 BF16 和 FlashAttention-3 的 GPU。\n将 REPO_ID 设为该模型的 Hugging Face ID，并 下载完整快照 （约 233 GiB）。如果已经下载，将 MODEL 设为本地目录并跳过下载。\n在同一个 shell 中启动服务器。 Air VL 预设 会加载随附的视觉编码器和 TVCE 校正头。它以四路张量并行、单个活跃请求的方式运行 Self-Spec。\n月球轨道器多出一瓦时电量，能多发多少数据？ 选出三个连续时隙，总能量预算为 12 Wh，然后再试 13 Wh。最快的时隙恰好落在断电时段。\n服务器就绪后，在 已下载的快照目录 中打开第二个终端。示例只用到 Python 标准库。\n多出的一瓦时让 E–G 变得可行。用 E 替换 H，可在 600 秒内多出 5 MB/s，增益为 3 GB 。任何包含 D 的窗口都无效。\n在单个活跃请求下，当 temperature > 0 和 top_k=20 时 Self-Spec 会使用 TVCE。贪心解码、AR 和独立 BD 会绕过 TVCE。\n在可用时， usage.tpf 会报告每次前向生成的 token 数，起草和验证都计入其中。\nAir 原生支持 262,144 个 token。默认命令在关闭 YaRN 时最多服务 73,728 个 token。要启用 4× YaRN 并保留图像输入，请用以下命令重启服务器。\n1,048,576 个 token 的上限包含输入和输出。服务长提示词前请检查 KV 缓存容量。\n我们已用该设置验证了简短的 图表示例 。此版本的 SGLang 对包含图像的预填充分块使用 原生旋转频率 。接近 1M token 时的多模态准确率尚未验证。\n模型权重以 MIT 许可证 发布。基础模型及随附代码的许可证请参见 第三方声明 。\n来源： 蚂蚁 inclusionAI：HuggingFace 新模型 · huggingface.co\n官方模型卡给出完整的架构说明、19 项基准分数和 Self-Spec 加速数据，便于评估该扩散加自回归混合解码的实际收益。"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话",
-   "url": "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5",
-   "published": "2026-12-30T08:13:26.000Z",
-   "description": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5",
-   "excerpt": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。\n官方给出了本地量化方案、硬件实测数据和明确限制，读者可以据此选择配置搭建实时语音对话。\nLLaDA3.0-Live 可以边说话边听。试着让它讲个故事，然后在播放过程中说 “等等，改成讲一只兔子”。模型能区分简短的应答和请求变更，并相应调整回复。\n这是用于本地单调用方推理的 GGUF 权重仓库 。 Live 运行器使用 llama.cpp 进行 AR 贪心 解码，两个语音组件则使用原生 GGML。 请使用包含 gguf/run.py 和 docs/cookbook/llada_live_gguf.md 的源码版本。独立的文本运行器无法仅凭 Thinker 文件启动语音对话。\nWeb 演示支持中英文控制、提示词预设和自定义提示词。像“查一下杭州明天的天气”这样的请求，可以生成一段语音应答和一个单独的任务预览。本地演示不会浏览网页，也不会执行该任务。如需智能体服务或 SelfSpec，请使用原始快照并配合 SGLang cookbook。\n选择其中一行。文件大小是磁盘上的近似十进制 GB 值。运行时内存还包括工作缓冲区、上下文和模型缓存。\n安装 Hugging Face CLI，并将 REPO_ID 设为该 GGUF 仓库的标识符。保持目录结构不变。如果快照已在本地，可跳过此步。\n如需更小的下载，请在同一命令中使用 thinker/audio-Q8_0.gguf 和 talker/talker-Q4_0_MTP.gguf 。分词器、配置和模板文件请保持来自同一版本。\n按照源码仓库中的 docs/cookbook/llada_live_gguf.md 构建原生库。使用该指南中固定的 llama.cpp 版本和 Python 环境。在源码根目录运行以下命令，并将 GGUF_ROOT 指向上述文件。\n在同一台机器上打开 通话页面 。 如需更小的组合，请将 live 中的配置参数替换为 --audio-profile Q8_0 --talker-profile Q4_0_MTP 。如果省略 --talker-profile ，运行器默认使用完整大小的 Talker。\n要测试录好的问题，请停止 Web 服务器，并在同一 shell 中运行以下命令。每次回复请使用新的文件名。\n可针对 CPU、CUDA、Metal 或 Vulkan 构建。运行时会根据可用内存估算设备放置。后端支持和速度因设备、驱动和可用内存而异。使用 --device cpu 进行兼容性检查，或使用 --audio-device cpu 将语音保留在 CPU 上。\nWeb 演示在启动时会运行一次简短的计时探测。预热后，五个合成周期中的每个周期都有 400 ms 预算，用于一次 Thinker 步骤和五个语音数据包。请查看 cycles_over_budget ，并在依赖该设备进行实时通话前先试一段真实录音。探测成功并不代表网络延迟、麦克风采集或长时间会话表现良好。\n这些建议基于少量合成对话。精度越高，token 预测通常越接近 HF 参考结果。无论选择哪种精度，都要检查日期和任务细节。速度取决于有多少层能放进你的设备。\nThinker 配置名称描述的是基础量化器。紧凑版 Thinker 以 Q8_0 保护注意力和共享投影，并在 Q3_K_M 和 Q5_K_M 的边缘层额外使用 Q6_K 专家下投影。部分配置采用激活加权拟合。Q8_0 基线保持不变。即使状态 token 一致，不同精度也可能改变任务参数。\n请将 thinker/ 中的配置、分词器和聊天模板与编码器一起下载。两种编码器都适用于所有 Thinker 配置。 Q8_0 打包了 192 个 Transformer 投影，同时保留原始卷积前端和多模态投影器。\n下载 talker/*.json 以及以下文件之一。Thinker 和 Talker 配置可以独立选择。以下描述涉及语音码预测和内存占用。我们尚未通过听感测试对音色进行排名。\n紧凑版 Talker 对 196 个注意力和 MLP 矩阵按所选精度使用激活加权块缩放，文本表使用 Q8_0。 Q4_0_MTP 变体还会量化时间预测器，对 58 个敏感矩阵使用 Q8_0，其余 73 个使用 Q4_0。其他配置保留原始预测器。编解码器输出、反馈和波形解码器保持原始精度。\n如需在 Apple 芯片上进行原生 MLX 回放，请参阅源码发行版中的 docs/cookbook/llada_live_mlx.md 。推荐的 MLX 转换源是 BF16 Thinker。\n根目录文件使用上游 llama.cpp 的 bailingmoe3 计算图。它们包含因果语言主干、其分词器和 Live 元数据。运行时会过滤词表填充和掩码 token。双向草稿卷积被省略。如需 SelfSpec，请使用原始 Transformers 快照。\n语音组件使用 Live 专用的 GGUF 架构 llada3_live_audio 和 llada3_live_talker 。Live 运行时将其张量读入原生 GGML 计算图。推理无需安装 PyTorch。 llada_live.keys 字段将紧凑张量名称映射到原始键。这些文件需要 Live 语音计算图。通用文本聊天界面无法处理双工音频协议，也无法仅靠打开根目录文件来合成语音。\n量化和后端算术可能改变语音决策、措辞和任务参数。使用前请检查日期和生成的操作。源码仓库包含用于在自己的录音上对比各配置的工具。在选择更小的配置前，请先试一段简短应答、一次句中打断和一个包含日期的问题。\n下表展示了每种配置在 NVIDIA H20-3e 上使用 CUDA 和 Q4_K_M Thinker 的一次启动检查。每行覆盖一次预热周期后的五个计时周期。时间"
-  },
-  {
-   "group": "ai",
-   "source": "AIHOT",
-   "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
-   "url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
-   "published": "2026-12-30T08:00:00.000Z",
-   "description": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
-   "excerpt": "Qwen-Image-3.5: From Generation to the 100th Edit\n阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。\n官方博客详细列出能力升级与可试用入口，读者可以据此判断它在图像编辑和多参考图场景中的适用性。\n2026/12/30 · 6 分钟 · 1132 字 · QwenTeam丨翻译：简体中文\n今天，阿里巴巴 ATH 推出 Qwen-Image-3.5 ，这是我们全新的图像生成与编辑模型。\n一盘中国象棋从上海弄堂开局，最终走向战场。一个地址逐字浮现，一个孩子接连换装，一枚棋子带我们进入另一个世界。来看看我们的发布影片如何展开这个故事。\nQwen-Image-3.5 支持文生图、图生图和多轮编辑。与前代相比，它生成图像更快，指令遵循更准确，也能更好地保留图像中你想保持不变的部分。四项能力让它在产品摄影、广告、分镜和社交媒体等场景中表现出色。\n设计一本杂志封面，光是换装就可能要试上十几套，之后还得调整灯光、机位和刊头位置。过去，改上三到五次，封面人物的脸就可能变样，文字也可能变糊。\nQwen-Image-3.5 能把改动限制在指定区域，其余部分在超过一百轮编辑中保持像素级一致。我们把连续编辑的结果拼在一起，方便你观察哪些地方变了、哪些地方保持不变。\n一笔一笔地画。 第一个例子中，每个词或箭头都在上一次编辑的基础上叠加，勾勒出从 R-CNN 到 Mask R-CNN 的演进路径。第二个例子里，蓝色和绿色的层层晕染覆盖在墨线轮廓之上，亭台、行人和书法题字随之出现。透过色彩，你仍能辨认出最初的山脊。\n信写完后，回头看看开头的“亲爱的”。再看看蒙娜丽莎的微笑和交叠的双手，她的衣着不断变化。一个序列每次只添加一个字，另一个序列则经历了 500 次换装。两者都依赖于保留第一张图像中的细节。\n推动故事向前。 一个女孩烤糊了第一批苹果面包，然后重新开始。在推箱子游戏里，每条指令就是一个方向键。下一步能否走通，取决于上一轮每个箱子最终停在哪里。\n我们可以跟随一本杂志从封面拍摄一路走到书店，也可以让镜头保持不动，看日历翻过 2026 年的每一天。一个序列需要识别出不同场景中的同一本杂志，另一个序列则通过固定构图呈现一年之中的细微变化。\n让设计跨越不同载体。 水果角色出现在饮料包装上，花瓶插画的图案延伸到陶瓷和纺织品上。这四个项目把同一套视觉识别贯穿到礼盒、印刷版式和零售陈列中。\n给模特穿上某件红色大衣，戴上墨镜，再把她放到另一张照片里的楼梯旁。一张商业照片可以分别参考人物、服装、配饰和场景。Qwen-Image-3.5 单次请求可接受 最多 10 张参考图 ，在保留每个主体独特特征的同时，让比例、透视和光线协调一致。\n五只狗和五顶派对帽用满了全部十个参考位。在复古海报中，模型将人物、画作和图形元素统一到同一种插画风格里。\n透过玻璃茶壶的光线、猫耳周围的细毛，以及游戏特效周围的光晕，都很难用简单的抠图还原。Qwen-Image-3.5 可直接生成 RGBA 图像 。Alpha 通道记录每个像素的不透明度，因此生成的 PNG 可以直接放进海报、幻灯片、网页或游戏引擎。\n用文字生成透明素材。 示例涵盖精华液瓶、水滴、标志、发光传送门、应用图标和角色精灵图。切换下方背景，检查半透明边缘。\n编辑素材或从照片中提取主体。 给一组图标重新上色，或给白猫戴上眼镜和领结，同时保持背景透明。你也可以从阳光下的场景中单独抠出玻璃茶壶，或把柯基照片变成游戏角色，再更换它的装备。\n在透明背景上组合多张参考图。 这个字标借鉴了巧克力、华夫饼、糖果和宝石的质感。每个字符都有自己的材质，字母之间的空隙保持透明。\n在设计周海报上，一句问候语与九种译文同处一页。在咖啡馆的黑板上，文字看起来应该像是店主亲手写的。Qwen-Image-3.5 原生支持数十种语言的渲染，包括中文、英语、日语、韩语、西班牙语、葡萄牙语、德语、法语、阿拉伯语和印地语。\n一张图里呈现多种文字。 国际展厅里的指示牌帮助访客找到方向。设计周海报把十种语言的问候语排进同一个网格。每种文字都有自己的字形、间距和阅读方向，文字还必须与场景中的材质和光线相匹配。\n咖啡标签把产地与风味描述配在一起，黑板把饮品与价格对应起来，菜单让两种语言的名称对齐，旅行海报把城市与当地地标配对。每种版式都依赖于理解这些信息之间如何关联。\n一套设计，多个市场。 更换语言可能改变标题长度、阅读方向和页面层级。在下面五个广告活动中，文案和版式会随目标语言调整，而产品、光线和构图保持一致。\n从第一张草图到最后一个本地化版本，你可以持续打磨同一张图，也可以把喜欢的设计带入新的场景。欢迎在 模型工作室 试用 Qwen-Image-3.5。期待看到你的作品。\n@misc{qwenimage35, title = {Qwen-Image-3.5: From Generation to the 100th Edit}, url = {https://qwen.ai/blog?id=qwen-image-3.5}, author = {{Qwen Team}}, month = {Dec}, year = {2026}}\n官方博客详细列出能力升级与可试用入口，读者可以据此判断它在图像编辑和多参考图场景中的适用性。"
-  },
-  {
-   "group": "ai",
-   "source": "BestBlogs 每日早报",
-   "title": "BestBlogs 早报 · 12-30｜Jina 转向搜索、混元测仿真、淘宝给规格分配名额",
-   "url": "https://dujian.net/columns/ai-daily-brief/issues/2026-12-30?utm_source=rss&utm_medium=feed&utm_campaign=daily_brief&entry=rss_brief_index",
-   "published": "2026-12-30T06:00:00.000Z",
-   "description": "📝 今日导语 肖涵复盘 Jina 如何收拢产品线，混元让智能体在仿真中操作机器人，淘宝给同一商品的规格分名额。 🏷 今日关键词： 搜索底座 机器人仿真 商品检索 推理缓存 媒体流水线 📰 今日精选内容 Jina AI 创业复盘：AI 团队的 Scaling Law 是什么 品玩 · 实时要闻 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 Hypa 发布： 拓展物理世界智能体 腾讯混元 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 TSGR 淘宝主搜 ITEM&amp;SKU 混合粒度生成式检索：不只生成，更要价值选优 阿里技术 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 91 UltraCache：高性能 KV Cache 架构实践 腾讯技术工程 &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 93 从九小时到一小时：Netflix 如何重新设计影视内容库的机器学习处理流程 Netflix TechBlog &nbsp;·&nbsp; 文章 &nbsp;·&nbsp; 评分 92 为什么 AI 做出来的品牌千篇一律？Little Plains 的品牌系统实践 Every &nbsp;·&nbsp; 视频 &nbsp;·&nbsp; 评分 90 拍 AI 剧，钱都花哪儿了？耀客制",
-   "excerpt": "推荐理由 · Jina 一度从提示词应用赚到钱，肖涵后来还是停掉整条产品线，把团队集中到向量模型和重排器。品玩这篇旧访谈回看了他如何权衡两类信号：有人付费，团队自己却很少复用应用；开源模型的社区反馈则让搜索底座方向更具体。适合正在决定该继续验证哪条产品线的团队。\n创始人肖涵复盘 Jina AI 为何砍掉已有收入的应用，将团队从 60 多人缩到 30 多人并押注搜索模型，以及做到 200 万美元 ARR、被 Elastic 收购后，仍未解决的团队扩张难题。\n推荐理由 · 腾讯混元把机器人规格、感知、动作和任务结束判断做成工具，复用现有编程智能体的执行框架。评测不向模型提供物体的真实位姿或成功标签，要求它自己观察、行动并判断何时完成。比较结果来自仿真，做机器人评测的读者可以先看相机标定消融和跨本体实验。\n腾讯混元复用编程智能体控制机器人，用合成任务和具身交互轨迹训练 Hy4-Hypa，将两项仿真基准的平均成功率从 34.0% 提至 64.7%。\n推荐理由 · 淘宝主搜改用 SKU 分发后，同一商品的不同规格可能挤掉其他商品。团队先给靠前的商品保留一个规格，再让剩下的规格竞争名额。工程读者可以看双分支打分怎样分开衡量商品与规格价值，以及团队为何选择重排和配额，把强化学习留在实验阶段。\n淘宝主搜让生成模型先找商品，再用曝光预估分挑选具体规格，配合名额保底维持商品覆盖，1% 流量试验中整桶金额增长 0.54%。\n推荐理由 · UltraCache 随推理机启停并按网络域自动组池，让不同推理实例共享缓存，再由客户端定位对象。值得读的是内存、原机 SSD 和跨节点冷备的恢复分工。\nUltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求吞吐达到无缓存复用基线的 4.45 倍。\n推荐理由 · Netflix 把模型计算和端到端等待分别计时，发现旧流程的大部分时间耗在等待。排查异步任务时，可以借鉴它的计时拆法和变更测试方式。\nNetflix 重建了机器学习平台，通过缓存、GPU 优化和重新设计工作流程来消除等待，将处理时间从 9 小时缩短至 1 小时。\n推荐理由 · Little Plains 把设计原则拆成带适用场景的文件。如果生成结果只会模仿样例，设计师就回头补使用条件，这比只收集好看的示例更便于团队调试。\nLittle Plains 的 Emmett Shine 展示了如何让 AI 智能体理解品牌规则的适用条件，并回顾了把品牌系统纳入常规客户项目后发生的变化。\n推荐理由 · 制片人用保守分账倒推整组预算，独立导演则常先看到算力充值。把这两种账放一起看，能帮你识别报价时遗漏的剪辑、美术与个人工时。\n张茹雅对谈制片人曲直圆和导演小文、晓丹，说明 AI 剧的人力与创作成本花在哪、怎样从预估分账倒推预算，以及个人制作和工业化制作的差别。\n推荐理由 · 旧页面的链接和复杂表格容易在导出时失真。作者把抓取、索引和工具接口拆开，也保留了回到原页的路径，可拿来审查团队的知识库流程。\n本文详解了由 confluence2md、confluence2md-indexer 和 confluence2md-mcp 组成的三层处理流程，介绍了如何将 Confluence 内容转换为相互链接的 Markdown 文件，兼顾阅读体验与 RAG 质量，并解决 ADF 转换、不同版本 API 混用、增量更新和混合检索等难题。\n推荐理由 · 最值得看的是候选光点如何复核：沿可能轨迹对齐旧图像后，再用未参与搜索的照片检查预测位置。报道讲的是一颗矮行星候选体。\nNolan Koblischke 与 Claude 在公开望远镜图像中搜索了不到五小时，找到一颗矮行星候选体，MIT 的独立搜索也发现了同一天体。\n推荐理由 · LangChain 建议先给编程智能体的任务分账，再看合并 PR 成本。代码探索不会留下 PR，单列此类工作后，才有条件识别返工和空转。\nLangChain 用每项已完成任务和每个已合并 PR 的成本追踪编程智能体的支出，再细分没有产生 PR 的工作，区分有价值的调查与看不到明确成果的开销。\n推荐理由 · 可以借它设计一次更公平的不平衡分类试验：每种方法都调阈值，过采样只在训练集内进行，同时看概率质量和分类分数。\n在 40 组对照中，SMOTE 仅在 12 组里提高了经验证集调参后的 F1。在一项正例率为 2.5% 的合成任务中，它还把逻辑回归的平均预测概率推高到 33.2%。\n推荐理由 · 给正在合并多套智能体的团队一个评测思路：检查环境里的交付结果，允许不同操作顺序，再用挑战集捕捉边缘退化。\nBox 分享了将 4 位工程师专职投入评测底座建设后，Agent 架构重构从 6 个月缩至 2 个月的实践经验，核心在于三类评测集分工、成本异常监控和隐私合规的闭环反馈。\n推荐理由 · 如果发布演示常被拖到最后，这份复盘可供参考。录屏养成习惯后，团队用带时间戳的字幕支持剪辑，并把视频素材转成文档。\nSimon Willison 发现，连续发布 25 个 Datasette 演示视频填补了文档空白，也让录屏变得更容易，但密集的日程让 10 项重大更新难以脱颖而出。\n推荐理由 · Max Levchin 用亲手做原型来判断模型能走多远。他关心原型是否足以让人接着测，也在意团队能否补上分发和延迟等约束。\nMax Levchin 用亲手做原型的方式测试前沿 AI 模型，并解释为什么理解创始人的意图只是第一步，产品和工程团队还要发现设计中的约束。\n推荐理由 · 看主动助理怎样决定何时打扰用户。这个案例把端侧核验、逐个适配应用的代价和用户确认放进了同一个设计讨论。\n本惟无界在内测中发现，AI 会操作电脑之后，用户仍可能嫌开口麻烦，因此把 Violoop 的研发重点转向从工作上下文识别意图、在合适时机提出建议。\n推荐理由 · 上美影把负责单位从单镜头改为整场戏，再回总剪辑线。对"
-  },
-  {
-   "group": "wh",
-   "source": "国家统计局",
-   "title": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261230_1966208.html",
-   "published": "2026-12-30T03:00:00.000Z",
-   "description": "京津冀协同发展统计监测办公室 2025年，京津冀三地深入贯彻习近平总书记对京津冀协同发展重要讲话精神，持续凝聚发展合力，协同成效显著提升。今年，京津冀协同发展统计监测办公室对京津冀区域协同发展指数评价指标体系进行了优化调整，并根据优化调整后的指标体系测算了2014—2025年京津冀区域协同发展指数。测算...",
-   "excerpt": "2025 年，京津冀三地深入贯彻习近平总书记对京津冀协同发展重要讲话精神，持续凝聚发展合力，协同成效显著提升。今年，京津冀协同发展统计监测办公室对京津冀区域协同发展指数评价指标体系进行了优化调整，并根据优化调整后的指标体系测算了 2014 — 2025 年京津冀区域协同发展指数。测算结果显示， 2025 年京津冀区域协同发展指数为 156.5 （以 2014 年为基期），比 2024 年提高 5.2 。五大领域分指数均有提升：创新发展和绿色发展指数高于总指数，分别为 191.7 和 174.7 ，比 2024 年分别提高 8.8 和 5.1 ，持续发挥带动作用；共享发展和协调发展指数分别为 156.0 和 153.5 ，比 2024 年分别提高 4.9 和 6.7 ；开放发展有所好转，指数值为 106.7 ，比 2024 年提高 0.4 。\n2025 年，京津冀持续加大创新投入，创新成果不断涌现，协同创新步伐更加坚实。创新发展指数为 191.7 ，比 2024 年提高 8.8 ，指数水平及提升幅度居各分指数首位。\n京津冀区域研究与试验发展（ R&D ）经费共计 5368.2 亿元，比上年增长 10.3% ； R&D 经费投入强度达 4.48% ，比上年提高 0.25 个百分点，高于全国 1.68 个百分点，其中北京突破 7% ，稳居全国各省（区、市）首位，天津、河北分别为 3.47% 和 2.09% ，比上年均有提升。创新产出与效率稳步提高，区域万人拥有有效发明专利量 84.1 件，比上年增长 13.2% ，其中北京 343.1 件，保持全国领先水平。科技创新促进区域劳动生产率逐年提高， 2025 年为 22.4 万元 / 人，比上年增长 4.8% 。\n创新合作不断深化，截至 2025 年底，三地共同设立的自然科学基金已累计投入 1.5 亿元，布局 270 个项目。京津冀国家技术创新中心在区域内孵化 179 家科技型企业，广泛分布于医药健康、智能装备、新材料、集成电路等前沿领域。\n2025 年，京津冀着力推动产业协作提质向新，城乡融合发展稳步推进，京津雄等重点区域联系更加紧密。区域协调发展指数为 153.5 ，比 2024 年提高 6.7 。\n持续推动城乡协调发展，区域城镇化率达到 72.0% ，比上年提高 0.8 个百分点，城乡居民收入比降低至 2.47 。加强产业对接协作，三地共同修订更新氢能、智能网联汽车等 6 条产业链图谱，截至 2025 年底，京津冀各地规模以上法人单位在另外两地设立分支机构近 1.1 万家，比上年增长 5.3% 。三地规模以上高技术制造业增加值分别比上年增长 7.5% 、 5.3% 和 9.1% 。\n作为首都都市圈实体空间的功能圈空间联系强度 [1] 比上年增长 22.6% 。重点区域建设取得积极进展，雄安新区积极承接北京非首都功能疏解，截至 2025 年底，央企在雄安设立各类机构超 400 家，空天信息、人工智能、数字科技等领域已集聚 200 余家重点企业。京津同城化发展深入推进，天津滨海—中关村科技园累计注册企业超 6500 家；京津实现离境退税“即买即退”互认办理。\n2025 年，京津冀坚持生态环境联防联治，区域水环境质量持续向好，绿色低碳转型步伐加快。绿色发展指数为 174.7 ，比 2024 年提高 5.1 。\n京津冀区域国家地表水考核断面水质达到或好于Ⅲ类的断面比例为 84.1% ，比上年提高 1.5 个百分点，永定河、潮白河等北京五大河流连续 5 年贯通入海，河道生态继续改善。加快建设美丽宜居京津冀，印发《京津冀美丽中国先行区建设行动方案》，每万人平均绿地面积 24.3 公顷，比上年增加 0.5 公顷。绿色发展城市典范建设初见成效，雄安新区坚守“先植绿、后建城”理念，“千年秀林”累计造林 48.3 万亩，森林覆盖率跃升至 35.1% ；北京城市副中心气候适应型城市建设项目荣获“ 2025 年城市气候领导联盟（ C40 ）地方气候领袖奖”。\n2025 年，京津冀稳步推进制度型开放，世界级港口加快建设，国际贸易市场不断拓展。开放发展指数为 106.7 ，比 2024 年提高 0.4 。\n京津冀港口国际货物吞吐量为 8.5 亿吨，比上年增长 3.3% ；天津港集装箱航线增至 150 条，能够通达全球 180 多个国家和地区的 500 多个港口。区域国际航班旅客吞吐量超 2 千万人次，比上年增长 18.6% ，其中大兴国际机场起飞正常率在全国 26 个旅客吞吐量 2 千万人次（含）以上机场中排名第一。开行中欧、中亚班列运量 13.6 万标准箱，比上年增长 29.5% 。出口贸易结构持续优化，区域货物出口值 1.5 万亿元，比上年增长 6.0% ，其中机电产品占比近 6 成。外贸“朋友圈”越来越大，对共建“一带一路”国家进出口值 2.8 万亿元，占区域进出口比重超过 5 成。\n2025 年，京津冀加快推进交通互联互通，便捷跨区域公共服务，完善社会保障，居民生活品质持续提升。共享发展指数为 156.0 ，比 2024 年提高 4.9 。\n截至 2025 年底，京津冀铁路和高速公路运营里程均超过 1.1 万公里，北京通州站正式运营，京唐城际铁路全线贯通，京津城际增加武清站停靠车次。 38 条跨省公交线路，覆盖环京 17 个县市， 2025 年京津冀定制快巴累计服务超 480 万人次，人均节省通勤时间 30 — 40 分钟。\n京津冀区域人均教育、社会保障、就业及医疗卫生支出 8526.5 元，比上年增长 4.5% 。区域基本养老保险参保人数 8648.5 万人，比上年增加 12.3 万人；截至 2025 年底，京津冀医联体增至 150 个，医疗机构检查检验结果互认共享达 224 项；已成立京津冀高校联盟 25 个，河北省属骨干高校采取“ 1+N ”方式对接京津高校，有序实施 164 个合作项目。居民收入稳步增加，三地居民人均可支配收入分别为 89090 元、 55918 元和 36"
   }
  ]
 }
